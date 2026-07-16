@@ -1,0 +1,652 @@
+[
+  {
+    "id": "n5-ringo",
+    "jlptLevel": "N5",
+    "kanji": "りんご",
+    "kana": "りんご",
+    "romaji": "ringo",
+    "meaningTh": "แอปเปิ้ล",
+    "meaningEn": "apple",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "りんご",
+        "kana": "りんご",
+        "th": "แอปเปิ้ล",
+        "en": "apple"
+      },
+      "phrase": {
+        "ja": "りんごを食べる",
+        "kana": "りんごをたべる",
+        "th": "กินแอปเปิ้ล",
+        "en": "eat an apple"
+      },
+      "simpleSentence": {
+        "ja": "私はりんごが好きです。",
+        "kana": "わたしはりんごがすきです。",
+        "th": "ฉันชอบแอปเปิ้ล",
+        "en": "I like apples."
+      },
+      "contextSentence": {
+        "ja": "毎朝、りんごを一つ食べます。",
+        "kana": "まいあさ、りんごをひとつたべます。",
+        "th": "ทุกเช้าฉันกินแอปเปิ้ลลูกหนึ่ง",
+        "en": "Every morning, I eat one apple."
+      }
+    },
+    "audioUrl": "りんご",
+    "emoji": "🍎",
+    "source": "generated",
+    "wordEn": "apple",
+    "japaneseEquivalent": "りんご",
+    "examples": [
+      {
+        "ja": "私はりんごが好きです。",
+        "kana": "わたしはりんごがすきです。",
+        "th": "ฉันชอบแอปเปิ้ล",
+        "en": "I like apples.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、りんごを一つ食べます。",
+        "kana": "まいあさ、りんごをひとつたべます。",
+        "th": "ทุกเช้าฉันกินแอปเปิ้ลลูกหนึ่ง",
+        "en": "Every morning, I eat one apple.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-mikan",
+    "jlptLevel": "N5",
+    "kanji": "みかん",
+    "kana": "みかん",
+    "romaji": "mikan",
+    "meaningTh": "ส้ม",
+    "meaningEn": "mandarin orange",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "みかん",
+        "kana": "みかん",
+        "th": "ส้ม",
+        "en": "mandarin orange"
+      },
+      "phrase": {
+        "ja": "みかんを食べる",
+        "kana": "みかんをたべる",
+        "th": "กินส้ม",
+        "en": "eat a mandarin orange"
+      },
+      "simpleSentence": {
+        "ja": "みかんは甘いです。",
+        "kana": "みかんはあまいです。",
+        "th": "ส้มหวาน",
+        "en": "Mandarin oranges are sweet."
+      },
+      "contextSentence": {
+        "ja": "箱のみかんを買いました。",
+        "kana": "はこのみかんをかいました。",
+        "th": "ฉันซื้อส้มหนึ่งกล่อง",
+        "en": "I bought a box of mandarin oranges."
+      }
+    },
+    "audioUrl": "みかん",
+    "emoji": "🍊",
+    "source": "generated",
+    "wordEn": "mandarin orange",
+    "japaneseEquivalent": "みかん",
+    "examples": [
+      {
+        "ja": "みかんは甘いです。",
+        "kana": "みかんはあまいです。",
+        "th": "ส้มหวาน",
+        "en": "Mandarin oranges are sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "箱のみかんを買いました。",
+        "kana": "はこのみかんをかいました。",
+        "th": "ฉันซื้อส้มหนึ่งกล่อง",
+        "en": "I bought a box of mandarin oranges.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-banana",
+    "jlptLevel": "N5",
+    "kanji": "バナナ",
+    "kana": "ばなな",
+    "romaji": "banana",
+    "meaningTh": "กล้วย",
+    "meaningEn": "banana",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "バナナ",
+        "kana": "ばなな",
+        "th": "กล้วย",
+        "en": "banana"
+      },
+      "phrase": {
+        "ja": "バナナを食べる",
+        "kana": "ばななをたべる",
+        "th": "กินกล้วย",
+        "en": "eat a banana"
+      },
+      "simpleSentence": {
+        "ja": "バナナは黄色いです。",
+        "kana": "ばななはきいろいです。",
+        "th": "กล้วยเป็นสีเหลือง",
+        "en": "Bananas are yellow."
+      },
+      "contextSentence": {
+        "ja": "朝ご飯にバナナを食べます。",
+        "kana": "あさごはんにばななをたべます。",
+        "th": "ฉันกินกล้วยเป็นอาหารเช้า",
+        "en": "I eat a banana for breakfast."
+      }
+    },
+    "audioUrl": "ばなな",
+    "emoji": "🍌",
+    "source": "generated",
+    "wordEn": "banana",
+    "japaneseEquivalent": "バナナ",
+    "examples": [
+      {
+        "ja": "バナナは黄色いです。",
+        "kana": "ばななはきいろいです。",
+        "th": "กล้วยเป็นสีเหลือง",
+        "en": "Bananas are yellow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝ご飯にバナナを食べます。",
+        "kana": "あさごはんにばななをたべます。",
+        "th": "ฉันกินกล้วยเป็นอาหารเช้า",
+        "en": "I eat a banana for breakfast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-budou",
+    "jlptLevel": "N5",
+    "kanji": "ぶどう",
+    "kana": "ぶどう",
+    "romaji": "budou",
+    "meaningTh": "องุ่น",
+    "meaningEn": "grapes",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ぶどう",
+        "kana": "ぶどう",
+        "th": "องุ่น",
+        "en": "grapes"
+      },
+      "phrase": {
+        "ja": "ぶどうを食べる",
+        "kana": "ぶどうをたべる",
+        "th": "กินองุ่น",
+        "en": "eat grapes"
+      },
+      "simpleSentence": {
+        "ja": "ぶどうは美味しいです。",
+        "kana": "ぶどうはおいしいです。",
+        "th": "องุ่นอร่อย",
+        "en": "Grapes are delicious."
+      },
+      "contextSentence": {
+        "ja": "ぶどうは秋の果物です。",
+        "kana": "ぶどうはあきのくだものです。",
+        "th": "องุ่นเป็นผลไม้ฤดูใบไม้ร่วง",
+        "en": "Grapes are an autumn fruit."
+      }
+    },
+    "audioUrl": "ぶどう",
+    "emoji": "🍇",
+    "source": "generated",
+    "wordEn": "grapes",
+    "japaneseEquivalent": "ぶどう",
+    "examples": [
+      {
+        "ja": "ぶどうは美味しいです。",
+        "kana": "ぶどうはおいしいです。",
+        "th": "องุ่นอร่อย",
+        "en": "Grapes are delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ぶどうは秋の果物です。",
+        "kana": "ぶどうはあきのくだものです。",
+        "th": "องุ่นเป็นผลไม้ฤดูใบไม้ร่วง",
+        "en": "Grapes are an autumn fruit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-ichigo",
+    "jlptLevel": "N5",
+    "kanji": "いちご",
+    "kana": "いちご",
+    "romaji": "ichigo",
+    "meaningTh": "สตรอว์เบอร์รี่",
+    "meaningEn": "strawberry",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "いちご",
+        "kana": "いちご",
+        "th": "สตรอว์เบอร์รี่",
+        "en": "strawberry"
+      },
+      "phrase": {
+        "ja": "いちごを食べる",
+        "kana": "いちごをたべる",
+        "th": "กินสตรอว์เบอร์รี่",
+        "en": "eat strawberries"
+      },
+      "simpleSentence": {
+        "ja": "いちごは赤いです。",
+        "kana": "いちごはあかいです。",
+        "th": "สตรอว์เบอร์รี่เป็นสีแดง",
+        "en": "Strawberries are red."
+      },
+      "contextSentence": {
+        "ja": "いちごは春の果物です。",
+        "kana": "いちごははるのくだものです。",
+        "th": "สตรอว์เบอร์รี่เป็นผลไม้ฤดูใบไม้ผลิ",
+        "en": "Strawberries are a spring fruit."
+      }
+    },
+    "audioUrl": "いちご",
+    "emoji": "🍓",
+    "source": "generated",
+    "wordEn": "strawberry",
+    "japaneseEquivalent": "いちご",
+    "examples": [
+      {
+        "ja": "いちごは赤いです。",
+        "kana": "いちごはあかいです。",
+        "th": "สตรอว์เบอร์รี่เป็นสีแดง",
+        "en": "Strawberries are red.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "いちごは春の果物です。",
+        "kana": "いちごははるのくだものです。",
+        "th": "สตรอว์เบอร์รี่เป็นผลไม้ฤดูใบไม้ผลิ",
+        "en": "Strawberries are a spring fruit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-momo",
+    "jlptLevel": "N5",
+    "kanji": "もも",
+    "kana": "もも",
+    "romaji": "momo",
+    "meaningTh": "ลูกพีช",
+    "meaningEn": "peach",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "もも",
+        "kana": "もも",
+        "th": "ลูกพีช",
+        "en": "peach"
+      },
+      "phrase": {
+        "ja": "ももを食べる",
+        "kana": "ももをたべる",
+        "th": "กินลูกพีช",
+        "en": "eat a peach"
+      },
+      "simpleSentence": {
+        "ja": "ももは甘いです。",
+        "kana": "ももはあまいです。",
+        "th": "ลูกพีชหวาน",
+        "en": "Peaches are sweet."
+      },
+      "contextSentence": {
+        "ja": "夏にももを食べます。",
+        "kana": "なつにももをたべます。",
+        "th": "ฤดูร้อนฉันกินลูกพีช",
+        "en": "In summer, I eat peaches."
+      }
+    },
+    "audioUrl": "もも",
+    "emoji": "🍑",
+    "source": "generated",
+    "wordEn": "peach",
+    "japaneseEquivalent": "もも",
+    "examples": [
+      {
+        "ja": "ももは甘いです。",
+        "kana": "ももはあまいです。",
+        "th": "ลูกพีชหวาน",
+        "en": "Peaches are sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏にももを食べます。",
+        "kana": "なつにももをたべます。",
+        "th": "ฤดูร้อนฉันกินลูกพีช",
+        "en": "In summer, I eat peaches.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-suika",
+    "jlptLevel": "N5",
+    "kanji": "すいか",
+    "kana": "すいか",
+    "romaji": "suika",
+    "meaningTh": "แตงโม",
+    "meaningEn": "watermelon",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "すいか",
+        "kana": "すいか",
+        "th": "แตงโม",
+        "en": "watermelon"
+      },
+      "phrase": {
+        "ja": "すいかを食べる",
+        "kana": "すいかをたべる",
+        "th": "กินแตงโม",
+        "en": "eat watermelon"
+      },
+      "simpleSentence": {
+        "ja": "すいかは大きいです。",
+        "kana": "すいかはおおきいです。",
+        "th": "แตงโมใหญ่",
+        "en": "Watermelons are big."
+      },
+      "contextSentence": {
+        "ja": "夏はすいかが美味しいです。",
+        "kana": "なつはすいかがおいしいです。",
+        "th": "แตงโมอร่อยในฤดูร้อน",
+        "en": "Watermelons are delicious in summer."
+      }
+    },
+    "audioUrl": "すいか",
+    "emoji": "🍉",
+    "source": "generated",
+    "wordEn": "watermelon",
+    "japaneseEquivalent": "すいか",
+    "examples": [
+      {
+        "ja": "すいかは大きいです。",
+        "kana": "すいかはおおきいです。",
+        "th": "แตงโมใหญ่",
+        "en": "Watermelons are big.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏はすいかが美味しいです。",
+        "kana": "なつはすいかがおいしいです。",
+        "th": "แตงโมอร่อยในฤดูร้อน",
+        "en": "Watermelons are delicious in summer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-nashi",
+    "jlptLevel": "N5",
+    "kanji": "なし",
+    "kana": "なし",
+    "romaji": "nashi",
+    "meaningTh": "ลูกแพร์",
+    "meaningEn": "pear",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "なし",
+        "kana": "なし",
+        "th": "ลูกแพร์",
+        "en": "pear"
+      },
+      "phrase": {
+        "ja": "なしを食べる",
+        "kana": "なしをたべる",
+        "th": "กินลูกแพร์",
+        "en": "eat a pear"
+      },
+      "simpleSentence": {
+        "ja": "なしは秋の果物です。",
+        "kana": "なしはあきのくだものです。",
+        "th": "ลูกแพร์เป็นผลไม้ฤดูใบไม้ร่วง",
+        "en": "Pears are an autumn fruit."
+      },
+      "contextSentence": {
+        "ja": "なしは甘くて美味しいです。",
+        "kana": "なしはあまくておいしいです。",
+        "th": "ลูกแพร์หวานและอร่อย",
+        "en": "Pears are sweet and delicious."
+      }
+    },
+    "audioUrl": "なし",
+    "emoji": "🍐",
+    "source": "generated",
+    "wordEn": "pear",
+    "japaneseEquivalent": "なし",
+    "examples": [
+      {
+        "ja": "なしは秋の果物です。",
+        "kana": "なしはあきのくだものです。",
+        "th": "ลูกแพร์เป็นผลไม้ฤดูใบไม้ร่วง",
+        "en": "Pears are an autumn fruit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "なしは甘くて美味しいです。",
+        "kana": "なしはあまくておいしいです。",
+        "th": "ลูกแพร์หวานและอร่อย",
+        "en": "Pears are sweet and delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-kaki",
+    "jlptLevel": "N5",
+    "kanji": "かき",
+    "kana": "かき",
+    "romaji": "kaki",
+    "meaningTh": "ลูกพลับ",
+    "meaningEn": "persimmon",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "かき",
+        "kana": "かき",
+        "th": "ลูกพลับ",
+        "en": "persimmon"
+      },
+      "phrase": {
+        "ja": "かきを食べる",
+        "kana": "かきをたべる",
+        "th": "กินลูกพลับ",
+        "en": "eat a persimmon"
+      },
+      "simpleSentence": {
+        "ja": "かきは甘いです。",
+        "kana": "かきはあまいです。",
+        "th": "ลูกพลับหวาน",
+        "en": "Persimmons are sweet."
+      },
+      "contextSentence": {
+        "ja": "秋にかきを食べます。",
+        "kana": "あきにかきをたべます。",
+        "th": "ฉันกินลูกพลับในฤดูใบไม้ร่วง",
+        "en": "I eat persimmons in autumn."
+      }
+    },
+    "audioUrl": "かき",
+    "emoji": "🍊",
+    "source": "generated",
+    "wordEn": "persimmon",
+    "japaneseEquivalent": "かき",
+    "examples": [
+      {
+        "ja": "かきは甘いです。",
+        "kana": "かきはあまいです。",
+        "th": "ลูกพลับหวาน",
+        "en": "Persimmons are sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋にかきを食べます。",
+        "kana": "あきにかきをたべます。",
+        "th": "ฉันกินลูกพลับในฤดูใบไม้ร่วง",
+        "en": "I eat persimmons in autumn.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-lemon",
+    "jlptLevel": "N5",
+    "kanji": "レモン",
+    "kana": "れもん",
+    "romaji": "lemon",
+    "meaningTh": "มะนาว",
+    "meaningEn": "lemon",
+    "partOfSpeech": "noun",
+    "category": "fruits",
+    "tags": [
+      "everyday",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "レモン",
+        "kana": "れもん",
+        "th": "มะนาว",
+        "en": "lemon"
+      },
+      "phrase": {
+        "ja": "レモンを食べる",
+        "kana": "れもんをたべる",
+        "th": "กินมะนาว",
+        "en": "eat a lemon"
+      },
+      "simpleSentence": {
+        "ja": "レモンは酸っぱいです。",
+        "kana": "れもんはすっぱいです。",
+        "th": "มะนาวเปรี้ยว",
+        "en": "Lemons are sour."
+      },
+      "contextSentence": {
+        "ja": "飲み物にレモンを入れます。",
+        "kana": "のみものにれもんをいれます。",
+        "th": "ฉันใส่มะนาวในเครื่องดื่ม",
+        "en": "I put lemon in my drink."
+      }
+    },
+    "audioUrl": "れもん",
+    "emoji": "🍋",
+    "source": "generated",
+    "wordEn": "lemon",
+    "japaneseEquivalent": "レモン",
+    "examples": [
+      {
+        "ja": "レモンは酸っぱいです。",
+        "kana": "れもんはすっぱいです。",
+        "th": "มะนาวเปรี้ยว",
+        "en": "Lemons are sour.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "飲み物にレモンを入れます。",
+        "kana": "のみものにれもんをいれます。",
+        "th": "ฉันใส่มะนาวในเครื่องดื่ม",
+        "en": "I put lemon in my drink.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

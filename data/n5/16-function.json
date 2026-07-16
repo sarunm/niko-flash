@@ -1,0 +1,659 @@
+[
+  {
+    "id": "n5-nani",
+    "jlptLevel": "N5",
+    "kanji": "何",
+    "kana": "なに",
+    "romaji": "nani",
+    "meaningTh": "อะไร",
+    "meaningEn": "what",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "pronoun"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "何",
+        "kana": "なに",
+        "th": "อะไร",
+        "en": "what"
+      },
+      "phrase": {
+        "ja": "何を食べますか",
+        "kana": "なにをたべますか",
+        "th": "กินอะไร",
+        "en": "What will you eat?"
+      },
+      "simpleSentence": {
+        "ja": "何が好きですか",
+        "kana": "なにがすきですか",
+        "th": "ชอบอะไร",
+        "en": "What do you like?"
+      },
+      "contextSentence": {
+        "ja": "あの店は何が一番美味しいですか",
+        "kana": "あのみせはなにがいちばんおいしいですか",
+        "th": "ร้านนั้นอะไรอร่อยที่สุด",
+        "en": "What is the most delicious thing at that restaurant?"
+      }
+    },
+    "audioUrl": "なに",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "what",
+    "japaneseEquivalent": "何",
+    "examples": [
+      {
+        "ja": "何が好きですか",
+        "kana": "なにがすきですか",
+        "th": "ชอบอะไร",
+        "en": "What do you like?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの店は何が一番美味しいですか",
+        "kana": "あのみせはなにがいちばんおいしいですか",
+        "th": "ร้านนั้นอะไรอร่อยที่สุด",
+        "en": "What is the most delicious thing at that restaurant?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "何"
+    ]
+  },
+  {
+    "id": "n5-dare",
+    "jlptLevel": "N5",
+    "kanji": "誰",
+    "kana": "だれ",
+    "romaji": "dare",
+    "meaningTh": "ใคร",
+    "meaningEn": "who",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "pronoun"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "誰",
+        "kana": "だれ",
+        "th": "ใคร",
+        "en": "who"
+      },
+      "phrase": {
+        "ja": "誰が来ましたか",
+        "kana": "だれがきましたか",
+        "th": "ใครมาแล้ว",
+        "en": "Who came?"
+      },
+      "simpleSentence": {
+        "ja": "あの人は誰ですか",
+        "kana": "あのひとはだれですか",
+        "th": "คนนั้นเป็นใคร",
+        "en": "Who is that person?"
+      },
+      "contextSentence": {
+        "ja": "誰と映画を見に行きますか",
+        "kana": "だれとえいがをみにいきますか",
+        "th": "จะไปดูหนังกับใคร",
+        "en": "Who are you going to watch the movie with?"
+      }
+    },
+    "audioUrl": "だれ",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "who",
+    "japaneseEquivalent": "誰",
+    "examples": [
+      {
+        "ja": "あの人は誰ですか",
+        "kana": "あのひとはだれですか",
+        "th": "คนนั้นเป็นใคร",
+        "en": "Who is that person?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "誰と映画を見に行きますか",
+        "kana": "だれとえいがをみにいきますか",
+        "th": "จะไปดูหนังกับใคร",
+        "en": "Who are you going to watch the movie with?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "誰"
+    ]
+  },
+  {
+    "id": "n5-doko",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "どこ",
+    "romaji": "doko",
+    "meaningTh": "ที่ไหน",
+    "meaningEn": "where",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "pronoun"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "どこ",
+        "kana": "どこ",
+        "th": "ที่ไหน",
+        "en": "where"
+      },
+      "phrase": {
+        "ja": "どこで食べますか",
+        "kana": "どこでたべますか",
+        "th": "กินที่ไหน",
+        "en": "Where will you eat?"
+      },
+      "simpleSentence": {
+        "ja": "学校はどこですか",
+        "kana": "がっこうはどこですか",
+        "th": "โรงเรียนอยู่ที่ไหน",
+        "en": "Where is the school?"
+      },
+      "contextSentence": {
+        "ja": "明日どこへ行きますか",
+        "kana": "あしたどこへいきますか",
+        "th": "พรุ่งนี้ไปไหน",
+        "en": "Where are you going tomorrow?"
+      }
+    },
+    "audioUrl": "どこ",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "where",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "学校はどこですか",
+        "kana": "がっこうはどこですか",
+        "th": "โรงเรียนอยู่ที่ไหน",
+        "en": "Where is the school?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日どこへ行きますか",
+        "kana": "あしたどこへいきますか",
+        "th": "พรุ่งนี้ไปไหน",
+        "en": "Where are you going tomorrow?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-itsu",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "いつ",
+    "romaji": "itsu",
+    "meaningTh": "เมื่อไหร่",
+    "meaningEn": "when",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "adverb"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "いつ",
+        "kana": "いつ",
+        "th": "เมื่อไหร่",
+        "en": "when"
+      },
+      "phrase": {
+        "ja": "いつ行きますか",
+        "kana": "いついきますか",
+        "th": "ไปเมื่อไหร่",
+        "en": "When will you go?"
+      },
+      "simpleSentence": {
+        "ja": "学校はいつ始まりますか",
+        "kana": "がっこうはいつはじまりますか",
+        "th": "โรงเรียนเริ่มเมื่อไหร่",
+        "en": "When does school start?"
+      },
+      "contextSentence": {
+        "ja": "夏休みはいつからですか",
+        "kana": "なつやすみはいつからですか",
+        "th": "ปิดฤดูร้อนเริ่มเมื่อไหร่",
+        "en": "When does summer break start?"
+      }
+    },
+    "audioUrl": "いつ",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "when",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "学校はいつ始まりますか",
+        "kana": "がっこうはいつはじまりますか",
+        "th": "โรงเรียนเริ่มเมื่อไหร่",
+        "en": "When does school start?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みはいつからですか",
+        "kana": "なつやすみはいつからですか",
+        "th": "ปิดฤดูร้อนเริ่มเมื่อไหร่",
+        "en": "When does summer break start?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-dou",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "どう",
+    "romaji": "dou",
+    "meaningTh": "อย่างไร",
+    "meaningEn": "how",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "adverb"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "どう",
+        "kana": "どう",
+        "th": "อย่างไร",
+        "en": "how"
+      },
+      "phrase": {
+        "ja": "この食べ物はどうですか",
+        "kana": "このたべものはどうですか",
+        "th": "อาหารนี้เป็นยังไงบ้าง",
+        "en": "How is this food?"
+      },
+      "simpleSentence": {
+        "ja": "天気はどうですか",
+        "kana": "てんきはどうですか",
+        "th": "อากาศเป็นยังไง",
+        "en": "How is the weather?"
+      },
+      "contextSentence": {
+        "ja": "仕事はどうですか",
+        "kana": "しごとはどうですか",
+        "th": "เป็นยังไงบ้าง สนุกไหม",
+        "en": "How is work? Are you enjoying it?"
+      }
+    },
+    "audioUrl": "どう",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "how",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "天気はどうですか",
+        "kana": "てんきはどうですか",
+        "th": "อากาศเป็นยังไง",
+        "en": "How is the weather?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事はどうですか",
+        "kana": "しごとはどうですか",
+        "th": "เป็นยังไงบ้าง สนุกไหม",
+        "en": "How is work? Are you enjoying it?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-naze",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "なぜ",
+    "romaji": "naze",
+    "meaningTh": "ทำไม / เพราะอะไร",
+    "meaningEn": "why",
+    "partOfSpeech": "question word",
+    "category": "function",
+    "tags": [
+      "question",
+      "adverb"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "なぜ",
+        "kana": "なぜ",
+        "th": "ทำไม / เพราะอะไร",
+        "en": "why"
+      },
+      "phrase": {
+        "ja": "なぜ行きませんか",
+        "kana": "なぜいきませんか",
+        "th": "ทำไมถึงไม่ไป",
+        "en": "Why don't you go?"
+      },
+      "simpleSentence": {
+        "ja": "なぜ日本語を勉強しますか",
+        "kana": "なぜにほんごをべんきょうしますか",
+        "th": "ทำไมถึงเรียนภาษาญี่ปุ่น",
+        "en": "Why do you study Japanese?"
+      },
+      "contextSentence": {
+        "ja": "なぜ今日は早く帰りますか",
+        "kana": "なぜきょうははやくかえりますか",
+        "th": "ทำไมวันนี้ถึงกลับบ้านเร็ว",
+        "en": "Why are you going home early today?"
+      }
+    },
+    "audioUrl": "なぜ",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "why",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "なぜ日本語を勉強しますか",
+        "kana": "なぜにほんごをべんきょうしますか",
+        "th": "ทำไมถึงเรียนภาษาญี่ปุ่น",
+        "en": "Why do you study Japanese?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "なぜ今日は早く帰りますか",
+        "kana": "なぜきょうははやくかえりますか",
+        "th": "ทำไมวันนี้ถึงกลับบ้านเร็ว",
+        "en": "Why are you going home early today?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-dakara",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "だから",
+    "romaji": "dakara",
+    "meaningTh": "เลย / ดังนั้น",
+    "meaningEn": "so / therefore",
+    "partOfSpeech": "conjunction",
+    "category": "function",
+    "tags": [
+      "conjunction",
+      "sentence-initial"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "だから",
+        "kana": "だから",
+        "th": "เลย / ดังนั้น",
+        "en": "so / therefore"
+      },
+      "phrase": {
+        "ja": "雨だから出かけません",
+        "kana": "あめだからでかけません",
+        "th": "ฝนตกเลยไม่ออกไป",
+        "en": "It's raining, so I won't go out."
+      },
+      "simpleSentence": {
+        "ja": "頭が痛いです。だから、会社を休みます",
+        "kana": "あたまがいたいです。だから、かいしゃをやすみます",
+        "th": "ปวดหัวเลยขาดงาน",
+        "en": "My head hurts. So I'll skip work."
+      },
+      "contextSentence": {
+        "ja": "昨日はとても疲れました。だから、今日は早く寝ます",
+        "kana": "きのうはとてもつかれました。だから、きょうははやくねます",
+        "th": "เมื่อวานเหนื่อยมาก เลยวันนี้นอนเร็ว",
+        "en": "Yesterday I was very tired. So today I'll go to bed early."
+      }
+    },
+    "audioUrl": "だから",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "so / therefore",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "頭が痛いです。だから、会社を休みます",
+        "kana": "あたまがいたいです。だから、かいしゃをやすみます",
+        "th": "ปวดหัวเลยขาดงาน",
+        "en": "My head hurts. So I'll skip work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日はとても疲れました。だから、今日は早く寝ます",
+        "kana": "きのうはとてもつかれました。だから、きょうははやくねます",
+        "th": "เมื่อวานเหนื่อยมาก เลยวันนี้นอนเร็ว",
+        "en": "Yesterday I was very tired. So today I'll go to bed early.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shikashi",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "しかし",
+    "romaji": "shikashi",
+    "meaningTh": "แต่ / ทว่า",
+    "meaningEn": "but / however",
+    "partOfSpeech": "conjunction",
+    "category": "function",
+    "tags": [
+      "conjunction",
+      "sentence-initial",
+      "formal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "しかし",
+        "kana": "しかし",
+        "th": "แต่ / ทว่า",
+        "en": "but / however"
+      },
+      "phrase": {
+        "ja": "難しいです。しかし、楽しいです",
+        "kana": "むずかしいです。しかし、たのしいです",
+        "th": "ยาก แต่สนุก",
+        "en": "It's hard. But it's fun."
+      },
+      "simpleSentence": {
+        "ja": "日本語は難しいです。しかし、勉強します",
+        "kana": "にほんごはむずかしいです。しかし、べんきょうします",
+        "th": "ภาษาญี่ปุ่นยาก แต่ก็เรียน",
+        "en": "Japanese is hard. But I study it."
+      },
+      "contextSentence": {
+        "ja": "雨が降っています。しかし、出かけます",
+        "kana": "あめがふっています。しかし、でかけます",
+        "th": "ฝนตก แต่ก็พอจะไปข้างนอกได้",
+        "en": "It's raining. But I'll go out anyway."
+      }
+    },
+    "audioUrl": "しかし",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "but / however",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "日本語は難しいです。しかし、勉強します",
+        "kana": "にほんごはむずかしいです。しかし、べんきょうします",
+        "th": "ภาษาญี่ปุ่นยาก แต่ก็เรียน",
+        "en": "Japanese is hard. But I study it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨が降っています。しかし、出かけます",
+        "kana": "あめがふっています。しかし、でかけます",
+        "th": "ฝนตก แต่ก็พอจะไปข้างนอกได้",
+        "en": "It's raining. But I'll go out anyway.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-sorekara",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "それから",
+    "romaji": "sorekara",
+    "meaningTh": "แล้วก็ / หลังจากนั้น",
+    "meaningEn": "and then / after that",
+    "partOfSpeech": "conjunction",
+    "category": "function",
+    "tags": [
+      "conjunction",
+      "sentence-initial",
+      "sequence"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "それから",
+        "kana": "それから",
+        "th": "แล้วก็ / หลังจากนั้น",
+        "en": "and then / after that"
+      },
+      "phrase": {
+        "ja": "学校へ行きます。それから、帰ります",
+        "kana": "がっこうへいきます。それから、かえります",
+        "th": "ไปโรงเรียน แล้วก็กลับบ้าน",
+        "en": "I go to school. Then I go home."
+      },
+      "simpleSentence": {
+        "ja": "朝起きました。それから、学校へ行きました",
+        "kana": "あさおきました。それから、がっこうへいきました",
+        "th": "ตื่นเช้า แล้วก็ไปโรงเรียน",
+        "en": "I woke up in the morning. Then I went to school."
+      },
+      "contextSentence": {
+        "ja": "学校が終わりました。それから、友達と遊びました",
+        "kana": "がっこうがおわりました。それから、ともだちとあそびました",
+        "th": "โรงเรียนเลิกแล้ว หลังจากนั้นก็ได้เล่นกับเพื่อน",
+        "en": "School finished. After that, I played with my friends."
+      }
+    },
+    "audioUrl": "それから",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "and then / after that",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "朝起きました。それから、学校へ行きました",
+        "kana": "あさおきました。それから、がっこうへいきました",
+        "th": "ตื่นเช้า แล้วก็ไปโรงเรียน",
+        "en": "I woke up in the morning. Then I went to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校が終わりました。それから、友達と遊びました",
+        "kana": "がっこうがおわりました。それから、ともだちとあそびました",
+        "th": "โรงเรียนเลิกแล้ว หลังจากนั้นก็ได้เล่นกับเพื่อน",
+        "en": "School finished. After that, I played with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-demo",
+    "jlptLevel": "N5",
+    "kanji": "",
+    "kana": "でも",
+    "romaji": "demo",
+    "meaningTh": "แต่",
+    "meaningEn": "but (sentence-initial)",
+    "partOfSpeech": "conjunction",
+    "category": "function",
+    "tags": [
+      "conjunction",
+      "sentence-initial",
+      "casual"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "でも",
+        "kana": "でも",
+        "th": "แต่",
+        "en": "but (sentence-initial)"
+      },
+      "phrase": {
+        "ja": "行きたくない。でも、行きます",
+        "kana": "いきたくない。でも、いきます",
+        "th": "ไม่อยากไป แต่ก็ต้องไป",
+        "en": "I don't want to go. But I'll go."
+      },
+      "simpleSentence": {
+        "ja": "お腹が痛いです。でも、学校へ行きます",
+        "kana": "おなかがいたいです。でも、がっこうへいきます",
+        "th": "ท้องเจ็บ แต่ก็ยังไปโรงเรียน",
+        "en": "My stomach hurts. But I still go to school."
+      },
+      "contextSentence": {
+        "ja": "仕事は大変です。でも、同僚がいいです",
+        "kana": "しごとはたいへんです。でも、どうりょうがいいです",
+        "th": "งานหนัก แต่เพื่อนร่วมงานน่ารัก",
+        "en": "Work is tough. But my coworkers are nice."
+      }
+    },
+    "audioUrl": "でも",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "but (sentence-initial)",
+    "japaneseEquivalent": "",
+    "examples": [
+      {
+        "ja": "お腹が痛いです。でも、学校へ行きます",
+        "kana": "おなかがいたいです。でも、がっこうへいきます",
+        "th": "ท้องเจ็บ แต่ก็ยังไปโรงเรียน",
+        "en": "My stomach hurts. But I still go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事は大変です。でも、同僚がいいです",
+        "kana": "しごとはたいへんです。でも、どうりょうがいいです",
+        "th": "งานหนัก แต่เพื่อนร่วมงานน่ารัก",
+        "en": "Work is tough. But my coworkers are nice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

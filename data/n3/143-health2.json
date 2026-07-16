@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-health2-byoki",
+    "jlptLevel": "N3",
+    "kanji": "病気",
+    "kana": "びょうき",
+    "romaji": "byōki",
+    "meaningTh": "ความเจ็บป่วย / โรค",
+    "meaningEn": "illness / disease",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "病気",
+        "kana": "びょうき",
+        "th": "ความเจ็บป่วย / โรค",
+        "en": "illness / disease"
+      },
+      "phrase": {
+        "ja": "病気になる",
+        "kana": "びょうきになる",
+        "th": "ป่วย / เป็นหมอ",
+        "en": "become ill"
+      },
+      "simpleSentence": {
+        "ja": "父は病気になりました。",
+        "kana": "ちちはびょうきになりました。",
+        "th": "พ่อป่วย",
+        "en": "My father became ill."
+      },
+      "contextSentence": {
+        "ja": "祖母は長い病気の末に亡くなりました。",
+        "kana": "そぼはながいびょうきのすえにくなくなりました。",
+        "th": "ยายเสียชีวิตหลังจากป่วยอยู่นาน",
+        "en": "My grandmother passed away after a long illness."
+      }
+    },
+    "audioUrl": "びょうき",
+    "emoji": "🤒",
+    "source": "generated",
+    "wordEn": "illness / disease",
+    "japaneseEquivalent": "病気",
+    "examples": [
+      {
+        "ja": "病気を予防するために運動します。",
+        "kana": "びょうきをよぼうするためにうんどうします。",
+        "th": "ออกกำลังกายเพื่อป้องกันโรค",
+        "en": "I exercise to prevent illness.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "丈夫な体で病気にかかりにくいです。",
+        "kana": "じょうぶなからだでびょうきにかかりにくいです。",
+        "th": "ร่างกายแข็งแรงจึงไม่ค่อยป่วย",
+        "en": "With a strong body, you rarely get sick.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["病", "気"]
+  },
+  {
+    "id": "n3-health2-kusuri",
+    "jlptLevel": "N3",
+    "kanji": "薬",
+    "kana": "くすり",
+    "romaji": "kusuri",
+    "meaningTh": "ยา",
+    "meaningEn": "medicine",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "薬",
+        "kana": "くすり",
+        "th": "ยา",
+        "en": "medicine"
+      },
+      "phrase": {
+        "ja": "薬を飲む",
+        "kana": "くすりをのむ",
+        "th": "กินยา",
+        "en": "take medicine"
+      },
+      "simpleSentence": {
+        "ja": "この薬は苦いです。",
+        "kana": "このくすりはにがいです。",
+        "th": "ยานี้ขม",
+        "en": "This medicine is bitter."
+      },
+      "contextSentence": {
+        "ja": "医者の指示通りに薬を飲んでください。",
+        "kana": "いしゃのしじどおりにくすりをのんでください。",
+        "th": "กรุณากินยาตามคำแนะนำของหมอ",
+        "en": "Please take the medicine as directed by the doctor."
+      }
+    },
+    "audioUrl": "くすり",
+    "emoji": "💊",
+    "source": "generated",
+    "wordEn": "medicine",
+    "japaneseEquivalent": "薬",
+    "examples": [
+      {
+        "ja": "頭痛の薬を買いに薬局へ行きます。",
+        "kana": "ずつうのくすりをかいにやっきょくへいきます。",
+        "th": "ไปร้านขายยาเพื่อซื้อยาแก้ปวดหัว",
+        "en": "I go to the pharmacy to buy medicine for a headache.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "薬が効いて热が下がりました。",
+        "kana": "くすりがきいてねつがさがりました。",
+        "th": "ยาเริ่มออกผล ไข้ลดลงแล้ว",
+        "en": "The medicine took effect and my fever went down.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["薬"]
+  },
+  {
+    "id": "n3-health2-netsu",
+    "jlptLevel": "N3",
+    "kanji": "熱",
+    "kana": "ねつ",
+    "romaji": "netsu",
+    "meaningTh": "ไข้ / ความร้อน",
+    "meaningEn": "fever / heat",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "熱",
+        "kana": "ねつ",
+        "th": "ไข้ / ความร้อน",
+        "en": "fever / heat"
+      },
+      "phrase": {
+        "ja": "熱がある",
+        "kana": "ねつがある",
+        "th": "มีไข้",
+        "en": "have a fever"
+      },
+      "simpleSentence": {
+        "ja": "今日は热があります。",
+        "kana": "きょうはねつがあります。",
+        "th": "วันนี้ฉันมีไข้",
+        "en": "I have a fever today."
+      },
+      "contextSentence": {
+        "ja": "三日以上热が続くなら、病院に行った方がいいですよ。",
+        "kana": "みっかいじょうねつがつづくなら、びょういんにいったほうがいいですよ。",
+        "th": "ถ้ามีไข้ต่อเนื่องมากกว่าสามวัน ควรไปโรงพยาบาลนะ",
+        "en": "If your fever continues for more than three days, you should go to the hospital."
+      }
+    },
+    "audioUrl": "ねつ",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "fever / heat",
+    "japaneseEquivalent": "熱",
+    "examples": [
+      {
+        "ja": "热を測ったら三十八度でした。",
+        "kana": "ねつはかったらじゅうはちどでした。",
+        "th": "วัดไข้แล้วได้ 38 องศา",
+        "en": "When I took my temperature, it was 38 degrees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "热が下がるまで休んでください。",
+        "kana": "ねつがさがるまでやすんでください。",
+        "th": "กรุณาพักจนกว่าไข้จะลดลง",
+        "en": "Please rest until your fever goes down.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["熱"]
+  },
+  {
+    "id": "n3-health2-kaze",
+    "jlptLevel": "N3",
+    "kanji": "風邪",
+    "kana": "かぜ",
+    "romaji": "kaze",
+    "meaningTh": "หวัด",
+    "meaningEn": "cold (illness)",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "風邪",
+        "kana": "かぜ",
+        "th": "หวัด",
+        "en": "cold (illness)"
+      },
+      "phrase": {
+        "ja": "風邪をひく",
+        "kana": "かぜをひく",
+        "th": "เป็นหวัด",
+        "en": "catch a cold"
+      },
+      "simpleSentence": {
+        "ja": "風邪をひいて、学校を休みました。",
+        "kana": "かぜをひいて、がっこうをやすみました。",
+        "th": "เป็นหวัดเลยขาดเรียน",
+        "en": "I caught a cold and missed school."
+      },
+      "contextSentence": {
+        "ja": "悪い風邪がはやっているので、気をつけてください。",
+        "kana": "わるいかぜがはやっているので、きをつけてください。",
+        "th": "ตอนนี้หวัดร้ายแรงกำลังแพร่ระบาด กรุณาระวังนะ",
+        "en": "A bad cold is going around, so please be careful."
+      }
+    },
+    "audioUrl": "かぜ",
+    "emoji": "🤧",
+    "source": "generated",
+    "wordEn": "cold (illness)",
+    "japaneseEquivalent": "風邪",
+    "examples": [
+      {
+        "ja": "風邪をひいたら、たっぷり寝てください。",
+        "kana": "かぜをひいたら、たっぷりねてください。",
+        "th": "ถ้าเป็นหวัด กรุณานอนให้เพียงพอ",
+        "en": "If you catch a cold, get plenty of sleep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "風邪がなおりかけています。",
+        "kana": "かぜがなおりかけています。",
+        "th": "หวัดเริ่มหายแล้ว",
+        "en": "My cold is almost gone.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["風", "邪"]
+  },
+  {
+    "id": "n3-health2-seki",
+    "jlptLevel": "N3",
+    "kanji": "咳",
+    "kana": "せき",
+    "romaji": "seki",
+    "meaningTh": "ไอ",
+    "meaningEn": "cough",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "咳",
+        "kana": "せき",
+        "th": "ไอ",
+        "en": "cough"
+      },
+      "phrase": {
+        "ja": "咳が出る",
+        "kana": "せきがでる",
+        "th": "เป็นไอ / มีอาการไอ",
+        "en": "have a cough"
+      },
+      "simpleSentence": {
+        "ja": "咳が止まりません。",
+        "kana": "せきがとまりません。",
+        "th": "ไอไม่หยุด",
+        "en": "My cough won't stop."
+      },
+      "contextSentence": {
+        "ja": "一週間以上咳が続く場合は、受診したほうがいいでしょう。",
+        "kana": "いつしゅうかんいじょうせきがつづくばあいは、じゅしんしたほうがいいでしょう。",
+        "th": "ถ้าไอมากกว่าหนึ่งสัปดาห์ ควรไปพบแพทย์",
+        "en": "If your cough lasts more than a week, you should see a doctor."
+      }
+    },
+    "audioUrl": "せき",
+    "emoji": "🫁",
+    "source": "generated",
+    "wordEn": "cough",
+    "japaneseEquivalent": "咳",
+    "examples": [
+      {
+        "ja": "夜になると咳がひどくなります。",
+        "kana": "よるになるせきひどくなります。",
+        "th": "ตอนกลางคืนไอหนักขึ้น",
+        "en": "My cough gets worse at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "空気が乾燥していると咳が出やすいです。",
+        "kana": "くうきがかんそうしているとせきがでやすいです。",
+        "th": "อากาศแห้งจะทำให้เป็นไอได้ง่าย",
+        "en": "When the air is dry, you tend to get a cough.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["咳"]
+  },
+  {
+    "id": "n3-health2-itami",
+    "jlptLevel": "N3",
+    "kanji": "痛み",
+    "kana": "いたみ",
+    "romaji": "itami",
+    "meaningTh": "ความเจ็บปวด",
+    "meaningEn": "pain / ache",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "痛み",
+        "kana": "いたみ",
+        "th": "ความเจ็บปวด",
+        "en": "pain / ache"
+      },
+      "phrase": {
+        "ja": "痛みを感じる",
+        "kana": "いたみをかんじる",
+        "th": "รู้สึกเจ็บปวด",
+        "en": "feel pain"
+      },
+      "simpleSentence": {
+        "ja": "膝に痛みがあります。",
+        "kana": "ひざにいたみがあります。",
+        "th": "หัวเข่าเจ็บ",
+        "en": "I have pain in my knee."
+      },
+      "contextSentence": {
+        "ja": "痛みが強くなったら、すぐに電話してください。",
+        "kana": "いたみがつよくなったら、すぐにでんわしてください。",
+        "th": "ถ้าความเจ็บปวดรุนแรงขึ้น โปรดโทรมาทันที",
+        "en": "If the pain gets worse, call me right away."
+      }
+    },
+    "audioUrl": "いたみ",
+    "emoji": "🤕",
+    "source": "generated",
+    "wordEn": "pain / ache",
+    "japaneseEquivalent": "痛み",
+    "examples": [
+      {
+        "ja": "胃の痛みが続いています。",
+        "kana": "いのいたみがつづいています。",
+        "th": "ปวดท้องอยู่ตลอดเวลา",
+        "en": "I keep having stomach pain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "痛みをやわらげる薬をもらいました。",
+        "kana": "いたみをやわらげるくすりをもらいました。",
+        "th": "ได้รับยาบรรเทาอาการปวด",
+        "en": "I got medicine to relieve the pain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["痛"]
+  },
+  {
+    "id": "n3-health2-haisha",
+    "jlptLevel": "N3",
+    "kanji": "歯医者",
+    "kana": "はいしゃ",
+    "romaji": "haisha",
+    "meaningTh": "หมอฟัน",
+    "meaningEn": "dentist",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "歯医者",
+        "kana": "はいしゃ",
+        "th": "หมอฟัน",
+        "en": "dentist"
+      },
+      "phrase": {
+        "ja": "歯医者に行く",
+        "kana": "はいしゃにいく",
+        "th": "ไปหมอฟัน",
+        "en": "go to the dentist"
+      },
+      "simpleSentence": {
+        "ja": "来週、歯医者の予約があります。",
+        "kana": "らいしゅう、はいしゃのよやくがあります。",
+        "th": "สัปดาห์หน้ามีนัดไปหมอฟัน",
+        "en": "I have a dentist appointment next week."
+      },
+      "contextSentence": {
+        "ja": "歯が痛いときは、早めに歯医者に行くのがおすすめです。",
+        "kana": "はがいたいときは、はやめにはいしゃにいくのおすすめです。",
+        "th": "เมื่อฟันเจ็บ แนะนำให้ไปหมอฟันเร็วๆ",
+        "en": "When your tooth hurts, it's best to go to the dentist early."
+      }
+    },
+    "audioUrl": "はいしゃ",
+    "emoji": "🦷",
+    "source": "generated",
+    "wordEn": "dentist",
+    "japaneseEquivalent": "歯医者",
+    "examples": [
+      {
+        "ja": "歯医者で虫歯の治療をしました。",
+        "kana": "はいしゃでむしばのちりょうをしました。",
+        "th": "ไปรักษาฟันผุที่หมอฟัน",
+        "en": "I had my cavity treated at the dentist.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "歯医者さんに半年に一度診てもらっています。",
+        "kana": "はいしゃさんにかんにんどにいちどもらっています。",
+        "th": "ไปตรวจฟันกับหมอฟันปีละสองครั้ง",
+        "en": "I get checked by the dentist twice a year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["歯", "医", "者"]
+  },
+  {
+    "id": "n3-health2-chusha",
+    "jlptLevel": "N3",
+    "kanji": "注射",
+    "kana": "ちゅうしゃ",
+    "romaji": "chūsha",
+    "meaningTh": "การฉีดยา / ฉีดยา",
+    "meaningEn": "injection",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": ["medical", "hospital"],
+    "hamburger": {
+      "word": {
+        "ja": "注射",
+        "kana": "ちゅうしゃ",
+        "th": "การฉีดยา / ฉีดยา",
+        "en": "injection"
+      },
+      "phrase": {
+        "ja": "注射をする",
+        "kana": "ちゅうしゃをする",
+        "th": "ฉีดยา",
+        "en": "give an injection"
+      },
+      "simpleSentence": {
+        "ja": "注射はあまり怖くないです。",
+        "kana": "ちゅうしゃはあまりこわくないです。",
+        "th": "การฉีดยาไม่น่ากลัวนัก",
+        "en": "Injections aren't that scary."
+      },
+      "contextSentence": {
+        "ja": "怖いかもしれませんが、注射をしたほうが早く治りますよ。",
+        "kana": "こわいかもしれませんが、ちゅうしゃをしたほうがはやくなおりますよ。",
+        "th": "อาจจะน่ากลัว แต่ถ้าฉีดยาจะหายเร็วขึ้นนะ",
+        "en": "It might be scary, but getting an injection will make you recover faster."
+      }
+    },
+    "audioUrl": "ちゅうしゃ",
+    "emoji": "💉",
+    "source": "generated",
+    "wordEn": "injection",
+    "japaneseEquivalent": "注射",
+    "examples": [
+      {
+        "ja": "インフルエンザの注射を受けました。",
+        "kana": "インフルエンザのちゅうしゃをうけました。",
+        "th": "ฉีดวัคซีนไข้หวัดใหญ่แล้ว",
+        "en": "I got a flu shot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "注射を受けるのが苦手です。",
+        "kana": "ちゅうしゃをうけるのがにがてです。",
+        "th": "ไม่ถนัดการฉีดยา",
+        "en": "I'm not good at getting injections.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["注", "射"]
+  },
+  {
+    "id": "n3-health2-shujutsu",
+    "jlptLevel": "N3",
+    "kanji": "手術",
+    "kana": "しゅじゅつ",
+    "romaji": "shujutsu",
+    "meaningTh": "การผ่าตัด",
+    "meaningEn": "surgery / operation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": ["medical", "hospital"],
+    "hamburger": {
+      "word": {
+        "ja": "手術",
+        "kana": "しゅじゅつ",
+        "th": "การผ่าตัด",
+        "en": "surgery / operation"
+      },
+      "phrase": {
+        "ja": "手術を受ける",
+        "kana": "しゅじゅつをうける",
+        "th": "รับการผ่าตัด",
+        "en": "undergo surgery"
+      },
+      "simpleSentence": {
+        "ja": "手術は三時間かかりました。",
+        "kana": "しゅじゅつはさんじかんかかりました。",
+        "th": "การผ่าตัดใช้เวลาสามชั่วโมง",
+        "en": "The surgery took three hours."
+      },
+      "contextSentence": {
+        "ja": "医者は手術が必要かもしれないと言いました。",
+        "kana": "いしゃはしゅじゅつがひつようかもしれないといいました。",
+        "th": "หมอบอกว่าอาจจะต้องผ่าตัด",
+        "en": "The doctor said surgery might be necessary."
+      }
+    },
+    "audioUrl": "しゅじゅつ",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "surgery / operation",
+    "japaneseEquivalent": "手術",
+    "examples": [
+      {
+        "ja": "手術の結果は良好です。",
+        "kana": "しゅじゅつのはけんはりょうこうです。",
+        "th": "ผลการผ่าตัดดี",
+        "en": "The outcome of the surgery is good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手術の前に絶食しなければなりません。",
+        "kana": "しゅじゅつのまえにぜっしょくしなければなりません。",
+        "th": "ก่อนผ่าตัดต้องอดอาหาร",
+        "en": "You must fast before surgery.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["手", "術"]
+  },
+  {
+    "id": "n3-health2-kangoshi",
+    "jlptLevel": "N3",
+    "kanji": "看護師",
+    "kana": "かんごし",
+    "romaji": "kangoshi",
+    "meaningTh": "พยาบาล",
+    "meaningEn": "nurse",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "hospital", "occupation"],
+    "hamburger": {
+      "word": {
+        "ja": "看護師",
+        "kana": "かんごし",
+        "th": "พยาบาล",
+        "en": "nurse"
+      },
+      "phrase": {
+        "ja": "看護師になる",
+        "kana": "かんごしになる",
+        "th": "เป็นพยาบาล",
+        "en": "become a nurse"
+      },
+      "simpleSentence": {
+        "ja": "母は看護師です。",
+        "kana": "はははかんごしです。",
+        "th": "แม่เป็นพยาบาล",
+        "en": "My mother is a nurse."
+      },
+      "contextSentence": {
+        "ja": "夜勤が多い看護師の仕事は大変だと思います。",
+        "kana": "やきんがおおいかんごしのしごとはたいへんだとおもいます。",
+        "th": "ฉันคิดว่างานพยาบาลที่ต้องเป็นกะกลางคืนบ่อยๆ นั้นยากมาก",
+        "en": "I think a nurse's job, with many night shifts, is tough."
+      }
+    },
+    "audioUrl": "かんごし",
+    "emoji": "👩‍⚕️",
+    "source": "generated",
+    "wordEn": "nurse",
+    "japaneseEquivalent": "看護師",
+    "examples": [
+      {
+        "ja": "看護師さんが親切に説明してくれました。",
+        "kana": "かんごしさんがしんせつにかいせつしてくれました。",
+        "th": "พยาบาลอธิบายให้อย่างเป็นห่วง",
+        "en": "The nurse kindly explained to me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "看護師の国家試験に合格しました。",
+        "kana": "かんごしのこっかしけんにごうかくしました。",
+        "th": "สอบใบอนุญาตพยาบาลผ่านแล้ว",
+        "en": "I passed the national nursing exam.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["看", "護", "師"]
+  },
+  {
+    "id": "n3-health2-kenkou",
+    "jlptLevel": "N3",
+    "kanji": "健康",
+    "kana": "けんこう",
+    "romaji": "kenkō",
+    "meaningTh": "สุขภาพ / ความแข็งแรง",
+    "meaningEn": "health",
+    "partOfSpeech": "noun / na-adjective",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "健康",
+        "kana": "けんこう",
+        "th": "สุขภาพ / ความแข็งแรง",
+        "en": "health"
+      },
+      "phrase": {
+        "ja": "健康に気をつける",
+        "kana": "けんこうにきをつける",
+        "th": "ดูแลสุขภาพ",
+        "en": "take care of one's health"
+      },
+      "simpleSentence": {
+        "ja": "健康のために運動しています。",
+        "kana": "けんこうのためにうんどうしています。",
+        "th": "ออกกำลังกายเพื่อสุขภาพ",
+        "en": "I exercise for my health."
+      },
+      "contextSentence": {
+        "ja": "毎年の健康診断で異常はありませんでした。",
+        "kana": "まいとしのけんこうしんだんではいじょうはありませんでした。",
+        "th": "ตรวจสุขภาพประจำปีไม่พบสิ่งผิดปกติ",
+        "en": "There were no abnormalities in my annual health checkup."
+      }
+    },
+    "audioUrl": "けんこう",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "health",
+    "japaneseEquivalent": "健康",
+    "examples": [
+      {
+        "ja": "健康に過ごすことが一番大切です。",
+        "kana": "けんこうにすごすことがいちばんたいせつです。",
+        "th": "การใช้ชีวิตอย่างมีสุขภาพดีเป็นสิ่งสำคัญที่สุด",
+        "en": "Living healthily is the most important thing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "睡眠は健康にとても良いです。",
+        "kana": "すいみんはけんこうにとてもよいです。",
+        "th": "การนอนหลับดีต่อสุขภาพมาก",
+        "en": "Sleep is very good for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["健", "康"]
+  },
+  {
+    "id": "n3-health2-guai",
+    "jlptLevel": "N3",
+    "kanji": "具合",
+    "kana": "ぐあい",
+    "romaji": "guai",
+    "meaningTh": "อาการ / สภาพ",
+    "meaningEn": "condition / state",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "具合",
+        "kana": "ぐあい",
+        "th": "อาการ / สภาพ",
+        "en": "condition / state"
+      },
+      "phrase": {
+        "ja": "具合が悪い",
+        "kana": "ぐあいがわるい",
+        "th": "อาการไม่ดี / รู้สึกไม่สบาย",
+        "en": "feel sick / feel unwell"
+      },
+      "simpleSentence": {
+        "ja": "今日は具合が悪いです。",
+        "kana": "きょうはぐあいがわるいです。",
+        "th": "วันนี้ฉันรู้สึกไม่สบาย",
+        "en": "I don't feel well today."
+      },
+      "contextSentence": {
+        "ja": "具合が悪くなったら、早く帰ってもいいですよ。",
+        "kana": "ぐあいがわるくなったら、はやくかえってもいいですよ。",
+        "th": "ถ้ารู้สึกไม่สบาย กลับบ้านเร็วๆ ได้นะ",
+        "en": "If you start feeling unwell, you can go home early."
+      }
+    },
+    "audioUrl": "ぐあい",
+    "emoji": "🩺",
+    "source": "generated",
+    "wordEn": "condition / state",
+    "japaneseEquivalent": "具合",
+    "examples": [
+      {
+        "ja": "体の具合を聞かれました。",
+        "kana": "からだのぐあいをきかれました。",
+        "th": "ถูกถามว่ารู้สึกอาการเป็นอย่างไร",
+        "en": "I was asked how I was feeling.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おかげさまで、具合がよくなりました。",
+        "kana": "おかげさまで、ぐあいがよくなりました。",
+        "th": "ด้วยความเมตตา อาการดีขึ้นมาแล้ว",
+        "en": "Thanks to you, I'm feeling better now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["具", "合"]
+  },
+  {
+    "id": "n3-health2-kizu",
+    "jlptLevel": "N3",
+    "kanji": "傷",
+    "kana": "きず",
+    "romaji": "kizu",
+    "meaningTh": "แผล / รอยแผล",
+    "meaningEn": "wound / scar / injury",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "傷",
+        "kana": "きず",
+        "th": "แผล / รอยแผล",
+        "en": "wound / scar / injury"
+      },
+      "phrase": {
+        "ja": "傷ができる",
+        "kana": "きずができる",
+        "th": "เป็นแผล",
+        "en": "get injured / get a wound"
+      },
+      "simpleSentence": {
+        "ja": "腕に傷があります。",
+        "kana": "うでにきずがあります。",
+        "th": "มีแผลที่แขน",
+        "en": "I have a wound on my arm."
+      },
+      "contextSentence": {
+        "ja": "転んで膝に傷ができてしまいました。",
+        "kana": "ころんでひざにきずができてしまいました。",
+        "th": "ล้มเลยเป็นแผลที่หัวเข่า",
+        "en": "I fell and ended up with a wound on my knee."
+      }
+    },
+    "audioUrl": "きず",
+    "emoji": "🩹",
+    "source": "generated",
+    "wordEn": "wound / scar / injury",
+    "japaneseEquivalent": "傷",
+    "examples": [
+      {
+        "ja": "傷が治るまで消毒してください。",
+        "kana": "きずがなおるまでしょうどくしてください。",
+        "th": "ฆ่าเชื้อจนกว่าแผลจะหาย",
+        "en": "Disinfect the wound until it heals.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手術の傷がまだ残っています。",
+        "kana": "しゅじゅつのきずがまだのこっています。",
+        "th": "ยังมีรอยแผลจากการผ่าตัดอยู่",
+        "en": "The surgical scar is still there.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["傷"]
+  },
+  {
+    "id": "n3-health2-shojō",
+    "jlptLevel": "N3",
+    "kanji": "症状",
+    "kana": "しょうじょう",
+    "romaji": "shōjō",
+    "meaningTh": "อาการ / อาการณ์",
+    "meaningEn": "symptom / condition",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["medical", "hospital"],
+    "hamburger": {
+      "word": {
+        "ja": "症状",
+        "kana": "しょうじょう",
+        "th": "อาการ / อาการณ์",
+        "en": "symptom / condition"
+      },
+      "phrase": {
+        "ja": "症状がでる",
+        "kana": "しょうじょうがでる",
+        "th": "มีอาการ",
+        "en": "symptoms appear"
+      },
+      "simpleSentence": {
+        "ja": "風邪の症状があります。",
+        "kana": "かぜのしょうじょうがあります。",
+        "th": "มีอาการหวัด",
+        "en": "I have cold symptoms."
+      },
+      "contextSentence": {
+        "ja": "症状がひどくなる前に、早めに病院に行きましょう。",
+        "kana": "しょうじょうがひどくなるまえに、はやめにびょういんにいきましょう。",
+        "th": "ก่อนที่อาการจะหนักขึ้น เราไปโรงพยาบาลเร็วๆ กันเถอะ",
+        "en": "Before the symptoms get worse, let's go to the hospital early."
+      }
+    },
+    "audioUrl": "しょうじょう",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "symptom / condition",
+    "japaneseEquivalent": "症状",
+    "examples": [
+      {
+        "ja": "熱や咳などの症状が出ています。",
+        "kana": "ねつやせきなどのしょうじょうがでています。",
+        "th": "มีอาการ เช่น ไข้และไอ",
+        "en": "Symptoms such as fever and cough have appeared.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "症状に合わせて薬を選びます。",
+        "kana": "しょうじょうにあわせてくすりをえらびます。",
+        "th": "เลือกยาตามอาการ",
+        "en": "Choose medicine according to the symptoms.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["症", "状"]
+  },
+  {
+    "id": "n3-health2-chiryō",
+    "jlptLevel": "N3",
+    "kanji": "治療",
+    "kana": "ちりょう",
+    "romaji": "chiryō",
+    "meaningTh": "การรักษา",
+    "meaningEn": "treatment / medical care",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": ["medical", "hospital"],
+    "hamburger": {
+      "word": {
+        "ja": "治療",
+        "kana": "ちりょう",
+        "th": "การรักษา",
+        "en": "treatment / medical care"
+      },
+      "phrase": {
+        "ja": "治療を続ける",
+        "kana": "ちりょうをつづける",
+        "th": "รับการรักษาต่อไป",
+        "en": "continue treatment"
+      },
+      "simpleSentence": {
+        "ja": "治療は順調です。",
+        "kana": "ちりょうはじゅんちょうです。",
+        "th": "การรักษาไปได้ดี",
+        "en": "The treatment is going well."
+      },
+      "contextSentence": {
+        "ja": "新しい治療法を試してみたいと相談しました。",
+        "kana": "あたらしいちりょうほうをためしてみたいとそうだんしました。",
+        "th": "ปรึกษาว่าอยากลองวิธีรักษาใหม่",
+        "en": "I consulted about wanting to try a new treatment."
+      }
+    },
+    "audioUrl": "ちりょう",
+    "emoji": "💊",
+    "source": "generated",
+    "wordEn": "treatment / medical care",
+    "japaneseEquivalent": "治療",
+    "examples": [
+      {
+        "ja": "治療には時間がかかります。",
+        "kana": "ちりょうにはじかんがかかります。",
+        "th": "การรักษาต้องใช้เวลา",
+        "en": "Treatment takes time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "医者と相談して治療の計画を立てました。",
+        "kana": "いしゃとそうだんしてちりょうのけいかくをたてました。",
+        "th": "ปรึกษากับหมอแล้ววางแผนการรักษา",
+        "en": "I consulted with the doctor and made a treatment plan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["治", "療"]
+  }
+]

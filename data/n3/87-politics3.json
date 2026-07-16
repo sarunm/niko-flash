@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-seiji-3",
+    "jlptLevel": "N3",
+    "kanji": "政治",
+    "kana": "せいじ",
+    "romaji": "seiji",
+    "meaningTh": "การเมือง",
+    "meaningEn": "politics",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["society", "government", "news"],
+    "hamburger": {
+      "word": {
+        "ja": "政治",
+        "kana": "せいじ",
+        "th": "การเมือง",
+        "en": "politics"
+      },
+      "phrase": {
+        "ja": "政治に関心がある",
+        "kana": "せいじにかきんがある",
+        "th": "สนใจการเมือง",
+        "en": "be interested in politics"
+      },
+      "simpleSentence": {
+        "ja": "父は政治の話が好きです。",
+        "kana": "ちちはせいじのはなしがすきです。",
+        "th": "พ่อชอบพูดคุยเรื่องการเมือง",
+        "en": "My father likes talking about politics."
+      },
+      "contextSentence": {
+        "ja": "最近、若者の政治への関心が高まっています。",
+        "kana": "さいきん、わかものへのせいじのかきんがたかまっています。",
+        "th": "ชาวรุ่นใหม่สนใจการเมืองมากขึ้นในช่วงนี้",
+        "en": "Recently, young people's interest in politics has grown."
+      }
+    },
+    "audioUrl": "せいじ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "politics",
+    "japaneseEquivalent": "政治",
+    "examples": [
+      {
+        "ja": "父は政治の話が好きです。",
+        "kana": "ちちはせいじのはなしがすきです。",
+        "th": "พ่อชอบพูดคุยเรื่องการเมือง",
+        "en": "My father likes talking about politics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近、若者の政治への関心が高まっています。",
+        "kana": "さいきん、わかものへのせいじのかきんがたかまっています。",
+        "th": "ชาวรุ่นใหม่สนใจการเมืองมากขึ้นในช่วงนี้",
+        "en": "Recently, young people's interest in politics has grown.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "治"]
+  },
+  {
+    "id": "n3-keizai-3",
+    "jlptLevel": "N3",
+    "kanji": "経済",
+    "kana": "けいざい",
+    "romaji": "keizai",
+    "meaningTh": "เศรษฐกิจ",
+    "meaningEn": "economy",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["finance", "news", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "経済",
+        "kana": "けいざい",
+        "th": "เศรษฐกิจ",
+        "en": "economy"
+      },
+      "phrase": {
+        "ja": "経済が発展する",
+        "kana": "けいざいはってんする",
+        "th": "เศรษฐกิจเติบโต",
+        "en": "the economy develops"
+      },
+      "simpleSentence": {
+        "ja": "日本の経済は強いです。",
+        "kana": "にほんのけいざいはつよいです。",
+        "th": "เศรษฐกิจญี่ปุ่นเข้มแข็ง",
+        "en": "Japan's economy is strong."
+      },
+      "contextSentence": {
+        "ja": "この国は経済の成長に力を入れています。",
+        "kana": "このくにはけいざいのせいちょうにちからをいれています。",
+        "th": "ประเทศนี้ให้ความสำคัญกับการพัฒนาเศรษฐกิจ",
+        "en": "This country is focusing on economic growth."
+      }
+    },
+    "audioUrl": "けいざい",
+    "emoji": "💹",
+    "source": "generated",
+    "wordEn": "economy",
+    "japaneseEquivalent": "経済",
+    "examples": [
+      {
+        "ja": "日本の経済は強いです。",
+        "kana": "にほんのけいざいはつよいです。",
+        "th": "เศรษฐกิจญี่ปุ่นเข้มแข็ง",
+        "en": "Japan's economy is strong.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この国は経済の成長に力を入れています。",
+        "kana": "このくにはけいざいのせいちょうにちからをいれています。",
+        "th": "ประเทศนี้ให้ความสำคัญกับการพัฒนาเศรษฐกิจ",
+        "en": "This country is focusing on economic growth.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["経", "済"]
+  },
+  {
+    "id": "n3-shakai-3",
+    "jlptLevel": "N3",
+    "kanji": "社会",
+    "kana": "しゃかい",
+    "romaji": "shakai",
+    "meaningTh": "สังคม",
+    "meaningEn": "society",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["society", "people", "community"],
+    "hamburger": {
+      "word": {
+        "ja": "社会",
+        "kana": "しゃかい",
+        "th": "สังคม",
+        "en": "society"
+      },
+      "phrase": {
+        "ja": "社会に貢献する",
+        "kana": "しゃかいにこうけんする",
+        "th": "เสริมสร้างสังคม",
+        "en": "contribute to society"
+      },
+      "simpleSentence": {
+        "ja": "日本は平和な社会です。",
+        "kana": "にほんはへいなしゃかいです。",
+        "th": "ญี่ปุ่นเป็นสังคมที่สงบสุข",
+        "en": "Japan is a peaceful society."
+      },
+      "contextSentence": {
+        "ja": "少子化は日本の社会問題の一つです。",
+        "kana": "しょうしかはにほんのしゃかいもんだいのひとつです。",
+        "th": "อัตราการเกิดที่ลดลงเป็นหนึ่งในปัญหาสังคมของญี่ปุ่น",
+        "en": "Declining birth rate is one of Japan's social problems."
+      }
+    },
+    "audioUrl": "しゃかい",
+    "emoji": "🏘️",
+    "source": "generated",
+    "wordEn": "society",
+    "japaneseEquivalent": "社会",
+    "examples": [
+      {
+        "ja": "日本は平和な社会です。",
+        "kana": "にほんはへいなしゃかいです。",
+        "th": "ญี่ปุ่นเป็นสังคมที่สงบสุข",
+        "en": "Japan is a peaceful society.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "少子化は日本の社会問題の一つです。",
+        "kana": "しょうしかはにほんのしゃかいもんだいのひとつです。",
+        "th": "อัตราการเกิดที่ลดลงเป็นหนึ่งในปัญหาสังคมของญี่ปุ่น",
+        "en": "Declining birth rate is one of Japan's social problems.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["社", "会"]
+  },
+  {
+    "id": "n3-houritsu-3",
+    "jlptLevel": "N3",
+    "kanji": "法律",
+    "kana": "ほうりつ",
+    "romaji": "houritsu",
+    "meaningTh": "กฎหมาย",
+    "meaningEn": "law",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["justice", "rules", "government"],
+    "hamburger": {
+      "word": {
+        "ja": "法律",
+        "kana": "ほうりつ",
+        "th": "กฎหมาย",
+        "en": "law"
+      },
+      "phrase": {
+        "ja": "法律を守る",
+        "kana": "ほうりつをまもる",
+        "th": "ปฏิบัติตามกฎหมาย",
+        "en": "obey the law"
+      },
+      "simpleSentence": {
+        "ja": "法律は大切です。",
+        "kana": "ほうりつはたいせつです。",
+        "th": "กฎหมายสำคัญมาก",
+        "en": "Laws are important."
+      },
+      "contextSentence": {
+        "ja": "この新しい法律は来月から始まります。",
+        "kana": "このあたらしいほうりつはらいげつからはじまります。",
+        "th": "กฎหมายใหม่ฉบับนี้จะเริ่มบังคับใช้เดือนหน้า",
+        "en": "This new law will start next month."
+      }
+    },
+    "audioUrl": "ほうりつ",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "law",
+    "japaneseEquivalent": "法律",
+    "examples": [
+      {
+        "ja": "法律は大切です。",
+        "kana": "ほうりつはたいせつです。",
+        "th": "กฎหมายสำคัญมาก",
+        "en": "Laws are important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この新しい法律は来月から始まります。",
+        "kana": "このあたらしいほうりつはらいげつからはじまります。",
+        "th": "กฎหมายใหม่ฉบับนี้จะเริ่มบังคับใช้เดือนหน้า",
+        "en": "This new law will start next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["法", "律"]
+  },
+  {
+    "id": "n3-kenri-3",
+    "jlptLevel": "N3",
+    "kanji": "権利",
+    "kana": "けんり",
+    "romaji": "kenri",
+    "meaningTh": "สิทธิ",
+    "meaningEn": "rights",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["justice", "freedom", "law"],
+    "hamburger": {
+      "word": {
+        "ja": "権利",
+        "kana": "けんり",
+        "th": "สิทธิ",
+        "en": "rights"
+      },
+      "phrase": {
+        "ja": "権利を守る",
+        "kana": "けんりをまもる",
+        "th": "ปกป้องสิทธิ",
+        "en": "protect one's rights"
+      },
+      "simpleSentence": {
+        "ja": "人はみな権利があります。",
+        "kana": "ひとはみなけんりがあります。",
+        "th": "ทุกคนมีสิทธิ",
+        "en": "Everyone has rights."
+      },
+      "contextSentence": {
+        "ja": "法律は国民の権利を守っています。",
+        "kana": "ほうりつはこくみんのけんりをまもっています。",
+        "th": "กฎหมายคุ้มครองสิทธิของพลเมือง",
+        "en": "The law protects the rights of citizens."
+      }
+    },
+    "audioUrl": "けんり",
+    "emoji": "📜",
+    "source": "generated",
+    "wordEn": "rights",
+    "japaneseEquivalent": "権利",
+    "examples": [
+      {
+        "ja": "人はみな権利があります。",
+        "kana": "ひとはみなけんりがあります。",
+        "th": "ทุกคนมีสิทธิ",
+        "en": "Everyone has rights.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "法律は国民の権利を守っています。",
+        "kana": "ほうりつはこくみんのけんりをまもっています。",
+        "th": "กฎหมายคุ้มครองสิทธิของพลเมือง",
+        "en": "The law protects the rights of citizens.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["権", "利"]
+  },
+  {
+    "id": "n3-gimu-3",
+    "jlptLevel": "N3",
+    "kanji": "義務",
+    "kana": "ぎむ",
+    "romaji": "gimu",
+    "meaningTh": "หน้าที่ / พันธะ",
+    "meaningEn": "duty / obligation",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["responsibility", "law", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "義務",
+        "kana": "ぎむ",
+        "th": "หน้าที่ / พันธะ",
+        "en": "duty / obligation"
+      },
+      "phrase": {
+        "ja": "義務を果たす",
+        "kana": "ぎむをはたす",
+        "th": "ปฏิบัติหน้าที่",
+        "en": "fulfill one's duty"
+      },
+      "simpleSentence": {
+        "ja": "勉強は学生の義務です。",
+        "kana": "べんきょうはがくせいのぎむです。",
+        "th": "การเรียนคือหน้าที่ของนักเรียน",
+        "en": "Studying is a student's duty."
+      },
+      "contextSentence": {
+        "ja": "国民には納税の義務があります。",
+        "kana": "こくみんにはのうぜいのぎむがあります。",
+        "th": "พลเมืองมีหน้าที่เสียภาษี",
+        "en": "Citizens have the obligation to pay taxes."
+      }
+    },
+    "audioUrl": "ぎむ",
+    "emoji": "⚙️",
+    "source": "generated",
+    "wordEn": "duty",
+    "japaneseEquivalent": "義務",
+    "examples": [
+      {
+        "ja": "勉強は学生の義務です。",
+        "kana": "べんきょうはがくせいのぎむです。",
+        "th": "การเรียนคือหน้าที่ของนักเรียน",
+        "en": "Studying is a student's duty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "国民には納税の義務があります。",
+        "kana": "こくみんにはのうぜいのぎむがあります。",
+        "th": "พลเมืองมีหน้าที่เสียภาษี",
+        "en": "Citizens have the obligation to pay taxes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["義", "務"]
+  },
+  {
+    "id": "n3-jiyuu-3",
+    "jlptLevel": "N3",
+    "kanji": "自由",
+    "kana": "じゆう",
+    "romaji": "jiyuu",
+    "meaningTh": "อิสรภาพ / เสรีภาพ",
+    "meaningEn": "freedom / liberty",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["freedom", "rights", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "自由",
+        "kana": "じゆう",
+        "th": "อิสรภาพ / เสรีภาพ",
+        "en": "freedom / liberty"
+      },
+      "phrase": {
+        "ja": "自由を守る",
+        "kana": "じゆうをまもる",
+        "th": "ปกป้องเสรีภาพ",
+        "en": "protect freedom"
+      },
+      "simpleSentence": {
+        "ja": "日本では自由に意見を言えます。",
+        "kana": "にほんでではじゆうにいけんをいえます。",
+        "th": "ในญี่ปุ่นสามารถแสดงความคิดเห็นได้อย่างอิสระ",
+        "en": "In Japan, you can express your opinion freely."
+      },
+      "contextSentence": {
+        "ja": "自由は大切ですが、責任も忘れてはいけません。",
+        "kana": "じゆうはたいせつですが、せきにんもわすれてはいけません。",
+        "th": "เสรีภาพสำคัญมาก แต่ก็ต้องไม่ลืมความรับผิดชอบ",
+        "en": "Freedom is important, but we must not forget responsibility."
+      }
+    },
+    "audioUrl": "じゆう",
+    "emoji": "🕊️",
+    "source": "generated",
+    "wordEn": "freedom",
+    "japaneseEquivalent": "自由",
+    "examples": [
+      {
+        "ja": "日本では自由に意見を言えます。",
+        "kana": "にほんでではじゆうにいけんをいえます。",
+        "th": "ในญี่ปุ่นสามารถแสดงความคิดเห็นได้อย่างอิสระ",
+        "en": "In Japan, you can express your opinion freely.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "自由は大切ですが、責任も忘れてはいけません。",
+        "kana": "じゆうはたいせつですが、せきにんもわすれてはいけません。",
+        "th": "เสรีภาพสำคัญมาก แต่ก็ต้องไม่ลืมความรับผิดชอบ",
+        "en": "Freedom is important, but we must not forget responsibility.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["自", "由"]
+  },
+  {
+    "id": "n3-byoudou-3",
+    "jlptLevel": "N3",
+    "kanji": "平等",
+    "kana": "びょうどう",
+    "romaji": "byoudou",
+    "meaningTh": "ความเท่าเทียม",
+    "meaningEn": "equality",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["justice", "rights", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "平等",
+        "kana": "びょうどう",
+        "th": "ความเท่าเทียม",
+        "en": "equality"
+      },
+      "phrase": {
+        "ja": "平等な社会",
+        "kana": "びょうどうなしゃかい",
+        "th": "สังคมที่เท่าเทียม",
+        "en": "an equal society"
+      },
+      "simpleSentence": {
+        "ja": "みんな平等に扱われるべきです。",
+        "kana": "みんなびょうどうにあつかわれるべきです。",
+        "th": "ทุกคนควรได้รับการปฏิบัติอย่างเท่าเทียม",
+        "en": "Everyone should be treated equally."
+      },
+      "contextSentence": {
+        "ja": "この国では男女平等が進んでいます。",
+        "kana": "このくにではだんじょびょうどうがすすんでいます。",
+        "th": "ในประเทศนี้ความเท่าเทียมระหว่างเพศกำลังก้าวหน้า",
+        "en": "Gender equality is advancing in this country."
+      }
+    },
+    "audioUrl": "びょうどう",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "equality",
+    "japaneseEquivalent": "平等",
+    "examples": [
+      {
+        "ja": "みんな平等に扱われるべきです。",
+        "kana": "みんなびょうどうにあつかわれるべきです。",
+        "th": "ทุกคนควรได้รับการปฏิบัติอย่างเท่าเทียม",
+        "en": "Everyone should be treated equally.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この国では男女平等が進んでいます。",
+        "kana": "このくにではだんじょびょうどうがすすんでいます。",
+        "th": "ในประเทศนี้ความเท่าเทียมระหว่างเพศกำลังก้าวหน้า",
+        "en": "Gender equality is advancing in this country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["平", "等"]
+  },
+  {
+    "id": "n3-seigi-3",
+    "jlptLevel": "N3",
+    "kanji": "正義",
+    "kana": "せいぎ",
+    "romaji": "seigi",
+    "meaningTh": "ความยุติธรรม",
+    "meaningEn": "justice",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["justice", "morality", "law"],
+    "hamburger": {
+      "word": {
+        "ja": "正義",
+        "kana": "せいぎ",
+        "th": "ความยุติธรรม",
+        "en": "justice"
+      },
+      "phrase": {
+        "ja": "正義を守る",
+        "kana": "せいぎをまもる",
+        "th": "ปกป้องความยุติธรรม",
+        "en": "protect justice"
+      },
+      "simpleSentence": {
+        "ja": "正義は大切なものです。",
+        "kana": "せいぎはたいせつなものです。",
+        "th": "ความยุติธรรมเป็นสิ่งสำคัญ",
+        "en": "Justice is an important thing."
+      },
+      "contextSentence": {
+        "ja": "裁判官は正義を実現する役割があります。",
+        "kana": "さいばんかんはせいぎをじつげんするやくわりがあります。",
+        "th": "ผู้พิพากษามีบทบาทในการสร้างความยุติธรรม",
+        "en": "Judges have the role of realizing justice."
+      }
+    },
+    "audioUrl": "せいぎ",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "justice",
+    "japaneseEquivalent": "正義",
+    "examples": [
+      {
+        "ja": "正義は大切なものです。",
+        "kana": "せいぎはたいせつなものです。",
+        "th": "ความยุติธรรมเป็นสิ่งสำคัญ",
+        "en": "Justice is an important thing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "裁判官は正義を実現する役割があります。",
+        "kana": "さいばんかんはせいぎをじつげんするやくわりがあります。",
+        "th": "ผู้พิพากษามีบทบาทในการสร้างความยุติธรรม",
+        "en": "Judges have the role of realizing justice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["正", "義"]
+  },
+  {
+    "id": "n3-heiwa-3",
+    "jlptLevel": "N3",
+    "kanji": "平和",
+    "kana": "へいわ",
+    "romaji": "heiwa",
+    "meaningTh": "สันติภาพ",
+    "meaningEn": "peace",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["peace", "society", "world"],
+    "hamburger": {
+      "word": {
+        "ja": "平和",
+        "kana": "へいわ",
+        "th": "สันติภาพ",
+        "en": "peace"
+      },
+      "phrase": {
+        "ja": "平和を守る",
+        "kana": "へいわをまもる",
+        "th": "รักษาสันติภาพ",
+        "en": "maintain peace"
+      },
+      "simpleSentence": {
+        "ja": "世界は平和が一番大切です。",
+        "kana": "せかいはへいわがいちばんたいせつです。",
+        "th": "โลกนี้สันติภาพสำคัญที่สุด",
+        "en": "Peace is the most important thing in the world."
+      },
+      "contextSentence": {
+        "ja": "日本は第二次世界大戦後、平和を大切にしてきました。",
+        "kana": "にほんはだいにじせかいたいせんご、へいわをたいせつにしてきました。",
+        "th": "ญี่ปุ่นให้ความสำคัญกับสันติภาพหลังสงครามโลกครั้งที่สอง",
+        "en": "Japan has valued peace since World War II."
+      }
+    },
+    "audioUrl": "へいわ",
+    "emoji": "🕊️",
+    "source": "generated",
+    "wordEn": "peace",
+    "japaneseEquivalent": "平和",
+    "examples": [
+      {
+        "ja": "世界は平和が一番大切です。",
+        "kana": "せかいはへいわがいちばんたいせつです。",
+        "th": "โลกนี้สันติภาพสำคัญที่สุด",
+        "en": "Peace is the most important thing in the world.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本は第二次世界大戦後、平和を大切にしてきました。",
+        "kana": "にほんはだいにじせかいたいせんご、へいわをたいせつにしてきました。",
+        "th": "ญี่ปุ่นให้ความสำคัญกับสันติภาพหลังสงครามโลกครั้งที่สอง",
+        "en": "Japan has valued peace since World War II.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["平", "和"]
+  },
+  {
+    "id": "n3-sensou-3",
+    "jlptLevel": "N3",
+    "kanji": "戦争",
+    "kana": "せんそう",
+    "romaji": "sensou",
+    "meaningTh": "สงคราม",
+    "meaningEn": "war",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["war", "history", "conflict"],
+    "hamburger": {
+      "word": {
+        "ja": "戦争",
+        "kana": "せんそう",
+        "th": "สงคราม",
+        "en": "war"
+      },
+      "phrase": {
+        "ja": "戦争を経験する",
+        "kana": "せんそうをけいけんする",
+        "th": "ประสบสงคราม",
+        "en": "experience war"
+      },
+      "simpleSentence": {
+        "ja": "戦争は悲しいことです。",
+        "kana": "せんそうはかなしいことです。",
+        "th": "สงครามเป็นเรื่องเศร้า",
+        "en": "War is a sad thing."
+      },
+      "contextSentence": {
+        "ja": "多くの人が戦争のつらさを本で読んだことがあります。",
+        "kana": "おおくのひとがせんそうのつらさをほんでよんだことがあります。",
+        "th": "หลายคนเคยอ่านถึงความเจ็บปวดของสงครามในหนังสือ",
+        "en": "Many people have read about the pain of war in books."
+      }
+    },
+    "audioUrl": "せんそう",
+    "emoji": "⚔️",
+    "source": "generated",
+    "wordEn": "war",
+    "japaneseEquivalent": "戦争",
+    "examples": [
+      {
+        "ja": "戦争は悲しいことです。",
+        "kana": "せんそうはかなしいことです。",
+        "th": "สงครามเป็นเรื่องเศร้า",
+        "en": "War is a sad thing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "多くの人が戦争のつらさを本で読んだことがあります。",
+        "kana": "おおくのひとがせんそうのつらさをほんでよんだことがあります。",
+        "th": "หลายคนเคยอ่านถึงความเจ็บปวดของสงครามในหนังสือ",
+        "en": "Many people have read about the pain of war in books.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["戦", "争"]
+  },
+  {
+    "id": "n3-minshu-3",
+    "jlptLevel": "N3",
+    "kanji": "民主",
+    "kana": "みんしゅ",
+    "romaji": "minshu",
+    "meaningTh": "ประชาธิปไตย",
+    "meaningEn": "democracy",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["government", "politics", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "民主",
+        "kana": "みんしゅ",
+        "th": "ประชาธิปไตย",
+        "en": "democracy"
+      },
+      "phrase": {
+        "ja": "民主主義の国",
+        "kana": "みんしゅしゅぎのくに",
+        "th": "ประเทศประชาธิปไตย",
+        "en": "a democratic country"
+      },
+      "simpleSentence": {
+        "ja": "日本は民主主義の国です。",
+        "kana": "にほんはみんしゅしゅぎのくにです。",
+        "th": "ญี่ปุ่นเป็นประเทศประชาธิปไตย",
+        "en": "Japan is a democratic country."
+      },
+      "contextSentence": {
+        "ja": "民主主義では国民が政治に参加できます。",
+        "kana": "みんしゅしゅぎではこくみんがせいじにさんかできます。",
+        "th": "ในระบอบประชาธิปไตย ประชาชนสามารถมีส่วนร่วมทางการเมืองได้",
+        "en": "In democracy, citizens can participate in politics."
+      }
+    },
+    "audioUrl": "みんしゅ",
+    "emoji": "🗳️",
+    "source": "generated",
+    "wordEn": "democracy",
+    "japaneseEquivalent": "民主",
+    "examples": [
+      {
+        "ja": "日本は民主主義の国です。",
+        "kana": "にほんはみんしゅしゅぎのくにです。",
+        "th": "ญี่ปุ่นเป็นประเทศประชาธิปไตย",
+        "en": "Japan is a democratic country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "民主主義では国民が政治に参加できます。",
+        "kana": "みんしゅしゅぎではこくみんがせいじにさんかできます。",
+        "th": "ในระบอบประชาธิปไตย ประชาชนสามารถมีส่วนร่วมทางการเมืองได้",
+        "en": "In democracy, citizens can participate in politics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["民", "主"]
+  },
+  {
+    "id": "n3-dokusai-3",
+    "jlptLevel": "N3",
+    "kanji": "独裁",
+    "kana": "どくさい",
+    "romaji": "dokusai",
+    "meaningTh": "ระบอบเผด็จการ",
+    "meaningEn": "dictatorship",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["government", "politics", "power"],
+    "hamburger": {
+      "word": {
+        "ja": "独裁",
+        "kana": "どくさい",
+        "th": "ระบอบเผด็จการ",
+        "en": "dictatorship"
+      },
+      "phrase": {
+        "ja": "独裁政治",
+        "kana": "どくさいせいじ",
+        "th": "การปกครองแบบเผด็จการ",
+        "en": "dictatorial government"
+      },
+      "simpleSentence": {
+        "ja": "独裁は民主主義と違います。",
+        "kana": "どくさいはみんしゅしゅぎとちがいます。",
+        "th": "ระบอบเผด็จการแตกต่างจากประชาธิปไตย",
+        "en": "Dictatorship is different from democracy."
+      },
+      "contextSentence": {
+        "ja": "あの国は長い間独裁政治が続きました。",
+        "kana": "あのくにながいあいだどくさいせいじがつづきました。",
+        "th": "ประเทศนั้นมีการปกครองแบบเผด็จการมายาวนาน",
+        "en": "That country had dictatorial rule for a long time."
+      }
+    },
+    "audioUrl": "どくさい",
+    "emoji": "👑",
+    "source": "generated",
+    "wordEn": "dictatorship",
+    "japaneseEquivalent": "独裁",
+    "examples": [
+      {
+        "ja": "独裁は民主主義と違います。",
+        "kana": "どくさいはみんしゅしゅぎとちがいます。",
+        "th": "ระบอบเผด็จการแตกต่างจากประชาธิปไตย",
+        "en": "Dictatorship is different from democracy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの国は長い間独裁政治が続きました。",
+        "kana": "あのくにながいあいだどくさいせいじがつづきました。",
+        "th": "ประเทศนั้นมีการปกครองแบบเผด็จการมายาวนาน",
+        "en": "That country had dictatorial rule for a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["独", "裁"]
+  },
+  {
+    "id": "n3-senkyo-3",
+    "jlptLevel": "N3",
+    "kanji": "選挙",
+    "kana": "せんきょ",
+    "romaji": "senkyo",
+    "meaningTh": "การเลือกตั้ง",
+    "meaningEn": "election",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["government", "politics", "voting"],
+    "hamburger": {
+      "word": {
+        "ja": "選挙",
+        "kana": "せんきょ",
+        "th": "การเลือกตั้ง",
+        "en": "election"
+      },
+      "phrase": {
+        "ja": "選挙に立候補する",
+        "kana": "せんきょにりっほする",
+        "th": "ลงสมัครรับเลือกตั้ง",
+        "en": "run for election"
+      },
+      "simpleSentence": {
+        "ja": "選挙は大切な権利です。",
+        "kana": "せんきょはたいせつなけんりです。",
+        "th": "การเลือกตั้งเป็นสิทธิที่สำคัญ",
+        "en": "Elections are an important right."
+      },
+      "contextSentence": {
+        "ja": "来月、市議会の選挙があります。",
+        "kana": "らいげつ、しぎかいのせんきょがあります。",
+        "th": "เดือนหน้ามีการเลือกตั้งสภาเมือง",
+        "en": "There is a city council election next month."
+      }
+    },
+    "audioUrl": "せんきょ",
+    "emoji": "🗳️",
+    "source": "generated",
+    "wordEn": "election",
+    "japaneseEquivalent": "選挙",
+    "examples": [
+      {
+        "ja": "選挙は大切な権利です。",
+        "kana": "せんきょはたいせつなけんりです。",
+        "th": "การเลือกตั้งเป็นสิทธิที่สำคัญ",
+        "en": "Elections are an important right.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、市議会の選挙があります。",
+        "kana": "らいげつ、しぎかいのせんきょがあります。",
+        "th": "เดือนหน้ามีการเลือกตั้งสภาเมือง",
+        "en": "There is a city council election next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["選", "挙"]
+  },
+  {
+    "id": "n3-seifu-3",
+    "jlptLevel": "N3",
+    "kanji": "政府",
+    "kana": "せいふ",
+    "romaji": "seifu",
+    "meaningTh": "รัฐบาล",
+    "meaningEn": "government",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["government", "politics", "country"],
+    "hamburger": {
+      "word": {
+        "ja": "政府",
+        "kana": "せいふ",
+        "th": "รัฐบาล",
+        "en": "government"
+      },
+      "phrase": {
+        "ja": "政府の政策",
+        "kana": "せいふのせいさく",
+        "th": "นโยบายรัฐบาล",
+        "en": "government policy"
+      },
+      "simpleSentence": {
+        "ja": "政府は新しい法律を作りました。",
+        "kana": "せいふはあたらしいほうりつをつくりました。",
+        "th": "รัฐบาลออกกฎหมายใหม่",
+        "en": "The government made a new law."
+      },
+      "contextSentence": {
+        "ja": "政府は経済を良くするためにいろいろなことをしています。",
+        "kana": "せいふはけいざいをよくするためにいろいろなことをしています。",
+        "th": "รัฐบาลทำหลายอย่างเพื่อพัฒนาเศรษฐกิจ",
+        "en": "The government is doing various things to improve the economy."
+      }
+    },
+    "audioUrl": "せいふ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "government",
+    "japaneseEquivalent": "政府",
+    "examples": [
+      {
+        "ja": "政府は新しい法律を作りました。",
+        "kana": "せいふはあたらしいほうりつをつくりました。",
+        "th": "รัฐบาลออกกฎหมายใหม่",
+        "en": "The government made a new law.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "政府は経済を良くするためにいろいろなことをしています。",
+        "kana": "せいふはけいざいをよくするためにいろいろなことをしています。",
+        "th": "รัฐบาลทำหลายอย่างเพื่อพัฒนาเศรษฐกิจ",
+        "en": "The government is doing various things to improve the economy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "府"]
+  }
+]

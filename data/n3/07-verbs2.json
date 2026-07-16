@@ -1,0 +1,746 @@
+[
+  {
+    "id": "n3-susumeru-susumeru",
+    "jlptLevel": "N3",
+    "kanji": "進める",
+    "kana": "すすめる",
+    "romaji": "susumeru",
+    "meaningTh": "ดำเนิน / ผลักดัน / ก้าวไปข้างหน้า",
+    "meaningEn": "advance / move forward",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["work", "progress", "project"],
+    "hamburger": {
+      "word": {
+        "ja": "進める",
+        "kana": "すすめる",
+        "th": "ดำเนิน / ผลักดัน / ก้าวไปข้างหน้า",
+        "en": "advance / move forward"
+      },
+      "phrase": {
+        "ja": "計画を進める",
+        "kana": "けいかくをすすめる",
+        "th": "ดำเนินแผน",
+        "en": "advance the plan"
+      },
+      "simpleSentence": {
+        "ja": "みんなで計画を進めましょう。",
+        "kana": "みんなでけいかくをすすめましょう。",
+        "th": "เรามาดำเนินแผนไปด้วยกันเถอะ",
+        "en": "Let's advance the plan together."
+      },
+      "contextSentence": {
+        "ja": "チームはプロジェクトを順調に進めています。",
+        "kana": "チームはぷろじぇくとをじゅんちょうにすすめています。",
+        "th": "ทีมกำลังดำเนินโปรเจกต์ไปอย่างราบรื่น",
+        "en": "The team is advancing the project smoothly."
+      }
+    },
+    "audioUrl": "すすめる",
+    "emoji": "🔬",
+    "source": "generated",
+    "wordEn": "advance / move forward",
+    "japaneseEquivalent": "進める",
+    "examples": [
+      {
+        "ja": "みんなで計画を進めましょう。",
+        "kana": "みんなでけいかくをすすめましょう。",
+        "th": "เรามาดำเนินแผนไปด้วยกันเถอะ",
+        "en": "Let's advance the plan together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "チームはプロジェクトを順調に進めています。",
+        "kana": "チームはぷろじぇくとをじゅんちょうにすすめています。",
+        "th": "ทีมกำลังดำเนินโปรเจกต์ไปอย่างราบรื่น",
+        "en": "The team is advancing the project smoothly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["進"]
+  },
+  {
+    "id": "n3-tsuzukeru",
+    "jlptLevel": "N3",
+    "kanji": "続ける",
+    "kana": "つづける",
+    "romaji": "tsuzukeru",
+    "meaningTh": "ทำต่อไป / ดำเนินการต่อ",
+    "meaningEn": "continue / keep doing",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["study", "habit", "effort"],
+    "hamburger": {
+      "word": {
+        "ja": "続ける",
+        "kana": "つづける",
+        "th": "ทำต่อไป / ดำเนินการต่อ",
+        "en": "continue / keep doing"
+      },
+      "phrase": {
+        "ja": "勉強を続ける",
+        "kana": "べんきょうをつづける",
+        "th": "เรียนต่อไป",
+        "en": "continue studying"
+      },
+      "simpleSentence": {
+        "ja": "毎日、日本語の勉強を続けています。",
+        "kana": "まいにち、にほんごのべんきょうをつづけています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นทุกวัน",
+        "en": "I continue studying Japanese every day."
+      },
+      "contextSentence": {
+        "ja": "将来のために、日本語を続けて勉強しています。",
+        "kana": "しょうらいのために、にほんごをつづけてべんきょうしています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นต่อไปเพื่ออนาคต",
+        "en": "I keep studying Japanese for the future."
+      }
+    },
+    "audioUrl": "つづける",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "continue / keep doing",
+    "japaneseEquivalent": "続ける",
+    "examples": [
+      {
+        "ja": "毎日、日本語の勉強を続けています。",
+        "kana": "まいにち、にほんごのべんきょうをつづけています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นทุกวัน",
+        "en": "I continue studying Japanese every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "将来のために、日本語を続けて勉強しています。",
+        "kana": "しょうらいのために、にほんごをつづけてべんきょうしています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นต่อไปเพื่ออนาคต",
+        "en": "I keep studying Japanese for the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["続"]
+  },
+  {
+    "id": "n3-oeru",
+    "jlptLevel": "N3",
+    "kanji": "終える",
+    "kana": "おえる",
+    "romaji": "oeru",
+    "meaningTh": "จบ / เสร็จสิ้น",
+    "meaningEn": "finish / complete",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["work", "task", "completion"],
+    "hamburger": {
+      "word": {
+        "ja": "終える",
+        "kana": "おえる",
+        "th": "จบ / เสร็จสิ้น",
+        "en": "finish / complete"
+      },
+      "phrase": {
+        "ja": "仕事を終える",
+        "kana": "しごとをおえる",
+        "th": "ทำงานเสร็จ",
+        "en": "finish work"
+      },
+      "simpleSentence": {
+        "ja": "今日は早く仕事を終えました。",
+        "kana": "きょうははやくしごとをおえました。",
+        "th": "วันนี้ฉันทำงานเสร็จเร็ว",
+        "en": "I finished work early today."
+      },
+      "contextSentence": {
+        "ja": "やっとレポートを書き終えて、ほっとしました。",
+        "kana": "やっとれぽーとをかきおえて、ほっとしました。",
+        "th": "ในที่สุดก็เขียนรายงานเสร็จและรู้สึกโล่ง",
+        "en": "I finally finished writing the report and felt relieved."
+      }
+    },
+    "audioUrl": "おえる",
+    "emoji": "🏁",
+    "source": "generated",
+    "wordEn": "finish / complete",
+    "japaneseEquivalent": "終える",
+    "examples": [
+      {
+        "ja": "今日は早く仕事を終えました。",
+        "kana": "きょうははやくしごとをおえました。",
+        "th": "วันนี้ฉันทำงานเสร็จเร็ว",
+        "en": "I finished work early today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "やっとレポートを書き終えて、ほっとしました。",
+        "kana": "やっとれぽーとをかきおえて、ほっとしました。",
+        "th": "ในที่สุดก็เขียนรายงานเสร็จและรู้สึกโล่ง",
+        "en": "I finally finished writing the report and felt relieved.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["終"]
+  },
+  {
+    "id": "n3-atsumeru",
+    "jlptLevel": "N3",
+    "kanji": "集める",
+    "kana": "あつめる",
+    "romaji": "atsumeru",
+    "meaningTh": "สะสม / รวบรวม / เก็บ",
+    "meaningEn": "collect / gather",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["group", "collection", "data"],
+    "hamburger": {
+      "word": {
+        "ja": "集める",
+        "kana": "あつめる",
+        "th": "สะสม / รวบรวม / เก็บ",
+        "en": "collect / gather"
+      },
+      "phrase": {
+        "ja": "資料を集める",
+        "kana": "しりょうをあつめる",
+        "th": "รวบรวมข้อมูล",
+        "en": "collect materials"
+      },
+      "simpleSentence": {
+        "ja": "インターネットで資料を集めました。",
+        "kana": "いんたーねっとでしりょうをあつめました。",
+        "th": "ฉันรวบรวมข้อมูลจากอินเทอร์เน็ต",
+        "en": "I collected materials on the internet."
+      },
+      "contextSentence": {
+        "ja": "レポートのために、図書館で資料を集めています。",
+        "kana": "れぽーとのために、としょかんでしりょうをあつめています。",
+        "th": "ฉันกำลังรวบรวมข้อมูลที่ห้องสมุดเพื่อเขียนรายงาน",
+        "en": "I am collecting materials at the library for the report."
+      }
+    },
+    "audioUrl": "あつめる",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "collect / gather",
+    "japaneseEquivalent": "集める",
+    "examples": [
+      {
+        "ja": "インターネットで資料を集めました。",
+        "kana": "いんたーねっとでしりょうをあつめました。",
+        "th": "ฉันรวบรวมข้อมูลจากอินเทอร์เน็ต",
+        "en": "I collected materials on the internet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レポートのために、図書館で資料を集めています。",
+        "kana": "れぽーとのために、としょかんでしりょうをあつめています。",
+        "th": "ฉันกำลังรวบรวมข้อมูลที่ห้องสมุดเพื่อเขียนรายงาน",
+        "en": "I am collecting materials at the library for the report.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["集"]
+  },
+  {
+    "id": "n3-hakobu",
+    "jlptLevel": "N3",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "romaji": "hakobu",
+    "meaningTh": "ขน / ขนย้าย / ก้าวหน้า",
+    "meaningEn": "carry / transport",
+    "partOfSpeech": "u-verb (transitive)",
+    "category": "action",
+    "tags": ["transport", "physical", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "運ぶ",
+        "kana": "はこぶ",
+        "th": "ขน / ขนย้าย",
+        "en": "carry / transport"
+      },
+      "phrase": {
+        "ja": "荷物を運ぶ",
+        "kana": "にもつをはこぶ",
+        "th": "ขนกระเป๋า",
+        "en": "carry luggage"
+      },
+      "simpleSentence": {
+        "ja": "駅の入り口で、タクシーが客を運びます。",
+        "kana": "えきのいりぐちで、たくしーがきゃくをはこびます。",
+        "th": "ที่ทางเข้าสถานี แท็กซี่ส่งผู้โดยสาร",
+        "en": "At the station entrance, taxis carry passengers."
+      },
+      "contextSentence": {
+        "ja": "引っ越しの業者が、荷物を慎重に運んでくれました。",
+        "kana": "ひっこしのぎょうしゃが、にもつをしんちょうにはこんでくれました。",
+        "th": "บริษัทการย้ายบ้านได้ขนสินค้าอย่างระมัดระวังให้ฉัน",
+        "en": "The moving company carried the luggage carefully for me."
+      }
+    },
+    "audioUrl": "はこぶ",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "carry / transport",
+    "japaneseEquivalent": "運ぶ",
+    "examples": [
+      {
+        "ja": "駅の入り口で、タクシーが客を運びます。",
+        "kana": "えきのいりぐちで、たくしーがきゃくをはこびます。",
+        "th": "ที่ทางเข้าสถานี แท็กซี่ส่งผู้โดยสาร",
+        "en": "At the station entrance, taxis carry passengers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "引っ越しの業者が、荷物を慎重に運んでくれました。",
+        "kana": "ひっこしのぎょうしゃが、にもつをしんちょうにはこんでくれました。",
+        "th": "บริษัทการย้ายบ้านได้ขนสินค้าอย่างระมัดระวังให้ฉัน",
+        "en": "The moving company carried the luggage carefully for me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["運"]
+  },
+  {
+    "id": "n3-todokeru",
+    "jlptLevel": "N3",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "meaningTh": "ส่ง / ส่งมอบ / แจ้ง",
+    "meaningEn": "deliver / report",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["delivery", "communication", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "届ける",
+        "kana": "とどける",
+        "th": "ส่ง / ส่งมอบ / แจ้ง",
+        "en": "deliver / report"
+      },
+      "phrase": {
+        "ja": "手紙を届ける",
+        "kana": "てがみをとどける",
+        "th": "ส่งจดหมาย",
+        "en": "deliver a letter"
+      },
+      "simpleSentence": {
+        "ja": "郵便局の人が手紙を届けました。",
+        "kana": "ゆうびんきょくのひとがてがみをとどけました。",
+        "th": "คนไปรษณีย์ได้ส่งจดหมายมา",
+        "en": "The post office delivered the letter."
+      },
+      "contextSentence": {
+        "ja": "事件のことを警察に届けました。",
+        "kana": "じけんのことをけいさつにとどけました。",
+        "th": "ฉันได้แจ้งเรื่องนี้กับตำรวจ",
+        "en": "I reported the incident to the police."
+      }
+    },
+    "audioUrl": "とどける",
+    "emoji": "📬",
+    "source": "generated",
+    "wordEn": "deliver / report",
+    "japaneseEquivalent": "届ける",
+    "examples": [
+      {
+        "ja": "郵便局の人が手紙を届けました。",
+        "kana": "ゆうびんきょくのひとがてがみをとどけました。",
+        "th": "คนไปรษณีย์ได้ส่งจดหมายมา",
+        "en": "The post office delivered the letter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "事件のことを警察に届けました。",
+        "kana": "じけんのことをけいさつにとどけました。",
+        "th": "ฉันได้แจ้งเรื่องนี้กับตำรวจ",
+        "en": "I reported the incident to the police.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["届"]
+  },
+  {
+    "id": "n3-tooru",
+    "jlptLevel": "N3",
+    "kanji": "通る",
+    "kana": "とおる",
+    "romaji": "tooru",
+    "meaningTh": "ผ่าน / เดินผ่าน / ผ่านการสอบ",
+    "meaningEn": "pass through / pass (an exam)",
+    "partOfSpeech": "u-verb (intransitive)",
+    "category": "action",
+    "tags": ["traffic", "exam", "result"],
+    "hamburger": {
+      "word": {
+        "ja": "通る",
+        "kana": "とおる",
+        "th": "ผ่าน / เดินผ่าน",
+        "en": "pass through / pass (an exam)"
+      },
+      "phrase": {
+        "ja": "橋を通る",
+        "kana": "はしをとおる",
+        "th": "ข้ามสะพาน",
+        "en": "cross the bridge"
+      },
+      "simpleSentence": {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ฉันเดินผ่านถนนนี้ทุกวัน",
+        "en": "I pass through this road every day."
+      },
+      "contextSentence": {
+        "ja": "大学の入学試験に無事通って、嬉しかったです。",
+        "kana": "だいがくのにゅうがくしけんにぶじとおって、うれしかったです。",
+        "th": "ผ่านการสอบเข้ามหาวิทยาลัยมาได้อย่างปลอดภัยและรู้สึกมีความสุข",
+        "en": "I safely passed the university entrance exam and was happy."
+      }
+    },
+    "audioUrl": "とおる",
+    "emoji": "🎓",
+    "source": "generated",
+    "wordEn": "pass through / pass (an exam)",
+    "japaneseEquivalent": "通る",
+    "examples": [
+      {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ฉันเดินผ่านถนนนี้ทุกวัน",
+        "en": "I pass through this road every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学の入学試験に無事通って、嬉しかったです。",
+        "kana": "だいがくのにゅうがくしけんにぶじとおって、うれしかったです。",
+        "th": "ผ่านการสอบเข้ามหาวิทยาลัยมาได้อย่างปลอดภัยและรู้สึกมีความสุข",
+        "en": "I safely passed the university entrance exam and was happy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["通"]
+  },
+  {
+    "id": "n3-noboru",
+    "jlptLevel": "N3",
+    "kanji": "登る",
+    "kana": "のぼる",
+    "romaji": "noboru",
+    "meaningTh": "ปีน / ขึ้น / ไปข้างบน",
+    "meaningEn": "climb / go up",
+    "partOfSpeech": "u-verb (intransitive)",
+    "category": "action",
+    "tags": ["mountain", "physical", "effort"],
+    "hamburger": {
+      "word": {
+        "ja": "登る",
+        "kana": "のぼる",
+        "th": "ปีน / ขึ้น / ไปข้างบน",
+        "en": "climb / go up"
+      },
+      "phrase": {
+        "ja": "山に登る",
+        "kana": "やまにのぼる",
+        "th": "ปีนเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "来週、友達と山に登ります。",
+        "kana": "らいしゅう、ともだちとやまにのぼります。",
+        "th": "สัปดาห์หน้าฉันจะปีนเขากับเพื่อน",
+        "en": "I will climb a mountain with friends next week."
+      },
+      "contextSentence": {
+        "ja": "子供の頃、よく近くの山に登りました。",
+        "kana": "どものころ、ちかくのやまにのぼりました。",
+        "th": "ตอนเด็ก ฉันมักจะปีนเขาใกล้ๆ บ้าน",
+        "en": "When I was a child, I often climbed the nearby mountain."
+      }
+    },
+    "audioUrl": "のぼる",
+    "emoji": "🏔️",
+    "source": "generated",
+    "wordEn": "climb / go up",
+    "japaneseEquivalent": "登る",
+    "examples": [
+      {
+        "ja": "来週、友達と山に登ります。",
+        "kana": "らいしゅう、ともだちとやまにのぼります。",
+        "th": "สัปดาห์หน้าฉันจะปีนเขากับเพื่อน",
+        "en": "I will climb a mountain with friends next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の頃、よく近くの山に登りました。",
+        "kana": "どものころ、ちかくのやまにのぼりました。",
+        "th": "ตอนเด็ก ฉันมักจะปีนเขาใกล้ๆ บ้าน",
+        "en": "When I was a child, I often climbed the nearby mountain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["登"]
+  },
+  {
+    "id": "n3-susumeru-susumeru-2",
+    "jlptLevel": "N3",
+    "kanji": "勧める",
+    "kana": "すすめる",
+    "romaji": "susumeru",
+    "meaningTh": "แนะนำ / ชักชวน",
+    "meaningEn": "recommend / suggest",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["advice", "suggestion", "recommendation"],
+    "hamburger": {
+      "word": {
+        "ja": "勧める",
+        "kana": "すすめる",
+        "th": "แนะนำ / ชักชวน",
+        "en": "recommend / suggest"
+      },
+      "phrase": {
+        "ja": "本を勧める",
+        "kana": "ほんをすすめる",
+        "th": "แนะนำหนังสือ",
+        "en": "recommend a book"
+      },
+      "simpleSentence": {
+        "ja": "先生がいい本を勧めてくれました。",
+        "kana": "せんせいがいいほんをすすめてくれました。",
+        "th": "ครูได้แนะนำหนังสือดีๆ ให้ฉัน",
+        "en": "The teacher recommended a good book to me."
+      },
+      "contextSentence": {
+        "ja": "友達が日本語の勉強法を勧めてくれました。",
+        "kana": "ともだちがにほんごのべんきょうほうをすすめてくれました。",
+        "th": "เพื่อนได้แนะนำวิธีเรียนภาษาญี่ปุ่นให้ฉัน",
+        "en": "My friend recommended a Japanese study method to me."
+      }
+    },
+    "audioUrl": "すすめる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "recommend / suggest",
+    "japaneseEquivalent": "勧める",
+    "examples": [
+      {
+        "ja": "先生がいい本を勧めてくれました。",
+        "kana": "せんせいがいいほんをすすめてくれました。",
+        "th": "ครูได้แนะนำหนังสือดีๆ ให้ฉัน",
+        "en": "The teacher recommended a good book to me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が日本語の勉強法を勧めてくれました。",
+        "kana": "ともだちがにほんごのべんきょうほうをすすめてくれました。",
+        "th": "เพื่อนได้แนะนำวิธีเรียนภาษาญี่ปุ่นให้ฉัน",
+        "en": "My friend recommended a Japanese study method to me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["勧"]
+  },
+  {
+    "id": "n3-akirameru",
+    "jlptLevel": "N3",
+    "kanji": "諦める",
+    "kana": "あきらめる",
+    "romaji": "akirameru",
+    "meaningTh": "ยอมแพ้ / เลิก",
+    "meaningEn": "give up / abandon",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["effort", "challenge", "emotion"],
+    "hamburger": {
+      "word": {
+        "ja": "諦める",
+        "kana": "あきらめる",
+        "th": "ยอมแพ้ / เลิก",
+        "en": "give up / abandon"
+      },
+      "phrase": {
+        "ja": "夢を諦める",
+        "kana": "ゆめをあきらめる",
+        "th": "ยอมแพ้ความฝัน",
+        "en": "give up on a dream"
+      },
+      "simpleSentence": {
+        "ja": "夢を諦めないでください。",
+        "kana": "ゆめをあきらめないでください。",
+        "th": "อย่ายอมแพ้ความฝัน",
+        "en": "Please don't give up on your dream."
+      },
+      "contextSentence": {
+        "ja": "日本語の勉強を諦めないでほしいと、先生が言いました。",
+        "kana": "にほんごのべんきょうをあきらめないでほしいと、せんせいがいいました。",
+        "th": "ครูบอกว่าอย่ายอมแพ้การเรียนภาษาญี่ปุ่น",
+        "en": "The teacher said they don't want me to give up studying Japanese."
+      }
+    },
+    "audioUrl": "あきらめる",
+    "emoji": "🏳️",
+    "source": "generated",
+    "wordEn": "give up / abandon",
+    "japaneseEquivalent": "諦める",
+    "examples": [
+      {
+        "ja": "夢を諦めないでください。",
+        "kana": "ゆめをあきらめないでください。",
+        "th": "อย่ายอมแพ้ความฝัน",
+        "en": "Please don't give up on your dream.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の勉強を諦めないでほしいと、先生が言いました。",
+        "kana": "にほんごのべんきょうをあきらめないでほしいと、せんせいがいいました。",
+        "th": "ครูบอกว่าอย่ายอมแพ้การเรียนภาษาญี่ปุ่น",
+        "en": "The teacher said they don't want me to give up studying Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["諦"]
+  },
+  {
+    "id": "n3-naosu",
+    "jlptLevel": "N3",
+    "kanji": "直す",
+    "kana": "なおす",
+    "romaji": "naosu",
+    "meaningTh": "ซ่อม / แก้ไข / ปรับปรุง",
+    "meaningEn": "repair / fix / correct",
+    "partOfSpeech": "u-verb (transitive)",
+    "category": "action",
+    "tags": ["repair", "correction", "improvement"],
+    "hamburger": {
+      "word": {
+        "ja": "直す",
+        "kana": "なおす",
+        "th": "ซ่อม / แก้ไข / ปรับปรุง",
+        "en": "repair / fix / correct"
+      },
+      "phrase": {
+        "ja": "自転車を直す",
+        "kana": "じてんしゃをなおす",
+        "th": "ซ่อมจักรยาน",
+        "en": "repair a bicycle"
+      },
+      "simpleSentence": {
+        "ja": "父は壊れた時計を直しました。",
+        "kana": "ちちはこわれたとけいをなおしました。",
+        "th": "พ่อซ่อมนาฬิกาที่พังให้ฉัน",
+        "en": "My father repaired the broken clock."
+      },
+      "contextSentence": {
+        "ja": "彼は日本語を話す練習をして、発音を直しています。",
+        "kana": "かれはにほんごをはなすれんしゅうをして、はつおんをなおしています。",
+        "th": "เขาฝึกพูดภาษาญี่ปุ่นและแก้ไขการออกเสียง",
+        "en": "He is practicing speaking Japanese and correcting his pronunciation."
+      }
+    },
+    "audioUrl": "なおす",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "repair / fix / correct",
+    "japaneseEquivalent": "直す",
+    "examples": [
+      {
+        "ja": "父は壊れた時計を直しました。",
+        "kana": "ちちはこわれたとけいをなおしました。",
+        "th": "พ่อซ่อมนาฬิกาที่พังให้ฉัน",
+        "en": "My father repaired the broken clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は日本語を話す練習をして、発音を直しています。",
+        "kana": "かれはにほんごをはなすれんしゅうをして、はつおんをなおしています。",
+        "th": "เขาฝึกพูดภาษาญี่ปุ่นและแก้ไขการออกเสียง",
+        "en": "He is practicing speaking Japanese and correcting his pronunciation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["直"]
+  },
+  {
+    "id": "n3-kuraberu",
+    "jlptLevel": "N3",
+    "kanji": "比べる",
+    "kana": "くらべる",
+    "romaji": "kuraberu",
+    "meaningTh": "เปรียบเทียบ / เปรียบ",
+    "meaningEn": "compare",
+    "partOfSpeech": "ru-verb (transitive)",
+    "category": "action",
+    "tags": ["comparison", "analysis", "decision"],
+    "hamburger": {
+      "word": {
+        "ja": "比べる",
+        "kana": "くらべる",
+        "th": "เปรียบเทียบ / เปรียบ",
+        "en": "compare"
+      },
+      "phrase": {
+        "ja": "値段を比べる",
+        "kana": "ねだんをくらべる",
+        "th": "เปรียบเทียบราคา",
+        "en": "compare prices"
+      },
+      "simpleSentence": {
+        "ja": "二つのレストランの味を比べました。",
+        "kana": "ふたつのすてらんのあじをくらべました。",
+        "th": "ฉันเปรียบเทียบรสชาติของร้านอาหารสองร้าน",
+        "en": "I compared the taste of two restaurants."
+      },
+      "contextSentence": {
+        "ja": "ネットで商品の値段を比べてから買いました。",
+        "kana": "ねっとでしょうひんのねだんをくらべからかいました。",
+        "th": "ฉันเปรียบเทียบราคาสินค้าบนอินเทอร์เน็ตแล้วจึงซื้อ",
+        "en": "I compared product prices online before buying."
+      }
+    },
+    "audioUrl": "くらべる",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "compare",
+    "japaneseEquivalent": "比べる",
+    "examples": [
+      {
+        "ja": "二つのレストランの味を比べました。",
+        "kana": "ふたつのすてらんのあじをくらべました。",
+        "th": "ฉันเปรียบเทียบรสชาติของร้านอาหารสองร้าน",
+        "en": "I compared the taste of two restaurants.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ネットで商品の値段を比べてから買いました。",
+        "kana": "ねっとでしょうひんのねだんをくらべからかいました。",
+        "th": "ฉันเปรียบเทียบราคาสินค้าบนอินเทอร์เน็ตแล้วจึงซื้อ",
+        "en": "I compared product prices online before buying.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["比"]
+  }
+]

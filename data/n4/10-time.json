@@ -1,0 +1,823 @@
+[
+  {
+    "id": "n4-mainichi",
+    "jlptLevel": "N4",
+    "kanji": "毎日",
+    "kana": "まいにち",
+    "romaji": "mainichi",
+    "meaningTh": "ทุกวัน",
+    "meaningEn": "every day",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "everyday",
+      "routine",
+      "frequency"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "毎日",
+        "kana": "まいにち",
+        "th": "ทุกวัน",
+        "en": "every day"
+      },
+      "phrase": {
+        "ja": "毎日勉強する",
+        "kana": "まいにちべんきょうする",
+        "th": "เรียนทุกวัน",
+        "en": "study every day"
+      },
+      "simpleSentence": {
+        "ja": "私は毎日運動をします。",
+        "kana": "わたしはまいにちうんどうをします。",
+        "th": "ฉันออกกำลังกายทุกวัน",
+        "en": "I exercise every day."
+      },
+      "contextSentence": {
+        "ja": "毎日、運動をすることにしています。",
+        "kana": "まいにち、うんどうをすることにしています。",
+        "th": "ฉันตั้งใจออกกำลังกายทุกวัน",
+        "en": "I make it a habit to exercise every day."
+      }
+    },
+    "audioUrl": "まいにち",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "every day",
+    "japaneseEquivalent": "毎日",
+    "examples": [
+      {
+        "ja": "私は毎日運動をします。",
+        "kana": "わたしはまいにちうんどうをします。",
+        "th": "ฉันออกกำลังกายทุกวัน",
+        "en": "I exercise every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、運動をすることにしています。",
+        "kana": "まいにち、うんどうをすることにしています。",
+        "th": "ฉันตั้งใจออกกำลังกายทุกวัน",
+        "en": "I make it a habit to exercise every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "毎",
+      "日"
+    ]
+  },
+  {
+    "id": "n4-maishuu",
+    "jlptLevel": "N4",
+    "kanji": "毎週",
+    "kana": "まいしゅう",
+    "romaji": "maishuu",
+    "meaningTh": "ทุกสัปดาห์",
+    "meaningEn": "every week",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "everyday",
+      "routine",
+      "frequency"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "毎週",
+        "kana": "まいしゅう",
+        "th": "ทุกสัปดาห์",
+        "en": "every week"
+      },
+      "phrase": {
+        "ja": "毎週プールに行く",
+        "kana": "まいしゅうぷーるにいく",
+        "th": "ไปสระว่ายน้ำทุกสัปดาห์",
+        "en": "go to the pool every week"
+      },
+      "simpleSentence": {
+        "ja": "毎週、日本語の授業があります。",
+        "kana": "まいしゅう、にほんごのじゅぎょうがあります。",
+        "th": "ทุกสัปดาห์มีคาบเรียนภาษาญี่ปุ่น",
+        "en": "There is a Japanese class every week."
+      },
+      "contextSentence": {
+        "ja": "毎週の土曜日に、友達と映画を見ます。",
+        "kana": "まいしゅうのどようなびに、ともだちとえいがをみます。",
+        "th": "ทุกสัปดาห์วันเสาร์ ฉันดูหนังกับเพื่อน",
+        "en": "Every Saturday, I watch a movie with friends."
+      }
+    },
+    "audioUrl": "まいしゅう",
+    "emoji": "📅",
+    "source": "generated",
+    "wordEn": "every week",
+    "japaneseEquivalent": "毎週",
+    "examples": [
+      {
+        "ja": "毎週、日本語の授業があります。",
+        "kana": "まいしゅう、にほんごのじゅぎょうがあります。",
+        "th": "ทุกสัปดาห์มีคาบเรียนภาษาญี่ปุ่น",
+        "en": "There is a Japanese class every week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎週の土曜日に、友達と映画を見ます。",
+        "kana": "まいしゅうのどようなびに、ともだちとえいがをみます。",
+        "th": "ทุกสัปดาห์วันเสาร์ ฉันดูหนังกับเพื่อน",
+        "en": "Every Saturday, I watch a movie with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "毎",
+      "週"
+    ]
+  },
+  {
+    "id": "n4-maitsuki",
+    "jlptLevel": "N4",
+    "kanji": "毎月",
+    "kana": "まいつき",
+    "romaji": "maitsuki",
+    "meaningTh": "ทุกเดือน",
+    "meaningEn": "every month",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "everyday",
+      "routine",
+      "frequency"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "毎月",
+        "kana": "まいつき",
+        "th": "ทุกเดือน",
+        "en": "every month"
+      },
+      "phrase": {
+        "ja": "毎月貯金する",
+        "kana": "まいつきちょきんする",
+        "th": "ออมเงินทุกเดือน",
+        "en": "save money every month"
+      },
+      "simpleSentence": {
+        "ja": "毎月、五千円貯金しています。",
+        "kana": "まいつき、ごせんえんちょきんしています。",
+        "th": "ทุกเดือนฉันออมเงินห้าพันเยน",
+        "en": "I save 5,000 yen every month."
+      },
+      "contextSentence": {
+        "ja": "毎月、新しい本を買っています。",
+        "kana": "まいつき、あたらしいほんをかっています。",
+        "th": "ทุกเดือนฉันซื้อหนังสือเล่มใหม่",
+        "en": "I buy a new book every month."
+      }
+    },
+    "audioUrl": "まいつき",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "every month",
+    "japaneseEquivalent": "毎月",
+    "examples": [
+      {
+        "ja": "毎月、五千円貯金しています。",
+        "kana": "まいつき、ごせんえんちょきんしています。",
+        "th": "ทุกเดือนฉันออมเงินห้าพันเยน",
+        "en": "I save 5,000 yen every month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎月、新しい本を買っています。",
+        "kana": "まいつき、あたらしいほんをかっています。",
+        "th": "ทุกเดือนฉันซื้อหนังสือเล่มใหม่",
+        "en": "I buy a new book every month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "毎",
+      "月"
+    ]
+  },
+  {
+    "id": "n4-maitoshi",
+    "jlptLevel": "N4",
+    "kanji": "毎年",
+    "kana": "まいとし",
+    "romaji": "maitoshi",
+    "meaningTh": "ทุกปี",
+    "meaningEn": "every year",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "everyday",
+      "routine",
+      "frequency"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "毎年",
+        "kana": "まいとし",
+        "th": "ทุกปี",
+        "en": "every year"
+      },
+      "phrase": {
+        "ja": "毎年花見に行く",
+        "kana": "まいとしはなみにいく",
+        "th": "ไปดูซากุระทุกปี",
+        "en": "go cherry blossom viewing every year"
+      },
+      "simpleSentence": {
+        "ja": "毎年、桜の写真を撮ります。",
+        "kana": "まいとし、さくらのしゃしんをとります。",
+        "th": "ทุกปีฉันถ่ายรูปซากุระ",
+        "en": "I take cherry blossom photos every year."
+      },
+      "contextSentence": {
+        "ja": "毎年、家族で温泉に行くのが楽しみです。",
+        "kana": "まいとし、かぞくでおんせんにいくのがたのしみです。",
+        "th": "ทุกปีความสนุกคือไปออนเซ็นกับครอบครัว",
+        "en": "I look forward to going to hot springs with my family every year."
+      }
+    },
+    "audioUrl": "まいとし",
+    "emoji": "🎍",
+    "source": "generated",
+    "wordEn": "every year",
+    "japaneseEquivalent": "毎年",
+    "examples": [
+      {
+        "ja": "毎年、桜の写真を撮ります。",
+        "kana": "まいとし、さくらのしゃしんをとります。",
+        "th": "ทุกปีฉันถ่ายรูปซากุระ",
+        "en": "I take cherry blossom photos every year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎年、家族で温泉に行くのが楽しみです。",
+        "kana": "まいとし、かぞくでおんせんにいくのがたのしみです。",
+        "th": "ทุกปีความสนุกคือไปออนเซ็นกับครอบครัว",
+        "en": "I look forward to going to hot springs with my family every year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "毎",
+      "年"
+    ]
+  },
+  {
+    "id": "n4-aida",
+    "jlptLevel": "N4",
+    "kanji": "間",
+    "kana": "あいだ",
+    "romaji": "aida",
+    "meaningTh": "ระหว่าง / ช่วงเวลา",
+    "meaningEn": "between / during",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "position",
+      "interval"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "間",
+        "kana": "あいだ",
+        "th": "ระหว่าง / ช่วงเวลา",
+        "en": "between / during"
+      },
+      "phrase": {
+        "ja": "駅と学校の間",
+        "kana": "えきとがっこうのあいだ",
+        "th": "ระหว่างสถานีกับโรงเรียน",
+        "en": "between the station and school"
+      },
+      "simpleSentence": {
+        "ja": "駅と学校の間に、本屋があります。",
+        "kana": "えきとがっこうのあいだに、ほんやがあります。",
+        "th": "ระหว่างสถานีกับโรงเรียนมีร้านหนังสือ",
+        "en": "There is a bookshop between the station and school."
+      },
+      "contextSentence": {
+        "ja": "授業の間、メモを取るようにしています。",
+        "kana": "じゅぎょうのあいだ、めもをとるようにしています。",
+        "th": "ในระหว่างเรียน ฉันพยายามจดบันทึก",
+        "en": "During class, I try to take notes."
+      }
+    },
+    "audioUrl": "あいだ",
+    "emoji": "↔️",
+    "source": "generated",
+    "wordEn": "between / during",
+    "japaneseEquivalent": "間",
+    "examples": [
+      {
+        "ja": "駅と学校の間に、本屋があります。",
+        "kana": "えきとがっこうのあいだに、ほんやがあります。",
+        "th": "ระหว่างสถานีกับโรงเรียนมีร้านหนังสือ",
+        "en": "There is a bookshop between the station and school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業の間、メモを取るようにしています。",
+        "kana": "じゅぎょうのあいだ、めもをとるようにしています。",
+        "th": "ในระหว่างเรียน ฉันพยายามจดบันทึก",
+        "en": "During class, I try to take notes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "間"
+    ]
+  },
+  {
+    "id": "n4-mae",
+    "jlptLevel": "N4",
+    "kanji": "前",
+    "kana": "まえ",
+    "romaji": "mae",
+    "meaningTh": "ข้างหน้า / ก่อน",
+    "meaningEn": "front / before",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "position",
+      "direction"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "前",
+        "kana": "まえ",
+        "th": "ข้างหน้า / ก่อน",
+        "en": "front / before"
+      },
+      "phrase": {
+        "ja": "食事の前に手を洗う",
+        "kana": "しょくじのまえにてをあらう",
+        "th": "ล้างมือก่อนกินข้าว",
+        "en": "wash hands before eating"
+      },
+      "simpleSentence": {
+        "ja": "寝る前に、歯を磨きます。",
+        "kana": "ねるまえに、はをみがきます。",
+        "th": "ก่อนนอน ฉันแปรงฟัน",
+        "en": "Before sleeping, I brush my teeth."
+      },
+      "contextSentence": {
+        "ja": "試験の前は、いつも勉強します。",
+        "kana": "しけんのまえは、いつもべんきょうします。",
+        "th": "ก่อนสอบ ฉันมักจะเรียนอยู่เสมอ",
+        "en": "Before exams, I always study."
+      }
+    },
+    "audioUrl": "まえ",
+    "emoji": "⬅️",
+    "source": "generated",
+    "wordEn": "front / before",
+    "japaneseEquivalent": "前",
+    "examples": [
+      {
+        "ja": "寝る前に、歯を磨きます。",
+        "kana": "ねるまえに、はをみがきます。",
+        "th": "ก่อนนอน ฉันแปรงฟัน",
+        "en": "Before sleeping, I brush my teeth.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験の前は、いつも勉強します。",
+        "kana": "しけんのまえは、いつもべんきょうします。",
+        "th": "ก่อนสอบ ฉันมักจะเรียนอยู่เสมอ",
+        "en": "Before exams, I always study.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "前"
+    ]
+  },
+  {
+    "id": "n4-ushiro",
+    "jlptLevel": "N4",
+    "kanji": "後ろ",
+    "kana": "うしろ",
+    "romaji": "ushiro",
+    "meaningTh": "ข้างหลัง / ด้านหลัง",
+    "meaningEn": "behind / back",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "position",
+      "direction"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "後ろ",
+        "kana": "うしろ",
+        "th": "ข้างหลัง / ด้านหลัง",
+        "en": "behind / back"
+      },
+      "phrase": {
+        "ja": "建物の後に公園がある",
+        "kana": "たてもののうしろにこうえんがある",
+        "th": "มีสวนสาธารณะด้านหลังอาคาร",
+        "en": "there is a park behind the building"
+      },
+      "simpleSentence": {
+        "ja": "学校の後ろに、大きい公園があります。",
+        "kana": "がっこうのうしろに、おおきいこうえんがあります。",
+        "th": "ด้านหลังโรงเรียนมีสวนสาธารณะขนาดใหญ่",
+        "en": "There is a big park behind the school."
+      },
+      "contextSentence": {
+        "ja": "駅の後ろに、新しい病院ができました。",
+        "kana": "えきのうしろに、あたらしいびょういんができました。",
+        "th": "ด้านหลังสถานีมีโรงพยาบาลใหม่เปิดขึ้น",
+        "en": "A new hospital was built behind the station."
+      }
+    },
+    "audioUrl": "うしろ",
+    "emoji": "🔙",
+    "source": "generated",
+    "wordEn": "behind / back",
+    "japaneseEquivalent": "後ろ",
+    "examples": [
+      {
+        "ja": "学校の後ろに、大きい公園があります。",
+        "kana": "がっこうのうしろに、おおきいこうえんがあります。",
+        "th": "ด้านหลังโรงเรียนมีสวนสาธารณะขนาดใหญ่",
+        "en": "There is a big park behind the school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅の後ろに、新しい病院ができました。",
+        "kana": "えきのうしろに、あたらしいびょういんができました。",
+        "th": "ด้านหลังสถานีมีโรงพยาบาลใหม่เปิดขึ้น",
+        "en": "A new hospital was built behind the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "後"
+    ]
+  },
+  {
+    "id": "n4-ato",
+    "jlptLevel": "N4",
+    "kanji": "後",
+    "kana": "あと",
+    "romaji": "ato",
+    "meaningTh": "หลัง / ภายหลัง",
+    "meaningEn": "after / later",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "sequence"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "後",
+        "kana": "あと",
+        "th": "หลัง / ภายหลัง",
+        "en": "after / later"
+      },
+      "phrase": {
+        "ja": "授業の後で喫茶店に行く",
+        "kana": "じゅぎょうのあとできっさてんにいく",
+        "th": "ไปร้านกาแฟหลังเลิกเรียน",
+        "en": "go to a café after class"
+      },
+      "simpleSentence": {
+        "ja": "食事の後で、散歩しました。",
+        "kana": "しょくじのあとで、さんぽしました。",
+        "th": "หลังกินข้าว ฉันไปเดินเล่น",
+        "en": "After eating, I took a walk."
+      },
+      "contextSentence": {
+        "ja": "仕事の後で、友達と食事をしました。",
+        "kana": "しごとのあとで、ともだちとしょくじをしました。",
+        "th": "หลังเสร็จงาน ฉันไปกินข้าวกับเพื่อน",
+        "en": "After work, I ate with friends."
+      }
+    },
+    "audioUrl": "あと",
+    "emoji": "⏩",
+    "source": "generated",
+    "wordEn": "after / later",
+    "japaneseEquivalent": "後",
+    "examples": [
+      {
+        "ja": "食事の後で、散歩しました。",
+        "kana": "しょくじのあとで、さんぽしました。",
+        "th": "หลังกินข้าว ฉันไปเดินเล่น",
+        "en": "After eating, I took a walk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事の後で、友達と食事をしました。",
+        "kana": "しごとのあとで、ともだちとしょくじをしました。",
+        "th": "หลังเสร็จงาน ฉันไปกินข้าวกับเพื่อน",
+        "en": "After work, I ate with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "後"
+    ]
+  },
+  {
+    "id": "n4-yasumi",
+    "jlptLevel": "N4",
+    "kanji": "休み",
+    "kana": "やすみ",
+    "romaji": "yasumi",
+    "meaningTh": "วันหยุด / การพัก",
+    "meaningEn": "rest / day off",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "rest",
+      "holiday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "休み",
+        "kana": "やすみ",
+        "th": "วันหยุด / การพัก",
+        "en": "rest / day off"
+      },
+      "phrase": {
+        "ja": "夏休みにアルバイトする",
+        "kana": "なつやすみにアルバイトする",
+        "th": "ทำงานพาร์ทไทม์ในวันหยุดฤดูร้อน",
+        "en": "work part-time during summer vacation"
+      },
+      "simpleSentence": {
+        "ja": "夏休みに、海に行きました。",
+        "kana": "なつやすみに、うみにいきました。",
+        "th": "ในวันหยุดฤดูร้อน ฉันไปทะเล",
+        "en": "During summer vacation, I went to the beach."
+      },
+      "contextSentence": {
+        "ja": "休みの日は、家でゆっくり過ごします。",
+        "kana": "やすみのひは、いえでゆっくりすごします。",
+        "th": "วันหยุดฉันใช้เวลาอยู่บ้านอย่างผ่อนคลาย",
+        "en": "On days off, I spend time relaxing at home."
+      }
+    },
+    "audioUrl": "やすみ",
+    "emoji": "😴",
+    "source": "generated",
+    "wordEn": "rest / day off",
+    "japaneseEquivalent": "休み",
+    "examples": [
+      {
+        "ja": "夏休みに、海に行きました。",
+        "kana": "なつやすみに、うみにいきました。",
+        "th": "ในวันหยุดฤดูร้อน ฉันไปทะเล",
+        "en": "During summer vacation, I went to the beach.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "休みの日は、家でゆっくり過ごします。",
+        "kana": "やすみのひは、いえでゆっくりすごします。",
+        "th": "วันหยุดฉันใช้เวลาอยู่บ้านอย่างผ่อนคลาย",
+        "en": "On days off, I spend time relaxing at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "休"
+    ]
+  },
+  {
+    "id": "n4-chikoku",
+    "jlptLevel": "N4",
+    "kanji": "遅刻",
+    "kana": "ちこく",
+    "romaji": "chikoku",
+    "meaningTh": "มาสาย / สาย",
+    "meaningEn": "late (for an appointment)",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "time",
+    "tags": [
+      "time",
+      "appointment",
+      "problem"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "遅刻",
+        "kana": "ちこく",
+        "th": "มาสาย / สาย",
+        "en": "late (for an appointment)"
+      },
+      "phrase": {
+        "ja": "学校に遅刻する",
+        "kana": "がっこうにちこくする",
+        "th": "มาโรงเรียนสาย",
+        "en": "be late for school"
+      },
+      "simpleSentence": {
+        "ja": "今日、学校に遅刻しました。",
+        "kana": "きょう、がっこうにちこくしました。",
+        "th": "วันนี้ฉันมาโรงเรียนสาย",
+        "en": "Today, I was late for school."
+      },
+      "contextSentence": {
+        "ja": "寝坊して、学校に遅刻しました。",
+        "kana": "ねぼうして、がっこうにちこくしました。",
+        "th": "ฉันนอนตื่นสาย มาโรงเรียนสาย",
+        "en": "I overslept and was late for school."
+      }
+    },
+    "audioUrl": "ちこく",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "late (for an appointment)",
+    "japaneseEquivalent": "遅刻",
+    "examples": [
+      {
+        "ja": "今日、学校に遅刻しました。",
+        "kana": "きょう、がっこうにちこくしました。",
+        "th": "วันนี้ฉันมาโรงเรียนสาย",
+        "en": "Today, I was late for school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寝坊して、学校に遅刻しました。",
+        "kana": "ねぼうして、がっこうにちこくしました。",
+        "th": "ฉันนอนตื่นสาย มาโรงเรียนสาย",
+        "en": "I overslept and was late for school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "遅",
+      "刻"
+    ]
+  },
+  {
+    "id": "n4-sassoku",
+    "jlptLevel": "N4",
+    "kanji": "早速",
+    "kana": "さっそく",
+    "romaji": "sassoku",
+    "meaningTh": "ทันที / โดยทันที",
+    "meaningEn": "immediately / at once",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "speed",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "早速",
+        "kana": "さっそく",
+        "th": "ทันที / โดยทันที",
+        "en": "immediately / at once"
+      },
+      "phrase": {
+        "ja": "早速返事を書く",
+        "kana": "さっそくへんじをかく",
+        "th": "เขียนตอบทันที",
+        "en": "write a reply immediately"
+      },
+      "simpleSentence": {
+        "ja": "早速、返事を書きました。",
+        "kana": "さっそく、へんじをかきました。",
+        "th": "ฉันเขียนตอบทันที",
+        "en": "I wrote a reply immediately."
+      },
+      "contextSentence": {
+        "ja": "新しい本を買って、早速読み始めました。",
+        "kana": "あたらしいほんをかって、さっそくよみはじめました。",
+        "th": "ซื้อหนังสือเล่มใหม่แล้วเริ่มอ่านทันที",
+        "en": "I bought a new book and started reading it right away."
+      }
+    },
+    "audioUrl": "さっそく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "immediately / at once",
+    "japaneseEquivalent": "早速",
+    "examples": [
+      {
+        "ja": "早速、返事を書きました。",
+        "kana": "さっそく、へんじをかきました。",
+        "th": "ฉันเขียนตอบทันที",
+        "en": "I wrote a reply immediately.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい本を買って、早速読み始めました。",
+        "kana": "あたらしいほんをかって、さっそくよみはじめました。",
+        "th": "ซื้อหนังสือเล่มใหม่แล้วเริ่มอ่านทันที",
+        "en": "I bought a new book and started reading it right away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "早",
+      "速"
+    ]
+  },
+  {
+    "id": "n4-yotei",
+    "jlptLevel": "N4",
+    "kanji": "予定",
+    "kana": "よてい",
+    "romaji": "yotei",
+    "meaningTh": "แผน / ถูกกำหนดไว้",
+    "meaningEn": "plan / schedule",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "time",
+    "tags": [
+      "time",
+      "plan",
+      "schedule"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "予定",
+        "kana": "よてい",
+        "th": "แผน / ถูกกำหนดไว้",
+        "en": "plan / schedule"
+      },
+      "phrase": {
+        "ja": "旅行の予定を立てる",
+        "kana": "りょこうのよていをたてる",
+        "th": "วางแผนการเดินทาง",
+        "en": "make travel plans"
+      },
+      "simpleSentence": {
+        "ja": "今週末の予定は何ですか。",
+        "kana": "こんしゅうまつのよていはなんですか。",
+        "th": "มีแผนอะไรสำหรับสุดสัปดาห์นี้",
+        "en": "What are your plans for this weekend?"
+      },
+      "contextSentence": {
+        "ja": "来月、日本へ行く予定です。",
+        "kana": "らいげつ、にほんへいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปญี่ปุ่น",
+        "en": "I'm planning to go to Japan next month."
+      }
+    },
+    "audioUrl": "よてい",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "plan / schedule",
+    "japaneseEquivalent": "予定",
+    "examples": [
+      {
+        "ja": "今週末の予定は何ですか。",
+        "kana": "こんしゅうまつのよていはなんですか。",
+        "th": "มีแผนอะไรสำหรับสุดสัปดาห์นี้",
+        "en": "What are your plans for this weekend?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、日本へ行く予定です。",
+        "kana": "らいげつ、にほんへいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปญี่ปุ่น",
+        "en": "I'm planning to go to Japan next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "予",
+      "定"
+    ]
+  }
+]

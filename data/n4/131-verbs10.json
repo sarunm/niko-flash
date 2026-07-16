@@ -1,0 +1,669 @@
+[
+  {
+    "id": "n4-atsumeru",
+    "jlptLevel": "N4",
+    "kanji": "集める",
+    "kana": "あつめる",
+    "romaji": "atsumeru",
+    "meaningTh": "สะสม / รวบรวม",
+    "meaningEn": "collect / gather",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "collection"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "集める",
+        "kana": "あつめる",
+        "th": "สะสม / รวบรวม",
+        "en": "collect / gather"
+      },
+      "phrase": {
+        "ja": "切手を集める",
+        "kana": "きってをあつめる",
+        "th": "สะสมแสตมป์",
+        "en": "collect stamps"
+      },
+      "simpleSentence": {
+        "ja": "妹は切手を集めています。",
+        "kana": "いもうとはきってをあつめています。",
+        "th": "น้องสาวสะสมแสตมป์",
+        "en": "My younger sister collects stamps."
+      },
+      "contextSentence": {
+        "ja": "世界中の切手を集めています。",
+        "kana": "せかいじゅうのきってをあつめています。",
+        "th": "สะสมแสตมป์จากทั่วโลก",
+        "en": "I collect stamps from around the world."
+      }
+    },
+    "audioUrl": "あつめる",
+    "emoji": "📥",
+    "source": "generated",
+    "wordEn": "collect / gather",
+    "japaneseEquivalent": "集める",
+    "examples": [
+      {
+        "ja": "妹は切手を集めています。",
+        "kana": "いもうとはきってをあつめています。",
+        "th": "น้องสาวสะสมแสตมป์",
+        "en": "My younger sister collects stamps.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "世界中の切手を集めています。",
+        "kana": "せかいじゅうのきってをあつめています。",
+        "th": "สะสมแสตมป์จากทั่วโลก",
+        "en": "I collect stamps from around the world.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "集"
+    ]
+  },
+  {
+    "id": "n4-tooru",
+    "jlptLevel": "N4",
+    "kanji": "通る",
+    "kana": "とおる",
+    "romaji": "tooru",
+    "meaningTh": "ผ่าน / เดินผ่าน",
+    "meaningEn": "pass through",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "通る",
+        "kana": "とおる",
+        "th": "ผ่าน / เดินผ่าน",
+        "en": "pass through"
+      },
+      "phrase": {
+        "ja": "道を通る",
+        "kana": "みちをとおる",
+        "th": "เดินผ่านถนน",
+        "en": "pass through the street"
+      },
+      "simpleSentence": {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ทุกวันฉันเดินผ่านถนนนี้",
+        "en": "Every day, I pass through this street."
+      },
+      "contextSentence": {
+        "ja": "駅に行くために、この道を通ります。",
+        "kana": "えきにいくために、このみちをとおります。",
+        "th": "เพื่อไปสถานี ฉันเดินผ่านถนนนี้",
+        "en": "To go to the station, I pass through this street."
+      }
+    },
+    "audioUrl": "とおる",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "pass through",
+    "japaneseEquivalent": "通る",
+    "examples": [
+      {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ทุกวันฉันเดินผ่านถนนนี้",
+        "en": "Every day, I pass through this street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅に行くために、この道を通ります。",
+        "kana": "えきにいくために、このみちをとおります。",
+        "th": "เพื่อไปสถานี ฉันเดินผ่านถนนนี้",
+        "en": "To go to the station, I pass through this street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "通"
+    ]
+  },
+  {
+    "id": "n4-yokogiru",
+    "jlptLevel": "N4",
+    "kanji": "横切る",
+    "kana": "よこぎる",
+    "romaji": "yokogiru",
+    "meaningTh": "ข้าม",
+    "meaningEn": "cross",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "横切る",
+        "kana": "よこぎる",
+        "th": "ข้าม",
+        "en": "cross"
+      },
+      "phrase": {
+        "ja": "道を横切る",
+        "kana": "みちをよこぎる",
+        "th": "ข้ามถนน",
+        "en": "cross the street"
+      },
+      "simpleSentence": {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวข้ามถนน",
+        "en": "A cat crossed the street."
+      },
+      "contextSentence": {
+        "ja": "子供が急に道を横切りました。",
+        "kana": "こどもがきゅうにみちをよこぎりました。",
+        "th": "เด็กข้ามถนนอย่างกะทันหัน",
+        "en": "A child suddenly crossed the street."
+      }
+    },
+    "audioUrl": "よこぎる",
+    "emoji": "🚷",
+    "source": "generated",
+    "wordEn": "cross",
+    "japaneseEquivalent": "横切る",
+    "examples": [
+      {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวข้ามถนน",
+        "en": "A cat crossed the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供が急に道を横切りました。",
+        "kana": "こどもがきゅうにみちをよこぎりました。",
+        "th": "เด็กข้ามถนนอย่างกะทันหัน",
+        "en": "A child suddenly crossed the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "横",
+      "切"
+    ]
+  },
+  {
+    "id": "n4-noboru",
+    "jlptLevel": "N4",
+    "kanji": "登る",
+    "kana": "のぼる",
+    "romaji": "noboru",
+    "meaningTh": "ปีน / ขึ้น",
+    "meaningEn": "climb",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "登る",
+        "kana": "のぼる",
+        "th": "ปีน / ขึ้น",
+        "en": "climb"
+      },
+      "phrase": {
+        "ja": "山に登る",
+        "kana": "やまにのぼる",
+        "th": "ปีนเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "友達と山に登りました。",
+        "kana": "ともだちとやまにのぼりました。",
+        "th": "ฉันปีนเขากับเพื่อน",
+        "en": "I climbed a mountain with a friend."
+      },
+      "contextSentence": {
+        "ja": "来週、友達と富士山に登ります。",
+        "kana": "らいしゅう、ともだちとふじさんにのぼります。",
+        "th": "สัปดาห์หน้าฉันจะปีนภูเขาไฟฟูจิกับเพื่อน",
+        "en": "Next week, I will climb Mt. Fuji with a friend."
+      }
+    },
+    "audioUrl": "のぼる",
+    "emoji": "⛰️",
+    "source": "generated",
+    "wordEn": "climb",
+    "japaneseEquivalent": "登る",
+    "examples": [
+      {
+        "ja": "友達と山に登りました。",
+        "kana": "ともだちとやまにのぼりました。",
+        "th": "ฉันปีนเขากับเพื่อน",
+        "en": "I climbed a mountain with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週、友達と富士山に登ります。",
+        "kana": "らいしゅう、ともだちとふじさんにのぼります。",
+        "th": "สัปดาห์หน้าฉันจะปีนภูเขาไฟฟูจิกับเพื่อน",
+        "en": "Next week, I will climb Mt. Fuji with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "登"
+    ]
+  },
+  {
+    "id": "n4-todokeru",
+    "jlptLevel": "N4",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "meaningTh": "ส่ง / ส่งมอบ",
+    "meaningEn": "deliver",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "service"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届ける",
+        "kana": "とどける",
+        "th": "ส่ง / ส่งมอบ",
+        "en": "deliver"
+      },
+      "phrase": {
+        "ja": "荷物を届ける",
+        "kana": "にもつをとどける",
+        "th": "ส่งพัสดุ",
+        "en": "deliver luggage"
+      },
+      "simpleSentence": {
+        "ja": "彼は荷物を届けました。",
+        "kana": "かれはにもつをとどけました。",
+        "th": "เขาส่งพัสดุ",
+        "en": "He delivered the luggage."
+      },
+      "contextSentence": {
+        "ja": "配達員が家に荷物を届けました。",
+        "kana": "はいたついんがいえににもつをとどけました。",
+        "th": "คนส่งของส่งพัสดุมาที่บ้าน",
+        "en": "The delivery person delivered the luggage to the house."
+      }
+    },
+    "audioUrl": "とどける",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "deliver",
+    "japaneseEquivalent": "届ける",
+    "examples": [
+      {
+        "ja": "彼は荷物を届けました。",
+        "kana": "かれはにもつをとどけました。",
+        "th": "เขาส่งพัสดุ",
+        "en": "He delivered the luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "配達員が家に荷物を届けました。",
+        "kana": "はいたついんがいえににもつをとどけました。",
+        "th": "คนส่งของส่งพัสดุมาที่บ้าน",
+        "en": "The delivery person delivered the luggage to the house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n4-hakobu",
+    "jlptLevel": "N4",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "romaji": "hakobu",
+    "meaningTh": "ขน / ถือ",
+    "meaningEn": "carry / transport",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運ぶ",
+        "kana": "はこぶ",
+        "th": "ขน / ถือ",
+        "en": "carry / transport"
+      },
+      "phrase": {
+        "ja": "荷物を運ぶ",
+        "kana": "にもつをはこぶ",
+        "th": "ขนพัสดุ",
+        "en": "carry luggage"
+      },
+      "simpleSentence": {
+        "ja": "父は重い荷物を運びました。",
+        "kana": "ちちはおもいにもつをはこびました。",
+        "th": "พ่อขนพัสดุที่หนัก",
+        "en": "Father carried heavy luggage."
+      },
+      "contextSentence": {
+        "ja": "店の人が荷物を家まで運びました。",
+        "kana": "みせのひとがにもつをいえまではこびました。",
+        "th": "พนักงานร้านขนพัสดุมาจนถึงบ้าน",
+        "en": "The shop staff carried the luggage all the way to the house."
+      }
+    },
+    "audioUrl": "はこぶ",
+    "emoji": "🏋️",
+    "source": "generated",
+    "wordEn": "carry / transport",
+    "japaneseEquivalent": "運ぶ",
+    "examples": [
+      {
+        "ja": "父は重い荷物を運びました。",
+        "kana": "ちちはおもいにもつをはこびました。",
+        "th": "พ่อขนพัสดุที่หนัก",
+        "en": "Father carried heavy luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "店の人が荷物を家まで運びました。",
+        "kana": "みせのひとがにもつをいえまではこびました。",
+        "th": "พนักงานร้านขนพัสดุมาจนถึงบ้าน",
+        "en": "The shop staff carried the luggage all the way to the house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運"
+    ]
+  },
+  {
+    "id": "n4-susumeru",
+    "jlptLevel": "N4",
+    "kanji": "勧める",
+    "kana": "すすめる",
+    "romaji": "susumeru",
+    "meaningTh": "แนะนำ",
+    "meaningEn": "recommend / advise",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "communication",
+      "advice"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "勧める",
+        "kana": "すすめる",
+        "th": "แนะนำ",
+        "en": "recommend / advise"
+      },
+      "phrase": {
+        "ja": "本を勧める",
+        "kana": "ほんをすすめる",
+        "th": "แนะนำหนังสือ",
+        "en": "recommend a book"
+      },
+      "simpleSentence": {
+        "ja": "友達が映画を勧めました。",
+        "kana": "ともだちがえいがをすすめました。",
+        "th": "เพื่อนแนะนำหนัง",
+        "en": "A friend recommended a movie."
+      },
+      "contextSentence": {
+        "ja": "先生が日本語の勉強にいい本を勧めました。",
+        "kana": "せんせいがにほんごのべんきょうにいいほんをすすめました。",
+        "th": "ครูแนะนำหนังสือที่ดีสำหรับการเรียนภาษาญี่ปุ่น",
+        "en": "The teacher recommended a book good for studying Japanese."
+      }
+    },
+    "audioUrl": "すすめる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "recommend / advise",
+    "japaneseEquivalent": "勧める",
+    "examples": [
+      {
+        "ja": "友達が映画を勧めました。",
+        "kana": "ともだちがえいがをすすめました。",
+        "th": "เพื่อนแนะนำหนัง",
+        "en": "A friend recommended a movie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生が日本語の勉強にいい本を勧めました。",
+        "kana": "せんせいがにほんごのべんきょうにいいほんをすすめました。",
+        "th": "ครูแนะนำหนังสือที่ดีสำหรับการเรียนภาษาญี่ปุ่น",
+        "en": "The teacher recommended a book good for studying Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勧"
+    ]
+  },
+  {
+    "id": "n4-akirameru",
+    "jlptLevel": "N4",
+    "kanji": "あきらめる",
+    "kana": "あきらめる",
+    "romaji": "akirameru",
+    "meaningTh": "ยอมแพ้ / เลิก",
+    "meaningEn": "give up",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "mindset",
+      "emotion"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "あきらめる",
+        "kana": "あきらめる",
+        "th": "ยอมแพ้ / เลิก",
+        "en": "give up"
+      },
+      "phrase": {
+        "ja": "夢をあきらめる",
+        "kana": "ゆめをあきらめる",
+        "th": "ยอมแพ้ความฝัน",
+        "en": "give up a dream"
+      },
+      "simpleSentence": {
+        "ja": "彼は夢をあきらめませんでした。",
+        "kana": "かれはゆめをあきらめませんでした。",
+        "th": "เขาไม่ยอมแพ้ความฝัน",
+        "en": "He didn't give up his dream."
+      },
+      "contextSentence": {
+        "ja": "大変でしたが、あきらめずに頑張りました。",
+        "kana": "たいへんでしたが、あきらめずにがんばりました。",
+        "th": "มันยากมาก แต่ฉันก็ไม่ยอมแพ้และพยายามอย่างหนัก",
+        "en": "It was tough, but I worked hard without giving up."
+      }
+    },
+    "audioUrl": "あきらめる",
+    "emoji": "🏳️",
+    "source": "generated",
+    "wordEn": "give up",
+    "japaneseEquivalent": "あきらめる",
+    "examples": [
+      {
+        "ja": "彼は夢をあきらめませんでした。",
+        "kana": "かれはゆめをあきらめませんでした。",
+        "th": "เขาไม่ยอมแพ้ความฝัน",
+        "en": "He didn't give up his dream.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大変でしたが、あきらめずに頑張りました。",
+        "kana": "たいへんでしたが、あきらめずにがんばりました。",
+        "th": "มันยากมาก แต่ฉันก็ไม่ยอมแพ้และพยายามอย่างหนัก",
+        "en": "It was tough, but I worked hard without giving up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-yameru",
+    "jlptLevel": "N4",
+    "kanji": "やめる",
+    "kana": "やめる",
+    "romaji": "yameru",
+    "meaningTh": "เลิก / ออก",
+    "meaningEn": "quit / stop",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "change"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "やめる",
+        "kana": "やめる",
+        "th": "เลิก / ออก",
+        "en": "quit / stop"
+      },
+      "phrase": {
+        "ja": "仕事をやめる",
+        "kana": "しごとをやめる",
+        "th": "ลาออกจากงาน",
+        "en": "quit a job"
+      },
+      "simpleSentence": {
+        "ja": "父は仕事をやめました。",
+        "kana": "ちちはしごとをやめました。",
+        "th": "พ่อลาออกจากงาน",
+        "en": "Father quit his job."
+      },
+      "contextSentence": {
+        "ja": "健康のために、お酒をやめました。",
+        "kana": "けんこうのためにおさけをやめました。",
+        "th": "เพื่อสุขภาพ ฉันเลิกดื่มแล้ว",
+        "en": "For my health, I quit drinking alcohol."
+      }
+    },
+    "audioUrl": "やめる",
+    "emoji": "✋",
+    "source": "generated",
+    "wordEn": "quit / stop",
+    "japaneseEquivalent": "やめる",
+    "examples": [
+      {
+        "ja": "父は仕事をやめました。",
+        "kana": "ちちはしごとをやめました。",
+        "th": "พ่อลาออกจากงาน",
+        "en": "Father quit his job.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のために、お酒をやめました。",
+        "kana": "けんこうのためにおさけをやめました。",
+        "th": "เพื่อสุขภาพ ฉันเลิกดื่มแล้ว",
+        "en": "For my health, I quit drinking alcohol.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-naosu",
+    "jlptLevel": "N4",
+    "kanji": "直す",
+    "kana": "なおす",
+    "romaji": "naosu",
+    "meaningTh": "ซ่อม",
+    "meaningEn": "repair / fix",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "utility"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "直す",
+        "kana": "なおす",
+        "th": "ซ่อม",
+        "en": "repair / fix"
+      },
+      "phrase": {
+        "ja": "自転車を直す",
+        "kana": "じてんしゃをなおす",
+        "th": "ซ่อมจักรยาน",
+        "en": "fix a bicycle"
+      },
+      "simpleSentence": {
+        "ja": "兄が壊れた時計を直しました。",
+        "kana": "あにがこわれたとけいをなおしました。",
+        "th": "พี่ชายซ่อมนาฬิกาที่เสีย",
+        "en": "My older brother fixed the broken clock."
+      },
+      "contextSentence": {
+        "ja": "古いパソコンを直して、また使っています。",
+        "kana": "ふるいパソコンをなおして、またつかっています。",
+        "th": "ฉันซ่อมคอมพิวเตอร์เก่าและใช้มันอีกครั้ง",
+        "en": "I fixed the old computer and am using it again."
+      }
+    },
+    "audioUrl": "なおす",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "repair / fix",
+    "japaneseEquivalent": "直す",
+    "examples": [
+      {
+        "ja": "兄が壊れた時計を直しました。",
+        "kana": "あにがこわれたとけいをなおしました。",
+        "th": "พี่ชายซ่อมนาฬิกาที่เสีย",
+        "en": "My older brother fixed the broken clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古いパソコンを直して、また使っています。",
+        "kana": "ふるいパソコンをなおして、またつかっています。",
+        "th": "ฉันซ่อมคอมพิวเตอร์เก่าและใช้มันอีกครั้ง",
+        "en": "I fixed the old computer and am using it again.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "直"
+    ]
+  }
+]

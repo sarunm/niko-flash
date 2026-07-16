@@ -1,0 +1,140 @@
+[
+  {
+    "id": "n4-chikashitsu",
+    "jlptLevel": "N4",
+    "kanji": "地下室",
+    "kana": "ちかしつ",
+    "romaji": "chikashitsu",
+    "meaningTh": "ห้องใต้ดิน",
+    "meaningEn": "basement / cellar",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "rooms",
+      "house",
+      "buildings",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "地下室",
+        "kana": "ちかしつ",
+        "th": "ห้องใต้ดิน",
+        "en": "basement / cellar"
+      },
+      "phrase": {
+        "ja": "地下室に降りる",
+        "kana": "ちかしつにおりる",
+        "th": "ลงไปใต้ดิน",
+        "en": "go down to the basement"
+      },
+      "simpleSentence": {
+        "ja": "地下室に棚があります。",
+        "kana": "ちかしつにたながあります。",
+        "th": "มีชั้นวางของในห้องใต้ดิน",
+        "en": "There are shelves in the basement."
+      },
+      "contextSentence": {
+        "ja": "古い家には地下室があります。",
+        "kana": "ふるいいえにはちかしつがあります。",
+        "th": "บ้านเก่ามีห้องใต้ดิน",
+        "en": "The old house has a basement."
+      }
+    },
+    "audioUrl": "ちかしつ",
+    "emoji": "🪜",
+    "source": "generated",
+    "wordEn": "basement / cellar",
+    "japaneseEquivalent": "地下室",
+    "examples": [
+      {
+        "ja": "地下室に棚があります。",
+        "kana": "ちかしつにたながあります。",
+        "th": "มีชั้นวางของในห้องใต้ดิน",
+        "en": "There are shelves in the basement.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古い家には地下室があります。",
+        "kana": "ふるいいえにはちかしつがあります。",
+        "th": "บ้านเก่ามีห้องใต้ดิน",
+        "en": "The old house has a basement.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "地",
+      "下",
+      "室"
+    ]
+  },
+  {
+    "id": "n4-gareeji",
+    "jlptLevel": "N4",
+    "kanji": "ガレージ",
+    "kana": "ガレージ",
+    "romaji": "garēji",
+    "meaningTh": "โรงรถ",
+    "meaningEn": "garage",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "rooms",
+      "house",
+      "buildings",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ガレージ",
+        "kana": "ガレージ",
+        "th": "โรงรถ",
+        "en": "garage"
+      },
+      "phrase": {
+        "ja": "ガレージに車を入れる",
+        "kana": "がれーじにくるまをいれる",
+        "th": "จอดรถในโรงรถ",
+        "en": "put the car in the garage"
+      },
+      "simpleSentence": {
+        "ja": "車はガレージにあります。",
+        "kana": "くるまはがれーじにあります。",
+        "th": "รถอยู่ในโรงรถ",
+        "en": "The car is in the garage."
+      },
+      "contextSentence": {
+        "ja": "父はガレージで自転車を直しました。",
+        "kana": "ちちはがれーじでじてんしゃをなおした。",
+        "th": "พ่อซ่อมรถันในโรงรถ",
+        "en": "My father fixed his bicycle in the garage."
+      }
+    },
+    "audioUrl": "ガレージ",
+    "emoji": "🚗",
+    "source": "generated",
+    "wordEn": "garage",
+    "japaneseEquivalent": "ガレージ",
+    "examples": [
+      {
+        "ja": "車はガレージにあります。",
+        "kana": "くるまはがれーじにあります。",
+        "th": "รถอยู่ในโรงรถ",
+        "en": "The car is in the garage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父はガレージで自転車を直しました。",
+        "kana": "ちちはがれーじでじてんしゃをなおした。",
+        "th": "พ่อซ่อมรถันในโรงรถ",
+        "en": "My father fixed his bicycle in the garage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

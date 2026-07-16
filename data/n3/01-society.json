@@ -1,0 +1,982 @@
+[
+  {
+    "id": "n3-kigyou",
+    "jlptLevel": "N3",
+    "kanji": "企業",
+    "kana": "きぎょう",
+    "romaji": "kigyō",
+    "meaningTh": "วิสาหกิจ / บริษัท",
+    "meaningEn": "enterprise / company",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": ["work", "business", "company"],
+    "hamburger": {
+      "word": {
+        "ja": "企業",
+        "kana": "きぎょう",
+        "th": "วิสาหกิจ / บริษัท",
+        "en": "enterprise / company"
+      },
+      "phrase": {
+        "ja": "企業の成長",
+        "kana": "きぎょうのせいちょう",
+        "th": "การเติบโตของวิสาหกิจ",
+        "en": "growth of a company"
+      },
+      "simpleSentence": {
+        "ja": "この企業は大きいです。",
+        "kana": "このきぎょうはおおきいです。",
+        "th": "วิสาหกิจนี้ใหญ่มาก",
+        "en": "This enterprise is large."
+      },
+      "contextSentence": {
+        "ja": "この地域には多くの企業があります。",
+        "kana": "このちいきにおおくのきぎょうがあります。",
+        "th": "ในภูมิภาคนี้มีวิสาหกิจมากมาย",
+        "en": "There are many enterprises in this region."
+      }
+    },
+    "audioUrl": "きぎょう",
+    "emoji": "🏢",
+    "source": "generated",
+    "wordEn": "enterprise / company",
+    "japaneseEquivalent": "企業",
+    "examples": [
+      {
+        "ja": "この企業は大きいです。",
+        "kana": "このきぎょうはおおきいです。",
+        "th": "วิสาหกิจนี้ใหญ่มาก",
+        "en": "This enterprise is large.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この地域には多くの企業があります。",
+        "kana": "このちいきにおおくのきぎょうがあります。",
+        "th": "ในภูมิภาคนี้มีวิสาหกิจมากมาย",
+        "en": "There are many enterprises in this region.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "企",
+      "業"
+    ]
+  },
+  {
+    "id": "n3-soshiki",
+    "jlptLevel": "N3",
+    "kanji": "組織",
+    "kana": "そしき",
+    "romaji": "soshiki",
+    "meaningTh": "องค์กร / การจัดองค์กร",
+    "meaningEn": "organization",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "organization", "structure"],
+    "hamburger": {
+      "word": {
+        "ja": "組織",
+        "kana": "そしき",
+        "th": "องค์กร / การจัดองค์กร",
+        "en": "organization"
+      },
+      "phrase": {
+        "ja": "組織を作る",
+        "kana": "そしきをつくる",
+        "th": "สร้างองค์กร / จัดองค์กร",
+        "en": "build an organization"
+      },
+      "simpleSentence": {
+        "ja": "新しい組織ができました。",
+        "kana": "あたらしいそしきができました。",
+        "th": "มีองค์กรใหม่เกิดขึ้น",
+        "en": "A new organization was formed."
+      },
+      "contextSentence": {
+        "ja": "私たちはプロジェクトの組織を作りました。",
+        "kana": "わたしたちはぷろじぇくとのそしきをつくりました。",
+        "th": "พวกเราจัดตั้งองค์กรสำหรับโครงการ",
+        "en": "We built an organization for the project."
+      }
+    },
+    "audioUrl": "そしき",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "organization",
+    "japaneseEquivalent": "組織",
+    "examples": [
+      {
+        "ja": "新しい組織ができました。",
+        "kana": "あたらしいそしきができました。",
+        "th": "มีองค์กรใหม่เกิดขึ้น",
+        "en": "A new organization was formed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私たちはプロジェクトの組織を作りました。",
+        "kana": "わたしたちはぷろじぇくとのそしきをつくりました。",
+        "th": "พวกเราจัดตั้งองค์กรสำหรับโครงการ",
+        "en": "We built an organization for the project.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "組",
+      "織"
+    ]
+  },
+  {
+    "id": "n3-koyou",
+    "jlptLevel": "N3",
+    "kanji": "雇用",
+    "kana": "こよう",
+    "romaji": "koyō",
+    "meaningTh": "การจ้างงาน / การจ้าง",
+    "meaningEn": "employment",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "employment", "hiring"],
+    "hamburger": {
+      "word": {
+        "ja": "雇用",
+        "kana": "こよう",
+        "th": "การจ้างงาน",
+        "en": "employment"
+      },
+      "phrase": {
+        "ja": "雇用を増やす",
+        "kana": "こようをふやす",
+        "th": "เพิ่มการจ้างงาน",
+        "en": "increase employment"
+      },
+      "simpleSentence": {
+        "ja": "新しい雇用が増えました。",
+        "kana": "あたらしいこようがふえました。",
+        "th": "มีการจ้างงานใหม่เพิ่มขึ้น",
+        "en": "New employment increased."
+      },
+      "contextSentence": {
+        "ja": "経済が良くなると雇用が増えます。",
+        "kana": "けいざいがよくなるとこようがふえます。",
+        "th": "เมื่อเศรษฐกิจดีขึ้น การจ้างงานก็เพิ่มขึ้น",
+        "en": "When the economy improves, employment increases."
+      }
+    },
+    "audioUrl": "こよう",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "employment",
+    "japaneseEquivalent": "雇用",
+    "examples": [
+      {
+        "ja": "新しい雇用が増えました。",
+        "kana": "あたらしいこようがふえました。",
+        "th": "มีการจ้างงานใหม่เพิ่มขึ้น",
+        "en": "New employment increased.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "経済が良くなると雇用が増えます。",
+        "kana": "けいざいがよくなるとこようがふえます。",
+        "th": "เมื่อเศรษฐกิจดีขึ้น การจ้างงานก็เพิ่มขึ้น",
+        "en": "When the economy improves, employment increases.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雇",
+      "用"
+    ]
+  },
+  {
+    "id": "n3-taishoku",
+    "jlptLevel": "N3",
+    "kanji": "退職",
+    "kana": "たいしょく",
+    "romaji": "taishoku",
+    "meaningTh": "การเกษียณ / การลาออก",
+    "meaningEn": "retirement / resignation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "retirement", "leaving"],
+    "hamburger": {
+      "word": {
+        "ja": "退職",
+        "kana": "たいしょく",
+        "th": "การเกษียณ / การลาออก",
+        "en": "retirement / resignation"
+      },
+      "phrase": {
+        "ja": "退職する",
+        "kana": "たいしょくする",
+        "th": "เกษียณ / ลาออก",
+        "en": "retire / resign"
+      },
+      "simpleSentence": {
+        "ja": "父は先月退職しました。",
+        "kana": "ちちはせんげつたいしょくしました。",
+        "th": "พ่อเกษียณเมื่อเดือนที่แล้ว",
+        "en": "My father retired last month."
+      },
+      "contextSentence": {
+        "ja": "六十歳で退職する人が増えています。",
+        "kana": "ろくじゅっさいでたいしょくするひとがふえています。",
+        "th": "มีคนที่เกษียณเมื่ออายุสิบปีเพิ่มขึ้น",
+        "en": "The number of people retiring at age sixty is increasing."
+      }
+    },
+    "audioUrl": "たいしょく",
+    "emoji": "🚪",
+    "source": "generated",
+    "wordEn": "retirement / resignation",
+    "japaneseEquivalent": "退職",
+    "examples": [
+      {
+        "ja": "父は先月退職しました。",
+        "kana": "ちちはせんげつたいしょくしました。",
+        "th": "พ่อเกษียณเมื่อเดือนที่แล้ว",
+        "en": "My father retired last month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "六十歳で退職する人が増えています。",
+        "kana": "ろくじゅっさいでたいしょくするひとがふえています。",
+        "th": "มีคนที่เกษียณเมื่ออายุหกสิบปีเพิ่มขึ้น",
+        "en": "The number of people retiring at age sixty is increasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "退",
+      "職"
+    ]
+  },
+  {
+    "id": "n3-shoushin",
+    "jlptLevel": "N3",
+    "kanji": "昇進",
+    "kana": "しょうしん",
+    "romaji": "shōshin",
+    "meaningTh": "การเลื่อนตำแหน่ง",
+    "meaningEn": "promotion",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "promotion", "career"],
+    "hamburger": {
+      "word": {
+        "ja": "昇進",
+        "kana": "しょうしん",
+        "th": "การเลื่อนตำแหน่ง",
+        "en": "promotion"
+      },
+      "phrase": {
+        "ja": "昇進する",
+        "kana": "しょうしんする",
+        "th": "เลื่อนตำแหน่ง",
+        "en": "get promoted"
+      },
+      "simpleSentence": {
+        "ja": "彼は部長に昇進しました。",
+        "kana": "かれはぶちょうにしょうしんしました。",
+        "th": "เขาเลื่อนตำแหน่งเป็นหัวหน้าแผนก",
+        "en": "He was promoted to department manager."
+      },
+      "contextSentence": {
+        "ja": "来年、課長に昇進する予定です。",
+        "kana": "らいねんかちょうにしょうしんするよていです。",
+        "th": "มีแผนจะเลื่อนตำแหน่งเป็นหัวหน้าฝ่ายในปีหน้า",
+        "en": "I am scheduled to be promoted to section chief next year."
+      }
+    },
+    "audioUrl": "しょうしん",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "promotion",
+    "japaneseEquivalent": "昇進",
+    "examples": [
+      {
+        "ja": "彼は部長に昇進しました。",
+        "kana": "かれはぶちょうにしょうしんしました。",
+        "th": "เขาเลื่อนตำแหน่งเป็นหัวหน้าแผนก",
+        "en": "He was promoted to department manager.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来年、課長に昇進する予定です。",
+        "kana": "らいねんかちょうにしょうしんするよていです。",
+        "th": "มีแผนจะเลื่อนตำแหน่งเป็นหัวหน้าฝ่ายในปีหน้า",
+        "en": "I am scheduled to be promoted to section chief next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昇",
+      "進"
+    ]
+  },
+  {
+    "id": "n3-tenshoku",
+    "jlptLevel": "N3",
+    "kanji": "転職",
+    "kana": "てんしょく",
+    "romaji": "tenshoku",
+    "meaningTh": "การเปลี่ยนงาน",
+    "meaningEn": "job change / changing jobs",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "job-change", "career"],
+    "hamburger": {
+      "word": {
+        "ja": "転職",
+        "kana": "てんしょく",
+        "th": "การเปลี่ยนงาน",
+        "en": "job change"
+      },
+      "phrase": {
+        "ja": "転職する",
+        "kana": "てんしょくする",
+        "th": "เปลี่ยนงาน",
+        "en": "change jobs"
+      },
+      "simpleSentence": {
+        "ja": "彼は別の会社に転職しました。",
+        "kana": "かれはべつのかいしゃにてんしょくしました。",
+        "th": "เขาเปลี่ยนไปทำงานที่บริษัทอื่น",
+        "en": "He changed to another company."
+      },
+      "contextSentence": {
+        "ja": "給料が安いので転職を考えています。",
+        "kana": "きゅうりょうがやすいてんしょくをかんがえています。",
+        "th": "เงินเดือนน้อยเกินไป เลยคิดว่าจะเปลี่ยนงาน",
+        "en": "The salary is low, so I am considering changing jobs."
+      }
+    },
+    "audioUrl": "てんしょく",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "job change",
+    "japaneseEquivalent": "転職",
+    "examples": [
+      {
+        "ja": "彼は別の会社に転職しました。",
+        "kana": "かれはべつのかいしゃにてんしょくしました。",
+        "th": "เขาเปลี่ยนไปทำงานที่บริษัทอื่น",
+        "en": "He changed to another company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "給料が安いので転職を考えています。",
+        "kana": "きゅうりょうがやすいてんしょくをかんがえています。",
+        "th": "เงินเดือนน้อยเกินไป เลยคิดว่าจะเปลี่ยนงาน",
+        "en": "The salary is low, so I am considering changing jobs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "転",
+      "職"
+    ]
+  },
+  {
+    "id": "n3-koyoushu",
+    "jlptLevel": "N3",
+    "kanji": "雇用主",
+    "kana": "こようしゅ",
+    "romaji": "koyōshu",
+    "meaningTh": "นายจ้าง",
+    "meaningEn": "employer",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": ["work", "employer", "management"],
+    "hamburger": {
+      "word": {
+        "ja": "雇用主",
+        "kana": "こようしゅ",
+        "th": "นายจ้าง",
+        "en": "employer"
+      },
+      "phrase": {
+        "ja": "雇用主の義務",
+        "kana": "こようしゅのぎむ",
+        "th": "หน้าที่ของนายจ้าง",
+        "en": "duties of an employer"
+      },
+      "simpleSentence": {
+        "ja": "雇用主は給料を払わなければなりません。",
+        "kana": "こようしゅはきゅうりょうをはらわなければなりません。",
+        "th": "นายจ้างต้องจ่ายเงินเดือน",
+        "en": "The employer must pay wages."
+      },
+      "contextSentence": {
+        "ja": "良い雇用主は従業員の健康を大切にします。",
+        "kana": "よいこようしゅはじゅうぎょういんのけんこうをたいせつにします。",
+        "th": "นายจ้างที่ดีให้ความสำคัญกับสุขภาพของพนักงาน",
+        "en": "A good employer values the health of employees."
+      }
+    },
+    "audioUrl": "こようしゅ",
+    "emoji": "👔",
+    "source": "generated",
+    "wordEn": "employer",
+    "japaneseEquivalent": "雇用主",
+    "examples": [
+      {
+        "ja": "雇用主は給料を払わなければなりません。",
+        "kana": "こようしゅはきゅうりょうをはらわなければなりません。",
+        "th": "นายจ้างต้องจ่ายเงินเดือน",
+        "en": "The employer must pay wages.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "良い雇用主は従業員の健康を大切にします。",
+        "kana": "よいこようしゅはじゅうぎょういんのけんこうをたいせつにします。",
+        "th": "นายจ้างที่ดีให้ความสำคัญกับสุขภาพของพนักงาน",
+        "en": "A good employer values the health of employees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雇",
+      "用",
+      "主"
+    ]
+  },
+  {
+    "id": "n3-hikoyousha",
+    "jlptLevel": "N3",
+    "kanji": "被雇用者",
+    "kana": "ひこようしゃ",
+    "romaji": "hikoyōsha",
+    "meaningTh": "ลูกจ้าง / ผู้ถูกจ้าง",
+    "meaningEn": "employee",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": ["work", "employee", "labor"],
+    "hamburger": {
+      "word": {
+        "ja": "被雇用者",
+        "kana": "ひこようしゃ",
+        "th": "ลูกจ้าง / ผู้ถูกจ้าง",
+        "en": "employee"
+      },
+      "phrase": {
+        "ja": "被雇用者の権利",
+        "kana": "ひこようしゃのけんり",
+        "th": "สิทธิของลูกจ้าง",
+        "en": "rights of employees"
+      },
+      "simpleSentence": {
+        "ja": "被雇用者は守られなければなりません。",
+        "kana": "ひこようしゃはまもられなければなりません。",
+        "th": "ลูกจ้างต้องได้รับการคุ้มครอง",
+        "en": "Employees must be protected."
+      },
+      "contextSentence": {
+        "ja": "この法律は被雇用者の権利を守ります。",
+        "kana": "このほうりつはひこようしゃのけんりをまもります。",
+        "th": "กฎหมายนี้คุ้มครองสิทธิของลูกจ้าง",
+        "en": "This law protects the rights of employees."
+      }
+    },
+    "audioUrl": "ひこようしゃ",
+    "emoji": "👷",
+    "source": "generated",
+    "wordEn": "employee",
+    "japaneseEquivalent": "被雇用者",
+    "examples": [
+      {
+        "ja": "被雇用者は守られなければなりません。",
+        "kana": "ひこようしゃはまもられなければなりません。",
+        "th": "ลูกจ้างต้องได้รับการคุ้มครอง",
+        "en": "Employees must be protected.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この法律は被雇用者の権利を守ります。",
+        "kana": "このほうりつはひこようしゃのけんりをまもります。",
+        "th": "กฎหมายนี้คุ้มครองสิทธิของลูกจ้าง",
+        "en": "This law protects the rights of employees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "被",
+      "雇",
+      "用",
+      "者"
+    ]
+  },
+  {
+    "id": "n3-roudou",
+    "jlptLevel": "N3",
+    "kanji": "労働",
+    "kana": "ろうどう",
+    "romaji": "rōdō",
+    "meaningTh": "แรงงาน / การทำงาน",
+    "meaningEn": "labor / work",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "labor", "effort"],
+    "hamburger": {
+      "word": {
+        "ja": "労働",
+        "kana": "ろうどう",
+        "th": "แรงงาน / การทำงาน",
+        "en": "labor"
+      },
+      "phrase": {
+        "ja": "労働時間",
+        "kana": "ろうどうじかん",
+        "th": "เวลาทำงาน",
+        "en": "working hours"
+      },
+      "simpleSentence": {
+        "ja": "労働時間が長くなりました。",
+        "kana": "ろうどうじかんがながくなりました。",
+        "th": "เวลาทำงานยาวขึ้น",
+        "en": "Working hours have become longer."
+      },
+      "contextSentence": {
+        "ja": "週の労働時間は四十時間です。",
+        "kana": "しゅうのろうどうじかんはよんじゅうじかんです。",
+        "th": "ชั่วโมงการทำงานต่อสัปดาห์คือสี่สิบชั่วโมง",
+        "en": "Weekly working hours are forty hours."
+      }
+    },
+    "audioUrl": "ろうどう",
+    "emoji": "⚒️",
+    "source": "generated",
+    "wordEn": "labor",
+    "japaneseEquivalent": "労働",
+    "examples": [
+      {
+        "ja": "労働時間が長くなりました。",
+        "kana": "ろうどうじかんがながくなりました。",
+        "th": "เวลาทำงานยาวขึ้น",
+        "en": "Working hours have become longer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週の労働時間は四十時間です。",
+        "kana": "しゅうのろうどうじかんはよんじゅうじかんです。",
+        "th": "ชั่วโมงการทำงานต่อสัปดาห์คือสี่สิบชั่วโมง",
+        "en": "Weekly working hours are forty hours.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "労",
+      "動"
+    ]
+  },
+  {
+    "id": "n3-kyuuyo",
+    "jlptLevel": "N3",
+    "kanji": "給与",
+    "kana": "きゅうよ",
+    "romaji": "kyūyo",
+    "meaningTh": "เงินเดือน / ค่าจ้าง",
+    "meaningEn": "salary / wages",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": ["work", "salary", "payment"],
+    "hamburger": {
+      "word": {
+        "ja": "給与",
+        "kana": "きゅうよ",
+        "th": "เงินเดือน / ค่าจ้าง",
+        "en": "salary / wages"
+      },
+      "phrase": {
+        "ja": "給与をもらう",
+        "kana": "きゅうよをもらう",
+        "th": "รับเงินเดือน",
+        "en": "receive a salary"
+      },
+      "simpleSentence": {
+        "ja": "毎月給与をもらいます。",
+        "kana": "まいつききゅうよをもらいます。",
+        "th": "รับเงินเดือนทุกเดือน",
+        "en": "I receive a salary every month."
+      },
+      "contextSentence": {
+        "ja": "働いた分だけ給与がもらえます。",
+        "kana": "はたらいたぶんだけきゅうよがもらえます。",
+        "th": "คุณจะได้รับเงินเดือนตามจำนวนที่ทำงาน",
+        "en": "You get paid according to how much you work."
+      }
+    },
+    "audioUrl": "きゅうよ",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "salary / wages",
+    "japaneseEquivalent": "給与",
+    "examples": [
+      {
+        "ja": "毎月給与をもらいます。",
+        "kana": "まいつききゅうよをもらいます。",
+        "th": "รับเงินเดือนทุกเดือน",
+        "en": "I receive a salary every month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "働いた分だけ給与がもらえます。",
+        "kana": "はたらいたぶんだけきゅうよがもらえます。",
+        "th": "คุณจะได้รับเงินเดือนตามจำนวนที่ทำงาน",
+        "en": "You get paid according to how much you work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "給",
+      "与"
+    ]
+  },
+  {
+    "id": "n3-fukurikousei",
+    "jlptLevel": "N3",
+    "kanji": "福利厚生",
+    "kana": "ふくりこうせい",
+    "romaji": "fukurikōsei",
+    "meaningTh": "สวัสดิการ / ผลประโยชน์",
+    "meaningEn": "employee benefits / welfare",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": ["work", "benefits", "welfare"],
+    "hamburger": {
+      "word": {
+        "ja": "福利厚生",
+        "kana": "ふくりこうせい",
+        "th": "สวัสดิการ / ผลประโยชน์",
+        "en": "employee benefits / welfare"
+      },
+      "phrase": {
+        "ja": "福利厚生が充実している",
+        "kana": "ふくりこうせいがじゅうじつしている",
+        "th": "มีสวัสดิการที่ดี / มีสวัสดิการครบครัน",
+        "en": "benefits are well provided"
+      },
+      "simpleSentence": {
+        "ja": "この会社は福利厚生が充実しています。",
+        "kana": "このかいしゃはふくりこうせいがじゅうじつしています。",
+        "th": "บริษัทนี้มีสวัสดิการที่ดีมาก",
+        "en": "This company has excellent employee benefits."
+      },
+      "contextSentence": {
+        "ja": "福利厚生がいい会社で働きたいです。",
+        "kana": "ふくりこうせいがいいかいしゃではたらきたいです。",
+        "th": "อยากทำงานที่บริษัทที่มีสวัสดิการดี",
+        "en": "I want to work at a company with good benefits."
+      }
+    },
+    "audioUrl": "ふくりこうせい",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "employee benefits / welfare",
+    "japaneseEquivalent": "福利厚生",
+    "examples": [
+      {
+        "ja": "この会社は福利厚生が充実しています。",
+        "kana": "このかいしゃはふくりこうせいがじゅうじつしています。",
+        "th": "บริษัทนี้มีสวัสดิการที่ดีมาก",
+        "en": "This company has excellent employee benefits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "福利厚生がいい会社で働きたいです。",
+        "kana": "ふくりこうせいがいいかいしゃではたらきたいです。",
+        "th": "อยากทำงานที่บริษัทที่มีสวัสดิการดี",
+        "en": "I want to work at a company with good benefits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "福",
+      "利",
+      "厚",
+      "生"
+    ]
+  },
+  {
+    "id": "n3-kinmu",
+    "jlptLevel": "N3",
+    "kanji": "勤務",
+    "kana": "きんむ",
+    "romaji": "kinmu",
+    "meaningTh": "การปฏิบัติงาน / หน้าที่การงาน",
+    "meaningEn": "work / duty / service",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "duty", "service"],
+    "hamburger": {
+      "word": {
+        "ja": "勤務",
+        "kana": "きんむ",
+        "th": "การปฏิบัติงาน / หน้าที่การงาน",
+        "en": "work / duty"
+      },
+      "phrase": {
+        "ja": "勤務する",
+        "kana": "きんむする",
+        "th": "ปฏิบัติงาน",
+        "en": "work / serve"
+      },
+      "simpleSentence": {
+        "ja": "銀行に勤務しています。",
+        "kana": "ぎんこうにきんむしています。",
+        "th": "ทำงานที่ธนาคาร",
+        "en": "I work at a bank."
+      },
+      "contextSentence": {
+        "ja": "彼は学校に勤務しています。",
+        "kana": "かれはがっこうにきんむしています。",
+        "th": "เขาปฏิบัติงานที่โรงเรียน",
+        "en": "He works at a school."
+      }
+    },
+    "audioUrl": "きんむ",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "work / duty",
+    "japaneseEquivalent": "勤務",
+    "examples": [
+      {
+        "ja": "銀行に勤務しています。",
+        "kana": "ぎんこうにきんむしています。",
+        "th": "ทำงานที่ธนาคาร",
+        "en": "I work at a bank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は学校に勤務しています。",
+        "kana": "かれはがっこうにきんむしています。",
+        "th": "เขาปฏิบัติงานที่โรงเรียน",
+        "en": "He works at a school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勤",
+      "務"
+    ]
+  },
+  {
+    "id": "n3-shukkin",
+    "jlptLevel": "N3",
+    "kanji": "出勤",
+    "kana": "しゅっきん",
+    "romaji": "shukkin",
+    "meaningTh": "การไปทำงาน / การเข้างาน",
+    "meaningEn": "going to work / attendance at work",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "commute", "attendance"],
+    "hamburger": {
+      "word": {
+        "ja": "出勤",
+        "kana": "しゅっきん",
+        "th": "การไปทำงาน / การเข้างาน",
+        "en": "going to work"
+      },
+      "phrase": {
+        "ja": "出勤する",
+        "kana": "しゅっきんする",
+        "th": "ไปทำงาน / เข้างาน",
+        "en": "go to work"
+      },
+      "simpleSentence": {
+        "ja": "毎日八時に出勤します。",
+        "kana": "まいにちはちじにしゅっきんします。",
+        "th": "เข้างานเวลาแปดโมงทุกวัน",
+        "en": "I go to work at eight o'clock every day."
+      },
+      "contextSentence": {
+        "ja": "今日は雨なので電車で出勤しました。",
+        "kana": "きょうはあめなのででんしゃでしゅっきんしました。",
+        "th": "วันนี้ฝนก็เลยนั่งรถไฟไปทำงาน",
+        "en": "It rained today, so I commuted by train."
+      }
+    },
+    "audioUrl": "しゅっきん",
+    "emoji": "🏃‍♂️",
+    "source": "generated",
+    "wordEn": "going to work",
+    "japaneseEquivalent": "出勤",
+    "examples": [
+      {
+        "ja": "毎日八時に出勤します。",
+        "kana": "まいにちはちじにしゅっきんします。",
+        "th": "เข้างานเวลาแปดโมงทุกวัน",
+        "en": "I go to work at eight o'clock every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日は雨なので電車で出勤しました。",
+        "kana": "きょうはあめなのででんしゃでしゅっきんしました。",
+        "th": "วันนี้ฝนก็เลยนั่งรถไฟไปทำงาน",
+        "en": "It rained today, so I commuted by train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "出",
+      "勤"
+    ]
+  },
+  {
+    "id": "n3-kekkin",
+    "jlptLevel": "N3",
+    "kanji": "欠勤",
+    "kana": "けっきん",
+    "romaji": "kekkin",
+    "meaningTh": "การขาดงาน",
+    "meaningEn": "absence from work",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "absence", "leave"],
+    "hamburger": {
+      "word": {
+        "ja": "欠勤",
+        "kana": "けっきん",
+        "th": "การขาดงาน",
+        "en": "absence from work"
+      },
+      "phrase": {
+        "ja": "欠勤する",
+        "kana": "けっきんする",
+        "th": "ขาดงาน",
+        "en": "be absent from work"
+      },
+      "simpleSentence": {
+        "ja": "今日は欠勤します。",
+        "kana": "きょうはけっきんします。",
+        "th": "วันนี้ขาดงาน",
+        "en": "I will be absent today."
+      },
+      "contextSentence": {
+        "ja": "熱があるので会社を欠勤します。",
+        "kana": "ねつがあるのでかいしゃをけっきんします。",
+        "th": "มีไข้เลยขาดงานที่บริษัท",
+        "en": "I have a fever, so I will be absent from work."
+      }
+    },
+    "audioUrl": "けっきん",
+    "emoji": "🤒",
+    "source": "generated",
+    "wordEn": "absence from work",
+    "japaneseEquivalent": "欠勤",
+    "examples": [
+      {
+        "ja": "今日は欠勤します。",
+        "kana": "きょうはけっきんします。",
+        "th": "วันนี้ขาดงาน",
+        "en": "I will be absent today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "熱があるので会社を欠勤します。",
+        "kana": "ねつがあるのでかいしゃをけっきんします。",
+        "th": "มีไข้เลยขาดงานที่บริษัท",
+        "en": "I have a fever, so I will be absent from work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "欠",
+      "勤"
+    ]
+  },
+  {
+    "id": "n3-zangyou",
+    "jlptLevel": "N3",
+    "kanji": "残業",
+    "kana": "ざんぎょう",
+    "romaji": "zangyō",
+    "meaningTh": "การทำงานล่วงเวลา / การทำงานนอกเวลา",
+    "meaningEn": "overtime work",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "society",
+    "tags": ["work", "overtime", "late"],
+    "hamburger": {
+      "word": {
+        "ja": "残業",
+        "kana": "ざんぎょう",
+        "th": "การทำงานล่วงเวลา",
+        "en": "overtime work"
+      },
+      "phrase": {
+        "ja": "残業する",
+        "kana": "ざんぎょうする",
+        "th": "ทำงานล่วงเวลา",
+        "en": "work overtime"
+      },
+      "simpleSentence": {
+        "ja": "明日は残業があります。",
+        "kana": "あしたはざんぎょうがあります。",
+        "th": "พรุ่งนี้มีงานล่วงเวลา",
+        "en": "There is overtime work tomorrow."
+      },
+      "contextSentence": {
+        "ja": "最近、残業が多くて疲れました。",
+        "kana": "さいきんざんぎょうがおおくてつかれました。",
+        "th": "ช่วงนี้ทำงานล่วงเวลาเยอะมากเหนื่อยมาก",
+        "en": "I have had a lot of overtime lately and I'm tired."
+      }
+    },
+    "audioUrl": "ざんぎょう",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "overtime work",
+    "japaneseEquivalent": "残業",
+    "examples": [
+      {
+        "ja": "明日は残業があります。",
+        "kana": "あしたはざんぎょうがあります。",
+        "th": "พรุ่งนี้มีงานล่วงเวลา",
+        "en": "There is overtime work tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近、残業が多くて疲れました。",
+        "kana": "さいきんざんぎょうがおおくてつかれました。",
+ "th": "ช่วงนี้ทำงานล่วงเวลาเยอะมากเหนื่อยมาก",
+        "en": "I have had a lot of overtime lately and I'm tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "残",
+      "業"
+    ]
+  }
+]

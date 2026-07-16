@@ -1,0 +1,688 @@
+[
+  {
+    "id": "n5-taiyou",
+    "jlptLevel": "N5",
+    "kanji": "太陽",
+    "kana": "たいよう",
+    "romaji": "taiyou",
+    "meaningTh": "ดวงอาทิตย์",
+    "meaningEn": "sun",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "sky",
+      "celestial"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "太陽",
+        "kana": "たいよう",
+        "th": "ดวงอาทิตย์",
+        "en": "sun"
+      },
+      "phrase": {
+        "ja": "太陽が昇る",
+        "kana": "たいようがのぼる",
+        "th": "ดวงอาทิตย์ขึ้น",
+        "en": "the sun rises"
+      },
+      "simpleSentence": {
+        "ja": "太陽が明るいです。",
+        "kana": "たいようがあかるいです。",
+        "th": "ดวงอาทิตย์สว่าง",
+        "en": "The sun is bright."
+      },
+      "contextSentence": {
+        "ja": "夏の太陽はとても暑いです。",
+        "kana": "なつのたいようはとてもあついです。",
+        "th": "ดวงอาทิตย์ฤดูร้อนร้อนมาก",
+        "en": "The summer sun is very hot."
+      }
+    },
+    "audioUrl": "たいよう",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "sun",
+    "japaneseEquivalent": "太陽",
+    "examples": [
+      {
+        "ja": "太陽が明るいです。",
+        "kana": "たいようがあかるいです。",
+        "th": "ดวงอาทิตย์สว่าง",
+        "en": "The sun is bright.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏の太陽はとても暑いです。",
+        "kana": "なつのたいようはとてもあついです。",
+        "th": "ดวงอาทิตย์ฤดูร้อนร้อนมาก",
+        "en": "The summer sun is very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "太",
+      "陽"
+    ]
+  },
+  {
+    "id": "n5-tsuki",
+    "jlptLevel": "N5",
+    "kanji": "月",
+    "kana": "つき",
+    "romaji": "tsuki",
+    "meaningTh": "ดวงจันทร์",
+    "meaningEn": "moon",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "sky",
+      "celestial"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "月",
+        "kana": "つき",
+        "th": "ดวงจันทร์",
+        "en": "moon"
+      },
+      "phrase": {
+        "ja": "月がでる",
+        "kana": "つきがでる",
+        "th": "ดวงจันทร์ขึ้น",
+        "en": "the moon appears"
+      },
+      "simpleSentence": {
+        "ja": "月がきれいです。",
+        "kana": "つきがきれいです。",
+        "th": "ดวงจันทร์สวยงาม",
+        "en": "The moon is beautiful."
+      },
+      "contextSentence": {
+        "ja": "きょうの夜、月がとてもきれいです。",
+        "kana": "きょうのよる、つきがとてもきれいです。",
+        "th": "คืนนี้ดวงจันทร์สวยมาก",
+        "en": "Tonight, the moon is very beautiful."
+      }
+    },
+    "audioUrl": "つき",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "moon",
+    "japaneseEquivalent": "月",
+    "examples": [
+      {
+        "ja": "月がきれいです。",
+        "kana": "つきがきれいです。",
+        "th": "ดวงจันทร์สวยงาม",
+        "en": "The moon is beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きょうの夜、月がとてもきれいです。",
+        "kana": "きょうのよる、つきがとてもきれいです。",
+        "th": "คืนนี้ดวงจันทร์สวยมาก",
+        "en": "Tonight, the moon is very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "月"
+    ]
+  },
+  {
+    "id": "n5-hoshi",
+    "jlptLevel": "N5",
+    "kanji": "星",
+    "kana": "ほし",
+    "romaji": "hoshi",
+    "meaningTh": "ดวงดาว / ดาว",
+    "meaningEn": "star",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "sky",
+      "celestial"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "星",
+        "kana": "ほし",
+        "th": "ดวงดาว / ดาว",
+        "en": "star"
+      },
+      "phrase": {
+        "ja": "星が輝く",
+        "kana": "ほしがかがやく",
+        "th": "ดาวเป็นประกาย",
+        "en": "stars shine"
+      },
+      "simpleSentence": {
+        "ja": "星が多いです。",
+        "kana": "ほしがおおいです。",
+        "th": "มีดาวเยอะมาก",
+        "en": "There are many stars."
+      },
+      "contextSentence": {
+        "ja": "今夜、空に星がたくさんあります。",
+        "kana": "こんや、そらにほしがたくさんあります。",
+        "th": "คืนนี้บนท้องฟ้ามีดาวเยอะมาก",
+        "en": "Tonight, there are many stars in the sky."
+      }
+    },
+    "audioUrl": "ほし",
+    "emoji": "⭐",
+    "source": "generated",
+    "wordEn": "star",
+    "japaneseEquivalent": "星",
+    "examples": [
+      {
+        "ja": "星が多いです。",
+        "kana": "ほしがおおいです。",
+        "th": "มีดาวเยอะมาก",
+        "en": "There are many stars.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今夜、空に星がたくさんあります。",
+        "kana": "こんや、そらにほしがたくさんあります。",
+        "th": "คืนนี้บนท้องฟ้ามีดาวเยอะมาก",
+        "en": "Tonight, there are many stars in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "星"
+    ]
+  },
+  {
+    "id": "n5-hana",
+    "jlptLevel": "N5",
+    "kanji": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "ดอกไม้",
+    "meaningEn": "flower",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "spring"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "花",
+        "kana": "はな",
+        "th": "ดอกไม้",
+        "en": "flower"
+      },
+      "phrase": {
+        "ja": "花が咲く",
+        "kana": "はながさく",
+        "th": "ดอกไม้บาน",
+        "en": "flowers bloom"
+      },
+      "simpleSentence": {
+        "ja": "花がきれいです。",
+        "kana": "はながきれいです。",
+        "th": "ดอกไม้สวยงาม",
+        "en": "The flower is beautiful."
+      },
+      "contextSentence": {
+        "ja": "春に色々な花が咲きます。",
+        "kana": "はるにいろいろなはながさきます。",
+        "th": "ในฤดูใบไม้ผลิมีดอกไม้หลากสีบาน",
+        "en": "Various flowers bloom in spring."
+      }
+    },
+    "audioUrl": "はな",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "flower",
+    "japaneseEquivalent": "花",
+    "examples": [
+      {
+        "ja": "花がきれいです。",
+        "kana": "はながきれいです。",
+        "th": "ดอกไม้สวยงาม",
+        "en": "The flower is beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春に色々な花が咲きます。",
+        "kana": "はるにいろいろなはながさきます。",
+        "th": "ในฤดูใบไม้ผลิมีดอกไม้หลากสีบาน",
+        "en": "Various flowers bloom in spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "花"
+    ]
+  },
+  {
+    "id": "n5-sakura",
+    "jlptLevel": "N5",
+    "kanji": "桜",
+    "kana": "さくら",
+    "romaji": "sakura",
+    "meaningTh": "ซากุระ / ดอกซากุระ",
+    "meaningEn": "cherry blossom",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "spring",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "桜",
+        "kana": "さくら",
+        "th": "ซากุระ / ดอกซากุระ",
+        "en": "cherry blossom"
+      },
+      "phrase": {
+        "ja": "桜が咲く",
+        "kana": "さくらがさく",
+        "th": "ซากุระบาน",
+        "en": "cherry blossoms bloom"
+      },
+      "simpleSentence": {
+        "ja": "桜がきれいです。",
+        "kana": "さくらがきれいです。",
+        "th": "ซากุระสวยงาม",
+        "en": "The cherry blossoms are beautiful."
+      },
+      "contextSentence": {
+        "ja": "春に桜がたくさん咲きます。",
+        "kana": "はるにさくらがたくさんさきます。",
+        "th": "ในฤดูใบไม้ผลิซากุระบานเยอะมาก",
+        "en": "Cherry blossoms bloom a lot in spring."
+      }
+    },
+    "audioUrl": "さくら",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "cherry blossom",
+    "japaneseEquivalent": "桜",
+    "examples": [
+      {
+        "ja": "桜がきれいです。",
+        "kana": "さくらがきれいです。",
+        "th": "ซากุระสวยงาม",
+        "en": "The cherry blossoms are beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春に桜がたくさん咲きます。",
+        "kana": "はるにさくらがたくさんさきます。",
+        "th": "ในฤดูใบไม้ผลิซากุระบานเยอะมาก",
+        "en": "Cherry blossoms bloom a lot in spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "桜"
+    ]
+  },
+  {
+    "id": "n5-take",
+    "jlptLevel": "N5",
+    "kanji": "竹",
+    "kana": "たけ",
+    "romaji": "take",
+    "meaningTh": "ไม้ไผ่ / ไผ่",
+    "meaningEn": "bamboo",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "竹",
+        "kana": "たけ",
+        "th": "ไม้ไผ่ / ไผ่",
+        "en": "bamboo"
+      },
+      "phrase": {
+        "ja": "竹やぶ",
+        "kana": "たけやぶ",
+        "th": "ป่าไผ่",
+        "en": "bamboo grove"
+      },
+      "simpleSentence": {
+        "ja": "竹が高いです。",
+        "kana": "たけがたかいです。",
+        "th": "ไม้ไผ่สูง",
+        "en": "The bamboo is tall."
+      },
+      "contextSentence": {
+        "ja": "山の中に竹やぶがあります。",
+        "kana": "やまのなかにたけやぶがあります。",
+        "th": "ในภูเขามีป่าไผ่",
+        "en": "There is a bamboo grove in the mountains."
+      }
+    },
+    "audioUrl": "たけ",
+    "emoji": "🎋",
+    "source": "generated",
+    "wordEn": "bamboo",
+    "japaneseEquivalent": "竹",
+    "examples": [
+      {
+        "ja": "竹が高いです。",
+        "kana": "たけがたかいです。",
+        "th": "ไม้ไผ่สูง",
+        "en": "The bamboo is tall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "山の中に竹やぶがあります。",
+        "kana": "やまのなかにたけやぶがあります。",
+        "th": "ในภูเขามีป่าไผ่",
+        "en": "There is a bamboo grove in the mountains.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "竹"
+    ]
+  },
+  {
+    "id": "n5-matsu",
+    "jlptLevel": "N5",
+    "kanji": "松",
+    "kana": "まつ",
+    "romaji": "matsu",
+    "meaningTh": "ต้นสน / สน",
+    "meaningEn": "pine tree",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "tree",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "松",
+        "kana": "まつ",
+        "th": "ต้นสน / สน",
+        "en": "pine tree"
+      },
+      "phrase": {
+        "ja": "松の木",
+        "kana": "まつのき",
+        "th": "ต้นสน",
+        "en": "pine tree"
+      },
+      "simpleSentence": {
+        "ja": "松が高いです。",
+        "kana": "まつがたかいです。",
+        "th": "ต้นสนสูง",
+        "en": "The pine tree is tall."
+      },
+      "contextSentence": {
+        "ja": "日本の松はとても美しいです。",
+        "kana": "にほんのまつはとてもうつくしいです。",
+        "th": "ต้นสนของญี่ปุ่นสวยมาก",
+        "en": "Japanese pine trees are very beautiful."
+      }
+    },
+    "audioUrl": "まつ",
+    "emoji": "🌲",
+    "source": "generated",
+    "wordEn": "pine tree",
+    "japaneseEquivalent": "松",
+    "examples": [
+      {
+        "ja": "松が高いです。",
+        "kana": "まつがたかいです。",
+        "th": "ต้นสนสูง",
+        "en": "The pine tree is tall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本の松はとても美しいです。",
+        "kana": "にほんのまつはとてもうつくしいです。",
+        "th": "ต้นสนของญี่ปุ่นสวยมาก",
+        "en": "Japanese pine trees are very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "松"
+    ]
+  },
+  {
+    "id": "n5-ume",
+    "jlptLevel": "N5",
+    "kanji": "梅",
+    "kana": "うめ",
+    "romaji": "ume",
+    "meaningTh": "ต้นเอม / ดอกเอม",
+    "meaningEn": "plum blossom / Japanese apricot",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "spring",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "梅",
+        "kana": "うめ",
+        "th": "ต้นเอม / ดอกเอม",
+        "en": "plum blossom / Japanese apricot"
+      },
+      "phrase": {
+        "ja": "梅が咲く",
+        "kana": "うめがさく",
+        "th": "ดอกเอมบาน",
+        "en": "plum blossoms bloom"
+      },
+      "simpleSentence": {
+        "ja": "梅がきれいです。",
+        "kana": "うめがきれいです。",
+        "th": "ดอกเอมสวยงาม",
+        "en": "The plum blossoms are beautiful."
+      },
+      "contextSentence": {
+        "ja": "二月に梅が咲きます。",
+        "kana": "にがつにうめがさきます。",
+        "th": "ในเดือนกุมภาพันธ์ดอกเอมบาน",
+        "en": "Plum blossoms bloom in February."
+      }
+    },
+    "audioUrl": "うめ",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "plum blossom / Japanese apricot",
+    "japaneseEquivalent": "梅",
+    "examples": [
+      {
+        "ja": "梅がきれいです。",
+        "kana": "うめがきれいです。",
+        "th": "ดอกเอมสวยงาม",
+        "en": "The plum blossoms are beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "二月に梅が咲きます。",
+        "kana": "にがつにうめがさきます。",
+        "th": "ในเดือนกุมภาพันธ์ดอกเอมบาน",
+        "en": "Plum blossoms bloom in February.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "梅"
+    ]
+  },
+  {
+    "id": "n5-momo",
+    "jlptLevel": "N5",
+    "kanji": "桃",
+    "kana": "もも",
+    "romaji": "momo",
+    "meaningTh": "ลูกพีช / ต้นพีช",
+    "meaningEn": "peach",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "fruit",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "桃",
+        "kana": "もも",
+        "th": "ลูกพีช / ต้นพีช",
+        "en": "peach"
+      },
+      "phrase": {
+        "ja": "桃の木",
+        "kana": "もものき",
+        "th": "ต้นพีช",
+        "en": "peach tree"
+      },
+      "simpleSentence": {
+        "ja": "桃が甘いです。",
+        "kana": "ももがあまいです。",
+        "th": "ลูกพีชหวาน",
+        "en": "The peach is sweet."
+      },
+      "contextSentence": {
+        "ja": "夏に桃を食べました。",
+        "kana": "なつにももをたべました。",
+        "th": "ในฤดูร้อนฉันกินลูกพีช",
+        "en": "I ate a peach in summer."
+      }
+    },
+    "audioUrl": "もも",
+    "emoji": "🍑",
+    "source": "generated",
+    "wordEn": "peach",
+    "japaneseEquivalent": "桃",
+    "examples": [
+      {
+        "ja": "桃が甘いです。",
+        "kana": "ももがあまいです。",
+        "th": "ลูกพีชหวาน",
+        "en": "The peach is sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏に桃を食べました。",
+        "kana": "なつにももをたべました。",
+        "th": "ในฤดูร้อนฉันกินลูกพีช",
+        "en": "I ate a peach in summer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "桃"
+    ]
+  },
+  {
+    "id": "n5-yanagi",
+    "jlptLevel": "N5",
+    "kanji": "柳",
+    "kana": "やなぎ",
+    "romaji": "yanagi",
+    "meaningTh": "ต้นหลิว / หลิว",
+    "meaningEn": "willow",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "plant",
+      "tree",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "柳",
+        "kana": "やなぎ",
+        "th": "ต้นหลิว / หลิว",
+        "en": "willow"
+      },
+      "phrase": {
+        "ja": "柳の木",
+        "kana": "やなぎのき",
+        "th": "ต้นหลิว",
+        "en": "willow tree"
+      },
+      "simpleSentence": {
+        "ja": "川のそばに柳があります。",
+        "kana": "かわのそばにやなぎがあります。",
+        "th": "ริมแม่น้ำมีต้นหลิว",
+        "en": "There is a willow by the river."
+      },
+      "contextSentence": {
+        "ja": "池のそばに柳が揺れています。",
+        "kana": "いけのそばにやなぎがゆれています。",
+        "th": "ริมสระมีต้นหลิวพริ้วไปตามลม",
+        "en": "A willow sways by the pond."
+      }
+    },
+    "audioUrl": "やなぎ",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "willow",
+    "japaneseEquivalent": "柳",
+    "examples": [
+      {
+        "ja": "川のそばに柳があります。",
+        "kana": "かわのそばにやなぎがあります。",
+        "th": "ริมแม่น้ำมีต้นหลิว",
+        "en": "There is a willow by the river.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "池のそばに柳が揺れています。",
+        "kana": "いけのそばにやなぎがゆれています。",
+        "th": "ริมสระมีต้นหลิวพริ้วไปตามลม",
+        "en": "A willow sways by the pond.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "柳"
+    ]
+  }
+]

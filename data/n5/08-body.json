@@ -1,0 +1,678 @@
+[
+  {
+    "id": "n5-atama",
+    "jlptLevel": "N5",
+    "kanji": "頭",
+    "kana": "あたま",
+    "romaji": "atama",
+    "meaningTh": "หัว / ศีรษะ",
+    "meaningEn": "head",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "頭",
+        "kana": "あたま",
+        "th": "หัว",
+        "en": "head"
+      },
+      "phrase": {
+        "ja": "頭が痛い",
+        "kana": "あたまがいたい",
+        "th": "ปวดหัว",
+        "en": "my head hurts"
+      },
+      "simpleSentence": {
+        "ja": "頭が痛いです。",
+        "kana": "あたまがいたいです。",
+        "th": "ฉันปวดหัวค่ะ",
+        "en": "I have a headache."
+      },
+      "contextSentence": {
+        "ja": "きのうから頭が痛いです。",
+        "kana": "きのうからあたまがいたいです。",
+        "th": "ตั้งแต่เมื่อวานฉันปวดหัวค่ะ",
+        "en": "I've had a headache since yesterday."
+      }
+    },
+    "audioUrl": "あたま",
+    "emoji": "🧠",
+    "source": "generated",
+    "wordEn": "head",
+    "japaneseEquivalent": "頭",
+    "examples": [
+      {
+        "ja": "頭が痛いです。",
+        "kana": "あたまがいたいです。",
+        "th": "ฉันปวดหัวค่ะ",
+        "en": "I have a headache.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きのうから頭が痛いです。",
+        "kana": "きのうからあたまがいたいです。",
+        "th": "ตั้งแต่เมื่อวานฉันปวดหัวค่ะ",
+        "en": "I've had a headache since yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "頭"
+    ]
+  },
+  {
+    "id": "n5-kao",
+    "jlptLevel": "N5",
+    "kanji": "顔",
+    "kana": "かお",
+    "romaji": "kao",
+    "meaningTh": "หน้า",
+    "meaningEn": "face",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "顔",
+        "kana": "かお",
+        "th": "หน้า",
+        "en": "face"
+      },
+      "phrase": {
+        "ja": "顔を洗う",
+        "kana": "かおをあらう",
+        "th": "ล้างหน้า",
+        "en": "wash one's face"
+      },
+      "simpleSentence": {
+        "ja": "朝、顔を洗います。",
+        "kana": "あさ、かおをあらいます。",
+        "th": "ตอนเช้าฉันล้างหน้า",
+        "en": "I wash my face in the morning."
+      },
+      "contextSentence": {
+        "ja": "毎朝、顔を洗って学校に行きます。",
+        "kana": "まいあさ、かおをあらってがっこうにいきます。",
+        "th": "ทุกเช้าฉันล้างหน้าแล้วไปโรงเรียน",
+        "en": "Every morning I wash my face and go to school."
+      }
+    },
+    "audioUrl": "かお",
+    "emoji": "😀",
+    "source": "generated",
+    "wordEn": "face",
+    "japaneseEquivalent": "顔",
+    "examples": [
+      {
+        "ja": "朝、顔を洗います。",
+        "kana": "あさ、かおをあらいます。",
+        "th": "ตอนเช้าฉันล้างหน้า",
+        "en": "I wash my face in the morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、顔を洗って学校に行きます。",
+        "kana": "まいあさ、かおをあらってがっこうにいきます。",
+        "th": "ทุกเช้าฉันล้างหน้าแล้วไปโรงเรียน",
+        "en": "Every morning I wash my face and go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "顔"
+    ]
+  },
+  {
+    "id": "n5-me",
+    "jlptLevel": "N5",
+    "kanji": "目",
+    "kana": "め",
+    "romaji": "me",
+    "meaningTh": "ตา",
+    "meaningEn": "eye",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "senses"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "目",
+        "kana": "め",
+        "th": "ตา",
+        "en": "eye"
+      },
+      "phrase": {
+        "ja": "目が大きい",
+        "kana": "めがおおきい",
+        "th": "ตาโต",
+        "en": "big eyes"
+      },
+      "simpleSentence": {
+        "ja": "この猫は目が大きいです。",
+        "kana": "このねこはめがおおきいです。",
+        "th": "แมวตัวนี้ตาโตค่ะ",
+        "en": "This cat has big eyes."
+      },
+      "contextSentence": {
+        "ja": "あの子はお母さんに似て、目が大きいです。",
+        "kana": "あのおこさんはおかあさんにてて、めがおおきいです。",
+        "th": "เด็กคนนั้นหน้าคุณแม่ ตาโตค่ะ",
+        "en": "That child looks like their mother and has big eyes."
+      }
+    },
+    "audioUrl": "め",
+    "emoji": "👁️",
+    "source": "generated",
+    "wordEn": "eye",
+    "japaneseEquivalent": "目",
+    "examples": [
+      {
+        "ja": "この猫は目が大きいです。",
+        "kana": "このねこはめがおおきいです。",
+        "th": "แมวตัวนี้ตาโตค่ะ",
+        "en": "This cat has big eyes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの子はお母さんに似て、目が大きいです。",
+        "kana": "あのおこさんはおかあさんにてて、めがおおきいです。",
+        "th": "เด็กคนนั้นหน้าคุณแม่ ตาโตค่ะ",
+        "en": "That child looks like their mother and has big eyes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "目"
+    ]
+  },
+  {
+    "id": "n5-mimi",
+    "jlptLevel": "N5",
+    "kanji": "耳",
+    "kana": "みみ",
+    "romaji": "mimi",
+    "meaningTh": "หู",
+    "meaningEn": "ear",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "senses"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "耳",
+        "kana": "みみ",
+        "th": "หู",
+        "en": "ear"
+      },
+      "phrase": {
+        "ja": "耳がいい",
+        "kana": "みみがいい",
+        "th": "หูไว / ได้ยินดี",
+        "en": "good hearing"
+      },
+      "simpleSentence": {
+        "ja": "お父さんは耳がいいです。",
+        "kana": "おとうさんはみみがいいです。",
+        "th": "พ่อฟังได้ดีค่ะ",
+        "en": "My dad has good hearing."
+      },
+      "contextSentence": {
+        "ja": "祖父は年をとりましたが、まだ耳がいいです。",
+        "kana": "そふはとしをとりましたが、まだみみがいいです。",
+        "th": "ปู่แล้วก็แก่ขึ้น แต่ยังฟังได้ดีค่ะ",
+        "en": "My grandfather has gotten older, but he still has good hearing."
+      }
+    },
+    "audioUrl": "みみ",
+    "emoji": "👂",
+    "source": "generated",
+    "wordEn": "ear",
+    "japaneseEquivalent": "耳",
+    "examples": [
+      {
+        "ja": "お父さんは耳がいいです。",
+        "kana": "おとうさんはみみがいいです。",
+        "th": "พ่อฟังได้ดีค่ะ",
+        "en": "My dad has good hearing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "祖父は年をとりましたが、まだ耳がいいです。",
+        "kana": "そふはとしをとりましたが、まだみみがいいです。",
+        "th": "ปู่แล้วก็แก่ขึ้น แต่ยังฟังได้ดีค่ะ",
+        "en": "My grandfather has gotten older, but he still has good hearing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "耳"
+    ]
+  },
+  {
+    "id": "n5-kuchi",
+    "jlptLevel": "N5",
+    "kanji": "口",
+    "kana": "くち",
+    "romaji": "kuchi",
+    "meaningTh": "ปาก",
+    "meaningEn": "mouth",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "口",
+        "kana": "くち",
+        "th": "ปาก",
+        "en": "mouth"
+      },
+      "phrase": {
+        "ja": "食べ物を口に入れる",
+        "kana": "たべものをくちにいれる",
+        "th": "ใส่อาหารเข้าปาก",
+        "en": "put food in one's mouth"
+      },
+      "simpleSentence": {
+        "ja": "この料理は口に合いますか。",
+        "kana": "このりょうりはくちにあいますか。",
+        "th": "อาหารจานนี้ถูกปากไหมคะ",
+        "en": "Does this dish suit your taste?"
+      },
+      "contextSentence": {
+        "ja": "おかしいなと思って、口に出しました。",
+        "kana": "おかしいなとおもって、くちにだしました。",
+        "th": "ฉันนึกว่าแปลก แล้วก็พูดออกไปค่ะ",
+        "en": "I thought it was strange, so I said it out loud."
+      }
+    },
+    "audioUrl": "くち",
+    "emoji": "👄",
+    "source": "generated",
+    "wordEn": "mouth",
+    "japaneseEquivalent": "口",
+    "examples": [
+      {
+        "ja": "この料理は口に合いますか。",
+        "kana": "このりょうりはくちにあいますか。",
+        "th": "อาหารจานนี้ถูกปากไหมคะ",
+        "en": "Does this dish suit your taste?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おかしいなと思って、口に出しました。",
+        "kana": "おかしいなとおもって、くちにだしました。",
+        "th": "ฉันนึกว่าแปลก แล้วก็พูดออกไปค่ะ",
+        "en": "I thought it was strange, so I said it out loud.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "口"
+    ]
+  },
+  {
+    "id": "n5-te",
+    "jlptLevel": "N5",
+    "kanji": "手",
+    "kana": "て",
+    "romaji": "te",
+    "meaningTh": "มือ",
+    "meaningEn": "hand",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "手",
+        "kana": "て",
+        "th": "มือ",
+        "en": "hand"
+      },
+      "phrase": {
+        "ja": "手を洗う",
+        "kana": "てをあらう",
+        "th": "ล้างมือ",
+        "en": "wash one's hands"
+      },
+      "simpleSentence": {
+        "ja": "食事の前に手を洗います。",
+        "kana": "しょくじのまえにてをあらいます。",
+        "th": "ก่อนกินข้าวฉันล้างมือ",
+        "en": "I wash my hands before eating."
+      },
+      "contextSentence": {
+        "ja": "外から帰ったら、まず手を洗いましょう。",
+        "kana": "そとからかえったら、まずてをあらいましょう。",
+        "th": "กลับบ้านจากข้างนอก แรกๆ ก็ล้างมือกันเถอะ",
+        "en": "When you come back from outside, let's wash our hands first."
+      }
+    },
+    "audioUrl": "て",
+    "emoji": "✋",
+    "source": "generated",
+    "wordEn": "hand",
+    "japaneseEquivalent": "手",
+    "examples": [
+      {
+        "ja": "食事の前に手を洗います。",
+        "kana": "しょくじのまえにてをあらいます。",
+        "th": "ก่อนกินข้าวฉันล้างมือ",
+        "en": "I wash my hands before eating.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "外から帰ったら、まず手を洗いましょう。",
+        "kana": "そとからかえったら、まずてをあらいましょう。",
+        "th": "กลับบ้านจากข้างนอก แรกๆ ก็ล้างมือกันเถอะ",
+        "en": "When you come back from outside, let's wash our hands first.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手"
+    ]
+  },
+  {
+    "id": "n5-ashi",
+    "jlptLevel": "N5",
+    "kanji": "足",
+    "kana": "あし",
+    "romaji": "ashi",
+    "meaningTh": "เท้า / ขา",
+    "meaningEn": "foot / leg",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "足",
+        "kana": "あし",
+        "th": "เท้า / ขา",
+        "en": "foot / leg"
+      },
+      "phrase": {
+        "ja": "足が速い",
+        "kana": "あしがはやい",
+        "th": "วิ่งเร็ว",
+        "en": "fast runner"
+      },
+      "simpleSentence": {
+        "ja": "弟は足が速いです。",
+        "kana": "おとうとはあしがはやいです。",
+        "th": "น้องชายวิ่งเร็วค่ะ",
+        "en": "My younger brother is fast."
+      },
+      "contextSentence": {
+        "ja": "山を登って、足が疲れました。",
+        "kana": "やまをのぼって、あしがつかれました。",
+        "th": "ปีนเขามา เท้าเหนื่อยมากค่ะ",
+        "en": "I climbed the mountain and my legs are tired."
+      }
+    },
+    "audioUrl": "あし",
+    "emoji": "🦶",
+    "source": "generated",
+    "wordEn": "foot / leg",
+    "japaneseEquivalent": "足",
+    "examples": [
+      {
+        "ja": "弟は足が速いです。",
+        "kana": "おとうとはあしがはやいです。",
+        "th": "น้องชายวิ่งเร็วค่ะ",
+        "en": "My younger brother is fast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "山を登って、足が疲れました。",
+        "kana": "やまをのぼって、あしがつかれました。",
+        "th": "ปีนเขามา เท้าเหนื่อยมากค่ะ",
+        "en": "I climbed the mountain and my legs are tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "足"
+    ]
+  },
+  {
+    "id": "n5-karada",
+    "jlptLevel": "N5",
+    "kanji": "体",
+    "kana": "からだ",
+    "romaji": "karada",
+    "meaningTh": "ร่างกาย / ตัว",
+    "meaningEn": "body",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "体",
+        "kana": "からだ",
+        "th": "ร่างกาย",
+        "en": "body"
+      },
+      "phrase": {
+        "ja": "体を動かす",
+        "kana": "からだをうごかす",
+        "th": "ขยับร่างกาย / ออกกำลังกาย",
+        "en": "move one's body / exercise"
+      },
+      "simpleSentence": {
+        "ja": "毎日、体を動かします。",
+        "kana": "まいにち、からだをうごかします。",
+        "th": "ทุกวันฉันออกกำลังกาย",
+        "en": "I exercise every day."
+      },
+      "contextSentence": {
+        "ja": "寒い冬は外に出たくなくて、体を動かせません。",
+        "kana": "さむいふゆはそとにでたくなくて、からだをうごかせません。",
+        "th": "ฤดูหนาวที่หนาว ไม่อยากออกไปข้างนอก ก็เลยไม่ได้ขยับร่างกายค่ะ",
+        "en": "In the cold winter, I don't want to go outside, so I can't exercise."
+      }
+    },
+    "audioUrl": "からだ",
+    "emoji": "🧍",
+    "source": "generated",
+    "wordEn": "body",
+    "japaneseEquivalent": "体",
+    "examples": [
+      {
+        "ja": "毎日、体を動かします。",
+        "kana": "まいにち、からだをうごかします。",
+        "th": "ทุกวันฉันออกกำลังกาย",
+        "en": "I exercise every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寒い冬は外に出たくなくて、体を動かせません。",
+        "kana": "さむいふゆはそとにでたくなくて、からだをうごかせません。",
+        "th": "ฤดูหนาวที่หนาว ไม่อยากออกไปข้างนอก ก็เลยไม่ได้ขยับร่างกายค่ะ",
+        "en": "In the cold winter, I don't want to go outside, so I can't exercise.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "体"
+    ]
+  },
+  {
+    "id": "n5-itai",
+    "jlptLevel": "N5",
+    "kanji": "痛い",
+    "kana": "いたい",
+    "romaji": "itai",
+    "meaningTh": "เจ็บ",
+    "meaningEn": "painful / hurts",
+    "partOfSpeech": "i-adjective",
+    "category": "body",
+    "tags": [
+      "body",
+      "health",
+      "feeling"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "痛い",
+        "kana": "いたい",
+        "th": "เจ็บ",
+        "en": "painful / it hurts"
+      },
+      "phrase": {
+        "ja": "歯が痛い",
+        "kana": "はがいたい",
+        "th": "ปวดฟัน",
+        "en": "tooth hurts"
+      },
+      "simpleSentence": {
+        "ja": "今朝、歯が痛いです。",
+        "kana": "けさ、はがいたいです。",
+        "th": "เมื่อเช้านี้ฟันเจ็บค่ะ",
+        "en": "My tooth hurts this morning."
+      },
+      "contextSentence": {
+        "ja": "ゆうべから胃が痛くて、眠れませんでした。",
+        "kana": "ゆうべからいがいたくて、ねむれませんでした。",
+        "th": "ตั้งแต่เมื่อคืนท้องเจ็บ ก็เลยนอนไม่หลับค่ะ",
+        "en": "Since last night my stomach has hurt, so I couldn't sleep."
+      }
+    },
+    "audioUrl": "いたい",
+    "emoji": "🫀",
+    "source": "generated",
+    "wordEn": "painful / hurts",
+    "japaneseEquivalent": "痛い",
+    "examples": [
+      {
+        "ja": "今朝、歯が痛いです。",
+        "kana": "けさ、はがいたいです。",
+        "th": "เมื่อเช้านี้ฟันเจ็บค่ะ",
+        "en": "My tooth hurts this morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ゆうべから胃が痛くて、眠れませんでした。",
+        "kana": "ゆうべからいがいたくて、ねむれませんでした。",
+        "th": "ตั้งแต่เมื่อคืนท้องเจ็บ ก็เลยนอนไม่หลับค่ะ",
+        "en": "Since last night my stomach has hurt, so I couldn't sleep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "痛"
+    ]
+  },
+  {
+    "id": "n5-genki",
+    "jlptLevel": "N5",
+    "kanji": "元気",
+    "kana": "げんき",
+    "romaji": "genki",
+    "meaningTh": "แข็งแรง / สบายดี",
+    "meaningEn": "healthy / energetic / fine",
+    "partOfSpeech": "na-adjective / noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health",
+      "greeting"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "元気",
+        "kana": "げんき",
+        "th": "แข็งแรง / สบายดี",
+        "en": "healthy / energetic"
+      },
+      "phrase": {
+        "ja": "元気ですか",
+        "kana": "げんきですか",
+        "th": "สบายดีไหม",
+        "en": "how are you?"
+      },
+      "simpleSentence": {
+        "ja": "おかげさまで元気です。",
+        "kana": "おかげさまでげんきです。",
+        "th": "ด้วยพระเมตตา สบายดีค่ะ",
+        "en": "Thanks to you, I'm fine."
+      },
+      "contextSentence": {
+        "ja": "お兄さんもお元気ですか。",
+        "kana": "おにいさんもおげんきですか。",
+        "th": "พี่ชายก็สบายดีใช่ไหมคะ",
+        "en": "Is your older brother also doing well?"
+      }
+    },
+    "audioUrl": "げんき",
+    "emoji": "🫀",
+    "source": "generated",
+    "wordEn": "healthy / energetic / fine",
+    "japaneseEquivalent": "元気",
+    "examples": [
+      {
+        "ja": "おかげさまで元気です。",
+        "kana": "おかげさまでげんきです。",
+        "th": "ด้วยพระเมตตา สบายดีค่ะ",
+        "en": "Thanks to you, I'm fine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お兄さんもお元気ですか。",
+        "kana": "おにいさんもおげんきですか。",
+        "th": "พี่ชายก็สบายดีใช่ไหมคะ",
+        "en": "Is your older brother also doing well?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "元",
+      "気"
+    ]
+  }
+]

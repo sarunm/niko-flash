@@ -1,0 +1,11 @@
+.DS_Store
+.remember/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+node_modules/
+.expo/
+dist/
+coverage/

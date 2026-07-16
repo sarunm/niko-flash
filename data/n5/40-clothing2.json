@@ -1,0 +1,679 @@
+[
+  {
+    "id": "n5-kimono",
+    "jlptLevel": "N5",
+    "kanji": "着物",
+    "kana": "きもの",
+    "romaji": "kimono",
+    "meaningTh": "กิโมโน",
+    "meaningEn": "kimono",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "traditional",
+      "japanese"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "着物",
+        "kana": "きもの",
+        "th": "กิโมโน",
+        "en": "kimono"
+      },
+      "phrase": {
+        "ja": "着物を着る",
+        "kana": "きものをきる",
+        "th": "สวมกิโมโน",
+        "en": "wear a kimono"
+      },
+      "simpleSentence": {
+        "ja": "着物を着ます。",
+        "kana": "きものをきます。",
+        "th": "ฉันสวมกิโมโน",
+        "en": "I wear a kimono."
+      },
+      "contextSentence": {
+        "ja": "お祭りで着物を着ました。",
+        "kana": "おまつりできものをきました。",
+        "th": "วันเทศกาลฉันสวมกิโมโน",
+        "en": "I wore a kimono at the festival."
+      }
+    },
+    "audioUrl": "きもの",
+    "emoji": "👘",
+    "source": "generated",
+    "wordEn": "kimono",
+    "japaneseEquivalent": "着物",
+    "examples": [
+      {
+        "ja": "着物を着ます。",
+        "kana": "きものをきます。",
+        "th": "ฉันสวมกิโมโน",
+        "en": "I wear a kimono.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お祭りで着物を着ました。",
+        "kana": "おまつりできものをきました。",
+        "th": "วันเทศกาลฉันสวมกิโมโน",
+        "en": "I wore a kimono at the festival.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "着",
+      "物"
+    ]
+  },
+  {
+    "id": "n5-yukata",
+    "jlptLevel": "N5",
+    "kanji": "浴衣",
+    "kana": "ゆかた",
+    "romaji": "yukata",
+    "meaningTh": "ยุกาตะ",
+    "meaningEn": "yukata (summer kimono)",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "traditional",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "浴衣",
+        "kana": "ゆかた",
+        "th": "ยุกาตะ",
+        "en": "yukata"
+      },
+      "phrase": {
+        "ja": "浴衣を着る",
+        "kana": "ゆかたをきる",
+        "th": "สวมยุกาตะ",
+        "en": "wear a yukata"
+      },
+      "simpleSentence": {
+        "ja": "浴衣を着ています。",
+        "kana": "ゆかたをきています。",
+        "th": "ฉันสวมยุกาตะอยู่",
+        "en": "I am wearing a yukata."
+      },
+      "contextSentence": {
+        "ja": "夏の花火大会で浴衣を着ました。",
+        "kana": "なつのはなびたいかいでゆかたをきました。",
+        "th": "ในงานดอกไม้ไฟฤดูร้อน ฉันสวมยุกาตะ",
+        "en": "I wore a yukata at the summer fireworks festival."
+      }
+    },
+    "audioUrl": "ゆかた",
+    "emoji": "👘",
+    "source": "generated",
+    "wordEn": "yukata (summer kimono)",
+    "japaneseEquivalent": "浴衣",
+    "examples": [
+      {
+        "ja": "浴衣を着ています。",
+        "kana": "ゆかたをきています。",
+        "th": "ฉันสวมยุกาตะอยู่",
+        "en": "I am wearing a yukata.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏の花火大会で浴衣を着ました。",
+        "kana": "なつのはなびたいかいでゆかたをきました。",
+        "th": "ในงานดอกไม้ไฟฤดูร้อน ฉันสวมยุกาตะ",
+        "en": "I wore a yukata at the summer fireworks festival.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "浴",
+      "衣"
+    ]
+  },
+  {
+    "id": "n5-obi",
+    "jlptLevel": "N5",
+    "kanji": "帯",
+    "kana": "おび",
+    "romaji": "obi",
+    "meaningTh": "โอบิ (ผ้าผูกเอวกิโมโน)",
+    "meaningEn": "obi (kimono sash)",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "traditional",
+      "accessories"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "帯",
+        "kana": "おび",
+        "th": "โอบิ",
+        "en": "obi (kimono sash)"
+      },
+      "phrase": {
+        "ja": "帯を締める",
+        "kana": "おびをしめる",
+        "th": "ผูกโอบิ",
+        "en": "tie an obi"
+      },
+      "simpleSentence": {
+        "ja": "帯を締めます。",
+        "kana": "おびをしめます。",
+        "th": "ฉันผูกโอบิ",
+        "en": "I tie an obi."
+      },
+      "contextSentence": {
+        "ja": "着物に帯を締めました。",
+        "kana": "きものにおびをしめました。",
+        "th": "ฉันผูกโอบิกับกิโมโน",
+        "en": "I tied an obi with my kimono."
+      }
+    },
+    "audioUrl": "おび",
+    "emoji": "🎀",
+    "source": "generated",
+    "wordEn": "obi (kimono sash)",
+    "japaneseEquivalent": "帯",
+    "examples": [
+      {
+        "ja": "帯を締めます。",
+        "kana": "おびをしめます。",
+        "th": "ฉันผูกโอบิ",
+        "en": "I tie an obi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "着物に帯を締めました。",
+        "kana": "きものにおびをしめました。",
+        "th": "ฉันผูกโอบิกับกิโมโน",
+        "en": "I tied an obi with my kimono.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "帯"
+    ]
+  },
+  {
+    "id": "n5-tabi",
+    "jlptLevel": "N5",
+    "kanji": "足袋",
+    "kana": "たび",
+    "romaji": "tabi",
+    "meaningTh": "ทาบิ (ถุงเท้าแบบญี่ปุ่น)",
+    "meaningEn": "tabi (Japanese socks)",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "traditional",
+      "accessories"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "足袋",
+        "kana": "たび",
+        "th": "ทาบิ",
+        "en": "tabi socks"
+      },
+      "phrase": {
+        "ja": "足袋を穿く",
+        "kana": "たびをはく",
+        "th": "สวมทาบิ",
+        "en": "wear tabi socks"
+      },
+      "simpleSentence": {
+        "ja": "足袋を穿きます。",
+        "kana": "たびをはきます。",
+        "th": "ฉันสวมทาบิ",
+        "en": "I wear tabi socks."
+      },
+      "contextSentence": {
+        "ja": "下駄を履くとき、足袋を穿きます。",
+        "kana": "げたをはくとき、たびをはきます。",
+        "th": "เวลาสวมรองเท้าเกตะ ฉันสวมทาบิ",
+        "en": "When wearing geta, I wear tabi socks."
+      }
+    },
+    "audioUrl": "たび",
+    "emoji": "🧦",
+    "source": "generated",
+    "wordEn": "tabi (Japanese socks)",
+    "japaneseEquivalent": "足袋",
+    "examples": [
+      {
+        "ja": "足袋を穿きます。",
+        "kana": "たびをはきます。",
+        "th": "ฉันสวมทาบิ",
+        "en": "I wear tabi socks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "下駄を履くとき、足袋を穿きます。",
+        "kana": "げたをはくとき、たびをはきます。",
+        "th": "เวลาสวมรองเท้าเกตะ ฉันสวมทาบิ",
+        "en": "When wearing geta, I wear tabi socks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "足",
+      "袋"
+    ]
+  },
+  {
+    "id": "n5-shitagi",
+    "jlptLevel": "N5",
+    "kanji": "下着",
+    "kana": "したぎ",
+    "romaji": "shitagi",
+    "meaningTh": "ชุดชั้นใน",
+    "meaningEn": "underwear",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "underwear"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "下着",
+        "kana": "したぎ",
+        "th": "ชุดชั้นใน",
+        "en": "underwear"
+      },
+      "phrase": {
+        "ja": "下着を着る",
+        "kana": "したぎをきる",
+        "th": "สวมชุดชั้นใน",
+        "en": "wear underwear"
+      },
+      "simpleSentence": {
+        "ja": "下着を買いました。",
+        "kana": "したぎをかいました。",
+        "th": "ฉันซื้อชุดชั้นใน",
+        "en": "I bought underwear."
+      },
+      "contextSentence": {
+        "ja": "新しい下着が欲しいです。",
+        "kana": "あたらしいしたぎがほしいです。",
+        "th": "ฉันอยากได้ชุดชั้นในตัวใหม่",
+        "en": "I want new underwear."
+      }
+    },
+    "audioUrl": "したぎ",
+    "emoji": "🩲",
+    "source": "generated",
+    "wordEn": "underwear",
+    "japaneseEquivalent": "下着",
+    "examples": [
+      {
+        "ja": "下着を買いました。",
+        "kana": "したぎをかいました。",
+        "th": "ฉันซื้อชุดชั้นใน",
+        "en": "I bought underwear.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい下着が欲しいです。",
+        "kana": "あたらしいしたぎがほしいです。",
+        "th": "ฉันอยากได้ชุดชั้นในตัวใหม่",
+        "en": "I want new underwear.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "下",
+      "着"
+    ]
+  },
+  {
+    "id": "n5-uwagi",
+    "jlptLevel": "N5",
+    "kanji": "上着",
+    "kana": "うわぎ",
+    "romaji": "uwagi",
+    "meaningTh": "เสื้อคลุม / เสื้อตัวนอก",
+    "meaningEn": "jacket / outerwear",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "outerwear",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "上着",
+        "kana": "うわぎ",
+        "th": "เสื้อคลุม / เสื้อตัวนอก",
+        "en": "jacket / outerwear"
+      },
+      "phrase": {
+        "ja": "上着を着る",
+        "kana": "うわぎをきる",
+        "th": "สวมเสื้อคลุม",
+        "en": "wear a jacket"
+      },
+      "simpleSentence": {
+        "ja": "上着を着ます。",
+        "kana": "うわぎをきます。",
+        "th": "ฉันสวมเสื้อคลุม",
+        "en": "I wear a jacket."
+      },
+      "contextSentence": {
+        "ja": "寒いので、上着を着ました。",
+        "kana": "さむいので、うわぎをきました。",
+        "th": "เพราะหนาว เลยสวมเสื้อคลุม",
+        "en": "It is cold, so I wore a jacket."
+      }
+    },
+    "audioUrl": "うわぎ",
+    "emoji": "🧥",
+    "source": "generated",
+    "wordEn": "jacket / outerwear",
+    "japaneseEquivalent": "上着",
+    "examples": [
+      {
+        "ja": "上着を着ます。",
+        "kana": "うわぎをきます。",
+        "th": "ฉันสวมเสื้อคลุม",
+        "en": "I wear a jacket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寒いので、上着を着ました。",
+        "kana": "さむいので、うわぎをきました。",
+        "th": "เพราะหนาว เลยสวมเสื้อคลุม",
+        "en": "It is cold, so I wore a jacket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "上",
+      "着"
+    ]
+  },
+  {
+    "id": "n5-blouse",
+    "jlptLevel": "N5",
+    "kanji": "ブラウス",
+    "kana": "ぶらうす",
+    "romaji": "burausu",
+    "meaningTh": "เสื้อบลาวส์",
+    "meaningEn": "blouse",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "tops",
+      "formal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ブラウス",
+        "kana": "ぶらうす",
+        "th": "เสื้อบลาวส์",
+        "en": "blouse"
+      },
+      "phrase": {
+        "ja": "ブラウスを着る",
+        "kana": "ぶらうすをきる",
+        "th": "สวมเสื้อบลาวส์",
+        "en": "wear a blouse"
+      },
+      "simpleSentence": {
+        "ja": "白いブラウスを着ています。",
+        "kana": "しろいぶらうすをきています。",
+        "th": "ฉันสวมเสื้อบลาวส์สีขาวอยู่",
+        "en": "I am wearing a white blouse."
+      },
+      "contextSentence": {
+        "ja": "仕事でブラウスを着ます。",
+        "kana": "しごとでぶらうすをきます。",
+        "th": "ฉันสวมเสื้อบลาวส์ทำงาน",
+        "en": "I wear a blouse to work."
+      }
+    },
+    "audioUrl": "ぶらうす",
+    "emoji": "👚",
+    "source": "generated",
+    "wordEn": "blouse",
+    "japaneseEquivalent": "ブラウス",
+    "examples": [
+      {
+        "ja": "白いブラウスを着ています。",
+        "kana": "しろいぶらうすをきています。",
+        "th": "ฉันสวมเสื้อบลาวส์สีขาวอยู่",
+        "en": "I am wearing a white blouse.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事でブラウスを着ます。",
+        "kana": "しごとでぶらうすをきます。",
+        "th": "ฉันสวมเสื้อบลาวส์ทำงาน",
+        "en": "I wear a blouse to work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-belt",
+    "jlptLevel": "N5",
+    "kanji": "ベルト",
+    "kana": "べると",
+    "romaji": "beruto",
+    "meaningTh": "เอ็นรองเท้า / เบลท์",
+    "meaningEn": "belt",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "accessories",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ベルト",
+        "kana": "べると",
+        "th": "เบลท์",
+        "en": "belt"
+      },
+      "phrase": {
+        "ja": "ベルトを締める",
+        "kana": "べるとをしめる",
+        "th": "ผูกเบลท์",
+        "en": "fasten a belt"
+      },
+      "simpleSentence": {
+        "ja": "ベルトを締めます。",
+        "kana": "べるとをしめます。",
+        "th": "ฉันผูกเบลท์",
+        "en": "I fasten a belt."
+      },
+      "contextSentence": {
+        "ja": "ズボンにベルトを締めました。",
+        "kana": "ずぼんにべるとをしめました。",
+        "th": "ฉันผูกเบลท์ที่กางเกง",
+        "en": "I fastened a belt on my pants."
+      }
+    },
+    "audioUrl": "べると",
+    "emoji": "➰",
+    "source": "generated",
+    "wordEn": "belt",
+    "japaneseEquivalent": "ベルト",
+    "examples": [
+      {
+        "ja": "ベルトを締めます。",
+        "kana": "べるとをしめます。",
+        "th": "ฉันผูกเบลท์",
+        "en": "I fasten a belt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ズボンにベルトを締めました。",
+        "kana": "ずぼんにべるとをしめました。",
+        "th": "ฉันผูกเบลท์ที่กางเกง",
+        "en": "I fastened a belt on my pants.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-muffler",
+    "jlptLevel": "N5",
+    "kanji": "マフラー",
+    "kana": "まふらー",
+    "romaji": "mafuraa",
+    "meaningTh": "ผ้าพันคอ",
+    "meaningEn": "muffler / scarf",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "accessories",
+      "winter"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "マフラー",
+        "kana": "まふらー",
+        "th": "ผ้าพันคอ",
+        "en": "muffler / scarf"
+      },
+      "phrase": {
+        "ja": "マフラーを巻く",
+        "kana": "まふらーをまく",
+        "th": "พันผ้าพันคอ",
+        "en": "wrap a scarf"
+      },
+      "simpleSentence": {
+        "ja": "マフラーを巻いています。",
+        "kana": "まふらーをまいています。",
+        "th": "ฉันพันผ้าพันคออยู่",
+        "en": "I am wearing a scarf."
+      },
+      "contextSentence": {
+        "ja": "冬はマフラーを巻きます。",
+        "kana": "ふゆはまふらーをまきます。",
+        "th": "ฤดูหนาวฉันพันผ้าพันคอ",
+        "en": "In winter, I wear a scarf."
+      }
+    },
+    "audioUrl": "まふらー",
+    "emoji": "🧣",
+    "source": "generated",
+    "wordEn": "muffler / scarf",
+    "japaneseEquivalent": "マフラー",
+    "examples": [
+      {
+        "ja": "マフラーを巻いています。",
+        "kana": "まふらーをまいています。",
+        "th": "ฉันพันผ้าพันคออยู่",
+        "en": "I am wearing a scarf.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冬はマフラーを巻きます。",
+        "kana": "ふゆはまふらーをまきます。",
+        "th": "ฤดูหนาวฉันพันผ้าพันคอ",
+        "en": "In winter, I wear a scarf.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-sunglasses",
+    "jlptLevel": "N5",
+    "kanji": "サングラス",
+    "kana": "さんぐらす",
+    "romaji": "sangurasu",
+    "meaningTh": "แว่นกันแดด",
+    "meaningEn": "sunglasses",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "accessories",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "サングラス",
+        "kana": "さんぐらす",
+        "th": "แว่นกันแดด",
+        "en": "sunglasses"
+      },
+      "phrase": {
+        "ja": "サングラスを掛ける",
+        "kana": "さんぐらすをかける",
+        "th": "สวมแว่นกันแดด",
+        "en": "wear sunglasses"
+      },
+      "simpleSentence": {
+        "ja": "サングラスを掛けています。",
+        "kana": "さんぐらすをかけています。",
+        "th": "ฉันสวมแว่นกันแดดอยู่",
+        "en": "I am wearing sunglasses."
+      },
+      "contextSentence": {
+        "ja": "日差しが強いので、サングラスを掛けました。",
+        "kana": "ひざしがつよいので、さんぐらすをかけました。",
+        "th": "แดดแรงมาก เลยสวมแว่นกันแดด",
+        "en": "The sun was strong, so I wore sunglasses."
+      }
+    },
+    "audioUrl": "さんぐらす",
+    "emoji": "🕶️",
+    "source": "generated",
+    "wordEn": "sunglasses",
+    "japaneseEquivalent": "サングラス",
+    "examples": [
+      {
+        "ja": "サングラスを掛けています。",
+        "kana": "さんぐらすをかけています。",
+        "th": "ฉันสวมแว่นกันแดดอยู่",
+        "en": "I am wearing sunglasses.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日差しが強いので、サングラスを掛けました。",
+        "kana": "ひざしがつよいので、さんぐらすをかけました。",
+        "th": "แดดแรงมาก เลยสวมแว่นกันแดด",
+        "en": "The sun was strong, so I wore sunglasses.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

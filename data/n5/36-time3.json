@@ -1,0 +1,672 @@
+[
+  {
+    "id": "n5-jikan",
+    "jlptLevel": "N5",
+    "kanji": "時間",
+    "kana": "じかん",
+    "romaji": "jikan",
+    "meaningTh": "เวลา / ชั่วโมง",
+    "meaningEn": "time / hour",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "duration"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "時間",
+        "kana": "じかん",
+        "th": "เวลา / ชั่วโมง",
+        "en": "time / hour"
+      },
+      "phrase": {
+        "ja": "時間がかかる",
+        "kana": "じかんがかかる",
+        "th": "ใช้เวลา",
+        "en": "take time"
+      },
+      "simpleSentence": {
+        "ja": "時間がありません。",
+        "kana": "じかんがありません。",
+        "th": "ไม่มีเวลาแล้ว",
+        "en": "I don't have time."
+      },
+      "contextSentence": {
+        "ja": "時間を大切に使ってください。",
+        "kana": "じかんをたいせつにつかってください。",
+        "th": "กรุณาใช้เวลาอย่างมีค่า",
+        "en": "Please use your time wisely."
+      }
+    },
+    "audioUrl": "じかん",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "time / hour",
+    "japaneseEquivalent": "時間",
+    "examples": [
+      {
+        "ja": "時間がありません。",
+        "kana": "じかんがありません。",
+        "th": "ไม่มีเวลาแล้ว",
+        "en": "I don't have time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "時間を大切に使ってください。",
+        "kana": "じかんをたいせつにつかってください。",
+        "th": "กรุณาใช้เวลาอย่างมีค่า",
+        "en": "Please use your time wisely.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "時",
+      "間"
+    ]
+  },
+  {
+    "id": "n5-fun",
+    "jlptLevel": "N5",
+    "kanji": "分",
+    "kana": "ふん",
+    "romaji": "fun",
+    "meaningTh": "นาที",
+    "meaningEn": "minute",
+    "partOfSpeech": "counter",
+    "category": "time",
+    "tags": [
+      "time",
+      "unit"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "分",
+        "kana": "ふん",
+        "th": "นาที",
+        "en": "minute"
+      },
+      "phrase": {
+        "ja": "5分待つ",
+        "kana": "ごふんまつ",
+        "th": "รอ 5 นาที",
+        "en": "wait 5 minutes"
+      },
+      "simpleSentence": {
+        "ja": "あと10分です。",
+        "kana": "あとじゅっぷんです。",
+        "th": "อีก 10 นาที",
+        "en": "10 more minutes."
+      },
+      "contextSentence": {
+        "ja": "電車は3分遅れています。",
+        "kana": "でんしゃはさんぷんおくれています。",
+        "th": "รถไฟสายประมาณ 3 นาที",
+        "en": "The train is about 3 minutes late."
+      }
+    },
+    "audioUrl": "ふん",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "minute",
+    "japaneseEquivalent": "分",
+    "examples": [
+      {
+        "ja": "あと10分です。",
+        "kana": "あとじゅっぷんです。",
+        "th": "อีก 10 นาที",
+        "en": "10 more minutes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車は3分遅れています。",
+        "kana": "でんしゃはさんぷんおくれています。",
+        "th": "รถไฟสายประมาณ 3 นาที",
+        "en": "The train is about 3 minutes late.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "分"
+    ]
+  },
+  {
+    "id": "n5-byou",
+    "jlptLevel": "N5",
+    "kanji": "秒",
+    "kana": "びょう",
+    "romaji": "byou",
+    "meaningTh": "วินาที",
+    "meaningEn": "second",
+    "partOfSpeech": "counter",
+    "category": "time",
+    "tags": [
+      "time",
+      "unit"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "秒",
+        "kana": "びょう",
+        "th": "วินาที",
+        "en": "second"
+      },
+      "phrase": {
+        "ja": "あと数秒",
+        "kana": "あとすうびょう",
+        "th": "อีกไม่กี่วินาที",
+        "en": "a few more seconds"
+      },
+      "simpleSentence": {
+        "ja": "1秒だけ待ってください。",
+        "kana": "いちびょうだけまってください。",
+        "th": "รอแค่ 1 วินาทีนะ",
+        "en": "Please wait just one second."
+      },
+      "contextSentence": {
+        "ja": "レースはあと数秒で終わります。",
+        "kana": "れーすはあとすうびょうでおわります。",
+        "th": "แข่งอีกไม่กี่วินาทีก็จบแล้ว",
+        "en": "The race will be over in a few seconds."
+      }
+    },
+    "audioUrl": "びょう",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "second",
+    "japaneseEquivalent": "秒",
+    "examples": [
+      {
+        "ja": "1秒だけ待ってください。",
+        "kana": "いちびょうだけまってください。",
+        "th": "รอแค่ 1 วินาทีนะ",
+        "en": "Please wait just one second.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レースはあと数秒で終わります。",
+        "kana": "れーすはあとすうびょうでおわります。",
+        "th": "แข่งอีกไม่กี่วินาทีก็จบแล้ว",
+        "en": "The race will be over in a few seconds.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "秒"
+    ]
+  },
+  {
+    "id": "n5-ji",
+    "jlptLevel": "N5",
+    "kanji": "時",
+    "kana": "じ",
+    "romaji": "ji",
+    "meaningTh": "โมง / นาฬิกา",
+    "meaningEn": "o'clock / hour",
+    "partOfSpeech": "counter",
+    "category": "time",
+    "tags": [
+      "time",
+      "clock"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "時",
+        "kana": "じ",
+        "th": "โมง",
+        "en": "o'clock"
+      },
+      "phrase": {
+        "ja": "3時に会う",
+        "kana": "さんじにあう",
+        "th": "พบกัน 3 โมง",
+        "en": "meet at 3 o'clock"
+      },
+      "simpleSentence": {
+        "ja": "今、何時ですか。",
+        "kana": "いま、なんじですか。",
+        "th": "ตอนนี้กี่โมงแล้ว",
+        "en": "What time is it now?"
+      },
+      "contextSentence": {
+        "ja": "会議は午後2時に始まります。",
+        "kana": "かいぎはごごにじにはじまります。",
+        "th": "ประชุมเริ่ม 2 โมงเย็น",
+        "en": "The meeting starts at 2 p.m."
+      }
+    },
+    "audioUrl": "じ",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "o'clock / hour",
+    "japaneseEquivalent": "時",
+    "examples": [
+      {
+        "ja": "今、何時ですか。",
+        "kana": "いま、なんじですか。",
+        "th": "ตอนนี้กี่โมงแล้ว",
+        "en": "What time is it now?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会議は午後2時に始まります。",
+        "kana": "かいぎはごごにじにはじまります。",
+        "th": "ประชุมเริ่ม 2 โมงเย็น",
+        "en": "The meeting starts at 2 p.m.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "時"
+    ]
+  },
+  {
+    "id": "n5-han",
+    "jlptLevel": "N5",
+    "kanji": "半",
+    "kana": "はん",
+    "romaji": "han",
+    "meaningTh": "ครึ่ง / ครึ่งชั่วโมง",
+    "meaningEn": "half / half past",
+    "partOfSpeech": "suffix",
+    "category": "time",
+    "tags": [
+      "time",
+      "clock"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "半",
+        "kana": "はん",
+        "th": "ครึ่ง",
+        "en": "half"
+      },
+      "phrase": {
+        "ja": "2時半",
+        "kana": "にじはん",
+        "th": "สองโมงครึ่ง",
+        "en": "half past two"
+      },
+      "simpleSentence": {
+        "ja": "7時半に起きます。",
+        "kana": "しちじはんにおきます。",
+        "th": "ฉันตื่น 7 โมงครึ่ง",
+        "en": "I wake up at 7:30."
+      },
+      "contextSentence": {
+        "ja": "映画は4時半に終わりました。",
+        "kana": "えいがはよじはんにおわりました。",
+        "th": "หนังจบตอน 4 โมงครึ่ง",
+        "en": "The movie ended at 4:30."
+      }
+    },
+    "audioUrl": "はん",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "half / half past",
+    "japaneseEquivalent": "半",
+    "examples": [
+      {
+        "ja": "7時半に起きます。",
+        "kana": "しちじはんにおきます。",
+        "th": "ฉันตื่น 7 โมงครึ่ง",
+        "en": "I wake up at 7:30.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "映画は4時半に終わりました。",
+        "kana": "えいがはよじはんにおわりました。",
+        "th": "หนังจบตอน 4 โมงครึ่ง",
+        "en": "The movie ended at 4:30.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "半"
+    ]
+  },
+  {
+    "id": "n5-yuugata",
+    "jlptLevel": "N5",
+    "kanji": "夕方",
+    "kana": "ゆうがた",
+    "romaji": "yuugata",
+    "meaningTh": "ตอนเย็น / พลบค่ำ",
+    "meaningEn": "evening",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "夕方",
+        "kana": "ゆうがた",
+        "th": "ตอนเย็น",
+        "en": "evening"
+      },
+      "phrase": {
+        "ja": "夕方散歩する",
+        "kana": "ゆうがたさんぽする",
+        "th": "เดินเล่นตอนเย็น",
+        "en": "take a walk in the evening"
+      },
+      "simpleSentence": {
+        "ja": "夕方、雨が降りました。",
+        "kana": "ゆうがた、あめがふりました。",
+        "th": "ตอนเย็นฝนตก",
+        "en": "It rained in the evening."
+      },
+      "contextSentence": {
+        "ja": "夕方になると涼しくなります。",
+        "kana": "ゆうがたになるとすずしくなります。",
+        "th": "พอถึงตอนเย็นก็เย็นลง",
+        "en": "It gets cooler in the evening."
+      }
+    },
+    "audioUrl": "ゆうがた",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "evening",
+    "japaneseEquivalent": "夕方",
+    "examples": [
+      {
+        "ja": "夕方、雨が降りました。",
+        "kana": "ゆうがた、あめがふりました。",
+        "th": "ตอนเย็นฝนตก",
+        "en": "It rained in the evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夕方になると涼しくなります。",
+        "kana": "ゆうがたになるとすずしくなります。",
+        "th": "พอถึงตอนเย็นก็เย็นลง",
+        "en": "It gets cooler in the evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "夕",
+      "方"
+    ]
+  },
+  {
+    "id": "n5-hirumae",
+    "jlptLevel": "N5",
+    "kanji": "昼前",
+    "kana": "ひるまえ",
+    "romaji": "hirumae",
+    "meaningTh": "ก่อนเที่ยง / ใกล้เที่ยง",
+    "meaningEn": "late morning / almost noon",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "昼前",
+        "kana": "ひるまえ",
+        "th": "ก่อนเที่ยง",
+        "en": "late morning / almost noon"
+      },
+      "phrase": {
+        "ja": "昼前に出かける",
+        "kana": "ひるまえでかける",
+        "th": "ออกไปก่อนเที่ยง",
+        "en": "go out before noon"
+      },
+      "simpleSentence": {
+        "ja": "昼前に買い物に行きます。",
+        "kana": "ひるまえにかいものにいきます。",
+        "th": "ฉันจะไปซื้อของก่อนเที่ยง",
+        "en": "I will go shopping before noon."
+      },
+      "contextSentence": {
+        "ja": "昼前に仕事を終わらせたいです。",
+        "kana": "ひるまえにしごとをおわらせたいです。",
+        "th": "ฉันอยากทำงานให้เสร็จก่อนเที่ยง",
+        "en": "I want to finish work before noon."
+      }
+    },
+    "audioUrl": "ひるまえ",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "late morning / almost noon",
+    "japaneseEquivalent": "昼前",
+    "examples": [
+      {
+        "ja": "昼前に買い物に行きます。",
+        "kana": "ひるまえにかいものにいきます。",
+        "th": "ฉันจะไปซื้อของก่อนเที่ยง",
+        "en": "I will go shopping before noon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼前に仕事を終わらせたいです。",
+        "kana": "ひるまえにしごとをおわらせたいです。",
+        "th": "ฉันอยากทำงานให้เสร็จก่อนเที่ยง",
+        "en": "I want to finish work before noon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昼",
+      "前"
+    ]
+  },
+  {
+    "id": "n5-yonaka",
+    "jlptLevel": "N5",
+    "kanji": "夜中",
+    "kana": "よなか",
+    "romaji": "yonaka",
+    "meaningTh": "กลางคืน / ดึกๆ",
+    "meaningEn": "middle of the night",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "夜中",
+        "kana": "よなか",
+        "th": "กลางคืน",
+        "en": "middle of the night"
+      },
+      "phrase": {
+        "ja": "夜中に起きる",
+        "kana": "よなかにおきる",
+        "th": "ตื่นกลางดึก",
+        "en": "wake up in the middle of the night"
+      },
+      "simpleSentence": {
+        "ja": "夜中に電話が鳴りました。",
+        "kana": "よなかにでんわがなりました。",
+        "th": "มีโทรศัพท์ดังขึ้นกลางดึก",
+        "en": "The phone rang in the middle of the night."
+      },
+      "contextSentence": {
+        "ja": "夜中に勉強するのは体に悪いです。",
+        "kana": "よなかにべんきょうするのはからだにわるいです。",
+        "th": "การเรียนกลางดึกไม่ดีต่อสุขภาพ",
+        "en": "Studying in the middle of the night is bad for your health."
+      }
+    },
+    "audioUrl": "よなか",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "middle of the night",
+    "japaneseEquivalent": "夜中",
+    "examples": [
+      {
+        "ja": "夜中に電話が鳴りました。",
+        "kana": "よなかにでんわがなりました。",
+        "th": "มีโทรศัพท์ดังขึ้นกลางดึก",
+        "en": "The phone rang in the middle of the night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜中に勉強するのは体に悪いです。",
+        "kana": "よなかにべんきょうするのはからだにわるいです。",
+        "th": "การเรียนกลางดึกไม่ดีต่อสุขภาพ",
+        "en": "Studying in the middle of the night is bad for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "夜",
+      "中"
+    ]
+  },
+  {
+    "id": "n5-suujitsu",
+    "jlptLevel": "N5",
+    "kanji": "数日",
+    "kana": "すうじつ",
+    "romaji": "suujitsu",
+    "meaningTh": "ไม่กี่วัน / สองสามวัน",
+    "meaningEn": "a few days / several days",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "duration"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "数日",
+        "kana": "すうじつ",
+        "th": "ไม่กี่วัน",
+        "en": "a few days"
+      },
+      "phrase": {
+        "ja": "数日休む",
+        "kana": "すうじつやすむ",
+        "th": "พักผ่อนไม่กี่วัน",
+        "en": "rest for a few days"
+      },
+      "simpleSentence": {
+        "ja": "数日、雨が降り続きました。",
+        "kana": "すうじつ、あめがふりつづきました。",
+        "th": "ฝนตกหนักสองสามวัน",
+        "en": "It rained continuously for a few days."
+      },
+      "contextSentence": {
+        "ja": "数日で元気になります。",
+        "kana": "すうじつでげんきになります。",
+        "th": "อีกไม่กี่วันก็จะหายป่วย",
+        "en": "I will recover in a few days."
+      }
+    },
+    "audioUrl": "すうじつ",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "a few days / several days",
+    "japaneseEquivalent": "数日",
+    "examples": [
+      {
+        "ja": "数日、雨が降り続きました。",
+        "kana": "すうじつ、あめがふりつづきました。",
+        "th": "ฝนตกหนักสองสามวัน",
+        "en": "It rained continuously for a few days.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "数日で元気になります。",
+        "kana": "すうじつでげんきになります。",
+        "th": "อีกไม่กี่วันก็จะหายป่วย",
+        "en": "I will recover in a few days.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "数",
+      "日"
+    ]
+  },
+  {
+    "id": "n5-shibaraku",
+    "jlptLevel": "N5",
+    "kanji": "しばらく",
+    "kana": "しばらく",
+    "romaji": "shibaraku",
+    "meaningTh": "สักพัก / สักครู่ / นานแล้ว",
+    "meaningEn": "a while / some time / long time no see",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "duration"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "しばらく",
+        "kana": "しばらく",
+        "th": "สักพัก",
+        "en": "a while"
+      },
+      "phrase": {
+        "ja": "しばらく待つ",
+        "kana": "しばらくまつ",
+        "th": "รอสักพัก",
+        "en": "wait a while"
+      },
+      "simpleSentence": {
+        "ja": "しばらくお待ちください。",
+        "kana": "しばらくおまちください。",
+        "th": "กรุณารอสักครู่",
+        "en": "Please wait a moment."
+      },
+      "contextSentence": {
+        "ja": "しばらく会っていないですね。",
+        "kana": "しばらくあっていないですね。",
+        "th": "ไม่ได้เจอกันนานแล้วนะ",
+        "en": "We haven't met in a while, have we?"
+      }
+    },
+    "audioUrl": "しばらく",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "a while / some time / long time no see",
+    "japaneseEquivalent": "しばらく",
+    "examples": [
+      {
+        "ja": "しばらくお待ちください。",
+        "kana": "しばらくおまちください。",
+        "th": "กรุณารอสักครู่",
+        "en": "Please wait a moment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "しばらく会っていないですね。",
+        "kana": "しばらくあっていないですね。",
+        "th": "ไม่ได้เจอกันนานแล้วนะ",
+        "en": "We haven't met in a while, have we?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

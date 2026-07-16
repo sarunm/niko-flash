@@ -1,0 +1,572 @@
+[
+  {
+    "id": "n3-exp-01-omedetou",
+    "jlptLevel": "N3",
+    "kanji": "おめでとう",
+    "kana": "おめでとう",
+    "romaji": "omedetou",
+    "meaningTh": "ยินดีด้วย",
+    "meaningEn": "Congratulations",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "celebration"],
+    "hamburger": {
+      "word": {
+        "ja": "おめでとう",
+        "kana": "おめでとう",
+        "th": "ยินดีด้วย",
+        "en": "Congratulations"
+      },
+      "phrase": {
+        "ja": "おめでとうございます",
+        "kana": "おめでとうございます",
+        "th": "ยินดีด้วย (สุภาพ)",
+        "en": "Congratulations (polite)"
+      },
+      "simpleSentence": {
+        "ja": "誕生日おめでとう。",
+        "kana": "たんじょうびおめでとう。",
+        "th": "สุขสันต์วันเกิด",
+        "en": "Happy birthday."
+      },
+      "contextSentence": {
+        "ja": "試験に合格しておめでとうございます。",
+        "kana": "しけんにごうかくしておめでとうございます。",
+        "th": "ยินดีด้วยที่สอบผ่าน",
+        "en": "Congratulations on passing the exam."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-02-sumimasen",
+    "jlptLevel": "N3",
+    "kanji": "すみません",
+    "kana": "すみません",
+    "romaji": "sumimasen",
+    "meaningTh": "ขอโทษ / รบกวน",
+    "meaningEn": "Excuse me / Sorry",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "すみません",
+        "kana": "すみません",
+        "th": "ขอโทษ / รบกวน",
+        "en": "Excuse me / Sorry"
+      },
+      "phrase": {
+        "ja": "あ、すみません",
+        "kana": "あ、すみません",
+        "th": "อ๋อ ขอโทษ",
+        "en": "Oh, excuse me"
+      },
+      "simpleSentence": {
+        "ja": "すみません、駅はどこですか。",
+        "kana": "すみません、えきはどこですか。",
+        "th": "ขอโทษครับ/ค่ะ สถานีอยู่ที่ไหน",
+        "en": "Excuse me, where is the station?"
+      },
+      "contextSentence": {
+        "ja": "すみません、ちょっといいですか。",
+        "kana": "すみません、ちょっといいですか。",
+        "th": "รบกวนครับ/ค่ะ มีเวลาสักครู่ไหม",
+        "en": "Excuse me, do you have a moment?"
+      }
+    }
+  },
+  {
+    "id": "n3-exp-03-gomennasai",
+    "jlptLevel": "N3",
+    "kanji": "ごめんなさい",
+    "kana": "ごめんなさい",
+    "romaji": "gomen nasai",
+    "meaningTh": "ขอโทษ (สุภาพ)",
+    "meaningEn": "I'm sorry",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "apology"],
+    "hamburger": {
+      "word": {
+        "ja": "ごめんなさい",
+        "kana": "ごめんなさい",
+        "th": "ขอโทษ (สุภาพ)",
+        "en": "I'm sorry"
+      },
+      "phrase": {
+        "ja": "あ、ごめんなさい",
+        "kana": "あ、ごめんなさい",
+        "th": "อ๋อ ขอโทษ",
+        "en": "Oh, I'm sorry"
+      },
+      "simpleSentence": {
+        "ja": "ごめんなさい、遅れました。",
+        "kana": "ごめんなさい、おくれました。",
+        "th": "ขอโทษที่มาสาย",
+        "en": "I'm sorry, I'm late."
+      },
+      "contextSentence": {
+        "ja": "ごめんね、電話に出られなかった。",
+        "kana": "ごめんね、でんわにでられなかった。",
+        "th": "ขอโทษนะ ไม่รับสายโทรศัพท์",
+        "en": "Sorry, I couldn't answer the phone."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-04-arigatou",
+    "jlptLevel": "N3",
+    "kanji": "ありがとう",
+    "kana": "ありがとう",
+    "romaji": "arigatou",
+    "meaningTh": "ขอบคุณ",
+    "meaningEn": "Thank you",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "ありがとう",
+        "kana": "ありがとう",
+        "th": "ขอบคุณ",
+        "en": "Thank you"
+      },
+      "phrase": {
+        "ja": "ありがとうございます",
+        "kana": "ありがとうございます",
+        "th": "ขอบคุณ (สุภาพ)",
+        "en": "Thank you (polite)"
+      },
+      "simpleSentence": {
+        "ja": "手紙ありがとう。",
+        "kana": "てがみありがとう。",
+        "th": "ขอบคุณสำหรับจดหมาย",
+        "en": "Thank you for the letter."
+      },
+      "contextSentence": {
+        "ja": "いつも助けてくれてありがとう。",
+        "kana": "いつもたすけてくれてありがとう。",
+        "th": "ขอบคุณที่ช่วยเหลือฉันเสมอ",
+        "en": "Thank you for always helping me."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-05-onegaishimasu",
+    "jlptLevel": "N3",
+    "kanji": "お願いします",
+    "kana": "おねがいします",
+    "romaji": "onegaishimasu",
+    "meaningTh": "ขอร้อง / กรุณา",
+    "meaningEn": "Please / I request",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "polite", "request"],
+    "hamburger": {
+      "word": {
+        "ja": "お願いします",
+        "kana": "おねがいします",
+        "th": "ขอร้อง / กรุณา",
+        "en": "Please / I request"
+      },
+      "phrase": {
+        "ja": "よろしくお願いします",
+        "kana": "よろしくおねがいします",
+        "th": "ขอฝากเนื้อฝากตัว / ยินดีที่ได้รู้จัก",
+        "en": "Please treat me well / Nice to meet you"
+      },
+      "simpleSentence": {
+        "ja": "水をお願いします。",
+        "kana": "みずをおねがいします。",
+        "th": "ขอน้ำหน่อย",
+        "en": "Water, please."
+      },
+      "contextSentence": {
+        "ja": "これ、お願いします。",
+        "kana": "これ、おねがいします。",
+        "th": "ขออันนี้ครับ/ค่ะ",
+        "en": "I'll have this one, please."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-06-itadakimasu",
+    "jlptLevel": "N3",
+    "kanji": "いただきます",
+    "kana": "いただきます",
+    "romaji": "itadakimasu",
+    "meaningTh": "ขอรับประทาน (ก่อนกิน)",
+    "meaningEn": "Thanks for the meal (before eating)",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "eating"],
+    "hamburger": {
+      "word": {
+        "ja": "いただきます",
+        "kana": "いただきます",
+        "th": "ขอรับประทาน (ก่อนกิน)",
+        "en": "Thanks for the meal (before eating)"
+      },
+      "phrase": {
+        "ja": "それでは、いただきます",
+        "kana": "それでは、いただきます",
+        "th": "งั้น รับประทานนะ",
+        "en": "Well then, let's eat"
+      },
+      "simpleSentence": {
+        "ja": "毎日、いただきますと言います。",
+        "kana": "まいにち、いただきますといいます。",
+        "th": "ทุกวันพูดก่อนกินเป็นประจำ",
+        "en": "We say 'itadakimasu' every day."
+      },
+      "contextSentence": {
+        "ja": "みなさんで、いただきますと言いましょう。",
+        "kana": "みなさんで、いただきますといいましょう。",
+        "th": "มาพูดก่อนกินด้วยกันเถอะ",
+        "en": "Let's all say 'itadakimasu' together."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-07-gochisousama",
+    "jlptLevel": "N3",
+    "kanji": "ごちそうさま",
+    "kana": "ごちそうさま",
+    "romaji": "gochisousama",
+    "meaningTh": "ขอบคุณสำหรับอาหาร (หลังกิน)",
+    "meaningEn": "Thank you for the meal (after eating)",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "eating"],
+    "hamburger": {
+      "word": {
+        "ja": "ごちそうさま",
+        "kana": "ごちそうさま",
+        "th": "ขอบคุณสำหรับอาหาร (หลังกิน)",
+        "en": "Thank you for the meal (after eating)"
+      },
+      "phrase": {
+        "ja": "ごちそうさまでした",
+        "kana": "ごちそうさまでした",
+        "th": "ขอบคุณสำหรับอาหาร (ยืนยัน สุภาพ)",
+        "en": "Thank you for the meal (polite)"
+      },
+      "simpleSentence": {
+        "ja": "今日はごちそうさまです。",
+        "kana": "きょうはごちそうさまです。",
+        "th": "วันนี้ขอบคุณสำหรับอาหาร",
+        "en": "Thank you for the meal today."
+      },
+      "contextSentence": {
+        "ja": "ごちそうさまでした。とても美味しかったです。",
+        "kana": "ごちそうさまでした。とてもおいしかったです。",
+        "th": "ขอบคุณสำหรับอาหาร อร่อยมาก",
+        "en": "Thank you for the meal. It was very delicious."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-08-otsukaresama",
+    "jlptLevel": "N3",
+    "kanji": "お疲れ様",
+    "kana": "おつかれさま",
+    "romaji": "otsukaresama",
+    "meaningTh": "ขอบใจที่เหนื่อย",
+    "meaningEn": "Thank you for your hard work",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "お疲れ様",
+        "kana": "おつかれさま",
+        "th": "ขอบใจที่เหนื่อย",
+        "en": "Thank you for your hard work"
+      },
+      "phrase": {
+        "ja": "お疲れ様です",
+        "kana": "おつかれさまです",
+        "th": "สวัสดีตอนเย็น (ที่ทำงาน)",
+        "en": "Hello (at work) / Thanks for your hard work"
+      },
+      "simpleSentence": {
+        "ja": "今日はお疲れ様でした。",
+        "kana": "きょうはおつかれさまでした。",
+        "th": "วันนี้ขอบใจที่เหนื่อยมาก",
+        "en": "Thanks for your hard work today."
+      },
+      "contextSentence": {
+        "ja": "お疲れ様です。一緒に帰りませんか。",
+        "kana": "おつかれさまです。いっしょにかえりませんか。",
+        "th": "เหนื่อยมากเลย กลับด้วยกันไหม",
+        "en": "You must be tired. Shall we go home together?"
+      }
+    }
+  },
+  {
+    "id": "n3-exp-09-sakinishitsureishimasu",
+    "jlptLevel": "N3",
+    "kanji": "お先に失礼します",
+    "kana": "おさきにしつれいします",
+    "romaji": "osaki ni shitsurei shimasu",
+    "meaningTh": "ขอตัวก่อนนะ",
+    "meaningEn": "Excuse me for leaving before you",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "work", "leaving"],
+    "hamburger": {
+      "word": {
+        "ja": "お先に失礼します",
+        "kana": "おさきにしつれいします",
+        "th": "ขอตัวก่อนนะ",
+        "en": "Excuse me for leaving before you"
+      },
+      "phrase": {
+        "ja": "お先に",
+        "kana": "おさきに",
+        "th": "ขอไปก่อนนะ",
+        "en": "Leaving before you"
+      },
+      "simpleSentence": {
+        "ja": "お先に失礼します。",
+        "kana": "おさきにしつれいします。",
+        "th": "ขอตัวก่อนนะ",
+        "en": "Excuse me for leaving first."
+      },
+      "contextSentence": {
+        "ja": "お疲れ様です。お先に失礼します。",
+        "kana": "おつかれさまです。おさきにしつれいします。",
+        "th": "ขอบใจที่เหนื่อย ฉันขอตัวก่อนนะ",
+        "en": "Thanks for your hard work. I'll be leaving now."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-10-ogenkidesuka",
+    "jlptLevel": "N3",
+    "kanji": "お元気ですか",
+    "kana": "おげんきですか",
+    "romaji": "ogenki desu ka",
+    "meaningTh": "สบายดีไหม",
+    "meaningEn": "How are you?",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "well-being"],
+    "hamburger": {
+      "word": {
+        "ja": "お元気ですか",
+        "kana": "おげんきですか",
+        "th": "สบายดีไหม",
+        "en": "How are you?"
+      },
+      "phrase": {
+        "ja": "お元気？",
+        "kana": "おげんき？",
+        "th": "สบายดีมั้ย",
+        "en": "How are you? (casual)"
+      },
+      "simpleSentence": {
+        "ja": "久しぶりですね。お元気ですか。",
+        "kana": "ひさしぶりですね。おげんきですか。",
+        "th": "นานที่ได้เจอ สบายดีไหม",
+        "en": "Long time no see. How are you?"
+      },
+      "contextSentence": {
+        "ja": "お元気ですか。私は元気です。",
+        "kana": "おげんきですか。わたしはげんきです。",
+        "th": "สบายดีไหม? ฉันสบายดี",
+        "en": "How are you? I'm fine."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-11-hajimemashite",
+    "jlptLevel": "N3",
+    "kanji": "初めまして",
+    "kana": "はじめまして",
+    "romaji": "hajimemashite",
+    "meaningTh": "ยินดีที่ได้รู้จัก",
+    "meaningEn": "Nice to meet you",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "first-meeting"],
+    "hamburger": {
+      "word": {
+        "ja": "初めまして",
+        "kana": "はじめまして",
+        "th": "ยินดีที่ได้รู้จัก",
+        "en": "Nice to meet you"
+      },
+      "phrase": {
+        "ja": "初めまして、〇〇です",
+        "kana": "はじめまして、〇〇です",
+        "th": "ยินดีที่ได้รู้จัก ฉันชื่อ...",
+        "en": "Nice to meet you, I'm ___"
+      },
+      "simpleSentence": {
+        "ja": "初めまして、田中です。",
+        "kana": "はじめまして、たなかです。",
+        "th": "ยินดีที่ได้รู้จัก ฉันชื่อทานากะ",
+        "en": "Nice to meet you, I'm Tanaka."
+      },
+      "contextSentence": {
+        "ja": "初めまして。どうぞよろしくお願いします。",
+        "kana": "はじめまして。どうぞよろしくおねがいします。",
+        "th": "ยินดีที่ได้รู้จัก ขอฝากเนื้อฝากตัวด้วย",
+        "en": "Nice to meet you. Pleased to make your acquaintance."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-12-yoroshikonegaishimasu",
+    "jlptLevel": "N3",
+    "kanji": "よろしくお願いします",
+    "kana": "よろしくおねがいします",
+    "romaji": "yoroshiku onegaishimasu",
+    "meaningTh": "ขอฝากเนื้อฝากตัว",
+    "meaningEn": "Please treat me well / I'm in your care",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "よろしくお願いします",
+        "kana": "よろしくおねがいします",
+        "th": "ขอฝากเนื้อฝากตัว",
+        "en": "Please treat me well"
+      },
+      "phrase": {
+        "ja": "よろしく",
+        "kana": "よろしく",
+        "th": "ขอฝากเนื้อฝากตัว (ไม่เป็นทางการ)",
+        "en": "Please treat me well (casual)"
+      },
+      "simpleSentence": {
+        "ja": "これからよろしくお願いします。",
+        "kana": "これからよろしくおねがいします。",
+        "th": "ขอฝากเนื้อฝากตัวต่อไป",
+        "en": "I look forward to working with you."
+      },
+      "contextSentence": {
+        "ja": "今日はよろしくお願いします。",
+        "kana": "きょうはよろしくおねがいします。",
+        "th": "วันนี้ขอฝากเนื้อฝากตัว",
+        "en": "Please take care of me today."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-13-ohisashiburidesu",
+    "jlptLevel": "N3",
+    "kanji": "お久しぶりです",
+    "kana": "おひさしぶりです",
+    "romaji": "ohisashiburi desu",
+    "meaningTh": "ไม่ได้เจอกันนานเลย",
+    "meaningEn": "Long time no see",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "reunion"],
+    "hamburger": {
+      "word": {
+        "ja": "お久しぶりです",
+        "kana": "おひさしぶりです",
+        "th": "ไม่ได้เจอกันนานเลย",
+        "en": "Long time no see"
+      },
+      "phrase": {
+        "ja": "お久しぶり",
+        "kana": "おひさしぶり",
+        "th": "ไม่ได้เจอกันนาน (ไม่เป็นทางการ)",
+        "en": "Long time no see (casual)"
+      },
+      "simpleSentence": {
+        "ja": "お久しぶりです。元気でしたか。",
+        "kana": "おひさしぶりです。げんきでしたか。",
+        "th": "ไม่ได้เจอกันนาน สบายดีมั้ย",
+        "en": "Long time no see. How have you been?"
+      },
+      "contextSentence": {
+        "ja": "お久しぶりです。お変わりありませんか。",
+        "kana": "おひさしぶりです。かわりありませんか。",
+        "th": "ไม่ได้เจอกันนาน เป็นยังไงบ้าง",
+        "en": "Long time no see. How have you been?"
+      }
+    }
+  },
+  {
+    "id": "n3-exp-14-oikitsukete",
+    "jlptLevel": "N3",
+    "kanji": "お気をつけて",
+    "kana": "おきをつけて",
+    "romaji": "oki o tsukete",
+    "meaningTh": "ระวังตัวด้วย / เดินทางปลอดภัย",
+    "meaningEn": "Take care (when someone leaves)",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "leaving", "care"],
+    "hamburger": {
+      "word": {
+        "ja": "お気をつけて",
+        "kana": "おきをつけて",
+        "th": "ระวังตัวด้วย / เดินทางปลอดภัย",
+        "en": "Take care (when someone leaves)"
+      },
+      "phrase": {
+        "ja": "お気をつけて帰ってください",
+        "kana": "おきをつえてかえってください",
+        "th": "กลับบ้านด้วยความระวังตัว",
+        "en": "Please go home carefully"
+      },
+      "simpleSentence": {
+        "ja": "お気をつけて。",
+        "kana": "おきをつけて。",
+        "th": "ระวังตัวด้วย / เดินทางปลอดภัย",
+        "en": "Take care."
+      },
+      "contextSentence": {
+        "ja": "さようなら、お気をつけて。",
+        "kana": "さようなら、おきをつけて。",
+        "th": "ลาก่อน เดินทางปลอดภัยนะ",
+        "en": "Goodbye, take care."
+      }
+    }
+  },
+  {
+    "id": "n3-exp-15-odaijini",
+    "jlptLevel": "N3",
+    "kanji": "お大事に",
+    "kana": "おだいじに",
+    "romaji": "odaiji ni",
+    "meaningTh": "ขอให้หายเร็วๆ / ดูแลตัวเองด้วย",
+    "meaningEn": "Get well soon / Take care of yourself",
+    "partOfSpeech": "expression",
+    "category": "conversation",
+    "tags": ["everyday", "greeting", "health", "care"],
+    "hamburger": {
+      "word": {
+        "ja": "お大事に",
+        "kana": "おだいじに",
+        "th": "ขอให้หายเร็วๆ / ดูแลตัวเองด้วย",
+        "en": "Get well soon / Take care of yourself"
+      },
+      "phrase": {
+        "ja": "お大事にしてください",
+        "kana": "おだいじにしてください",
+        "th": "ขอให้หายเร็วๆนะ",
+        "en": "Please take care of yourself"
+      },
+      "simpleSentence": {
+        "ja": "お大事に。",
+        "kana": "おだいじに。",
+        "th": "ขอให้หายเร็วๆ",
+        "en": "Get well soon."
+      },
+      "contextSentence": {
+        "ja": "風邪をひいたんですね。お大事に。",
+        "kana": "かぜをひいたんですね。おだいじに。",
+        "th": "คุณเป็นหัดสินะ ขอให้หายเร็วๆ",
+        "en": "You caught a cold. Get well soon."
+      }
+    }
+  }
+]

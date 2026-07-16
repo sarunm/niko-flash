@@ -1,0 +1,964 @@
+[
+  {
+    "id": "n3-shouhin",
+    "jlptLevel": "N3",
+    "kanji": "商品",
+    "kana": "しょうひん",
+    "romaji": "shōhin",
+    "meaningTh": "สินค้า",
+    "meaningEn": "goods / product",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["store", "product", "merchandise"],
+    "hamburger": {
+      "word": {
+        "ja": "商品",
+        "kana": "しょうひん",
+        "th": "สินค้า",
+        "en": "goods / product"
+      },
+      "phrase": {
+        "ja": "商品を選ぶ",
+        "kana": "しょうひんをえらぶ",
+        "th": "เลือกสินค้า",
+        "en": "choose a product"
+      },
+      "simpleSentence": {
+        "ja": "この商品はいいです。",
+        "kana": "このしょうひんはいいです。",
+        "th": "สินค้าชิ้นนี้ดี",
+        "en": "This product is good."
+      },
+      "contextSentence": {
+        "ja": "この店にはいろいろな商品があります。",
+        "kana": "このみせにはいろいろなしょうひんがあります。",
+        "th": "ร้านนี้มีสินค้าหลากหลายชนิด",
+        "en": "This shop has various products."
+      }
+    },
+    "audioUrl": "しょうひん",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "goods / product",
+    "japaneseEquivalent": "商品",
+    "examples": [
+      {
+        "ja": "この店の商品は安いです。",
+        "kana": "このみせのしょうひんはやすいです。",
+        "th": "สินค้าที่ร้านนี้ราคาถูก",
+        "en": "The products at this shop are cheap.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ネットで商品を買いました。",
+        "kana": "ネットでしょうひんをかいました。",
+        "th": "ซื้อสินค้าผ่านเน็ต",
+        "en": "I bought a product online.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "商",
+      "品"
+    ]
+  },
+  {
+    "id": "n3-zaiko",
+    "jlptLevel": "N3",
+    "kanji": "在庫",
+    "kana": "ざいこ",
+    "romaji": "zaiko",
+    "meaningTh": "สต็อก / สินค้าคงคลัง",
+    "meaningEn": "stock / inventory",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["store", "stock", "inventory"],
+    "hamburger": {
+      "word": {
+        "ja": "在庫",
+        "kana": "ざいこ",
+        "th": "สต็อก / สินค้าคงคลัง",
+        "en": "stock / inventory"
+      },
+      "phrase": {
+        "ja": "在庫を確認する",
+        "kana": "ざいこをかくにんする",
+        "th": "ตรวจสอบสต็อก",
+        "en": "check the stock"
+      },
+      "simpleSentence": {
+        "ja": "この商品には在庫があります。",
+        "kana": "このしょうひんにはざいこがあります。",
+        "th": "สินค้าชิ้นนี้มีสต็อก",
+        "en": "This product is in stock."
+      },
+      "contextSentence": {
+        "ja": "すみません、この色の在庫はありますか。",
+        "kana": "すみません、このいろのざいこはありますか。",
+        "th": "ขอโทษนะ มีสต็อกสีนี้ไหม",
+        "en": "Excuse me, do you have this colour in stock?"
+      }
+    },
+    "audioUrl": "ざいこ",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "stock / inventory",
+    "japaneseEquivalent": "在庫",
+    "examples": [
+      {
+        "ja": "在庫があれば注文できます。",
+        "kana": "ざいこがあればちゅうもんできます。",
+        "th": "ถ้ามีสต็อกก็สั่งได้",
+        "en": "You can order if it's in stock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "在庫がなくなりました。",
+        "kana": "ざいこがなくなりました。",
+        "th": "สต็อกหมดแล้ว",
+        "en": "The stock has run out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "在",
+      "庫"
+    ]
+  },
+  {
+    "id": "n3-urikire",
+    "jlptLevel": "N3",
+    "kanji": "売り切れ",
+    "kana": "うりぎれ",
+    "romaji": "urikire",
+    "meaningTh": "ขายหมด / หมดสต็อก",
+    "meaningEn": "sold out",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["store", "stock", "availability"],
+    "hamburger": {
+      "word": {
+        "ja": "売り切れ",
+        "kana": "うりぎれ",
+        "th": "ขายหมด / หมดสต็อก",
+        "en": "sold out"
+      },
+      "phrase": {
+        "ja": "売り切れになる",
+        "kana": "うりぎれになる",
+        "th": "หมดสต็อก",
+        "en": "become sold out"
+      },
+      "simpleSentence": {
+        "ja": "あのパンは売り切れです。",
+        "kana": "あのぱんはうりぎれです。",
+        "th": "ขนมปังร้านนั้นหมดแล้ว",
+        "en": "That bread is sold out."
+      },
+      "contextSentence": {
+        "ja": "セールの日に行ったら、もう売り切れていました。",
+        "kana": "セールのひにいったら、もううりぎれていました。",
+        "th": "ไปวันลดราคา แต่หมดแล้ว",
+        "en": "I went on the day of the sale, but it was already sold out."
+      }
+    },
+    "audioUrl": "うりぎれ",
+    "emoji": "❌",
+    "source": "generated",
+    "wordEn": "sold out",
+    "japaneseEquivalent": "売り切れ",
+    "examples": [
+      {
+        "ja": "人気のチケットはすぐに売り切れた。",
+        "kana": "にんきのチケットはすぐにうりぎれた。",
+        "th": "ต๋ัวยนิยมหมดเร็วมาก",
+        "en": "The popular tickets sold out immediately.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの店のランチはいつも売り切れです。",
+        "kana": "あのみせのランチはいつもうりぎれです。",
+        "th": "อาหารกลางวันร้านนั้นมักจะหมดเสมอ",
+        "en": "Lunch at that restaurant is always sold out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "売",
+      "切"
+    ]
+  },
+  {
+    "id": "n3-nedan",
+    "jlptLevel": "N3",
+    "kanji": "値段",
+    "kana": "ねだん",
+    "romaji": "nedan",
+    "meaningTh": "ราคา",
+    "meaningEn": "price",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["price", "cost", "money"],
+    "hamburger": {
+      "word": {
+        "ja": "値段",
+        "kana": "ねだん",
+        "th": "ราคา",
+        "en": "price"
+      },
+      "phrase": {
+        "ja": "値段が安い",
+        "kana": "ねだんがやすい",
+        "th": "ราคาถูก",
+        "en": "the price is cheap"
+      },
+      "simpleSentence": {
+        "ja": "この値段は高すぎます。",
+        "kana": "このねだんはたかすぎます。",
+        "th": "ราคานี้แพงเกินไป",
+        "en": "This price is too expensive."
+      },
+      "contextSentence": {
+        "ja": "値段を比べて、安い店で買いました。",
+        "kana": "ねだんをくらべて、やすいみせでかいました。",
+        "th": "เปรียบเทียบราคาแล้วซื้อที่ร้านที่ถูกกว่า",
+        "en": "I compared the prices and bought at a cheaper shop."
+      }
+    },
+    "audioUrl": "ねだん",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "price",
+    "japaneseEquivalent": "値段",
+    "examples": [
+      {
+        "ja": "この店の値段は手ごろです。",
+        "kana": "このみせのねだんはてごろです。",
+                "th": "ราคาที่ร้านนี้ไม่แพงมาก",
+        "en": "The prices at this shop are reasonable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "値段が下がったので買いました。",
+        "kana": "ねだんがさがったのでかいました。",
+        "th": "ราคาลดลงเลยซื้อ",
+        "en": "The price dropped, so I bought it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "値",
+      "段"
+    ]
+  },
+  {
+    "id": "n3-waribiki",
+    "jlptLevel": "N3",
+    "kanji": "割引",
+    "kana": "わりびき",
+    "romaji": "waribiki",
+    "meaningTh": "ส่วนลด",
+    "meaningEn": "discount",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "shopping",
+    "tags": ["discount", "sale", "price"],
+    "hamburger": {
+      "word": {
+        "ja": "割引",
+        "kana": "わりびき",
+        "th": "ส่วนลด",
+        "en": "discount"
+      },
+      "phrase": {
+        "ja": "割引をする",
+        "kana": "わりびきをする",
+        "th": "ลดราคา",
+        "en": "give a discount"
+      },
+      "simpleSentence": {
+        "ja": "この商品は割引中です。",
+        "kana": "このしょうひんはわりびきちゅうです。",
+        "th": "สินค้าชิ้นนี้กำลังลดราคา",
+        "en": "This product is currently on discount."
+      },
+      "contextSentence": {
+        "ja": "会員になると、いつも割引が使えます。",
+        "kana": "かいいんになると、いつもわりびきがつかえます。",
+        "th": "เป็นสมาชิกแล้วใช้ส่วนลดได้ตลอด",
+        "en": "Once you become a member, you can always use the discount."
+      }
+    },
+    "audioUrl": "わりびき",
+    "emoji": "🏷️",
+    "source": "generated",
+    "wordEn": "discount",
+    "japaneseEquivalent": "割引",
+    "examples": [
+      {
+        "ja": "割引セールをやっています。",
+        "kana": "わりびきセールをやっています。",
+        "th": "กำลังจัดลดราคา",
+        "en": "We are having a discount sale.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "値段が二割引になりました。",
+        "kana": "ねだんがにわりびきになりました。",
+        "th": "ราคาลด 20%",
+        "en": "The price became 20% off.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "割",
+      "引"
+    ]
+  },
+  {
+    "id": "n3-se-ru",
+    "jlptLevel": "N3",
+    "kanji": "セール",
+    "kana": "セール",
+    "romaji": "sēru",
+    "meaningTh": "ลดราคา / แฮงเอาท์",
+    "meaningEn": "sale",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["sale", "discount", "event"],
+    "hamburger": {
+      "word": {
+        "ja": "セール",
+        "kana": "セール",
+        "th": "ลดราคา",
+        "en": "sale"
+      },
+      "phrase": {
+        "ja": "セールを行う",
+        "kana": "セールをおこなう",
+        "th": "จัดลดราคา",
+        "en": "hold a sale"
+      },
+      "simpleSentence": {
+        "ja": "あの店でセールをしています。",
+        "kana": "あのみせでセールをしています。",
+        "th": "ร้านนั้นกำลังลดราคาอยู่",
+        "en": "That shop is having a sale."
+      },
+      "contextSentence": {
+        "ja": "夏のセールで安くてかばんを買いました。",
+                "kana": "なつのセールでやすくてかばんをかいました。",
+        "th": "ช่วงลดราคาฤดูร้อนซื้อกระเป๋าถูกๆ",
+        "en": "I bought a cheap bag during the summer sale."
+      }
+    },
+    "audioUrl": "セール",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "sale",
+    "japaneseEquivalent": "セール",
+    "examples": [
+      {
+        "ja": "冬のセールが始まりました。",
+        "kana": "ふゆのセールがはじまりました。",
+        "th": "ลดราคาฤดูหนาวเริ่มขึ้นแล้ว",
+        "en": "The winter sale has started.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "セールでたくさん買いました。",
+        "kana": "セールでたくさんかいました。",
+        "th": "ซื้อเยอะในช่วงลดราคา",
+        "en": "I bought a lot during the sale.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-reji",
+    "jlptLevel": "N3",
+    "kanji": "レジ",
+    "kana": "レジ",
+    "romaji": "reji",
+    "meaningTh": "เคาน์เตอร์คิดเงิน",
+    "meaningEn": "cashier / register / checkout",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["cashier", "checkout", "payment"],
+    "hamburger": {
+      "word": {
+        "ja": "レジ",
+        "kana": "レジ",
+        "th": "เคาน์เตอร์คิดเงิน",
+        "en": "cashier / register"
+      },
+      "phrase": {
+        "ja": "レジに並ぶ",
+        "kana": "レジにならぶ",
+        "th": "ต่อแถวที่เคาน์เตอร์คิดเงิน",
+        "en": "line up at the register"
+      },
+      "simpleSentence": {
+        "ja": "レジで支払います。",
+        "kana": "レジではらいます。",
+        "th": "จ่ายที่เคาน์เตอร์คิดเงิน",
+        "en": "I'll pay at the register."
+      },
+      "contextSentence": {
+        "ja": "レジに長い列ができていたので、別の店に行きました。",
+        "kana": "レジにながいれつができていたので、べつのみせにいきました。",
+        "th": "มีคิวยาวมากที่เคาน์เตอร์คิดเงินเลยไปอีกร้าน",
+        "en": "There was a long queue at the register, so I went to another shop."
+      }
+    },
+    "audioUrl": "レジ",
+    "emoji": "🧾",
+    "source": "generated",
+    "wordEn": "cashier / register",
+    "japaneseEquivalent": "レジ",
+    "examples": [
+      {
+        "ja": "レジでクレジットカードを使いました。",
+        "kana": "レジでクレジットカードをつかいました。",
+        "th": "ใช้บัตรเครดิตที่เคาน์เตอร์คิดเงิน",
+        "en": "I used a credit card at the register.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レジが空いたら呼んでください。",
+        "kana": "レジがあいたらよんでください。",
+        "th": "เมื่อเคาน์เตอร์คิดเงินว่างให้โทรมาเรียกนะ",
+        "en": "Please call me when a register opens up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-kurejitto-ka-do",
+    "jlptLevel": "N3",
+    "kanji": "クレジットカード",
+    "kana": "クレジットカード",
+    "romaji": "kurejitto kādo",
+    "meaningTh": "บัตรเครดิต",
+    "meaningEn": "credit card",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["payment", "card", "money"],
+    "hamburger": {
+      "word": {
+        "ja": "クレジットカード",
+        "kana": "クレジットカード",
+        "th": "บัตรเครดิต",
+        "en": "credit card"
+      },
+      "phrase": {
+        "ja": "クレジットカードで払う",
+        "kana": "クレジットカードではらう",
+        "th": "จ่ายด้วยบัตรเครดิต",
+        "en": "pay with a credit card"
+      },
+      "simpleSentence": {
+        "ja": "ここはクレジットカードが使えます。",
+        "kana": "ここはクレジットカードがつかえます。",
+        "th": "ที่นี่ใช้บัตรเครดิตได้",
+        "en": "You can use credit cards here."
+      },
+      "contextSentence": {
+        "ja": "現金よりクレジットカードで払うほうが便利です。",
+        "kana": "げんきんよりクレジットカードではらうほうがべんりです。",
+        "th": "จ่ายด้วยบัตรเครดิตสะดวกกว่าเงินสด",
+        "en": "Paying with a credit card is more convenient than cash."
+      }
+    },
+    "audioUrl": "クレジットカード",
+    "emoji": "💳",
+    "source": "generated",
+    "wordEn": "credit card",
+    "japaneseEquivalent": "クレジットカード",
+    "examples": [
+      {
+        "ja": "クレジットカードを作りました。",
+        "kana": "クレジットカードをつくりました。",
+        "th": "ทำบัตรเครดิตแล้ว",
+        "en": "I got a credit card.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この店ではクレジットカードが使えない。",
+        "kana": "このみせではクレジットカードがつかえない。",
+        "th": "ที่ร้านนี้ใช้บัตรเครดิตไม่ได้",
+        "en": "You can't use credit cards at this shop.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-genkin",
+    "jlptLevel": "N3",
+    "kanji": "現金",
+    "kana": "げんきん",
+    "romaji": "genkin",
+    "meaningTh": "เงินสด",
+    "meaningEn": "cash",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["cash", "payment", "money"],
+    "hamburger": {
+      "word": {
+        "ja": "現金",
+        "kana": "げんきん",
+        "th": "เงินสด",
+        "en": "cash"
+      },
+      "phrase": {
+        "ja": "現金で払う",
+        "kana": "げんきんではらう",
+        "th": "จ่ายเงินสด",
+        "en": "pay in cash"
+      },
+      "simpleSentence": {
+        "ja": "現金しか使えません。",
+        "kana": "げんきんしかつかえません。",
+        "th": "ใช้ได้แค่เงินสด",
+        "en": "I can only use cash."
+      },
+      "contextSentence": {
+        "ja": "現金を持っていなかったので、近くのATMで下ろしました。",
+        "kana": "げんきんをもっていなかったので、ちかくのATMでおろしました。",
+        "th": "ไม่มีเงินสดเลยไปกดตู้ ATM แถวนั้น",
+        "en": "I didn't have cash, so I withdrew some at a nearby ATM."
+      }
+    },
+    "audioUrl": "げんきん",
+    "emoji": "💴",
+    "source": "generated",
+    "wordEn": "cash",
+    "japaneseEquivalent": "現金",
+    "examples": [
+      {
+        "ja": "現金払いにします。",
+        "kana": "げんきんばらいにします。",
+        "th": "จะจ่ายเงินสด",
+        "en": "I'll pay in cash.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "現金がありますか。",
+        "kana": "げんきんがありますか。",
+        "th": "มีเงินสดไหม",
+        "en": "Do you have cash?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "現",
+      "金"
+    ]
+  },
+  {
+    "id": "n3-otsuri",
+    "jlptLevel": "N3",
+    "kanji": "おつり",
+    "kana": "おつり",
+    "romaji": "otsuri",
+    "meaningTh": "เงินทอน",
+    "meaningEn": "change",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": ["change", "cash", "payment"],
+    "hamburger": {
+      "word": {
+        "ja": "おつり",
+        "kana": "おつり",
+        "th": "เงินทอน",
+        "en": "change"
+      },
+      "phrase": {
+        "ja": "おつりをもらう",
+        "kana": "おつりをもらう",
+        "th": "รับเงินทอน",
+        "en": "receive change"
+      },
+      "simpleSentence": {
+        "ja": "おつりはもらいます。",
+        "kana": "おつりはもらいます。",
+        "th": "รับเงินทอนนะ",
+        "en": "I'll take my change."
+      },
+      "contextSentence": {
+        "ja": "千円で払ったら、おつりが六百円でした。",
+        "kana": "せんえんではらったら、おつりがろっぴゃくえんでした。",
+                "th": "จ่ายพันเยน ได้ทอนหกร้อยเยน",
+        "en": "I paid with 1000 yen, and the change was 600 yen."
+      }
+    },
+    "audioUrl": "おつり",
+    "emoji": "🪙",
+    "source": "generated",
+    "wordEn": "change",
+    "japaneseEquivalent": "おつり",
+    "examples": [
+      {
+        "ja": "おつりを確認しました。",
+        "kana": "おつりをかくにんしました。",
+        "th": "เช็คเงินทอนแล้ว",
+        "en": "I checked the change.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おつりはいりません。",
+        "kana": "おつりはいりません。",
+        "th": "ไม่เอาเงินทอน",
+        "en": "I don't need the change.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-henkin",
+    "jlptLevel": "N3",
+    "kanji": "返金",
+    "kana": "へんきん",
+    "romaji": "henkin",
+    "meaningTh": "เงินคืน / การคืนเงิน",
+    "meaningEn": "refund",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "shopping",
+    "tags": ["refund", "return", "money"],
+    "hamburger": {
+      "word": {
+        "ja": "返金",
+        "kana": "へんきん",
+        "th": "เงินคืน / การคืนเงิน",
+        "en": "refund"
+      },
+      "phrase": {
+        "ja": "返金を受ける",
+        "kana": "へんきんをうける",
+        "th": "รับเงินคืน",
+        "en": "receive a refund"
+      },
+      "simpleSentence": {
+        "ja": "返金してください。",
+        "kana": "へんきんしてください。",
+        "th": "ขอเงินคืนครับ",
+        "en": "Please refund this."
+      },
+      "contextSentence": {
+        "ja": "商品が壊れていたので、返金の手続きをしました。",
+        "kana": "しょうひんがこわれていたので、へんきんのつづきをしました。",
+        "th": "สินค้าพังเลยทำเรื่องขอเงินคืน",
+        "en": "The product was broken, so I went through the refund procedure."
+      }
+    },
+    "audioUrl": "へんきん",
+    "emoji": "↩️",
+    "source": "generated",
+    "wordEn": "refund",
+    "japaneseEquivalent": "返金",
+    "examples": [
+      {
+        "ja": "クレジットカードに戻って返金されます。",
+        "kana": "クレジットカードにもどってへんきんされます。",
+        "th": "จะคืนเงินเข้าบัตรเครดิต",
+        "en": "The refund will be credited to your card.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試着だけなら返金できます。",
+        "kana": "しちゃくだけならへんきんできます。",
+        "th": "แค่ลองตัวก็คืนเงินได้",
+        "en": "It can be refunded if you only tried it on.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "返",
+      "金"
+    ]
+  },
+  {
+    "id": "n3-kounyuu",
+    "jlptLevel": "N3",
+    "kanji": "購入",
+    "kana": "こうにゅう",
+    "romaji": "kōnyū",
+    "meaningTh": "การซื้อ",
+    "meaningEn": "purchase",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "shopping",
+    "tags": ["purchase", "buy", "shopping"],
+    "hamburger": {
+      "word": {
+        "ja": "購入",
+        "kana": "こうにゅう",
+        "th": "การซื้อ",
+        "en": "purchase"
+      },
+      "phrase": {
+        "ja": "購入する",
+        "kana": "こうにゅうする",
+        "th": "ซื้อ",
+        "en": "purchase"
+      },
+      "simpleSentence": {
+        "ja": "新しいパソコンを購入しました。",
+        "kana": "あたらしいパソコンをこうにゅうしました。",
+        "th": "ซื้อคอมพิวเตอร์เครื่องใหม่",
+        "en": "I purchased a new computer."
+      },
+      "contextSentence": {
+        "ja": "ネットでの購入は手軽ですが、品質を確かめられません。",
+        "kana": "ネットでのこうにゅうはてがるですが、ひんしつをたしきめられません。",
+        "th": "การซื้อผ่านเน็ตสะดวกดีแต่เช็คคุณภาพไม่ได้",
+        "en": "Online purchases are convenient, but you can't check the quality."
+      }
+    },
+    "audioUrl": "こうにゅう",
+    "emoji": "🛍️",
+    "source": "generated",
+    "wordEn": "purchase",
+    "japaneseEquivalent": "購入",
+    "examples": [
+      {
+        "ja": "この商品はオンラインで購入できます。",
+        "kana": "このしょうひんはオンラインでこうにゅうできます。",
+        "th": "สินค้าชิ้นนี้ซื้อผ่านออนไลน์ได้",
+        "en": "This product can be purchased online.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "購入の前に説明を聞きました。",
+        "kana": "こうにゅうのまえにせつめいをききました。",
+                "th": "ก่อนซื้อฟังคำอธิบายก่อน",
+        "en": "I listened to the explanation before purchasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "購",
+      "入"
+    ]
+  },
+  {
+    "id": "n3-chuumon",
+    "jlptLevel": "N3",
+    "kanji": "注文",
+    "kana": "ちゅうもん",
+    "romaji": "chūmon",
+    "meaningTh": "การสั่ง / สั่งซื้อ",
+    "meaningEn": "order",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "shopping",
+    "tags": ["order", "delivery", "restaurant"],
+    "hamburger": {
+      "word": {
+        "ja": "注文",
+        "kana": "ちゅうもん",
+        "th": "การสั่ง / สั่งซื้อ",
+        "en": "order"
+      },
+      "phrase": {
+        "ja": "注文をする",
+        "kana": "ちゅうもんをする",
+        "th": "สั่ง / สั่งซื้อ",
+        "en": "place an order"
+      },
+      "simpleSentence": {
+        "ja": "ピザを注文しました。",
+        "kana": "ピザをちゅうもんしました。",
+        "th": "สั่งพิซซ่าแล้ว",
+        "en": "I ordered a pizza."
+      },
+      "contextSentence": {
+        "ja": "ネットで服を注文したら、サイズが合いませんでした。",
+        "kana": "ネットでふくをちゅうもんしたら、サイズがあいませんでした。",
+        "th": "สั่งเสื้อผ่านเน็ตมาแล้วไม่พอดี",
+        "en": "I ordered clothes online, but the size didn't fit."
+      }
+    },
+    "audioUrl": "ちゅうもん",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "order",
+    "japaneseEquivalent": "注文",
+    "examples": [
+      {
+        "ja": "注文した商品が届きました。",
+        "kana": "ちゅうもんしたしょうひんがとどきました。",
+        "th": "สินค้าที่สั่งไปมาถึงแล้ว",
+        "en": "The product I ordered has arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ランチを注文しようと思います。",
+        "kana": "ランチをちゅうもんしようとおもいます。",
+        "th": "อยากจะสั่งอาหารกลางวัน",
+        "en": "I think I'll order lunch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "注",
+      "文"
+    ]
+  },
+  {
+    "id": "n3-haitatsu",
+    "jlptLevel": "N3",
+    "kanji": "配達",
+    "kana": "はいたつ",
+    "romaji": "haitatsu",
+    "meaningTh": "การจัดส่ง",
+    "meaningEn": "delivery",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "shopping",
+    "tags": ["delivery", "shipping", "package"],
+    "hamburger": {
+      "word": {
+        "ja": "配達",
+        "kana": "はいたつ",
+        "th": "การจัดส่ง",
+        "en": "delivery"
+      },
+      "phrase": {
+        "ja": "配達を頼む",
+        "kana": "はいたつのをたのむ",
+        "th": "ขอจัดส่ง",
+        "en": "request a delivery"
+      },
+      "simpleSentence": {
+        "ja": "ピザを配達してもらいました。",
+        "kana": "ピザをはいたつしてもらいました。",
+        "th": "สั่งจัดส่งพิซซ่ามา",
+        "en": "I had a pizza delivered."
+      },
+      "contextSentence": {
+        "ja": "ネットで買った商品は、翌日に配達されました。",
+        "kana": "ネットでかったしょうひんは、よくじつにはいたつされました。",
+        "th": "สินค้าซื้อผ่านเน็ตถูกจัดส่งมาในวันถัดไป",
+        "en": "The product I bought online was delivered the next day."
+      }
+    },
+    "audioUrl": "はいたつ",
+    "emoji": "🚚",
+    "source": "generated",
+    "wordEn": "delivery",
+    "japaneseEquivalent": "配達",
+    "examples": [
+      {
+        "ja": "配達の時間を指定できます。",
+        "kana": "はいたつのじかんをしていできます。",
+                "th": "สามารถระบุเวลาจัดส่งได้",
+        "en": "You can specify the delivery time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大雨の日は配達が遅れます。",
+        "kana": "おおあめのひはいたつがおくれます。",
+                "th": "วันที่ฝนตกหนักจัดส่งช้า",
+        "en": "Delivery is delayed on rainy days.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "配",
+      "達"
+    ]
+  },
+  {
+    "id": "n3-todoku",
+    "jlptLevel": "N3",
+    "kanji": "届く",
+    "kana": "とどく",
+    "romaji": "todoku",
+    "meaningTh": "มาถึง / จัดส่งถึง",
+    "meaningEn": "arrive / be delivered",
+    "partOfSpeech": "u-verb (intransitive)",
+    "category": "shopping",
+    "tags": ["delivery", "arrive", "package"],
+    "hamburger": {
+      "word": {
+        "ja": "届く",
+        "kana": "とどく",
+        "th": "มาถึง / จัดส่งถึง",
+        "en": "arrive / be delivered"
+      },
+      "phrase": {
+        "ja": "商品が届く",
+        "kana": "しょうひんがとどく",
+        "th": "สินค้ามาถึง",
+        "en": "a product arrives"
+      },
+      "simpleSentence": {
+        "ja": "商品がまだ届きません。",
+        "kana": "しょうひんがまだとどきません。",
+        "th": "สินค้ายังมาไม่ถึง",
+        "en": "The product hasn't arrived yet."
+      },
+      "contextSentence": {
+        "ja": "注文した商品がようやく届きました。",
+        "kana": "ちゅうもんしたしょうひんがようやくとどきました。",
+        "th": "สินค้าที่สั่งไปในที่สุดก็มาถึงแล้ว",
+        "en": "The product I ordered finally arrived."
+      }
+    },
+    "audioUrl": "とどく",
+    "emoji": "📬",
+    "source": "generated",
+    "wordEn": "arrive / be delivered",
+    "japaneseEquivalent": "届く",
+    "examples": [
+      {
+        "ja": "住所が間違っていて届きませんでした。",
+        "kana": "じゅうしょがまちがっていてとどきませんでした。",
+        "th": "ที่อยู่ผิดเลยส่งไม่ถึง",
+        "en": "The address was wrong, so it didn't arrive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "予定通りに届きました。",
+        "kana": "よていどおりにとどきました。",
+        "th": "มาถึงตามกำหนด",
+        "en": "It arrived as scheduled.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  }
+]

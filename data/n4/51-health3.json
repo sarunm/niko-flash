@@ -1,0 +1,833 @@
+[
+  {
+    "id": "n4-shoujou",
+    "jlptLevel": "N4",
+    "kanji": "症状",
+    "kana": "しょうじょう",
+    "romaji": "shoujou",
+    "meaningTh": "อาการ",
+    "meaningEn": "symptom",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "health",
+      "illness",
+      "medical"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "症状",
+        "kana": "しょうじょう",
+        "th": "อาการ",
+        "en": "symptom"
+      },
+      "phrase": {
+        "ja": "症状が出る",
+        "kana": "しょうじょうがでる",
+        "th": "มีอาการ",
+        "en": "symptoms appear"
+      },
+      "simpleSentence": {
+        "ja": "かぜの症状があります。",
+        "kana": "かぜのしょうじょうがあります。",
+        "th": "มีอาการหวัด",
+        "en": "I have cold symptoms."
+      },
+      "contextSentence": {
+        "ja": "症状がひどいときは、病院に行きましょう。",
+        "kana": "しょうじょうがひどいときは、びょういんにいきましょう。",
+        "th": "เมื่ออาการรุนแรง ให้ไปโรงพยาบาลกัน",
+        "en": "When symptoms are severe, let's go to the hospital."
+      }
+    },
+    "audioUrl": "しょうじょう",
+    "emoji": "🤒",
+    "source": "generated",
+    "wordEn": "symptom",
+    "japaneseEquivalent": "症状",
+    "examples": [
+      {
+        "ja": "かぜの症状があります。",
+        "kana": "かぜのしょうじょうがあります。",
+        "th": "มีอาการหวัด",
+        "en": "I have cold symptoms.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "症状がひどいときは、病院に行きましょう。",
+        "kana": "しょうじょうがひどいときは、びょういんにいきましょう。",
+        "th": "เมื่ออาการรุนแรง ให้ไปโรงพยาบาลกัน",
+        "en": "When symptoms are severe, let's go to the hospital.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "症",
+      "状"
+    ]
+  },
+  {
+    "id": "n4-yakkyoku",
+    "jlptLevel": "N4",
+    "kanji": "薬局",
+    "kana": "やっきょく",
+    "romaji": "yakkyoku",
+    "meaningTh": "ร้านขายยา",
+    "meaningEn": "pharmacy",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "health",
+      "place",
+      "medicine"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "薬局",
+        "kana": "やっきょく",
+        "th": "ร้านขายยา",
+        "en": "pharmacy"
+      },
+      "phrase": {
+        "ja": "薬局で薬を買う",
+        "kana": "やっきょくでくすりをかう",
+        "th": "ซื้อยาที่ร้านขายยา",
+        "en": "buy medicine at a pharmacy"
+      },
+      "simpleSentence": {
+        "ja": "薬局は駅の近くにあります。",
+        "kana": "やっきょくはえきのちかくにあります。",
+        "th": "ร้านขายยาอยู่ใกล้สถานี",
+        "en": "The pharmacy is near the station."
+      },
+      "contextSentence": {
+        "ja": "薬局で、かぜの薬を買いました。",
+        "kana": "やっきょくで、かぜのくすりをかいました。",
+        "th": "ซื้อยาหวัดที่ร้านขายยา",
+        "en": "I bought cold medicine at the pharmacy."
+      }
+    },
+    "audioUrl": "やっきょく",
+    "emoji": "💊",
+    "source": "generated",
+    "wordEn": "pharmacy",
+    "japaneseEquivalent": "薬局",
+    "examples": [
+      {
+        "ja": "薬局は駅の近くにあります。",
+        "kana": "やっきょくはえきのちかくにあります。",
+        "th": "ร้านขายยาอยู่ใกล้สถานี",
+        "en": "The pharmacy is near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "薬局で、かぜの薬を買いました。",
+        "kana": "やっきょくで、かぜのくすりをかいました。",
+        "th": "ซื้อยาหวัดที่ร้านขายยา",
+        "en": "I bought cold medicine at the pharmacy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "薬",
+      "局"
+    ]
+  },
+  {
+    "id": "n4-shujutsu",
+    "jlptLevel": "N4",
+    "kanji": "手術",
+    "kana": "しゅじゅつ",
+    "romaji": "shujutsu",
+    "meaningTh": "การผ่าตัด",
+    "meaningEn": "surgery / operation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "treatment",
+      "hospital"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "手術",
+        "kana": "しゅじゅつ",
+        "th": "การผ่าตัด",
+        "en": "surgery"
+      },
+      "phrase": {
+        "ja": "手術をする",
+        "kana": "しゅじゅつをする",
+        "th": "ผ่าตัด",
+        "en": "perform surgery"
+      },
+      "simpleSentence": {
+        "ja": "おじいちゃんは、来週手術をします。",
+        "kana": "おじいちゃんは、らいしゅうしゅじゅつをします。",
+        "th": "ปู่จะผ่าตัดสัปดาห์หน้า",
+        "en": "My grandfather will have surgery next week."
+      },
+      "contextSentence": {
+        "ja": "手術の後、よく休むことが大切です。",
+        "kana": "しゅじゅつのあと、よくやすむことがたいせつです。",
+        "th": "หลังผ่าตัด การพักผ่อนให้เพียงพอเป็นสิ่งสำคัญ",
+        "en": "After surgery, it is important to rest well."
+      }
+    },
+    "audioUrl": "しゅじゅつ",
+    "emoji": "⚕️",
+    "source": "generated",
+    "wordEn": "surgery / operation",
+    "japaneseEquivalent": "手術",
+    "examples": [
+      {
+        "ja": "おじいちゃんは、来週手術をします。",
+        "kana": "おじいちゃんは、らいしゅうしゅじゅつをします。",
+        "th": "ปู่จะผ่าตัดสัปดาห์หน้า",
+        "en": "My grandfather will have surgery next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手術の後、よく休むことが大切です。",
+        "kana": "しゅじゅつのあと、よくやすむことがたいせつです。",
+        "th": "หลังผ่าตัด การพักผ่อนให้เพียงพอเป็นสิ่งสำคัญ",
+        "en": "After surgery, it is important to rest well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手",
+      "術"
+    ]
+  },
+  {
+    "id": "n4-nyuuin",
+    "jlptLevel": "N4",
+    "kanji": "入院",
+    "kana": "にゅういん",
+    "romaji": "nyuuin",
+    "meaningTh": "การเข้ารับการรักษาในโรงพยาบาล",
+    "meaningEn": "hospitalization",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "hospital",
+      "treatment"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "入院",
+        "kana": "にゅういん",
+        "th": "การเข้ารับการรักษาในโรงพยาบาล",
+        "en": "hospitalization"
+      },
+      "phrase": {
+        "ja": "入院する",
+        "kana": "にゅういんする",
+        "th": "เข้ารับการรักษาในโรงพยาบาล",
+        "en": "be hospitalized"
+      },
+      "simpleSentence": {
+        "ja": "母は、きのう入院しました。",
+        "kana": "ははは、きのうにゅういんしました。",
+        "th": "แม่เข้ารับการรักษาในโรงพยาบาลเมื่อวาน",
+        "en": "My mother was hospitalized yesterday."
+      },
+      "contextSentence": {
+        "ja": "入院している間、友達がお見舞いに来てくれました。",
+        "kana": "にゅういんしているあいだ、ともだちがおみまいにきてくれました。",
+        "th": "ระหว่างอยู่ในโรงพยาบาล เพื่อนมาเยี่ยม",
+        "en": "While I was hospitalized, my friend came to visit."
+      }
+    },
+    "audioUrl": "にゅういん",
+    "emoji": "🛏️",
+    "source": "generated",
+    "wordEn": "hospitalization",
+    "japaneseEquivalent": "入院",
+    "examples": [
+      {
+        "ja": "母は、きのう入院しました。",
+        "kana": "ははは、きのうにゅういんしました。",
+        "th": "แม่เข้ารับการรักษาในโรงพยาบาลเมื่อวาน",
+        "en": "My mother was hospitalized yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "入院している間、友達がお見舞いに来てくれました。",
+        "kana": "にゅういんしているあいだ、ともだちがおみまいにきてくれました。",
+        "th": "ระหว่างอยู่ในโรงพยาบาล เพื่อนมาเยี่ยม",
+        "en": "While I was hospitalized, my friend came to visit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "入",
+      "院"
+    ]
+  },
+  {
+    "id": "n4-taiin",
+    "jlptLevel": "N4",
+    "kanji": "退院",
+    "kana": "たいいん",
+    "romaji": "taiin",
+    "meaningTh": "การออกจากโรงพยาบาล",
+    "meaningEn": "discharge from hospital",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "hospital",
+      "treatment"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "退院",
+        "kana": "たいいん",
+        "th": "การออกจากโรงพยาบาล",
+        "en": "discharge from hospital"
+      },
+      "phrase": {
+        "ja": "退院する",
+        "kana": "たいいんする",
+        "th": "ออกจากโรงพยาบาล",
+        "en": "be discharged from hospital"
+      },
+      "simpleSentence": {
+        "ja": "父は、あさって退院します。",
+        "kana": "ちちは、あさってたいいんします。",
+        "th": "พ่อจะออกจากโรงพยาบาลมะรืนนี้",
+        "en": "My father will be discharged from the hospital the day after tomorrow."
+      },
+      "contextSentence": {
+        "ja": "退院した後、まだゆっくり休む必要があります。",
+        "kana": "たいいんしたあと、まだゆっくりやすむひつようがあります。",
+        "th": "หลังออกจากโรงพยาบาล ยังต้องพักผ่อนต่อไป",
+        "en": "After being discharged, I still need to rest."
+      }
+    },
+    "audioUrl": "たいいん",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "discharge from hospital",
+    "japaneseEquivalent": "退院",
+    "examples": [
+      {
+        "ja": "父は、あさって退院します。",
+        "kana": "ちちは、あさってたいいんします。",
+        "th": "พ่อจะออกจากโรงพยาบาลมะรืนนี้",
+        "en": "My father will be discharged from the hospital the day after tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "退院した後、まだゆっくり休む必要があります。",
+        "kana": "たいいんしたあと、まだゆっくりやすむひつようがあります。",
+        "th": "หลังออกจากโรงพยาบาล ยังต้องพักผ่อนต่อไป",
+        "en": "After being discharged, I still need to rest.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "退",
+      "院"
+    ]
+  },
+  {
+    "id": "n4-naoru",
+    "jlptLevel": "N4",
+    "kanji": "治る",
+    "kana": "なおる",
+    "romaji": "naoru",
+    "meaningTh": "หาย (จากการป่วย)",
+    "meaningEn": "be cured / recover",
+    "partOfSpeech": "u-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "illness",
+      "recovery"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "治る",
+        "kana": "なおる",
+        "th": "หาย (จากการป่วย)",
+        "en": "be cured"
+      },
+      "phrase": {
+        "ja": "病気が治る",
+        "kana": "びょうきがなおる",
+        "th": "หายป่วย",
+        "en": "illness is cured"
+      },
+      "simpleSentence": {
+        "ja": "かぜは、もう治りました。",
+        "kana": "かぜは、もうなおりました。",
+        "th": "หวัดหายแล้ว",
+        "en": "My cold is already better."
+      },
+      "contextSentence": {
+        "ja": "この薬を飲めば、すぐ治るでしょう。",
+        "kana": "このくすりをのめば、すぐなおるでしょう。",
+        "th": "ถ้ากินยานี้ คงหายเร็วๆ นะ",
+        "en": "If you take this medicine, you will get better soon."
+      }
+    },
+    "audioUrl": "なおる",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "be cured / recover",
+    "japaneseEquivalent": "治る",
+    "examples": [
+      {
+        "ja": "かぜは、もう治りました。",
+        "kana": "かぜは、もうなおりました。",
+        "th": "หวัดหายแล้ว",
+        "en": "My cold is already better.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この薬を飲めば、すぐ治るでしょう。",
+        "kana": "このくすりをのめば、すぐなおるでしょう。",
+        "th": "ถ้ากินยานี้ คงหายเร็วๆ นะ",
+        "en": "If you take this medicine, you will get better soon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "治"
+    ]
+  },
+  {
+    "id": "n4-miru",
+    "jlptLevel": "N4",
+    "kanji": "診る",
+    "kana": "みる",
+    "romaji": "miru",
+    "meaningTh": "ตรวจ (โดยแพทย์)",
+    "meaningEn": "examine (medically)",
+    "partOfSpeech": "ru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "medical",
+      "doctor"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "診る",
+        "kana": "みる",
+        "th": "ตรวจ (โดยแพทย์)",
+        "en": "examine (medically)"
+      },
+      "phrase": {
+        "ja": "医者が診る",
+        "kana": "いしゃがみる",
+        "th": "แพทย์ตรวจ",
+        "en": "a doctor examines"
+      },
+      "simpleSentence": {
+        "ja": "医者が、のどを診てくれました。",
+        "kana": "いしゃが、のどをみてくれました。",
+        "th": "หมอตรวจคอให้",
+        "en": "The doctor examined my throat."
+      },
+      "contextSentence": {
+        "ja": "少し具合が悪かったので、近くのクリニックで診てもらいました。",
+        "kana": "すこしぐあいがわるかったので、ちかくのクリニックでみてもらいました。",
+        "th": "รู้สึกไม่ค่อยสบาย เลยให้คลินิกใกล้ๆ ตรวจให้",
+        "en": "I wasn't feeling well, so I had a nearby clinic examine me."
+      }
+    },
+    "audioUrl": "みる",
+    "emoji": "🩺",
+    "source": "generated",
+    "wordEn": "examine (medically)",
+    "japaneseEquivalent": "診る",
+    "examples": [
+      {
+        "ja": "医者が、のどを診てくれました。",
+        "kana": "いしゃが、のどをみてくれました。",
+        "th": "หมอตรวจคอให้",
+        "en": "The doctor examined my throat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "少し具合が悪かったので、近くのクリニックで診てもらいました。",
+        "kana": "すこしぐあいがわるかったので、ちかくのクリニックでみてもらいました。",
+        "th": "รู้สึกไม่ค่อยสบาย เลยให้คลินิกใกล้ๆ ตรวจให้",
+        "en": "I wasn't feeling well, so I had a nearby clinic examine me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "診"
+    ]
+  },
+  {
+    "id": "n4-chuusha",
+    "jlptLevel": "N4",
+    "kanji": "注射",
+    "kana": "ちゅうしゃ",
+    "romaji": "chuusha",
+    "meaningTh": "การฉีดยา",
+    "meaningEn": "injection",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "treatment",
+      "hospital"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "注射",
+        "kana": "ちゅうしゃ",
+        "th": "การฉีดยา",
+        "en": "injection"
+      },
+      "phrase": {
+        "ja": "注射をする",
+        "kana": "ちゅうしゃをする",
+        "th": "ฉีดยา",
+        "en": "get an injection"
+      },
+      "simpleSentence": {
+        "ja": "きのう、注射をしました。",
+        "kana": "きのう、ちゅうしゃをしました。",
+        "th": "เมื่อวานฉีดยา",
+        "en": "I got an injection yesterday."
+      },
+      "contextSentence": {
+        "ja": "注射は怖いですが、早く治るために我慢しました。",
+        "kana": "ちゅうしゃはこわいですが、はやくなおるためにがまんしました。",
+        "th": "กลัวการฉีดยา แต่อดทนเพื่อให้หายเร็วขึ้น",
+        "en": "Injections are scary, but I endured it to get better quickly."
+      }
+    },
+    "audioUrl": "ちゅうしゃ",
+    "emoji": "💉",
+    "source": "generated",
+    "wordEn": "injection",
+    "japaneseEquivalent": "注射",
+    "examples": [
+      {
+        "ja": "きのう、注射をしました。",
+        "kana": "きのう、ちゅうしゃをしました。",
+        "th": "เมื่อวานฉีดยา",
+        "en": "I got an injection yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "注射は怖いですが、早く治るために我慢しました。",
+        "kana": "ちゅうしゃはこわいですが、はやくなおるためにがまんしました。",
+        "th": "กลัวการฉีดยา แต่อดทนเพื่อให้หายเร็วขึ้น",
+        "en": "Injections are scary, but I endured it to get better quickly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "注",
+      "射"
+    ]
+  },
+  {
+    "id": "n4-shohousen",
+    "jlptLevel": "N4",
+    "kanji": "処方箋",
+    "kana": "しょほうせん",
+    "romaji": "shohousen",
+    "meaningTh": "ใบสั่งยา",
+    "meaningEn": "prescription",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "health",
+      "medicine",
+      "hospital"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "処方箋",
+        "kana": "しょほうせん",
+        "th": "ใบสั่งยา",
+        "en": "prescription"
+      },
+      "phrase": {
+        "ja": "処方箋をもらう",
+        "kana": "しょほうせんをもらう",
+        "th": "รับใบสั่งยา",
+        "en": "receive a prescription"
+      },
+      "simpleSentence": {
+        "ja": "医者に処方箋をもらいました。",
+        "kana": "いしゃにしょほうせんをもらいました。",
+        "th": "รับใบสั่งยาจากหมอ",
+        "en": "I received a prescription from the doctor."
+      },
+      "contextSentence": {
+        "ja": "処方箋を持って薬局へ行きました。",
+        "kana": "しょほうせんをもってやっきょくへいきました。",
+        "th": "นำใบสั่งยาไปที่ร้านขายยา",
+        "en": "I took the prescription and went to the pharmacy."
+      }
+    },
+    "audioUrl": "しょほうせん",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "prescription",
+    "japaneseEquivalent": "処方箋",
+    "examples": [
+      {
+        "ja": "医者に処方箋をもらいました。",
+        "kana": "いしゃにしょほうせんをもらいました。",
+        "th": "รับใบสั่งยาจากหมอ",
+        "en": "I received a prescription from the doctor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "処方箋を持って薬局へ行きました。",
+        "kana": "しょほうせんをもってやっきょくへいきました。",
+        "th": "นำใบสั่งยาไปที่ร้านขายยา",
+        "en": "I took the prescription and went to the pharmacy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "処",
+      "方",
+      "箋"
+    ]
+  },
+  {
+    "id": "n4-kenkoushindan",
+    "jlptLevel": "N4",
+    "kanji": "健康診断",
+    "kana": "けんこうしんだん",
+    "romaji": "kenkoushindan",
+    "meaningTh": "การตรวจสุขภาพ",
+    "meaningEn": "health checkup",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "medical",
+      "checkup"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "健康診断",
+        "kana": "けんこうしんだん",
+        "th": "การตรวจสุขภาพ",
+        "en": "health checkup"
+      },
+      "phrase": {
+        "ja": "健康診断を受ける",
+        "kana": "けんこうしんだんをうける",
+        "th": "รับการตรวจสุขภาพ",
+        "en": "receive a health checkup"
+      },
+      "simpleSentence": {
+        "ja": "学校で健康診断があります。",
+        "kana": "がっこうでけんこうしんだんがあります。",
+        "th": "มีการตรวจสุขภาพที่โรงเรียน",
+        "en": "There is a health checkup at school."
+      },
+      "contextSentence": {
+        "ja": "健康診断の結果は、来週わかります。",
+        "kana": "けんこうしんだんのけっかは、らいしゅうわかります。",
+        "th": "ผลการตรวจสุขภาพจะทราบสัปดาห์หน้า",
+        "en": "The results of the health checkup will be known next week."
+      }
+    },
+    "audioUrl": "けんこうしんだん",
+    "emoji": "🩺",
+    "source": "generated",
+    "wordEn": "health checkup",
+    "japaneseEquivalent": "健康診断",
+    "examples": [
+      {
+        "ja": "学校で健康診断があります。",
+        "kana": "がっこうでけんこうしんだんがあります。",
+        "th": "มีการตรวจสุขภาพที่โรงเรียน",
+        "en": "There is a health checkup at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康診断の結果は、来週わかります。",
+        "kana": "けんこうしんだんのけっかは、らいしゅうわかります。",
+        "th": "ผลการตรวจสุขภาพจะทราบสัปดาห์หน้า",
+        "en": "The results of the health checkup will be known next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "健",
+      "康",
+      "診",
+      "断"
+    ]
+  },
+  {
+    "id": "n4-yobousessha",
+    "jlptLevel": "N4",
+    "kanji": "予防接種",
+    "kana": "よぼうせっしゃ",
+    "romaji": "yobousessha",
+    "meaningTh": "การฉีดวัคซีน",
+    "meaningEn": "vaccination",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "health",
+    "tags": [
+      "health",
+      "medical",
+      "prevention"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "予防接種",
+        "kana": "よぼうせっしゃ",
+        "th": "การฉีดวัคซีน",
+        "en": "vaccination"
+      },
+      "phrase": {
+        "ja": "予防接種を受ける",
+        "kana": "よぼうせっしゃをうける",
+        "th": "รับการฉีดวัคซีน",
+        "en": "receive a vaccination"
+      },
+      "simpleSentence": {
+        "ja": "来月、予防接種を受けます。",
+        "kana": "らいげつ、よぼうせっしゃをうけます。",
+        "th": "เดือนหน้าจะฉีดวัคซีน",
+        "en": "I will get vaccinated next month."
+      },
+      "contextSentence": {
+        "ja": "予防接種を受けてから、旅行に行きました。",
+        "kana": "よぼうせっしゃをうけてから、りょこうにいきました。",
+        "th": "ฉีดวัคซีนแล้วค่อยไปเที่ยว",
+        "en": "After getting vaccinated, I went on a trip."
+      }
+    },
+    "audioUrl": "よぼうせっしゃ",
+    "emoji": "💉",
+    "source": "generated",
+    "wordEn": "vaccination",
+    "japaneseEquivalent": "予防接種",
+    "examples": [
+      {
+        "ja": "来月、予防接種を受けます。",
+        "kana": "らいげつ、よぼうせっしゃをうけます。",
+        "th": "เดือนหน้าจะฉีดวัคซีน",
+        "en": "I will get vaccinated next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "予防接種を受けてから、旅行に行きました。",
+        "kana": "よぼうせっしゃをうけてから、りょこうにいきました。",
+        "th": "ฉีดวัคซีนแล้วค่อยไปเที่ยว",
+        "en": "After getting vaccinated, I went on a trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "予",
+      "防",
+      "接",
+      "種"
+    ]
+  },
+  {
+    "id": "n4-erebeta",
+    "jlptLevel": "N4",
+    "kanji": "電梯",
+    "kana": "エレベーター",
+    "romaji": "erebeetaa",
+    "meaningTh": "ลิฟต์",
+    "meaningEn": "elevator",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "health",
+      "place",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電梯",
+        "kana": "エレベーター",
+        "th": "ลิฟต์",
+        "en": "elevator"
+      },
+      "phrase": {
+        "ja": "エレベーターに乗る",
+        "kana": "エレベーターにのる",
+        "th": "ขึ้นลิฟต์",
+        "en": "take the elevator"
+      },
+      "simpleSentence": {
+        "ja": "エレベーターで3階に行きます。",
+        "kana": "エレベーターでさんがいにいきます。",
+        "th": "ขึ้นลิฟต์ไปชั้น 3",
+        "en": "I take the elevator to the 3rd floor."
+      },
+      "contextSentence": {
+        "ja": "エレベーターが故障したので、階段を使いました。",
+        "kana": "エレベーターがこしょうしたので、かいだんをつかいました。",
+        "th": "ลิฟต์เสีย เลยใช้บันได",
+        "en": "The elevator broke down, so I used the stairs."
+      }
+    },
+    "audioUrl": "エレベーター",
+    "emoji": "🛗",
+    "source": "generated",
+    "wordEn": "elevator",
+    "japaneseEquivalent": "電梯",
+    "examples": [
+      {
+        "ja": "エレベーターで3階に行きます。",
+        "kana": "エレベーターでさんがいにいきます。",
+        "th": "ขึ้นลิฟต์ไปชั้น 3",
+        "en": "I take the elevator to the 3rd floor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "エレベーターが故障したので、階段を使いました。",
+        "kana": "エレベーターがこしょうしたので、かいだんをつかいました。",
+        "th": "ลิฟต์เสีย เลยใช้บันได",
+        "en": "The elevator broke down, so I used the stairs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "梯"
+    ]
+  }
+]

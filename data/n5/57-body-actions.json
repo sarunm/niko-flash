@@ -1,0 +1,672 @@
+[
+  {
+    "id": "n5-aruku-2",
+    "jlptLevel": "N5",
+    "kanji": "歩く",
+    "kana": "あるく",
+    "romaji": "aruku",
+    "meaningTh": "เดิน",
+    "meaningEn": "walk",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歩く",
+        "kana": "あるく",
+        "th": "เดิน",
+        "en": "walk"
+      },
+      "phrase": {
+        "ja": "道を歩く",
+        "kana": "みちをあるく",
+        "th": "เดินตามถนน",
+        "en": "walk along the street"
+      },
+      "simpleSentence": {
+        "ja": "私は道を歩きます。",
+        "kana": "わたしはみちをあるきます。",
+        "th": "ฉันเดินตามถนน",
+        "en": "I walk along the street."
+      },
+      "contextSentence": {
+        "ja": "毎日、公園を歩きます。",
+        "kana": "まいにち、こうえんをあるきます。",
+        "th": "ทุกวันฉันเดินอยู่สวนสาธารณะ",
+        "en": "Every day, I walk in the park."
+      }
+    },
+    "audioUrl": "あるく",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "walk",
+    "japaneseEquivalent": "歩く",
+    "examples": [
+      {
+        "ja": "私は道を歩きます。",
+        "kana": "わたしはみちをあるきます。",
+        "th": "ฉันเดินตามถนน",
+        "en": "I walk along the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、公園を歩きます。",
+        "kana": "まいにち、こうえんをあるきます。",
+        "th": "ทุกวันฉันเดินอยู่สวนสาธารณะ",
+        "en": "Every day, I walk in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歩"
+    ]
+  },
+  {
+    "id": "n5-hashiru-2",
+    "jlptLevel": "N5",
+    "kanji": "走る",
+    "kana": "はしる",
+    "romaji": "hashiru",
+    "meaningTh": "วิ่ง",
+    "meaningEn": "run",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "sports"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "走る",
+        "kana": "はしる",
+        "th": "วิ่ง",
+        "en": "run"
+      },
+      "phrase": {
+        "ja": "道を走る",
+        "kana": "みちをはしる",
+        "th": "วิ่งตามถนน",
+        "en": "run along the street"
+      },
+      "simpleSentence": {
+        "ja": "私は道を走ります。",
+        "kana": "わたしはみちをはしります。",
+        "th": "ฉันวิ่งตามถนน",
+        "en": "I run along the street."
+      },
+      "contextSentence": {
+        "ja": "毎朝、公園を走ります。",
+        "kana": "まいあさ、こうえんをはしります。",
+        "th": "ทุกเช้าฉันวิ่งอยู่สวนสาธารณะ",
+        "en": "Every morning, I run in the park."
+      }
+    },
+    "audioUrl": "はしる",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "run",
+    "japaneseEquivalent": "走る",
+    "examples": [
+      {
+        "ja": "私は道を走ります。",
+        "kana": "わたしはみちをはしります。",
+        "th": "ฉันวิ่งตามถนน",
+        "en": "I run along the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、公園を走ります。",
+        "kana": "まいあさ、こうえんをはしります。",
+        "th": "ทุกเช้าฉันวิ่งอยู่สวนสาธารณะ",
+        "en": "Every morning, I run in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "走"
+    ]
+  },
+  {
+    "id": "n5-noboru",
+    "jlptLevel": "N5",
+    "kanji": "登る",
+    "kana": "のぼる",
+    "romaji": "noboru",
+    "meaningTh": "ปีน",
+    "meaningEn": "climb",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "outdoor"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "登る",
+        "kana": "のぼる",
+        "th": "ปีน",
+        "en": "climb"
+      },
+      "phrase": {
+        "ja": "山を登る",
+        "kana": "やまをのぼる",
+        "th": "ปีนเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "私は山を登ります。",
+        "kana": "わたしはやまをのぼります。",
+        "th": "ฉันปีนเขา",
+        "en": "I climb a mountain."
+      },
+      "contextSentence": {
+        "ja": "友達と山を登ります。",
+        "kana": "ともだちとやまをのぼります。",
+        "th": "ฉันปีนเขากับเพื่อน",
+        "en": "I climb a mountain with my friends."
+      }
+    },
+    "audioUrl": "のぼる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "climb",
+    "japaneseEquivalent": "登る",
+    "examples": [
+      {
+        "ja": "私は山を登ります。",
+        "kana": "わたしはやまをのぼります。",
+        "th": "ฉันปีนเขา",
+        "en": "I climb a mountain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と山を登ります。",
+        "kana": "ともだちとやまをのぼります。",
+        "th": "ฉันปีนเขากับเพื่อน",
+        "en": "I climb a mountain with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "登"
+    ]
+  },
+  {
+    "id": "n5-oriru",
+    "jlptLevel": "N5",
+    "kanji": "降りる",
+    "kana": "おりる",
+    "romaji": "oriru",
+    "meaningTh": "ลง",
+    "meaningEn": "get off",
+    "partOfSpeech": "ru-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "transport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "降りる",
+        "kana": "おりる",
+        "th": "ลง",
+        "en": "get off"
+      },
+      "phrase": {
+        "ja": "電車を降りる",
+        "kana": "でんしゃをおりる",
+        "th": "ลงรถไฟ",
+        "en": "get off the train"
+      },
+      "simpleSentence": {
+        "ja": "私は電車を降ります。",
+        "kana": "わたしはでんしゃをおります。",
+        "th": "ฉันลงจากรถไฟ",
+        "en": "I get off the train."
+      },
+      "contextSentence": {
+        "ja": "次の駅で降ります。",
+        "kana": "つぎのえきでおります。",
+        "th": "ฉันลงที่สถานีต่อไป",
+        "en": "I get off at the next station."
+      }
+    },
+    "audioUrl": "おりる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "get off",
+    "japaneseEquivalent": "降りる",
+    "examples": [
+      {
+        "ja": "私は電車を降ります。",
+        "kana": "わたしはでんしゃをおります。",
+        "th": "ฉันลงจากรถไฟ",
+        "en": "I get off the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "次の駅で降ります。",
+        "kana": "つぎのえきでおります。",
+        "th": "ฉันลงที่สถานีต่อไป",
+        "en": "I get off at the next station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "降"
+    ]
+  },
+  {
+    "id": "n5-tobu",
+    "jlptLevel": "N5",
+    "kanji": "飛ぶ",
+    "kana": "とぶ",
+    "romaji": "tobu",
+    "meaningTh": "บิน",
+    "meaningEn": "fly",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "飛ぶ",
+        "kana": "とぶ",
+        "th": "บิน",
+        "en": "fly"
+      },
+      "phrase": {
+        "ja": "鳥が飛ぶ",
+        "kana": "とりがとぶ",
+        "th": "นกบิน",
+        "en": "a bird flies"
+      },
+      "simpleSentence": {
+        "ja": "鳥が飛びます。",
+        "kana": "とりがとびます。",
+        "th": "นกบิน",
+        "en": "A bird flies."
+      },
+      "contextSentence": {
+        "ja": "鳥が空を飛びます。",
+        "kana": "とりがそらをとびます。",
+        "th": "นกบินบนท้องฟ้า",
+        "en": "Birds fly in the sky."
+      }
+    },
+    "audioUrl": "とぶ",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "fly",
+    "japaneseEquivalent": "飛ぶ",
+    "examples": [
+      {
+        "ja": "鳥が飛びます。",
+        "kana": "とりがとびます。",
+        "th": "นกบิน",
+        "en": "A bird flies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "鳥が空を飛びます。",
+        "kana": "とりがそらをとびます。",
+        "th": "นกบินบนท้องฟ้า",
+        "en": "Birds fly in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "飛"
+    ]
+  },
+  {
+    "id": "n5-wataru",
+    "jlptLevel": "N5",
+    "kanji": "渡る",
+    "kana": "わたる",
+    "romaji": "wataru",
+    "meaningTh": "ข้าม",
+    "meaningEn": "cross",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "渡る",
+        "kana": "わたる",
+        "th": "ข้าม",
+        "en": "cross"
+      },
+      "phrase": {
+        "ja": "橋を渡る",
+        "kana": "はしをわたる",
+        "th": "ข้ามสะพาน",
+        "en": "cross the bridge"
+      },
+      "simpleSentence": {
+        "ja": "私は橋を渡ります。",
+        "kana": "わたしははしをわたります。",
+        "th": "ฉันข้ามสะพาน",
+        "en": "I cross the bridge."
+      },
+      "contextSentence": {
+        "ja": "友達と橋を渡ります。",
+        "kana": "ともだちとはしをわたります。",
+        "th": "ฉันข้ามสะพานกับเพื่อน",
+        "en": "I cross the bridge with my friend."
+      }
+    },
+    "audioUrl": "わたる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "cross",
+    "japaneseEquivalent": "渡る",
+    "examples": [
+      {
+        "ja": "私は橋を渡ります。",
+        "kana": "わたしははしをわたります。",
+        "th": "ฉันข้ามสะพาน",
+        "en": "I cross the bridge.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と橋を渡ります。",
+        "kana": "ともだちとはしをわたります。",
+        "th": "ฉันข้ามสะพานกับเพื่อน",
+        "en": "I cross the bridge with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "渡"
+    ]
+  },
+  {
+    "id": "n5-magaru",
+    "jlptLevel": "N5",
+    "kanji": "曲がる",
+    "kana": "まがる",
+    "romaji": "magaru",
+    "meaningTh": "เลี้ยว",
+    "meaningEn": "turn",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "曲がる",
+        "kana": "まがる",
+        "th": "เลี้ยว",
+        "en": "turn"
+      },
+      "phrase": {
+        "ja": "角を曲がる",
+        "kana": "かどをまがる",
+        "th": "เลี้ยวมุม",
+        "en": "turn at the corner"
+      },
+      "simpleSentence": {
+        "ja": "角を曲がります。",
+        "kana": "かどをまがります。",
+        "th": "เลี้ยวมุม",
+        "en": "Turn at the corner."
+      },
+      "contextSentence": {
+        "ja": "あの角を右に曲がります。",
+        "kana": "あのかどをみぎにまがります。",
+        "th": "เลี้ยวขวาที่มุมนั้น",
+        "en": "Turn right at that corner."
+      }
+    },
+    "audioUrl": "まがる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "turn",
+    "japaneseEquivalent": "曲がる",
+    "examples": [
+      {
+        "ja": "角を曲がります。",
+        "kana": "かどをまがります。",
+        "th": "เลี้ยวมุม",
+        "en": "Turn at the corner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの角を右に曲がります。",
+        "kana": "あのかどをみぎにまがります。",
+        "th": "เลี้ยวขวาที่มุมนั้น",
+        "en": "Turn right at that corner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "曲"
+    ]
+  },
+  {
+    "id": "n5-tomaru",
+    "jlptLevel": "N5",
+    "kanji": "止まる",
+    "kana": "とまる",
+    "romaji": "tomaru",
+    "meaningTh": "หยุด",
+    "meaningEn": "stop",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "止まる",
+        "kana": "とまる",
+        "th": "หยุด",
+        "en": "stop"
+      },
+      "phrase": {
+        "ja": "車が止まる",
+        "kana": "くるまがとまる",
+        "th": "รถหยุด",
+        "en": "a car stops"
+      },
+      "simpleSentence": {
+        "ja": "車が止まります。",
+        "kana": "くるまがとまります。",
+        "th": "รถหยุด",
+        "en": "The car stops."
+      },
+      "contextSentence": {
+        "ja": "信号で車が止まります。",
+        "kana": "しんごうでくるまがとまります。",
+        "th": "รถหยุดที่ไฟแดง",
+        "en": "The car stops at the traffic light."
+      }
+    },
+    "audioUrl": "とまる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "stop",
+    "japaneseEquivalent": "止まる",
+    "examples": [
+      {
+        "ja": "車が止まります。",
+        "kana": "くるまがとまります。",
+        "th": "รถหยุด",
+        "en": "The car stops.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "信号で車が止まります。",
+        "kana": "しんごうでくるまがとまります。",
+        "th": "รถหยุดที่ไฟแดง",
+        "en": "The car stops at the traffic light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "止"
+    ]
+  },
+  {
+    "id": "n5-kaeru-2",
+    "jlptLevel": "N5",
+    "kanji": "返る",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "ถูกคืน",
+    "meaningEn": "be returned",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "change",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "返る",
+        "kana": "かえる",
+        "th": "ถูกคืน",
+        "en": "be returned"
+      },
+      "phrase": {
+        "ja": "お金が返る",
+        "kana": "おかねがかえる",
+        "th": "ได้เงินคืน",
+        "en": "get money back"
+      },
+      "simpleSentence": {
+        "ja": "お金が返ります。",
+        "kana": "おかねがかえります。",
+        "th": "ฉันได้เงินคืน",
+        "en": "I get money back."
+      },
+      "contextSentence": {
+        "ja": "忘れ物が返りました。",
+        "kana": "わすれものがかえりました。",
+        "th": "ของที่ลืมถูกคืนแล้ว",
+        "en": "The lost item was returned."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "be returned",
+    "japaneseEquivalent": "返る",
+    "examples": [
+      {
+        "ja": "お金が返ります。",
+        "kana": "おかねがかえります。",
+        "th": "ฉันได้เงินคืน",
+        "en": "I get money back.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "忘れ物が返りました。",
+        "kana": "わすれものがかえりました。",
+        "th": "ของที่ลืมถูกคืนแล้ว",
+        "en": "The lost item was returned.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "返"
+    ]
+  },
+  {
+    "id": "n5-tooru",
+    "jlptLevel": "N5",
+    "kanji": "通る",
+    "kana": "とおる",
+    "romaji": "tooru",
+    "meaningTh": "ผ่าน",
+    "meaningEn": "pass through",
+    "partOfSpeech": "u-verb",
+    "category": "body-actions",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "通る",
+        "kana": "とおる",
+        "th": "ผ่าน",
+        "en": "pass through"
+      },
+      "phrase": {
+        "ja": "道を通る",
+        "kana": "みちをとおる",
+        "th": "เดินผ่านทาง",
+        "en": "pass through the street"
+      },
+      "simpleSentence": {
+        "ja": "私は道を通ります。",
+        "kana": "わたしはみちをとおります。",
+        "th": "ฉันเดินผ่านทาง",
+        "en": "I pass through the street."
+      },
+      "contextSentence": {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ทุกวันฉันเดินผ่านทางนี้",
+        "en": "Every day, I pass through this street."
+      }
+    },
+    "audioUrl": "とおる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "pass through",
+    "japaneseEquivalent": "通る",
+    "examples": [
+      {
+        "ja": "私は道を通ります。",
+        "kana": "わたしはみちをとおります。",
+        "th": "ฉันเดินผ่านทาง",
+        "en": "I pass through the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、この道を通ります。",
+        "kana": "まいにち、このみちをとおります。",
+        "th": "ทุกวันฉันเดินผ่านทางนี้",
+        "en": "Every day, I pass through this street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "通"
+    ]
+  }
+]

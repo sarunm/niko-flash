@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-connections5-01",
+    "jlptLevel": "N3",
+    "kanji": "だから",
+    "kana": "だから",
+    "romaji": "dakara",
+    "meaningTh": "ดังนั้น / เพราะฉะนั้น",
+    "meaningEn": "so / therefore / because of that",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "result", "casual"],
+    "hamburger": {
+      "word": {
+        "ja": "だから",
+        "kana": "だから",
+        "th": "เพราะฉะนั้น",
+        "en": "so / therefore"
+      },
+      "phrase": {
+        "ja": "だから、行かないんだ。",
+        "kana": "だから、いかないんだ。",
+        "th": "เพราะฉะนั้นฉันเลยไม่ไป",
+        "en": "So that's why I'm not going."
+      },
+      "simpleSentence": {
+        "ja": "雨が降っているから、傘を持って行きます。",
+        "kana": "あめがふっているから、かさをもっていきます。",
+        "th": "ฝนตกเลยต้องไปพกร่มไปด้วย",
+        "en": "It's raining, so I'll take an umbrella."
+      },
+      "contextSentence": {
+        "ja": "今日は仕事が早く終わった。だから、映画を見に行った。",
+        "kana": "きょうはしごとがはやくおわった。だから、えいがをみにいった。",
+        "th": "วันนี้ทำงานเสร็จเร็ว ดังนั้นเลยไปดูหนัง",
+        "en": "Work finished early today. So I went to see a movie."
+      }
+    },
+    "audioUrl": "だから",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "so / therefore",
+    "japaneseEquivalent": "だから",
+    "examples": [
+      {
+        "ja": "電車が遅れたから、遅刻しました。",
+        "kana": "でんしゃがおくれたから、ちこくしました。",
+        "th": "รถไฟมาช้าเลยสาย",
+        "en": "The train was late, so I was late.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お金がないから、旅行に行けません。",
+        "kana": "おかねがないから、りょこうにいけません。",
+        "th": "ไม่มีเงินเลยไม่ไปเที่ยวไม่ได้",
+        "en": "I don't have money, so I can't travel.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-02",
+    "jlptLevel": "N3",
+    "kanji": "しかし",
+    "kana": "しかし",
+    "romaji": "shikashi",
+    "meaningTh": "แต่ / อย่างไรก็ตาม",
+    "meaningEn": "but / however / nevertheless",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "contrast", "formal"],
+    "hamburger": {
+      "word": {
+        "ja": "しかし",
+        "kana": "しかし",
+        "th": "แต่ / อย่างไรก็ตาม",
+        "en": "but / however"
+      },
+      "phrase": {
+        "ja": "頑張った。しかし、ダメだった。",
+        "kana": "がんばった。しかし、だめだった。",
+        "th": "พยายามมากแล้ว แต่ก็ไม่ได้",
+        "en": "I tried hard. But it didn't work."
+      },
+      "simpleSentence": {
+        "ja": "このレストランは美味しい。しかし、ちょっと高い。",
+        "kana": "このレストランはおいしい。しかし、ちょっとたかい。",
+        "th": "ร้านนี้อร่อย แต่ราคาสูงหน่อย",
+        "en": "This restaurant is delicious. However, it's a bit expensive."
+      },
+      "contextSentence": {
+        "ja": "彼は毎日勉強している。しかし、テストの点数はまだ良くない。",
+        "kana": "かれはまいにちべんきょうしている。しかし、テストのてんすうはまだよくない。",
+        "th": "เขาเรียนทุกวัน แต่คะแนนสอบยังไม่ดีเท่าไหร่",
+        "en": "He studies every day. However, his test scores are still not good."
+      }
+    },
+    "audioUrl": "しかし",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "but / however",
+    "japaneseEquivalent": "しかし",
+    "examples": [
+      {
+        "ja": "天気予報は晴れだった。しかし、雨が降った。",
+        "kana": "てんきよほうははれだった。しかし、あめがふった。",
+        "th": "พยากรณ์อากาศบอกว่าแดดออก แต่ฝนกลับตก",
+        "en": "The forecast said sunny. But it rained.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "薬を飲んだ。しかし、治らない。",
+        "kana": "くすりをのんだ。しかし、なおらない。",
+        "th": "กินยาแล้ว แต่ก็ไม่หาย",
+        "en": "I took medicine. But I'm not getting better.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-03",
+    "jlptLevel": "N3",
+    "kanji": "それから",
+    "kana": "それから",
+    "romaji": "sorekara",
+    "meaningTh": "แล้วก็ / หลังจากนั้น",
+    "meaningEn": "and then / after that / afterwards",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "sequence", "time"],
+    "hamburger": {
+      "word": {
+        "ja": "それから",
+        "kana": "それから",
+        "th": "แล้วก็ / หลังจากนั้น",
+        "en": "and then / after that"
+      },
+      "phrase": {
+        "ja": "朝ご飯を食べた。それから、学校に行った。",
+        "kana": "あさごはんをたべた。それから、がっこうにいった。",
+        "th": "กินข้าวเช้า แล้วก็ไปโรงเรียน",
+        "en": "I ate breakfast. Then I went to school."
+      },
+      "simpleSentence": {
+        "ja": "昨日、買い物をした。それから、友達に会った。",
+        "kana": "きのう、かいものをした。それから、ともだちにあった。",
+        "th": "เมื่อวานไปซื้อของ แล้วก็ไปเจอเพื่อน",
+        "en": "Yesterday I went shopping. Then I met a friend."
+      },
+      "contextSentence": {
+        "ja": "日本に来た時、まず語学学校に通った。それから、仕事を始めた。",
+        "kana": "にほんにきたとき、まずがっこうにかよった。それから、しごとをはじめた。",
+        "th": "ตอนมาญี่ปุ่น แรกๆ ไปเรียนภาษาก่อน แล้วก็เริ่มทำงาน",
+        "en": "When I came to Japan, first I went to language school. Then I started working."
+      }
+    },
+    "audioUrl": "それから",
+    "emoji": "➡️",
+    "source": "generated",
+    "wordEn": "and then / after that",
+    "japaneseEquivalent": "それから",
+    "examples": [
+      {
+        "ja": "昼ご飯を食べた。それから、昼寝をした。",
+        "kana": "ひるごはんをたべた。それから、ひるねをした。",
+        "th": "กินข้าวเที่ยงแล้ว แล้วก็นอนกลางวัน",
+        "en": "I ate lunch. Then I took a nap.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "宿題を終わらせた。それから、テレビを見た。",
+        "kana": "しゅくだいをおわらせた。それから、テレビをみた。",
+        "th": "ทำการบ้านเสร็จแล้ว แล้วก็ดูทีวี",
+        "en": "I finished my homework. Then I watched TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-04",
+    "jlptLevel": "N3",
+    "kanji": "でも",
+    "kana": "でも",
+    "romaji": "demo",
+    "meaningTh": "แต่ / อย่างไรก็ตาม",
+    "meaningEn": "but / however / though",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "contrast", "casual"],
+    "hamburger": {
+      "word": {
+        "ja": "でも",
+        "kana": "でも",
+        "th": "แต่ / อย่างไรก็ตาม",
+        "en": "but / however"
+      },
+      "phrase": {
+        "ja": "行きたい。でも、時間がない。",
+        "kana": "いきたい。でも、じかんがない。",
+        "th": "อยากไป แต่ไม่มีเวลา",
+        "en": "I want to go. But I don't have time."
+      },
+      "simpleSentence": {
+        "ja": "この映画は面白い。でも、長すぎる。",
+        "kana": "このえいがはおもしろい。でも、ながすぎる。",
+        "th": "หนังเรื่องนี้สนุก แต่ยาวเกินไป",
+        "en": "This movie is interesting. But it's too long."
+      },
+      "contextSentence": {
+        "ja": "彼女は優しい。でも、怒ると怖い。",
+        "kana": "かのじょはやさしい。でも、おこるとこわい。",
+        "th": "เธอใจดี แต่พอโกรธแล้วน่ากลัว",
+        "en": "She is kind. But when she gets angry, she's scary."
+      }
+    },
+    "audioUrl": "でも",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "but / however",
+    "japaneseEquivalent": "でも",
+    "examples": [
+      {
+        "ja": "コーヒーが好き。でも、今日はお茶にする。",
+        "kana": "コーヒーがすき。でも、きょうはおちゃにする。",
+        "th": "ชอบกาแฟ แต่วันนี้จะดื่มชาแทน",
+        "en": "I like coffee. But today I'll have tea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "安い。でも、品質が悪い。",
+        "kana": "やすい。でも、ひんしつがわるい。",
+        "th": "ถูก แต่คุณภาพไม่ดี",
+        "en": "It's cheap. But the quality is bad.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-05",
+    "jlptLevel": "N3",
+    "kanji": "そして",
+    "kana": "そして",
+    "romaji": "soshite",
+    "meaningTh": "แล้วก็ / และ",
+    "meaningEn": "and then / and / furthermore",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "sequence", "addition"],
+    "hamburger": {
+      "word": {
+        "ja": "そして",
+        "kana": "そして",
+        "th": "แล้วก็ / และ",
+        "en": "and then / and"
+      },
+      "phrase": {
+        "ja": "彼は医者だ。そして、作家でもある。",
+        "kana": "かれはいしゃだ。そして、さっかでもある。",
+        "th": "เขาเป็นหมอ และก็เป็นนักเขียนด้วย",
+        "en": "He is a doctor. And he is also a writer."
+      },
+      "simpleSentence": {
+        "ja": "朝起きた。そして、顔を洗った。",
+        "kana": "あさおきた。そして、かおをあらった。",
+        "th": "ตอนเช้าตื่นมา แล้วก็ล้างหน้า",
+        "en": "I woke up in the morning. And I washed my face."
+      },
+      "contextSentence": {
+        "ja": "彼女は大学を卒業した。そして、東京で就職した。",
+        "kana": "かのじょはだいがくをそつぎょうした。そして、とうきょうでしゅうしょくした。",
+        "th": "เธอจบมหาวิทยาลัยแล้ว แล้วก็ไปทำงานที่โตเกียว",
+        "en": "She graduated from university. And then she got a job in Tokyo."
+      }
+    },
+    "audioUrl": "そして",
+    "emoji": "🔗",
+    "source": "generated",
+    "wordEn": "and then / and",
+    "japaneseEquivalent": "そして",
+    "examples": [
+      {
+        "ja": "彼は背が高い。そして、優しい。",
+        "kana": "かれはせがたかい。そして、やさしい。",
+        "th": "เขาสูง และก็ใจดี",
+        "en": "He is tall. And he is kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋を掃除した。そして、洗濯をした。",
+        "kana": "へゃをそうじした。そして、せんたくをした。",
+        "th": "ทำความสะอาดห้อง แล้วก็ซักผ้า",
+        "en": "I cleaned the room. And I did the laundry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-06",
+    "jlptLevel": "N3",
+    "kanji": "または",
+    "kana": "または",
+    "romaji": "matawa",
+    "meaningTh": "หรือ (ทางการ)",
+    "meaningEn": "or / or otherwise",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "choice", "formal"],
+    "hamburger": {
+      "word": {
+        "ja": "または",
+        "kana": "または",
+        "th": "หรือ",
+        "en": "or"
+      },
+      "phrase": {
+        "ja": "電車で行くか、またはバスで行く。",
+        "kana": "でんしゃでいくか、またはバスでいく。",
+        "th": "ไปทางรถไฟ หรือไปทางรถบัส",
+        "en": "Go by train, or go by bus."
+      },
+      "simpleSentence": {
+        "ja": "英語または日本語で書いてください。",
+        "kana": "えいごまたはにほんごでかいてください。",
+        "th": "เขียนเป็นภาษาอังกฤษหรือภาษาญี่ปุ่นได้",
+        "en": "Please write in English or Japanese."
+      },
+      "contextSentence": {
+        "ja": "お支払いは、現金またはクレジットカードでお願いします。",
+        "kana": "おしはらいは、げんきんまたはクレジットカードでおねがいします。",
+        "th": "ชำระเงินสดหรือบัตรเครดิตได้",
+        "en": "Payment can be made in cash or by credit card."
+      }
+    },
+    "audioUrl": "または",
+    "emoji": "🔀",
+    "source": "generated",
+    "wordEn": "or",
+    "japaneseEquivalent": "または",
+    "examples": [
+      {
+        "ja": "ペンまたは鉛筆で書いてください。",
+        "kana": "ペンまたはえんぴつでかいてください。",
+        "th": "เขียนด้วยปากกาหรือดินสอ",
+        "en": "Please write with a pen or pencil.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "月曜または水曜に来てください。",
+        "kana": "げつようまたはすいようにきてください。",
+        "th": "มาวันจันทร์หรือวันพุธ",
+        "en": "Please come on Monday or Wednesday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-07",
+    "jlptLevel": "N3",
+    "kanji": "それとも",
+    "kana": "それとも",
+    "romaji": "soretomo",
+    "meaningTh": "หรือว่า (ในคำถาม)",
+    "meaningEn": "or (used in questions to present alternatives)",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "choice", "question"],
+    "hamburger": {
+      "word": {
+        "ja": "それとも",
+        "kana": "それとも",
+        "th": "หรือว่า",
+        "en": "or (in questions)"
+      },
+      "phrase": {
+        "ja": "コーヒー？それとも紅茶？",
+        "kana": "コーヒー？それともこうちゃ？",
+        "th": "กาแฟ? หรือว่าชา?",
+        "en": "Coffee? Or tea?"
+      },
+      "simpleSentence": {
+        "ja": "電車で行く？それともバスで行く？",
+        "kana": "でんしゃでいく？それともバスでいく？",
+        "th": "ไปทางรถไฟ? หรือว่าทางรถบัส?",
+        "en": "Go by train? Or go by bus?"
+      },
+      "contextSentence": {
+        "ja": "今日は外で食事する？それとも家で食べる？",
+        "kana": "きょうはそとでしょくじする？それともいえでたべる？",
+        "th": "วันนี้ไปกินข้างนอก? หรือว่ากินที่บ้าน?",
+        "en": "Eat out today? Or eat at home?"
+      }
+    },
+    "audioUrl": "それとも",
+    "emoji": "❓",
+    "source": "generated",
+    "wordEn": "or (in questions)",
+    "japaneseEquivalent": "それとも",
+    "examples": [
+      {
+        "ja": "日本語を勉強したい？それとも英語？",
+        "kana": "にほんごをべんきょうしたい？それともえいご？",
+        "th": "อยากเรียนภาษาญี่ปุ่น? หรือว่าภาษาอังกฤษ?",
+        "en": "Do you want to study Japanese? Or English?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "一人で行く？それとも友達と行く？",
+        "kana": "ひとりでいく？それともともだちといく？",
+        "th": "ไปคนเดียว? หรือว่าไปกับเพื่อน?",
+        "en": "Go alone? Or go with a friend?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-08",
+    "jlptLevel": "N3",
+    "kanji": "ながら",
+    "kana": "ながら",
+    "romaji": "nagara",
+    "meaningTh": "ในขณะที่ / ถึงแม้ว่า",
+    "meaningEn": "while / although / at the same time",
+    "partOfSpeech": "conjunction / suffix",
+    "category": "connections",
+    "tags": ["conjunction", "simultaneous", "contrast"],
+    "hamburger": {
+      "word": {
+        "ja": "ながら",
+        "kana": "ながら",
+        "th": "ในขณะที่ / ถึงแม้ว่า",
+        "en": "while / although"
+      },
+      "phrase": {
+        "ja": "音楽を聞きながら勉強する。",
+        "kana": "おんがくをききながらべんきょうする。",
+        "th": "ฟังเพลงอยู่ในขณะที่เรียน",
+        "en": "Study while listening to music."
+      },
+      "simpleSentence": {
+        "ja": "テレビを見ながらご飯を食べる。",
+        "kana": "テレビをみながらごはんをたべる。",
+        "th": "ดูทีวีในขณะที่กินข้าว",
+        "en": "Eat rice while watching TV."
+      },
+      "contextSentence": {
+        "ja": "彼は知っているながら、教えてくれなかった。",
+        "kana": "かれはしっているながら、おしえてくれなかった。",
+        "th": "เขารู้อยู่แล้วถึงแม้จะไม่บอก",
+        "en": "Although he knew, he didn't tell me."
+      }
+    },
+    "audioUrl": "ながら",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "while / although",
+    "japaneseEquivalent": "ながら",
+    "examples": [
+      {
+        "ja": "歩きながらスマホを見るのは危ない。",
+        "kana": "あるきながらスマホをみるはあぶない。",
+        "th": "เดินไปดูโทรศัพท์ไปมันอันตราย",
+        "en": "Looking at your phone while walking is dangerous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "小さいながら、頑張っている。",
+        "kana": "ちいさいながら、がんばっている。",
+        "th": "ถึงแม้จะเล็ก แต่ก็พยายามมาก",
+        "en": "Although small, it's doing its best.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-09",
+    "jlptLevel": "N3",
+    "kanji": "それに",
+    "kana": "それに",
+    "romaji": "soreni",
+    "meaningTh": "นอกจากนี้ / อีกด้วย",
+    "meaningEn": "besides / moreover / in addition",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "addition", "casual"],
+    "hamburger": {
+      "word": {
+        "ja": "それに",
+        "kana": "それに",
+        "th": "นอกจากนี้ / อีกด้วย",
+        "en": "besides / moreover"
+      },
+      "phrase": {
+        "ja": "安い。それに、美味しい。",
+        "kana": "やすい。それに、おいしい。",
+        "th": "ถูก นอกจากนี้ก็อร่อยอีกด้วย",
+        "en": "It's cheap. And besides, it's delicious."
+      },
+      "simpleSentence": {
+        "ja": "今日は寒い。それに、雨も降っている。",
+        "kana": "きょうはさむい。それに、あめもふっている。",
+        "th": "วันนี้หนาว นอกจากนี้ฝนก็ตกอีกด้วย",
+        "en": "It's cold today. Moreover, it's raining."
+      },
+      "contextSentence": {
+        "ja": "このアパートは駅から近い。それに、家賃も安い。",
+        "kana": "このアパートはえきからちかい。それに、やちんもやすい。",
+        "th": "อพาร์ตเมนต์นี้ใกล้สถานี นอกจากนี้ค่าเช่าก็ถูกด้วย",
+        "en": "This apartment is close to the station. Moreover, the rent is cheap."
+      }
+    },
+    "audioUrl": "それに",
+    "emoji": "➕",
+    "source": "generated",
+    "wordEn": "besides / moreover",
+    "japaneseEquivalent": "それに",
+    "examples": [
+      {
+        "ja": "彼は頭がいい。それに、スポーツも得意だ。",
+        "kana": "かれはあたまがいい。それに、スポーツもとくだ。",
+        "th": "เขาฉลาด นอกจากนี้ก็เก่งกีฬาอีกด้วย",
+        "en": "He is smart. Moreover, he is good at sports.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "天気が悪い。それに、お金もない。",
+        "kana": "てんきがわるい。それに、おかねもない。",
+        "th": "อากาศไม่ดี นอกจากนี้ก็ไม่มีเงิน",
+        "en": "The weather is bad. Besides, I have no money.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-10",
+    "jlptLevel": "N3",
+    "kanji": "すると",
+    "kana": "すると",
+    "romaji": "suruto",
+    "meaningTh": "แล้ว / เมื่อถึงเวลานั้น",
+    "meaningEn": "then / thereupon / at that time",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "sequence", "result"],
+    "hamburger": {
+      "word": {
+        "ja": "すると",
+        "kana": "すると",
+        "th": "แล้ว / เมื่อถึงเวลานั้น",
+        "en": "then / thereupon"
+      },
+      "phrase": {
+        "ja": "ドアを開けた。すると、猫がいた。",
+        "kana": "ドアをあけた。すると、ねこがいた。",
+        "th": "เปิดประตู แล้วก็เจอแมวอยู่",
+        "en": "I opened the door. Then, there was a cat."
+      },
+      "simpleSentence": {
+        "ja": "窓を外を見た。すると、雪が降っていた。",
+        "kana": "まどをそとをみた。すると、ゆきがふっていた。",
+        "th": "มองออกไปนอกหน้าต่าง แล้วก็เจอหิมะตก",
+        "en": "I looked out the window. Then, it was snowing."
+      },
+      "contextSentence": {
+        "ja": "道を歩いていた。すると、昔の友達に会った。",
+        "kana": "みちをあるいていた。すると、むかしのともだちにあった。",
+        "th": "กำลังเดินอยู่บนทาง แล้วก็เจอเพื่อนเก่า",
+        "en": "I was walking down the street. Then, I met an old friend."
+      }
+    },
+    "audioUrl": "すると",
+    "emoji": "🔔",
+    "source": "generated",
+    "wordEn": "then / thereupon",
+    "japaneseEquivalent": "すると",
+    "examples": [
+      {
+        "ja": "ベルが鳴った。すると、生徒たちが教室に入った。",
+        "kana": "ベルがなった。すると、せいとたちがきょうしつにはいった。",
+        "th": "กระดิ่งดัง แล้วนักเรียนก็เข้าห้องเรียน",
+        "en": "The bell rang. Then, the students entered the classroom.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家に帰った。すると、誰もいなかった。",
+        "kana": "いえにかえった。すると、だれもいなかった。",
+        "th": "กลับบ้าน แล้วก็ไม่มีใครอยู่",
+        "en": "I went home. Then, no one was there.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-11",
+    "jlptLevel": "N3",
+    "kanji": "なので",
+    "kana": "なので",
+    "romaji": "nanode",
+    "meaningTh": "เพราะฉะนั้น / ด้วยเหตุนี้ (สุภาพ)",
+    "meaningEn": "because of that / therefore (polite)",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "result", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "なので",
+        "kana": "なので",
+        "th": "เพราะฉะนั้น (สุภาพ)",
+        "en": "because of that / therefore (polite)"
+      },
+      "phrase": {
+        "ja": "雨が降っているなので、傘を持って行きます。",
+        "kana": "あめがふっているなので、かさをもっていきます。",
+        "th": "ฝนตกเลยต้องไปพกร่มไปด้วย",
+        "en": "It's raining, so I'll take an umbrella."
+      },
+      "simpleSentence": {
+        "ja": "今日は忙しいなので、行けません。",
+        "kana": "きょうはいそがしいなので、いけません。",
+        "th": "วันนี้ยุ่งเลยไม่ไปได้",
+        "en": "I'm busy today, so I can't go."
+      },
+      "contextSentence": {
+        "ja": "電車が遅れたなので、遅刻してしまいました。",
+        "kana": "でんしゃがおくれたなので、ちこくしてしまいました。",
+        "th": "รถไฟมาช้าเลยสายไปหน่อย",
+        "en": "The train was late, so I ended up being late."
+      }
+    },
+    "audioUrl": "なので",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "because of that / therefore (polite)",
+    "japaneseEquivalent": "なので",
+    "examples": [
+      {
+        "ja": "天気が悪いなので、出かけません。",
+        "kana": "てんきがわるいなので、でかけません。",
+        "th": "อากาศไม่ดีเลยไม่ออกไปไหน",
+        "en": "The weather is bad, so I'm not going out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "体調が良くないなので、早く帰ります。",
+        "kana": "たいちょうがよくないなので、はやくかえります。",
+        "th": "ร่างกายไม่ค่อยดีเลยกลับเร็วๆ",
+        "en": "I'm not feeling well, so I'll go home early.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-12",
+    "jlptLevel": "N3",
+    "kanji": "そのため",
+    "kana": "そのため",
+    "romaji": "sonotame",
+    "meaningTh": "เพราะเหตุนี้ / ด้วยเหตุผลนี้",
+    "meaningEn": "for that reason / therefore / because of that",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "result", "formal"],
+    "hamburger": {
+      "word": {
+        "ja": "そのため",
+        "kana": "そのため",
+        "th": "เพราะเหตุนี้ / ด้วยเหตุผลนี้",
+        "en": "for that reason / therefore"
+      },
+      "phrase": {
+        "ja": "雨が降った。そのため、試合は中止になった。",
+        "kana": "あめがふった。そのため、しあいはちゅうしになった。",
+        "th": "ฝนตก เพราะเหตุนี้เกมถูกยกเลิก",
+        "en": "It rained. For that reason, the game was canceled."
+      },
+      "simpleSentence": {
+        "ja": "彼は病気になった。そのため、学校を休んだ。",
+        "kana": "かれはびょうきになった。そのため、がっこうをやすんだ。",
+        "th": "เขาป่วย เพราะเหตุนี้เลยขาดโรงเรียน",
+        "en": "He got sick. Therefore, he was absent from school."
+      },
+      "contextSentence": {
+        "ja": "台風が近づいている。そのため、飛行便が欠航になった。",
+        "kana": "たいふうがちかづいている。そのため、ひこうびんがけっこうになった。",
+        "th": "พายุไต้ฝุ่นกำลังเข้ามาใกล้ เพราะเหตุนี้เที่ยวบินถูกยกเลิก",
+        "en": "A typhoon is approaching. Therefore, flights have been canceled."
+      }
+    },
+    "audioUrl": "そのため",
+    "emoji": "🎯",
+    "source": "generated",
+    "wordEn": "for that reason / therefore",
+    "japaneseEquivalent": "そのため",
+    "examples": [
+      {
+        "ja": "道路が渋滞している。そのため、遅れそうです。",
+        "kana": "どうろがじゅうたいしている。そのため、おくれそうです。",
+        "th": "ถนนติดขัด เพราะเหตุนี้คงสายหน่อย",
+        "en": "The roads are congested. Therefore, I'll likely be late.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "地震があった。そのため、電車が止まった。",
+        "kana": "じしんがあった。そのため、でんしゃがとまった。",
+        "th": "เกิดแผ่นดินไหว เพราะเหตุนี้รถไฟหยุดวิ่ง",
+        "en": "There was an earthquake. Therefore, the trains stopped.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-13",
+    "jlptLevel": "N3",
+    "kanji": "それでも",
+    "kana": "それでも",
+    "romaji": "soredemo",
+    "meaningTh": "ถึงกระนั้น / อย่างไรก็ตาม",
+    "meaningEn": "even so / nevertheless / despite that",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "contrast", "emphasis"],
+    "hamburger": {
+      "word": {
+        "ja": "それでも",
+        "kana": "それでも",
+        "th": "ถึงกระนั้น / อย่างไรก็ตาม",
+        "en": "even so / nevertheless"
+      },
+      "phrase": {
+        "ja": "雨が降っている。それでも、出かける。",
+        "kana": "あめがふっている。それでも、でかける。",
+        "th": "ฝนตก ถึงกระนั้นก็ยังออกไป",
+        "en": "It's raining. Even so, I'm going out."
+      },
+      "simpleSentence": {
+        "ja": "疲れている。それでも、勉強しなければならない。",
+        "kana": "つかれている。それでも、べんきょうしなければならない。",
+        "th": "เหนื่อย ถึงกระนั้นก็ต้องเรียน",
+        "en": "I'm tired. Nevertheless, I have to study."
+      },
+      "contextSentence": {
+        "ja": "彼は何度も失敗した。それでも、諦めなかった。",
+        "kana": "かれはなんどもしっぱいした。それでも、あきらめなかった。",
+        "th": "เขาล้มเหลวหลายครั้ง ถึงกระนั้นก็ไม่ยอมแพ้",
+        "en": "He failed many times. Nevertheless, he didn't give up."
+      }
+    },
+    "audioUrl": "それでも",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "even so / nevertheless",
+    "japaneseEquivalent": "それでも",
+    "examples": [
+      {
+        "ja": "高い。それでも、買いたい。",
+        "kana": "たかい。それでも、かいたい。",
+        "th": "แพง ถึงกระนั้นก็อยากซื้อ",
+        "en": "It's expensive. Even so, I want to buy it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "反対された。それでも、自分の道を進んだ。",
+        "kana": "はんたいされた。それでも、じぶんのみちをすすんだ。",
+        "th": "ถูกคัดค้าน ถึงกระนั้นก็ยังไปตามทางของตัวเอง",
+        "en": "I was opposed. Even so, I went my own way.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-14",
+    "jlptLevel": "N3",
+    "kanji": "そのうえ",
+    "kana": "そのうえ",
+    "romaji": "sonoue",
+    "meaningTh": "นอกจากนี้ / บนนั้นยัง",
+    "meaningEn": "besides / on top of that / furthermore",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "addition", "emphasis"],
+    "hamburger": {
+      "word": {
+        "ja": "そのうえ",
+        "kana": "そのうえ",
+        "th": "นอกจากนี้ / บนนั้นยัง",
+        "en": "besides / on top of that"
+      },
+      "phrase": {
+        "ja": "遅刻した。そのうえ、宿題も忘れた。",
+        "kana": "ちこくした。そのうえ、しゅくだいもわすれた。",
+        "th": "สาย นอกจากนี้ก็ลืมการบ้านอีก",
+        "en": "I was late. On top of that, I forgot my homework."
+      },
+      "simpleSentence": {
+        "ja": "彼は頭がいい。そのうえ、スポーツもできる。",
+        "kana": "かれはあたまがいい。そのうえ、スポーツもできる。",
+        "th": "เขาฉลาด นอกจากนี้ก็เก่งกีฬาอีกด้วย",
+        "en": "He is smart. Furthermore, he is good at sports."
+      },
+      "contextSentence": {
+        "ja": "このレストランは美味しい。そのうえ、値段も手頃だ。",
+        "kana": "このレストランはおいしい。そのうえ、ねだんもてごろだ。",
+        "th": "ร้านนี้อร่อย นอกจากนี้ราคาก็สมเหตุสมผล",
+        "en": "This restaurant is delicious. Furthermore, the prices are reasonable."
+      }
+    },
+    "audioUrl": "そのうえ",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "besides / on top of that",
+    "japaneseEquivalent": "そのうえ",
+    "examples": [
+      {
+        "ja": "彼は優しい。そのうえ、面白い。",
+        "kana": "かれはやさしい。そのうえ、おもしろい。",
+        "th": "เขาใจดี นอกจากนี้ก็ตลกอีกด้วย",
+        "en": "He is kind. On top of that, he is funny.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "安い。そのうえ、いい匂いがする。",
+        "kana": "やすい。そのうえ、いいにおいがする。",
+        "th": "ถูก นอกจากนี้ก็กลินหอม",
+        "en": "It's cheap. Furthermore, it smells good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-connections5-15",
+    "jlptLevel": "N3",
+    "kanji": "あるいは",
+    "kana": "あるいは",
+    "romaji": "aruiwa",
+    "meaningTh": "หรือไม่ก็ / หรืออีกอย่าง (ทางการ)",
+    "meaningEn": "or / or otherwise / alternatively (formal)",
+    "partOfSpeech": "conjunction",
+    "category": "connections",
+    "tags": ["conjunction", "choice", "formal", "written"],
+    "hamburger": {
+      "word": {
+        "ja": "あるいは",
+        "kana": "あるいは",
+        "th": "หรือไม่ก็ / หรืออีกอย่าง",
+        "en": "or / alternatively"
+      },
+      "phrase": {
+        "ja": "電車で行くか、あるいはバスで行く。",
+        "kana": "でんしゃでいくか、あるいはバスでいく。",
+        "th": "ไปทางรถไฟ หรือไม่ก็ทางรถบัส",
+        "en": "Go by train, or alternatively by bus."
+      },
+      "simpleSentence": {
+        "ja": "手紙を書くか、あるいは電話をかける。",
+        "kana": "てがみをかくか、あるいはでんわをかける。",
+        "th": "เขียนจดหมาย หรือไม่ก็โทรศัพท์",
+        "en": "Write a letter, or otherwise make a phone call."
+      },
+      "contextSentence": {
+        "ja": "大学院に進学するか、あるいは就職するか、まだ決めていない。",
+        "kana": "だいがくいんにしんがくするか、あるいはしゅうしょくするか、まだきめていない。",
+        "th": "จะเรียนต่อปริญญาโท หรือไม่ก็ไปทำงาน ยังไม่ตัดสินใจ",
+        "en": "Whether to go to graduate school or get a job, I haven't decided yet."
+      }
+    },
+    "audioUrl": "あるいは",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "or / alternatively",
+    "japaneseEquivalent": "あるいは",
+    "examples": [
+      {
+        "ja": "電車あるいは地下鉄で来てください。",
+        "kana": "でんしゃあるいはちかつてきでこてください。",
+        "th": "มาทางรถไฟ หรือไม่ก็รถไฟใต้ดิน",
+        "en": "Please come by train or subway.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語あるいは英語で結構です。",
+        "kana": "にほんごあるいはえいごでけっこうです。",
+        "th": "ภาษาญี่ปุ่นหรือภาษาอังกฤษก็ได้",
+        "en": "Japanese or English is fine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

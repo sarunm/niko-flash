@@ -1,0 +1,677 @@
+[
+  {
+    "id": "n5-tenki",
+    "jlptLevel": "N5",
+    "kanji": "天気",
+    "kana": "てんき",
+    "romaji": "tenki",
+    "meaningTh": "อากาศ / สภาพอากาศ",
+    "meaningEn": "weather",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "天気",
+        "kana": "てんき",
+        "th": "อากาศ / สภาพอากาศ",
+        "en": "weather"
+      },
+      "phrase": {
+        "ja": "天気がいい",
+        "kana": "てんきがいい",
+        "th": "อากาศดี",
+        "en": "weather is good"
+      },
+      "simpleSentence": {
+        "ja": "今日は天気がいいです。",
+        "kana": "きょうはてんきがいいです。",
+        "th": "วันนี้อากาศดี",
+        "en": "The weather is good today."
+      },
+      "contextSentence": {
+        "ja": "あしたは天気がわるくなるかもしれません。",
+        "kana": "あしたはてんきがわるくなるかもしれません。",
+        "th": "พรุ่งนี้อากาศอาจจะแย่ลง",
+        "en": "The weather might get worse tomorrow."
+      }
+    },
+    "audioUrl": "てんき",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "weather",
+    "japaneseEquivalent": "天気",
+    "examples": [
+      {
+        "ja": "今日は天気がいいです。",
+        "kana": "きょうはてんきがいいです。",
+        "th": "วันนี้อากาศดี",
+        "en": "The weather is good today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あしたは天気がわるくなるかもしれません。",
+        "kana": "あしたはてんきがわるくなるかもしれません。",
+        "th": "พรุ่งนี้อากาศอาจจะแย่ลง",
+        "en": "The weather might get worse tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "天",
+      "気"
+    ]
+  },
+  {
+    "id": "n5-ame",
+    "jlptLevel": "N5",
+    "kanji": "雨",
+    "kana": "あめ",
+    "romaji": "ame",
+    "meaningTh": "ฝน",
+    "meaningEn": "rain",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "雨",
+        "kana": "あめ",
+        "th": "ฝน",
+        "en": "rain"
+      },
+      "phrase": {
+        "ja": "雨が降る",
+        "kana": "あめがふる",
+        "th": "ฝนตก",
+        "en": "rain falls / it rains"
+      },
+      "simpleSentence": {
+        "ja": "今日は雨が降っています。",
+        "kana": "きょうはあめがふっています。",
+        "th": "วันนี้ฝนตก",
+        "en": "It is raining today."
+      },
+      "contextSentence": {
+        "ja": "ゆうべから雨が降りつづいています。",
+        "kana": "ゆうべからあめがふりつづいています。",
+        "th": "ตั้งแต่เมื่อคืนมาฝนตกเรื่อยๆ",
+        "en": "It has been raining since last night."
+      }
+    },
+    "audioUrl": "あめ",
+    "emoji": "🌧️",
+    "source": "generated",
+    "wordEn": "rain",
+    "japaneseEquivalent": "雨",
+    "examples": [
+      {
+        "ja": "今日は雨が降っています。",
+        "kana": "きょうはあめがふっています。",
+        "th": "วันนี้ฝนตก",
+        "en": "It is raining today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ゆうべから雨が降りつづいています。",
+        "kana": "ゆうべからあめがふりつづいています。",
+        "th": "ตั้งแต่เมื่อคืนมาฝนตกเรื่อยๆ",
+        "en": "It has been raining since last night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雨"
+    ]
+  },
+  {
+    "id": "n5-yuki",
+    "jlptLevel": "N5",
+    "kanji": "雪",
+    "kana": "ゆき",
+    "romaji": "yuki",
+    "meaningTh": "หิมะ",
+    "meaningEn": "snow",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "winter"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "雪",
+        "kana": "ゆき",
+        "th": "หิมะ",
+        "en": "snow"
+      },
+      "phrase": {
+        "ja": "雪が降る",
+        "kana": "ゆきがふる",
+        "th": "หิมะตก",
+        "en": "snow falls"
+      },
+      "simpleSentence": {
+        "ja": "冬は雪が降ります。",
+        "kana": "ふゆはゆきがふります。",
+        "th": "ฤดูหนาวหิมะตก",
+        "en": "It snows in winter."
+      },
+      "contextSentence": {
+        "ja": "きのうの夜、たくさん雪が降りました。",
+        "kana": "きのうのよる、たくさんゆきがふりました。",
+        "th": "เมื่อคืนหิมะตกเยอะมาก",
+        "en": "Last night, a lot of snow fell."
+      }
+    },
+    "audioUrl": "ゆき",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "snow",
+    "japaneseEquivalent": "雪",
+    "examples": [
+      {
+        "ja": "冬は雪が降ります。",
+        "kana": "ふゆはゆきがふります。",
+        "th": "ฤดูหนาวหิมะตก",
+        "en": "It snows in winter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きのうの夜、たくさん雪が降りました。",
+        "kana": "きのうのよる、たくさんゆきがふりました。",
+        "th": "เมื่อคืนหิมะตกเยอะมาก",
+        "en": "Last night, a lot of snow fell.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雪"
+    ]
+  },
+  {
+    "id": "n5-kaze",
+    "jlptLevel": "N5",
+    "kanji": "風",
+    "kana": "かぜ",
+    "romaji": "kaze",
+    "meaningTh": "ลม",
+    "meaningEn": "wind",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "風",
+        "kana": "かぜ",
+        "th": "ลม",
+        "en": "wind"
+      },
+      "phrase": {
+        "ja": "風が強い",
+        "kana": "かぜがつよい",
+        "th": "ลมแรง",
+        "en": "the wind is strong"
+      },
+      "simpleSentence": {
+        "ja": "今日は風が強いです。",
+        "kana": "きょうはかぜがつよいです。",
+        "th": "วันนี้ลมแรง",
+        "en": "The wind is strong today."
+      },
+      "contextSentence": {
+        "ja": "うみのそばはいつも風がきもちいいです。",
+        "kana": "うみのそばはいつもかぜがきもちいいです。",
+        "th": "ที่ริมทะเลลมรู้สึกดีตลอดเวลา",
+        "en": "By the sea, the wind always feels nice."
+      }
+    },
+    "audioUrl": "かぜ",
+    "emoji": "💨",
+    "source": "generated",
+    "wordEn": "wind",
+    "japaneseEquivalent": "風",
+    "examples": [
+      {
+        "ja": "今日は風が強いです。",
+        "kana": "きょうはかぜがつよいです。",
+        "th": "วันนี้ลมแรง",
+        "en": "The wind is strong today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "うみのそばはいつも風がきもちいいです。",
+        "kana": "うみのそばはいつもかぜがきもちいいです。",
+        "th": "ที่ริมทะเลลมรู้สึกดีตลอดเวลา",
+        "en": "By the sea, the wind always feels nice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "風"
+    ]
+  },
+  {
+    "id": "n5-kumo",
+    "jlptLevel": "N5",
+    "kanji": "雲",
+    "kana": "くも",
+    "romaji": "kumo",
+    "meaningTh": "เมฆ / เมฆหมอก",
+    "meaningEn": "cloud",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "雲",
+        "kana": "くも",
+        "th": "เมฆ",
+        "en": "cloud"
+      },
+      "phrase": {
+        "ja": "雲が浮かぶ",
+        "kana": "くもがうかぶ",
+        "th": "เมฆลอยอยู่",
+        "en": "clouds float"
+      },
+      "simpleSentence": {
+        "ja": "空に白い雲があります。",
+        "kana": "そらにしろいくもがあります。",
+        "th": "มีเมฆขาวบนท้องฟ้า",
+        "en": "There are white clouds in the sky."
+      },
+      "contextSentence": {
+        "ja": "青い空に白い雲が浮かんでいます。",
+        "kana": "あおいそらにしろいくもがうかんでいます。",
+        "th": "บนท้องฟ้าสีฟ้ามีเมฆขาวลอยอยู่",
+        "en": "White clouds are floating in the blue sky."
+      }
+    },
+    "audioUrl": "くも",
+    "emoji": "☁️",
+    "source": "generated",
+    "wordEn": "cloud",
+    "japaneseEquivalent": "雲",
+    "examples": [
+      {
+        "ja": "空に白い雲があります。",
+        "kana": "そらにしろいくもがあります。",
+        "th": "มีเมฆขาวบนท้องฟ้า",
+        "en": "There are white clouds in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "青い空に白い雲が浮かんでいます。",
+        "kana": "あおいそらにしろいくもがうかんでいます。",
+        "th": "บนท้องฟ้าสีฟ้ามีเมฆขาวลอยอยู่",
+        "en": "White clouds are floating in the blue sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雲"
+    ]
+  },
+  {
+    "id": "n5-hare",
+    "jlptLevel": "N5",
+    "kanji": "晴れ",
+    "kana": "はれ",
+    "romaji": "hare",
+    "meaningTh": "แจ่มใส / ท้องฟ้าแจ่มใส",
+    "meaningEn": "clear weather / sunny",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "晴れ",
+        "kana": "はれ",
+        "th": "แจ่มใส",
+        "en": "clear weather / sunny"
+      },
+      "phrase": {
+        "ja": "いい晴れ",
+        "kana": "いいはれ",
+        "th": "แจ่มใสดี",
+        "en": "nice clear day"
+      },
+      "simpleSentence": {
+        "ja": "今日はいい晴れです。",
+        "kana": "きょうはいいはれです。",
+        "th": "วันนี้อากาศแจ่มใสดี",
+        "en": "Today is a nice clear day."
+      },
+      "contextSentence": {
+        "ja": "雨がやんで、いい晴れの空がでてきました。",
+        "kana": "あめがやんで、いいはれのそらがでてきました。",
+        "th": "ฝนหยุดแล้ว ท้องฟ้าแจ่มใสก็ปรากฏ",
+        "en": "The rain stopped and the clear sky appeared."
+      }
+    },
+    "audioUrl": "はれ",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "clear weather / sunny",
+    "japaneseEquivalent": "晴れ",
+    "examples": [
+      {
+        "ja": "今日はいい晴れです。",
+        "kana": "きょうはいいはれです。",
+        "th": "วันนี้อากาศแจ่มใสดี",
+        "en": "Today is a nice clear day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨がやんで、いい晴れの空がでてきました。",
+        "kana": "あめがやんで、いいはれのそらがでてきました。",
+        "th": "ฝนหยุดแล้ว ท้องฟ้าแจ่มใสก็ปรากฏ",
+        "en": "The rain stopped and the clear sky appeared.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "晴"
+    ]
+  },
+  {
+    "id": "n5-kumori",
+    "jlptLevel": "N5",
+    "kanji": "曇り",
+    "kana": "くもり",
+    "romaji": "kumori",
+    "meaningTh": "ฟ้าครึ้ม / มีเมฆมืด",
+    "meaningEn": "cloudy",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "曇り",
+        "kana": "くもり",
+        "th": "ฟ้าครึ้ม",
+        "en": "cloudy"
+      },
+      "phrase": {
+        "ja": "空が曇る",
+        "kana": "そらがくもる",
+        "th": "ท้องฟ้าครึ้ม",
+        "en": "the sky gets cloudy"
+      },
+      "simpleSentence": {
+        "ja": "今日は曇りです。",
+        "kana": "きょうはくもりです。",
+        "th": "วันนี้ฟ้าครึ้ม",
+        "en": "It is cloudy today."
+      },
+      "contextSentence": {
+        "ja": "あさからずっと曇りです。",
+        "kana": "あさからずっとくもりです。",
+        "th": "ตั้งแต่เช้ามาฟ้าครึ้มต่อเนื่อง",
+        "en": "It has been cloudy all morning."
+      }
+    },
+    "audioUrl": "くもり",
+    "emoji": "☁️",
+    "source": "generated",
+    "wordEn": "cloudy",
+    "japaneseEquivalent": "曇り",
+    "examples": [
+      {
+        "ja": "今日は曇りです。",
+        "kana": "きょうはくもりです。",
+        "th": "วันนี้ฟ้าครึ้ม",
+        "en": "It is cloudy today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あさからずっと曇りです。",
+        "kana": "あさからずっとくもりです。",
+        "th": "ตั้งแต่เช้ามาฟ้าครึ้มต่อเนื่อง",
+        "en": "It has been cloudy all morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "曇"
+    ]
+  },
+  {
+    "id": "n5-kaminari",
+    "jlptLevel": "N5",
+    "kanji": "雷",
+    "kana": "かみなり",
+    "romaji": "kaminari",
+    "meaningTh": "ฟ้าร้อง / สายฟ้า",
+    "meaningEn": "thunder / lightning",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "雷",
+        "kana": "かみなり",
+        "th": "ฟ้าร้อง",
+        "en": "thunder"
+      },
+      "phrase": {
+        "ja": "雷が鳴る",
+        "kana": "かみなりがなる",
+        "th": "ฟ้าร้อง",
+        "en": "thunder rumbles"
+      },
+      "simpleSentence": {
+        "ja": "午後、雷が鳴りました。",
+        "kana": "ごご、かみなりがなりました。",
+        "th": "บ่ายวันมีฟ้าร้อง",
+        "en": "Thunder rumbled in the afternoon."
+      },
+      "contextSentence": {
+        "ja": "夕がたに大きい雷が鳴りました。",
+        "kana": "ゆうがたにおおきいかみなりがなりました。",
+        "th": "ตอนเย็นฟ้าร้องดังมาก",
+        "en": "Loud thunder rumbled in the evening."
+      }
+    },
+    "audioUrl": "かみなり",
+    "emoji": "⛈️",
+    "source": "generated",
+    "wordEn": "thunder / lightning",
+    "japaneseEquivalent": "雷",
+    "examples": [
+      {
+        "ja": "午後、雷が鳴りました。",
+        "kana": "ごご、かみなりがなりました。",
+        "th": "บ่ายวันมีฟ้าร้อง",
+        "en": "Thunder rumbled in the afternoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夕がたに大きい雷が鳴りました。",
+        "kana": "ゆうがたにおおきいかみなりがなりました。",
+        "th": "ตอนเย็นฟ้าร้องดังมาก",
+        "en": "Loud thunder rumbled in the evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雷"
+    ]
+  },
+  {
+    "id": "n5-niji",
+    "jlptLevel": "N5",
+    "kanji": "虹",
+    "kana": "にじ",
+    "romaji": "niji",
+    "meaningTh": "รุ้ง",
+    "meaningEn": "rainbow",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "虹",
+        "kana": "にじ",
+        "th": "รุ้ง",
+        "en": "rainbow"
+      },
+      "phrase": {
+        "ja": "虹がでる",
+        "kana": "にじがでる",
+        "th": "มีรุ้งออกมา",
+        "en": "a rainbow appears"
+      },
+      "simpleSentence": {
+        "ja": "雨のあとに虹がでました。",
+        "kana": "あめのあとににじがでました。",
+        "th": "หลังฝนมีรุ้งออกมา",
+        "en": "A rainbow appeared after the rain."
+      },
+      "contextSentence": {
+        "ja": "今日の夕がた、遠くにきれいな虹がみえました。",
+        "kana": "きょうのゆうがた、とおくにきれいなにじがみえました。",
+        "th": "เย็นวันนี้เห็นรุ้งสวยๆ อยู่ไกลๆ",
+        "en": "This evening, I saw a beautiful rainbow in the distance."
+      }
+    },
+    "audioUrl": "にじ",
+    "emoji": "🌈",
+    "source": "generated",
+    "wordEn": "rainbow",
+    "japaneseEquivalent": "虹",
+    "examples": [
+      {
+        "ja": "雨のあとに虹がでました。",
+        "kana": "あめのあとににじがでました。",
+        "th": "หลังฝนมีรุ้งออกมา",
+        "en": "A rainbow appeared after the rain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日の夕がた、遠くにきれいな虹がみえました。",
+        "kana": "きょうのゆうがた、とおくにきれいなにじがみえました。",
+        "th": "เย็นวันนี้เห็นรุ้งสวยๆ อยู่ไกลๆ",
+        "en": "This evening, I saw a beautiful rainbow in the distance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "虹"
+    ]
+  },
+  {
+    "id": "n5-taifuu",
+    "jlptLevel": "N5",
+    "kanji": "台風",
+    "kana": "たいふう",
+    "romaji": "taifuu",
+    "meaningTh": "พายุไต้ฝุ่น",
+    "meaningEn": "typhoon",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "disaster"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "台風",
+        "kana": "たいふう",
+        "th": "พายุไต้ฝุ่น",
+        "en": "typhoon"
+      },
+      "phrase": {
+        "ja": "台風がくる",
+        "kana": "たいふうがくる",
+        "th": "พายุไต้ฝุ่นจะมา",
+        "en": "a typhoon comes"
+      },
+      "simpleSentence": {
+        "ja": "夏は台風がきます。",
+        "kana": "なつはたいふうがきます。",
+        "th": "ฤดูร้อนมีพายุไต้ฝุ่น",
+        "en": "Typhoons come in summer."
+      },
+      "contextSentence": {
+        "ja": "来週、台風がくるかもしれません。",
+        "kana": "らいしゅう、たいふうがくるかもしれません。",
+        "th": "สัปดาห์หน้าอาจจะมีพายุไต้ฝุ่น",
+        "en": "A typhoon might come next week."
+      }
+    },
+    "audioUrl": "たいふう",
+    "emoji": "🌀",
+    "source": "generated",
+    "wordEn": "typhoon",
+    "japaneseEquivalent": "台風",
+    "examples": [
+      {
+        "ja": "夏は台風がきます。",
+        "kana": "なつはたいふうがきます。",
+        "th": "ฤดูร้อนมีพายุไต้ฝุ่น",
+        "en": "Typhoons come in summer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週、台風がくるかもしれません。",
+        "kana": "らいしゅう、たいふうがくるかもしれません。",
+        "th": "สัปดาห์หน้าอาจจะมีพายุไต้ฝุ่น",
+        "en": "A typhoon might come next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "台",
+      "風"
+    ]
+  }
+]

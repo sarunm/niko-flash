@@ -1,0 +1,335 @@
+[
+  {
+    "id": "n5-ie",
+    "jlptLevel": "N5",
+    "kanji": "家",
+    "kana": "いえ",
+    "romaji": "ie",
+    "meaningTh": "บ้าน",
+    "meaningEn": "home / house",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "家",
+        "kana": "いえ",
+        "th": "บ้าน",
+        "en": "home"
+      },
+      "phrase": {
+        "ja": "家に帰る",
+        "kana": "いえにかえる",
+        "th": "กลับบ้าน",
+        "en": "go home"
+      },
+      "simpleSentence": {
+        "ja": "家は駅から近いです。",
+        "kana": "いえはえきからちかいです。",
+        "th": "บ้านอยู่ใกล้สถานี",
+        "en": "My house is near the station."
+      },
+      "contextSentence": {
+        "ja": "今日はまっすぐ家に帰ります。",
+        "kana": "きょうはまっすぐいえにかえります。",
+        "th": "วันนี้ฉันจะกลับบ้านเลย",
+        "en": "Today I'll go straight home."
+      }
+    },
+    "audioUrl": "いえ",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "home / house",
+    "japaneseEquivalent": "家",
+    "examples": [
+      {
+        "ja": "家は駅から近いです。",
+        "kana": "いえはえきからちかいです。",
+        "th": "บ้านอยู่ใกล้สถานี",
+        "en": "My house is near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日はまっすぐ家に帰ります。",
+        "kana": "きょうはまっすぐいえにかえります。",
+        "th": "วันนี้ฉันจะกลับบ้านเลย",
+        "en": "Today I'll go straight home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "家"
+    ]
+  },
+  {
+    "id": "n5-gakkou-1",
+    "jlptLevel": "N5",
+    "kanji": "学校",
+    "kana": "がっこう",
+    "romaji": "gakkou",
+    "meaningTh": "โรงเรียน",
+    "meaningEn": "school",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "everyday",
+      "education"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "学校",
+        "kana": "がっこう",
+        "th": "โรงเรียน",
+        "en": "school"
+      },
+      "phrase": {
+        "ja": "学校が始まる",
+        "kana": "がっこうがはじまる",
+        "th": "โรงเรียนเริ่มต้น",
+        "en": "school starts"
+      },
+      "simpleSentence": {
+        "ja": "学校は9時からです。",
+        "kana": "がっこうはくじからです。",
+        "th": "โรงเรียนเริ่มเวลา 9 โมง",
+        "en": "School starts at 9 o'clock."
+      },
+      "contextSentence": {
+        "ja": "学校の後で、友達とカフェに行きます。",
+        "kana": "がっこうのあとで、ともだちとかふぇにいきます。",
+        "th": "หลังเลิกเรียน ฉันกับเพื่อนไปคาเฟ่",
+        "en": "After school, I go to a cafe with friends."
+      }
+    },
+    "audioUrl": "がっこう",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "school",
+    "japaneseEquivalent": "学校",
+    "examples": [
+      {
+        "ja": "学校は9時からです。",
+        "kana": "がっこうはくじからです。",
+        "th": "โรงเรียนเริ่มเวลา 9 โมง",
+        "en": "School starts at 9 o'clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校の後で、友達とカフェに行きます。",
+        "kana": "がっこうのあとで、ともだちとかふぇにいきます。",
+        "th": "หลังเลิกเรียน ฉันกับเพื่อนไปคาเฟ่",
+        "en": "After school, I go to a cafe with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "学",
+      "校"
+    ]
+  },
+  {
+    "id": "n5-eki",
+    "jlptLevel": "N5",
+    "kanji": "駅",
+    "kana": "えき",
+    "romaji": "eki",
+    "meaningTh": "สถานีรถไฟ / สถานี",
+    "meaningEn": "station / train station",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "everyday",
+      "transport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "駅",
+        "kana": "えき",
+        "th": "สถานี",
+        "en": "station"
+      },
+      "phrase": {
+        "ja": "駅に着く",
+        "kana": "えきにつく",
+        "th": "มาถึงสถานี",
+        "en": "arrive at the station"
+      },
+      "simpleSentence": {
+        "ja": "駅はここから近い。",
+        "kana": "えきはここからちかい。",
+        "th": "สถานีอยู่ใกล้จากตรงนี้",
+        "en": "The station is close from here."
+      },
+      "contextSentence": {
+        "ja": "駅で新聞を買いました。",
+        "kana": "えきでしんぶんをかいました。",
+        "th": "ที่สถานีฉันซื้อหนังสือพิมพ์",
+        "en": "I bought a newspaper at the station."
+      }
+    },
+    "audioUrl": "えき",
+    "emoji": "🚉",
+    "source": "generated",
+    "wordEn": "station / train station",
+    "japaneseEquivalent": "駅",
+    "examples": [
+      {
+        "ja": "駅はここから近い。",
+        "kana": "えきはここからちかい。",
+        "th": "สถานีอยู่ใกล้จากตรงนี้",
+        "en": "The station is close from here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅で新聞を買いました。",
+        "kana": "えきでしんぶんをかいました。",
+        "th": "ที่สถานีฉันซื้อหนังสือพิมพ์",
+        "en": "I bought a newspaper at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "駅"
+    ]
+  },
+  {
+    "id": "n5-byouin",
+    "jlptLevel": "N5",
+    "kanji": "病院",
+    "kana": "びょういん",
+    "romaji": "byouin",
+    "meaningTh": "โรงพยาบาล",
+    "meaningEn": "hospital",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "病院",
+        "kana": "びょういん",
+        "th": "โรงพยาบาล",
+        "en": "hospital"
+      },
+      "phrase": {
+        "ja": "病院に行く",
+        "kana": "びょういんにいく",
+        "th": "ไปโรงพยาบาล",
+        "en": "go to hospital"
+      },
+      "simpleSentence": {
+        "ja": "病院は痛いところです。",
+        "kana": "びょういんはいたいところです。",
+        "th": "โรงพยาบาลเป็นสถานที่ที่เจ็บ",
+        "en": "The hospital is a painful place."
+      },
+      "contextSentence": {
+        "ja": "熱が下がらないので病院に行きました。",
+        "kana": "ねつがさがらないのでびょういんにいきました。",
+        "th": "ไข้ไม่ลงเลยต้องไปโรงพยาบาล",
+        "en": "My fever wouldn't go down, so I went to the hospital."
+      }
+    },
+    "audioUrl": "びょういん",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "hospital",
+    "japaneseEquivalent": "病院",
+    "examples": [
+      {
+        "ja": "病院は痛いところです。",
+        "kana": "びょういんはいたいところです。",
+        "th": "โรงพยาบาลเป็นสถานที่ที่เจ็บ",
+        "en": "The hospital is a painful place.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "熱が下がらないので病院に行きました。",
+        "kana": "ねつがさがらないのでびょういんにいきました。",
+        "th": "ไข้ไม่ลงเลยต้องไปโรงพยาบาล",
+        "en": "My fever wouldn't go down, so I went to the hospital.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "病",
+      "院"
+    ]
+  },
+  {
+    "id": "n5-resutoran",
+    "jlptLevel": "N5",
+    "kanji": "レストラン",
+    "kana": "レストラン",
+    "romaji": "resutoran",
+    "meaningTh": "ร้านอาหาร",
+    "meaningEn": "restaurant",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "food",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "レストラン",
+        "kana": "れすとらん",
+        "th": "ร้านอาหาร",
+        "en": "restaurant"
+      },
+      "phrase": {
+        "ja": "レストランを予約する",
+        "kana": "れすとらんをよやくする",
+        "th": "จองร้านอาหาร",
+        "en": "make a restaurant reservation"
+      },
+      "simpleSentence": {
+        "ja": "このレストランは美味しいです。",
+        "kana": "このれすとらんはおいしいです。",
+        "th": "ร้านอาหารนี้อร่อย",
+        "en": "This restaurant is delicious."
+      },
+      "contextSentence": {
+        "ja": "誕生日にレストランを予約しました。",
+        "kana": "たんじょうひにれすとらんをよやくしました。",
+        "th": "วันเกิดฉันจองร้านอาหารไว้",
+        "en": "I made a restaurant reservation for my birthday."
+      }
+    },
+    "audioUrl": "レストラン",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "restaurant",
+    "japaneseEquivalent": "レストラン",
+    "examples": [
+      {
+        "ja": "このレストランは美味しいです。",
+        "kana": "このれすとらんはおいしいです。",
+        "th": "ร้านอาหารนี้อร่อย",
+        "en": "This restaurant is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "誕生日にレストランを予約しました。",
+        "kana": "たんじょうひにれすとらんをよやくしました。",
+        "th": "วันเกิดฉันจองร้านอาหารไว้",
+        "en": "I made a restaurant reservation for my birthday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "id": "n5-kuruma-1",
+    "jlptLevel": "N5",
+    "kanji": "車",
+    "kana": "くるま",
+    "romaji": "kuruma",
+    "meaningTh": "รถยนต์",
+    "meaningEn": "car",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "車",
+        "kana": "くるま",
+        "th": "รถยนต์",
+        "en": "car"
+      },
+      "phrase": {
+        "ja": "車に乗る",
+        "kana": "くるまにのる",
+        "th": "นั่งรถยนต์",
+        "en": "ride in a car"
+      },
+      "simpleSentence": {
+        "ja": "私は車を持っています。",
+        "kana": "わたしはくるまをもっています。",
+        "th": "ฉันมีรถยนต์",
+        "en": "I have a car."
+      },
+      "contextSentence": {
+        "ja": "父は新しい車を買いました。",
+        "kana": "ちちはあたらしいくるまをかいました。",
+        "th": "พ่อซื้อรถยนต์คันใหม่",
+        "en": "My father bought a new car."
+      }
+    },
+    "audioUrl": "くるま",
+    "emoji": "🚗",
+    "source": "generated",
+    "wordEn": "car",
+    "japaneseEquivalent": "車",
+    "examples": [
+      {
+        "ja": "私は車を持っています。",
+        "kana": "わたしはくるまをもっています。",
+        "th": "ฉันมีรถยนต์",
+        "en": "I have a car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父は新しい車を買いました。",
+        "kana": "ちちはあたらしいくるまをかいました。",
+        "th": "พ่อซื้อรถยนต์คันใหม่",
+        "en": "My father bought a new car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "車"
+    ]
+  },
+  {
+    "id": "n5-jitensha-2",
+    "jlptLevel": "N5",
+    "kanji": "自転車",
+    "kana": "じてんしゃ",
+    "romaji": "jitensha",
+    "meaningTh": "จักรยาน",
+    "meaningEn": "bicycle",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "自転車",
+        "kana": "じてんしゃ",
+        "th": "จักรยาน",
+        "en": "bicycle"
+      },
+      "phrase": {
+        "ja": "自転車に乗る",
+        "kana": "じてんしゃにのる",
+        "th": "ปั่นจักรยาน",
+        "en": "ride a bicycle"
+      },
+      "simpleSentence": {
+        "ja": "私は自転車で行きます。",
+        "kana": "わたしはじてんしゃでいきます。",
+        "th": "ฉันไปโดยจักรยาน",
+        "en": "I will go by bicycle."
+      },
+      "contextSentence": {
+        "ja": "毎日、自転車で学校に行きます。",
+        "kana": "まいにち、じてんしゃでがっこうにいきます。",
+        "th": "ทุกวันฉันไปโรงเรียนโดยจักรยาน",
+        "en": "Every day, I go to school by bicycle."
+      }
+    },
+    "audioUrl": "じてんしゃ",
+    "emoji": "🚲",
+    "source": "generated",
+    "wordEn": "bicycle",
+    "japaneseEquivalent": "自転車",
+    "examples": [
+      {
+        "ja": "私は自転車で行きます。",
+        "kana": "わたしはじてんしゃでいきます。",
+        "th": "ฉันไปโดยจักรยาน",
+        "en": "I will go by bicycle.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、自転車で学校に行きます。",
+        "kana": "まいにち、じてんしゃでがっこうにいきます。",
+        "th": "ทุกวันฉันไปโรงเรียนโดยจักรยาน",
+        "en": "Every day, I go to school by bicycle.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "自",
+      "転",
+      "車"
+    ]
+  },
+  {
+    "id": "n5-densha-3",
+    "jlptLevel": "N5",
+    "kanji": "電車",
+    "kana": "でんしゃ",
+    "romaji": "densha",
+    "meaningTh": "รถไฟ",
+    "meaningEn": "train",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電車",
+        "kana": "でんしゃ",
+        "th": "รถไฟ",
+        "en": "train"
+      },
+      "phrase": {
+        "ja": "電車に乗る",
+        "kana": "でんしゃにのる",
+        "th": "นั่งรถไฟ",
+        "en": "ride a train"
+      },
+      "simpleSentence": {
+        "ja": "私は電車で会社に行きます。",
+        "kana": "わたしはでんしゃでかいしゃにいきます。",
+        "th": "ฉันไปบริษัทโดยรถไฟ",
+        "en": "I go to work by train."
+      },
+      "contextSentence": {
+        "ja": "電車は速いです。",
+        "kana": "でんしゃははやいです。",
+        "th": "รถไฟเร็ว",
+        "en": "Trains are fast."
+      }
+    },
+    "audioUrl": "でんしゃ",
+    "emoji": "🚃",
+    "source": "generated",
+    "wordEn": "train",
+    "japaneseEquivalent": "電車",
+    "examples": [
+      {
+        "ja": "私は電車で会社に行きます。",
+        "kana": "わたしはでんしゃでかいしゃにいきます。",
+        "th": "ฉันไปบริษัทโดยรถไฟ",
+        "en": "I go to work by train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車は速いです。",
+        "kana": "でんしゃははやいです。",
+        "th": "รถไฟเร็ว",
+        "en": "Trains are fast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "車"
+    ]
+  },
+  {
+    "id": "n5-basu-4",
+    "jlptLevel": "N5",
+    "kanji": "バス",
+    "kana": "バス",
+    "romaji": "basu",
+    "meaningTh": "รถบัส",
+    "meaningEn": "bus",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "バス",
+        "kana": "バス",
+        "th": "รถบัส",
+        "en": "bus"
+      },
+      "phrase": {
+        "ja": "バスに乗る",
+        "kana": "バスにのる",
+        "th": "นั่งรถบัส",
+        "en": "ride a bus"
+      },
+      "simpleSentence": {
+        "ja": "私はバスで学校に行きます。",
+        "kana": "わたしはバスでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนโดยรถบัส",
+        "en": "I go to school by bus."
+      },
+      "contextSentence": {
+        "ja": "バスは便利です。",
+        "kana": "バスはべんりです。",
+        "th": "รถบัสสะดวกดี",
+        "en": "Buses are convenient."
+      }
+    },
+    "audioUrl": "バス",
+    "emoji": "🚌",
+    "source": "generated",
+    "wordEn": "bus",
+    "japaneseEquivalent": "バス",
+    "examples": [
+      {
+        "ja": "私はバスで学校に行きます。",
+        "kana": "わたしはバスでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนโดยรถบัส",
+        "en": "I go to school by bus.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "バスは便利です。",
+        "kana": "バスはべんりです。",
+        "th": "รถบัสสะดวกดี",
+        "en": "Buses are convenient.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-takushii-5",
+    "jlptLevel": "N5",
+    "kanji": "タクシー",
+    "kana": "タクシー",
+    "romaji": "takushii",
+    "meaningTh": "แท็กซี่",
+    "meaningEn": "taxi",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "タクシー",
+        "kana": "タクシー",
+        "th": "แท็กซี่",
+        "en": "taxi"
+      },
+      "phrase": {
+        "ja": "タクシーに乗る",
+        "kana": "タクシーにのる",
+        "th": "นั่งแท็กซี่",
+        "en": "ride a taxi"
+      },
+      "simpleSentence": {
+        "ja": "私はタクシーで帰りました。",
+        "kana": "わたしはタクシーでかえりました。",
+        "th": "ฉันกลับบ้านโดยแท็กซี่",
+        "en": "I went home by taxi."
+      },
+      "contextSentence": {
+        "ja": "雨の日はタクシーで行きます。",
+        "kana": "あめのひはタクシーでいきます。",
+        "th": "วันที่ฝนตกฉันไปโดยแท็กซี่",
+        "en": "On rainy days, I go by taxi."
+      }
+    },
+    "audioUrl": "タクシー",
+    "emoji": "🚕",
+    "source": "generated",
+    "wordEn": "taxi",
+    "japaneseEquivalent": "タクシー",
+    "examples": [
+      {
+        "ja": "私はタクシーで帰りました。",
+        "kana": "わたしはタクシーでかえりました。",
+        "th": "ฉันกลับบ้านโดยแท็กซี่",
+        "en": "I went home by taxi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日はタクシーで行きます。",
+        "kana": "あめのひはタクシーでいきます。",
+        "th": "วันที่ฝนตกฉันไปโดยแท็กซี่",
+        "en": "On rainy days, I go by taxi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-hikouki-6",
+    "jlptLevel": "N5",
+    "kanji": "飛行機",
+    "kana": "ひこうき",
+    "romaji": "hikouki",
+    "meaningTh": "เครื่องบิน",
+    "meaningEn": "airplane",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "飛行機",
+        "kana": "ひこうき",
+        "th": "เครื่องบิน",
+        "en": "airplane"
+      },
+      "phrase": {
+        "ja": "飛行機に乗る",
+        "kana": "ひこうきにのる",
+        "th": "นั่งเครื่องบิน",
+        "en": "ride an airplane"
+      },
+      "simpleSentence": {
+        "ja": "私は飛行機で日本に行きました。",
+        "kana": "わたしはひこうきでにほんにいきました。",
+        "th": "ฉันไปญี่ปุ่นโดยเครื่องบิน",
+        "en": "I went to Japan by airplane."
+      },
+      "contextSentence": {
+        "ja": "飛行機は高いです。",
+        "kana": "ひこうきはたかいです。",
+        "th": "เครื่องบินแรง",
+        "en": "Airplanes are expensive."
+      }
+    },
+    "audioUrl": "ひこうき",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "airplane",
+    "japaneseEquivalent": "飛行機",
+    "examples": [
+      {
+        "ja": "私は飛行機で日本に行きました。",
+        "kana": "わたしはひこうきでにほんにいきました。",
+        "th": "ฉันไปญี่ปุ่นโดยเครื่องบิน",
+        "en": "I went to Japan by airplane.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "飛行機は高いです。",
+        "kana": "ひこうきはたかいです。",
+        "th": "เครื่องบินแรง",
+        "en": "Airplanes are expensive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "飛",
+      "行",
+      "機"
+    ]
+  },
+  {
+    "id": "n5-fune-7",
+    "jlptLevel": "N5",
+    "kanji": "船",
+    "kana": "ふね",
+    "romaji": "fune",
+    "meaningTh": "เรือ",
+    "meaningEn": "ship / boat",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "transportation",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "船",
+        "kana": "ふね",
+        "th": "เรือ",
+        "en": "ship / boat"
+      },
+      "phrase": {
+        "ja": "船に乗る",
+        "kana": "ふねにのる",
+        "th": "นั่งเรือ",
+        "en": "ride a ship"
+      },
+      "simpleSentence": {
+        "ja": "私は船で海に行きました。",
+        "kana": "わたしはふねでうみにいきました。",
+        "th": "ฉันไปทะเลโดยเรือ",
+        "en": "I went to the sea by ship."
+      },
+      "contextSentence": {
+        "ja": "港で船を見ました。",
+        "kana": "みなとでふねをみました。",
+        "th": "ฉันเห็นเรือที่ท่าเรือ",
+        "en": "I saw a ship at the port."
+      }
+    },
+    "audioUrl": "ふね",
+    "emoji": "🚢",
+    "source": "generated",
+    "wordEn": "ship / boat",
+    "japaneseEquivalent": "船",
+    "examples": [
+      {
+        "ja": "私は船で海に行きました。",
+        "kana": "わたしはふねでうみにいきました。",
+        "th": "ฉันไปทะเลโดยเรือ",
+        "en": "I went to the sea by ship.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "港で船を見ました。",
+        "kana": "みなとでふねをみました。",
+        "th": "ฉันเห็นเรือที่ท่าเรือ",
+        "en": "I saw a ship at the port.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "船"
+    ]
+  },
+  {
+    "id": "n5-kagi-8",
+    "jlptLevel": "N5",
+    "kanji": "鍵",
+    "kana": "かぎ",
+    "romaji": "kagi",
+    "meaningTh": "กุญแจ",
+    "meaningEn": "key",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "everyday",
+      "household"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鍵",
+        "kana": "かぎ",
+        "th": "กุญแจ",
+        "en": "key"
+      },
+      "phrase": {
+        "ja": "鍵をかける",
+        "kana": "かぎをかける",
+        "th": "ล็อกกุญแจ",
+        "en": "lock the door"
+      },
+      "simpleSentence": {
+        "ja": "私は鍵を忘れました。",
+        "kana": "わたしはかぎをわすれました。",
+        "th": "ฉันลืมกุญแจ",
+        "en": "I forgot the key."
+      },
+      "contextSentence": {
+        "ja": "家の鍵をなくしました。",
+        "kana": "いえのかぎをなくしました。",
+        "th": "ฉันทำกุญแจบ้านหาย",
+        "en": "I lost my house key."
+      }
+    },
+    "audioUrl": "かぎ",
+    "emoji": "🔑",
+    "source": "generated",
+    "wordEn": "key",
+    "japaneseEquivalent": "鍵",
+    "examples": [
+      {
+        "ja": "私は鍵を忘れました。",
+        "kana": "わたしはかぎをわすれました。",
+        "th": "ฉันลืมกุญแจ",
+        "en": "I forgot the key.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家の鍵をなくしました。",
+        "kana": "いえのかぎをなくしました。",
+        "th": "ฉันทำกุญแจบ้านหาย",
+        "en": "I lost my house key.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鍵"
+    ]
+  },
+  {
+    "id": "n5-kaban-9",
+    "jlptLevel": "N5",
+    "kanji": "鞄",
+    "kana": "かばん",
+    "romaji": "kaban",
+    "meaningTh": "กระเป๋า",
+    "meaningEn": "bag",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "everyday",
+      "household"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鞄",
+        "kana": "かばん",
+        "th": "กระเป๋า",
+        "en": "bag"
+      },
+      "phrase": {
+        "ja": "鞄を持つ",
+        "kana": "かばんをもつ",
+        "th": "ถือกระเป๋า",
+        "en": "carry a bag"
+      },
+      "simpleSentence": {
+        "ja": "私は新しい鞄を買いました。",
+        "kana": "わたしはあたらしいかばんをかいました。",
+        "th": "ฉันซื้อกระเป๋าใหม่",
+        "en": "I bought a new bag."
+      },
+      "contextSentence": {
+        "ja": "鞄に本を入れます。",
+        "kana": "かばんにほんをいれます。",
+        "th": "ใส่หนังสือในกระเป๋า",
+        "en": "I put a book in the bag."
+      }
+    },
+    "audioUrl": "かばん",
+    "emoji": "👜",
+    "source": "generated",
+    "wordEn": "bag",
+    "japaneseEquivalent": "鞄",
+    "examples": [
+      {
+        "ja": "私は新しい鞄を買いました。",
+        "kana": "わたしはあたらしいかばんをかいました。",
+        "th": "ฉันซื้อกระเป๋าใหม่",
+        "en": "I bought a new bag.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "鞄に本を入れます。",
+        "kana": "かばんにほんをいれます。",
+        "th": "ใส่หนังสือในกระเป๋า",
+        "en": "I put a book in the bag.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鞄"
+    ]
+  },
+  {
+    "id": "n5-saifu-10",
+    "jlptLevel": "N5",
+    "kanji": "財布",
+    "kana": "さいふ",
+    "romaji": "saifu",
+    "meaningTh": "กระเป๋าเงิน",
+    "meaningEn": "wallet",
+    "partOfSpeech": "noun",
+    "category": "objects",
+    "tags": [
+      "everyday",
+      "household"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "財布",
+        "kana": "さいふ",
+        "th": "กระเป๋าเงิน",
+        "en": "wallet"
+      },
+      "phrase": {
+        "ja": "財布を持つ",
+        "kana": "さいふをもつ",
+        "th": "ถือกระเป๋าเงิน",
+        "en": "carry a wallet"
+      },
+      "simpleSentence": {
+        "ja": "私は財布を忘れました。",
+        "kana": "わたしはさいふをわすれました。",
+        "th": "ฉันลืมกระเป๋าเงิน",
+        "en": "I forgot my wallet."
+      },
+      "contextSentence": {
+        "ja": "財布にお金を入れます。",
+        "kana": "さいふにおかねをいれます。",
+        "th": "ใส่เงินในกระเป๋าเงิน",
+        "en": "I put money in the wallet."
+      }
+    },
+    "audioUrl": "さいふ",
+    "emoji": "👛",
+    "source": "generated",
+    "wordEn": "wallet",
+    "japaneseEquivalent": "財布",
+    "examples": [
+      {
+        "ja": "私は財布を忘れました。",
+        "kana": "わたしはさいふをわすれました。",
+        "th": "ฉันลืมกระเป๋าเงิน",
+        "en": "I forgot my wallet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "財布にお金を入れます。",
+        "kana": "さいふにおかねをいれます。",
+        "th": "ใส่เงินในกระเป๋าเงิน",
+        "en": "I put money in the wallet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "財",
+      "布"
+    ]
+  }
+]

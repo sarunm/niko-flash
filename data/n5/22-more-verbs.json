@@ -1,0 +1,672 @@
+[
+  {
+    "id": "n5-akeru",
+    "jlptLevel": "N5",
+    "kanji": "開ける",
+    "kana": "あける",
+    "romaji": "akeru",
+    "meaningTh": "เปิด",
+    "meaningEn": "open (something)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "開ける",
+        "kana": "あける",
+        "th": "เปิด",
+        "en": "open (something)"
+      },
+      "phrase": {
+        "ja": "ドアを開ける",
+        "kana": "ドアをあける",
+        "th": "เปิดประตู",
+        "en": "open the door"
+      },
+      "simpleSentence": {
+        "ja": "私はドアを開けます。",
+        "kana": "わたしはドアをあけます。",
+        "th": "ฉันเปิดประตู",
+        "en": "I open the door."
+      },
+      "contextSentence": {
+        "ja": "朝、ドアを開けます。",
+        "kana": "あさ、ドアをあけます。",
+        "th": "ตอนเช้าฉันเปิดประตู",
+        "en": "In the morning, I open the door."
+      }
+    },
+    "audioUrl": "あける",
+    "emoji": "🔓",
+    "source": "generated",
+    "wordEn": "open (something)",
+    "japaneseEquivalent": "開ける",
+    "examples": [
+      {
+        "ja": "私はドアを開けます。",
+        "kana": "わたしはドアをあけます。",
+        "th": "ฉันเปิดประตู",
+        "en": "I open the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、ドアを開けます。",
+        "kana": "あさ、ドアをあけます。",
+        "th": "ตอนเช้าฉันเปิดประตู",
+        "en": "In the morning, I open the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "開"
+    ]
+  },
+  {
+    "id": "n5-shimeru",
+    "jlptLevel": "N5",
+    "kanji": "閉める",
+    "kana": "しめる",
+    "romaji": "shimeru",
+    "meaningTh": "ปิด",
+    "meaningEn": "close (something)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "閉める",
+        "kana": "しめる",
+        "th": "ปิด",
+        "en": "close (something)"
+      },
+      "phrase": {
+        "ja": "ドアを閉める",
+        "kana": "ドアをしめる",
+        "th": "ปิดประตู",
+        "en": "close the door"
+      },
+      "simpleSentence": {
+        "ja": "私はドアを閉めます。",
+        "kana": "わたしはドアをしめます。",
+        "th": "ฉันปิดประตู",
+        "en": "I close the door."
+      },
+      "contextSentence": {
+        "ja": "夜、ドアを閉めます。",
+        "kana": "よる、ドアをしめます。",
+        "th": "ตอนกลางคืนฉันปิดประตู",
+        "en": "At night, I close the door."
+      }
+    },
+    "audioUrl": "しめる",
+    "emoji": "🔒",
+    "source": "generated",
+    "wordEn": "close (something)",
+    "japaneseEquivalent": "閉める",
+    "examples": [
+      {
+        "ja": "私はドアを閉めます。",
+        "kana": "わたしはドアをしめます。",
+        "th": "ฉันปิดประตู",
+        "en": "I close the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、ドアを閉めます。",
+        "kana": "よる、ドアをしめます。",
+        "th": "ตอนกลางคืนฉันปิดประตู",
+        "en": "At night, I close the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "閉"
+    ]
+  },
+  {
+    "id": "n5-hajimeru",
+    "jlptLevel": "N5",
+    "kanji": "始める",
+    "kana": "はじめる",
+    "romaji": "hajimeru",
+    "meaningTh": "เริ่ม",
+    "meaningEn": "begin (something)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "始める",
+        "kana": "はじめる",
+        "th": "เริ่ม",
+        "en": "begin (something)"
+      },
+      "phrase": {
+        "ja": "仕事を始める",
+        "kana": "しごとをはじめる",
+        "th": "เริ่มงาน",
+        "en": "start work"
+      },
+      "simpleSentence": {
+        "ja": "私は仕事を始めます。",
+        "kana": "わたしはしごとをはじめます。",
+        "th": "ฉันเริ่มงาน",
+        "en": "I start work."
+      },
+      "contextSentence": {
+        "ja": "朝9時に仕事を始めます。",
+        "kana": "あさくじにしごとをはじめます。",
+        "th": "ฉันเริ่มงานเวลา 9 โมงเช้า",
+        "en": "I start work at 9 in the morning."
+      }
+    },
+    "audioUrl": "はじめる",
+    "emoji": "▶️",
+    "source": "generated",
+    "wordEn": "begin (something)",
+    "japaneseEquivalent": "始める",
+    "examples": [
+      {
+        "ja": "私は仕事を始めます。",
+        "kana": "わたしはしごとをはじめます。",
+        "th": "ฉันเริ่มงาน",
+        "en": "I start work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝9時に仕事を始めます。",
+        "kana": "あさくじにしごとをはじめます。",
+        "th": "ฉันเริ่มงานเวลา 9 โมงเช้า",
+        "en": "I start work at 9 in the morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "始"
+    ]
+  },
+  {
+    "id": "n5-owaru",
+    "jlptLevel": "N5",
+    "kanji": "終わる",
+    "kana": "おわる",
+    "romaji": "owaru",
+    "meaningTh": "จบ / เสร็จ",
+    "meaningEn": "end / finish (intr.)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "終わる",
+        "kana": "おわる",
+        "th": "จบ / เสร็จ",
+        "en": "end / finish"
+      },
+      "phrase": {
+        "ja": "仕事が終わる",
+        "kana": "しごとがおわる",
+        "th": "งานจบ",
+        "en": "work ends"
+      },
+      "simpleSentence": {
+        "ja": "仕事が終わります。",
+        "kana": "しごとがおわります。",
+        "th": "งานจบแล้ว",
+        "en": "Work finishes."
+      },
+      "contextSentence": {
+        "ja": "5時に仕事が終わります。",
+        "kana": "ごじにしごとがおわります。",
+        "th": "งานจบเวลา 5 โมง",
+        "en": "Work finishes at 5 o'clock."
+      }
+    },
+    "audioUrl": "おわる",
+    "emoji": "⏹️",
+    "source": "generated",
+    "wordEn": "end / finish (intr.)",
+    "japaneseEquivalent": "終わる",
+    "examples": [
+      {
+        "ja": "仕事が終わります。",
+        "kana": "しごとがおわります。",
+        "th": "งานจบแล้ว",
+        "en": "Work finishes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "5時に仕事が終わります。",
+        "kana": "ごじにしごとがおわります。",
+        "th": "งานจบเวลา 5 โมง",
+        "en": "Work finishes at 5 o'clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "終"
+    ]
+  },
+  {
+    "id": "n5-oshieru",
+    "jlptLevel": "N5",
+    "kanji": "教える",
+    "kana": "おしえる",
+    "romaji": "oshieru",
+    "meaningTh": "สอน / บอก",
+    "meaningEn": "teach / tell",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "communication",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "教える",
+        "kana": "おしえる",
+        "th": "สอน / บอก",
+        "en": "teach / tell"
+      },
+      "phrase": {
+        "ja": "日本語を教える",
+        "kana": "にほんごをおしえる",
+        "th": "สอนภาษาญี่ปุ่น",
+        "en": "teach Japanese"
+      },
+      "simpleSentence": {
+        "ja": "私は日本語を教えます。",
+        "kana": "わたしはにほんごをおしえます。",
+        "th": "ฉันสอนภาษาญี่ปุ่น",
+        "en": "I teach Japanese."
+      },
+      "contextSentence": {
+        "ja": "学校で日本語を教えます。",
+        "kana": "がっこうでにほんごをおしえます。",
+        "th": "ฉันสอนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I teach Japanese at school."
+      }
+    },
+    "audioUrl": "おしえる",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "teach / tell",
+    "japaneseEquivalent": "教える",
+    "examples": [
+      {
+        "ja": "私は日本語を教えます。",
+        "kana": "わたしはにほんごをおしえます。",
+        "th": "ฉันสอนภาษาญี่ปุ่น",
+        "en": "I teach Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校で日本語を教えます。",
+        "kana": "がっこうでにほんごをおしえます。",
+        "th": "ฉันสอนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I teach Japanese at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教"
+    ]
+  },
+  {
+    "id": "n5-narau",
+    "jlptLevel": "N5",
+    "kanji": "習う",
+    "kana": "ならう",
+    "romaji": "narau",
+    "meaningTh": "เรียน / ฝึกฝน",
+    "meaningEn": "learn",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "study",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "習う",
+        "kana": "ならう",
+        "th": "เรียน / ฝึกฝน",
+        "en": "learn"
+      },
+      "phrase": {
+        "ja": "日本語を習う",
+        "kana": "にほんごをならう",
+        "th": "เรียนภาษาญี่ปุ่น",
+        "en": "learn Japanese"
+      },
+      "simpleSentence": {
+        "ja": "私は日本語を習います。",
+        "kana": "わたしはにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่น",
+        "en": "I learn Japanese."
+      },
+      "contextSentence": {
+        "ja": "学校で日本語を習います。",
+        "kana": "がっこうでにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I learn Japanese at school."
+      }
+    },
+    "audioUrl": "ならう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "learn",
+    "japaneseEquivalent": "習う",
+    "examples": [
+      {
+        "ja": "私は日本語を習います。",
+        "kana": "わたしはにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่น",
+        "en": "I learn Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校で日本語を習います。",
+        "kana": "がっこうでにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I learn Japanese at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "習"
+    ]
+  },
+  {
+    "id": "n5-oyogu",
+    "jlptLevel": "N5",
+    "kanji": "泳ぐ",
+    "kana": "およぐ",
+    "romaji": "oyogu",
+    "meaningTh": "ว่ายน้ำ",
+    "meaningEn": "swim",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "sports"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "泳ぐ",
+        "kana": "およぐ",
+        "th": "ว่ายน้ำ",
+        "en": "swim"
+      },
+      "phrase": {
+        "ja": "プールで泳ぐ",
+        "kana": "プールでおよぐ",
+        "th": "ว่ายน้ำในสระ",
+        "en": "swim in the pool"
+      },
+      "simpleSentence": {
+        "ja": "私はプールで泳ぎます。",
+        "kana": "わたしはプールでおよぎます。",
+        "th": "ฉันว่ายน้ำในสระ",
+        "en": "I swim in the pool."
+      },
+      "contextSentence": {
+        "ja": "夏、プールで泳ぎます。",
+        "kana": "なつ、プールでおよぎます。",
+        "th": "ในฤดูร้อนฉันว่ายน้ำในสระ",
+        "en": "In summer, I swim in the pool."
+      }
+    },
+    "audioUrl": "およぐ",
+    "emoji": "🏊",
+    "source": "generated",
+    "wordEn": "swim",
+    "japaneseEquivalent": "泳ぐ",
+    "examples": [
+      {
+        "ja": "私はプールで泳ぎます。",
+        "kana": "わたしはプールでおよぎます。",
+        "th": "ฉันว่ายน้ำในสระ",
+        "en": "I swim in the pool.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏、プールで泳ぎます。",
+        "kana": "なつ、プールでおよぎます。",
+        "th": "ในฤดูร้อนฉันว่ายน้ำในสระ",
+        "en": "In summer, I swim in the pool.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "泳"
+    ]
+  },
+  {
+    "id": "n5-asobu",
+    "jlptLevel": "N5",
+    "kanji": "遊ぶ",
+    "kana": "あそぶ",
+    "romaji": "asobu",
+    "meaningTh": "เล่น",
+    "meaningEn": "play",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "leisure",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "遊ぶ",
+        "kana": "あそぶ",
+        "th": "เล่น",
+        "en": "play"
+      },
+      "phrase": {
+        "ja": "公園で遊ぶ",
+        "kana": "こうえんであそぶ",
+        "th": "เล่นในสวนสาธารณะ",
+        "en": "play in the park"
+      },
+      "simpleSentence": {
+        "ja": "私は公園で遊びます。",
+        "kana": "わたしはこうえんであそびます。",
+        "th": "ฉันเล่นในสวนสาธารณะ",
+        "en": "I play in the park."
+      },
+      "contextSentence": {
+        "ja": "友達と公園で遊びます。",
+        "kana": "ともだちとこうえんであそびます。",
+        "th": "ฉันเล่นในสวนสาธารณะกับเพื่อน",
+        "en": "I play in the park with friends."
+      }
+    },
+    "audioUrl": "あそぶ",
+    "emoji": "🎮",
+    "source": "generated",
+    "wordEn": "play",
+    "japaneseEquivalent": "遊ぶ",
+    "examples": [
+      {
+        "ja": "私は公園で遊びます。",
+        "kana": "わたしはこうえんであそびます。",
+        "th": "ฉันเล่นในสวนสาธารณะ",
+        "en": "I play in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と公園で遊びます。",
+        "kana": "ともだちとこうえんであそびます。",
+        "th": "ฉันเล่นในสวนสาธารณะกับเพื่อน",
+        "en": "I play in the park with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "遊"
+    ]
+  },
+  {
+    "id": "n5-tatsu",
+    "jlptLevel": "N5",
+    "kanji": "立つ",
+    "kana": "たつ",
+    "romaji": "tatsu",
+    "meaningTh": "ยืน",
+    "meaningEn": "stand up",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "立つ",
+        "kana": "たつ",
+        "th": "ยืน",
+        "en": "stand up"
+      },
+      "phrase": {
+        "ja": "椅子から立つ",
+        "kana": "いすからたつ",
+        "th": "ยืนจากเก้าอี้",
+        "en": "stand up from the chair"
+      },
+      "simpleSentence": {
+        "ja": "私は椅子から立ちます。",
+        "kana": "わたしはいすからたちます。",
+        "th": "ฉันยืนจากเก้าอี้",
+        "en": "I stand up from the chair."
+      },
+      "contextSentence": {
+        "ja": "授業の後、椅子から立ちます。",
+        "kana": "じゅぎょうのあと、いすからたちます。",
+        "th": "หลังเลิกเรียนฉันยืนจากเก้าอี้",
+        "en": "After class, I stand up from the chair."
+      }
+    },
+    "audioUrl": "たつ",
+    "emoji": "🧍",
+    "source": "generated",
+    "wordEn": "stand up",
+    "japaneseEquivalent": "立つ",
+    "examples": [
+      {
+        "ja": "私は椅子から立ちます。",
+        "kana": "わたしはいすからたちます。",
+        "th": "ฉันยืนจากเก้าอี้",
+        "en": "I stand up from the chair.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業の後、椅子から立ちます。",
+        "kana": "じゅぎょうのあと、いすからたちます。",
+        "th": "หลังเลิกเรียนฉันยืนจากเก้าอี้",
+        "en": "After class, I stand up from the chair.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "立"
+    ]
+  },
+  {
+    "id": "n5-suwaru",
+    "jlptLevel": "N5",
+    "kanji": "座る",
+    "kana": "すわる",
+    "romaji": "suwaru",
+    "meaningTh": "นั่ง",
+    "meaningEn": "sit down",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "座る",
+        "kana": "すわる",
+        "th": "นั่ง",
+        "en": "sit down"
+      },
+      "phrase": {
+        "ja": "椅子に座る",
+        "kana": "いすにすわる",
+        "th": "นั่งบนเก้าอี้",
+        "en": "sit on the chair"
+      },
+      "simpleSentence": {
+        "ja": "私は椅子に座ります。",
+        "kana": "わたしはいすにすわります。",
+        "th": "ฉันนั่งบนเก้าอี้",
+        "en": "I sit on the chair."
+      },
+      "contextSentence": {
+        "ja": "電車で椅子に座ります。",
+        "kana": "でんしゃでいすにすわります。",
+        "th": "ฉันนั่งบนเก้าอี้บนรถไฟ",
+        "en": "I sit on a chair on the train."
+      }
+    },
+    "audioUrl": "すわる",
+    "emoji": "🪑",
+    "source": "generated",
+    "wordEn": "sit down",
+    "japaneseEquivalent": "座る",
+    "examples": [
+      {
+        "ja": "私は椅子に座ります。",
+        "kana": "わたしはいすにすわります。",
+        "th": "ฉันนั่งบนเก้าอี้",
+        "en": "I sit on the chair.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車で椅子に座ります。",
+        "kana": "でんしゃでいすにすわります。",
+        "th": "ฉันนั่งบนเก้าอี้บนรถไฟ",
+        "en": "I sit on a chair on the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "座"
+    ]
+  }
+]

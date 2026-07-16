@@ -1,0 +1,672 @@
+[
+  {
+    "id": "n5-heya",
+    "jlptLevel": "N5",
+    "kanji": "部屋",
+    "kana": "へや",
+    "romaji": "heya",
+    "meaningTh": "ห้อง",
+    "meaningEn": "room",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "rooms"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "部屋",
+        "kana": "へや",
+        "th": "ห้อง",
+        "en": "room"
+      },
+      "phrase": {
+        "ja": "広い部屋",
+        "kana": "ひろいへや",
+        "th": "ห้องกว้าง",
+        "en": "a spacious room"
+      },
+      "simpleSentence": {
+        "ja": "私の部屋は小さいです。",
+        "kana": "わたしのへやはちいさいです。",
+        "th": "ห้องของฉันเล็ก",
+        "en": "My room is small."
+      },
+      "contextSentence": {
+        "ja": "朝、部屋を掃除します。",
+        "kana": "あさ、へやをそうじします。",
+        "th": "ตอนเช้าฉันทำความสะอาดห้อง",
+        "en": "In the morning, I clean my room."
+      }
+    },
+    "audioUrl": "へや",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "room",
+    "japaneseEquivalent": "部屋",
+    "examples": [
+      {
+        "ja": "私の部屋は小さいです。",
+        "kana": "わたしのへやはちいさいです。",
+        "th": "ห้องของฉันเล็ก",
+        "en": "My room is small.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、部屋を掃除します。",
+        "kana": "あさ、へやをそうじします。",
+        "th": "ตอนเช้าฉันทำความสะอาดห้อง",
+        "en": "In the morning, I clean my room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "部",
+      "屋"
+    ]
+  },
+  {
+    "id": "n5-mado",
+    "jlptLevel": "N5",
+    "kanji": "窓",
+    "kana": "まど",
+    "romaji": "mado",
+    "meaningTh": "หน้าต่าง",
+    "meaningEn": "window",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "rooms"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "窓",
+        "kana": "まど",
+        "th": "หน้าต่าง",
+        "en": "window"
+      },
+      "phrase": {
+        "ja": "窓を開ける",
+        "kana": "まどをあける",
+        "th": "เปิดหน้าต่าง",
+        "en": "open the window"
+      },
+      "simpleSentence": {
+        "ja": "窓を開けてください。",
+        "kana": "まどをあけてください。",
+        "th": "ปิดหน้าต่างให้หน่อย",
+        "en": "Please open the window."
+      },
+      "contextSentence": {
+        "ja": "窓の外に公園があります。",
+        "kana": "まどのそとにこうえんがあります。",
+        "th": "มีสวนสาธารณะอยู่นอกหน้าต่าง",
+        "en": "There is a park outside the window."
+      }
+    },
+    "audioUrl": "まど",
+    "emoji": "🪟",
+    "source": "generated",
+    "wordEn": "window",
+    "japaneseEquivalent": "窓",
+    "examples": [
+      {
+        "ja": "窓を開けてください。",
+        "kana": "まどをあけてください。",
+        "th": "ปิดหน้าต่างให้หน่อย",
+        "en": "Please open the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "窓の外に公園があります。",
+        "kana": "まどのそとにこうえんがあります。",
+        "th": "มีสวนสาธารณะอยู่นอกหน้าต่าง",
+        "en": "There is a park outside the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "窓"
+    ]
+  },
+  {
+    "id": "n5-doa",
+    "jlptLevel": "N5",
+    "kanji": "ドア",
+    "kana": "ドア",
+    "romaji": "doa",
+    "meaningTh": "ประตู",
+    "meaningEn": "door",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "rooms"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ドア",
+        "kana": "ドア",
+        "th": "ประตู",
+        "en": "door"
+      },
+      "phrase": {
+        "ja": "ドアを閉める",
+        "kana": "ドアをしめる",
+        "th": "ปิดประตู",
+        "en": "close the door"
+      },
+      "simpleSentence": {
+        "ja": "ドアを閉めてください。",
+        "kana": "ドアをしめてください。",
+        "th": "ปิดประตูให้หน่อย",
+        "en": "Please close the door."
+      },
+      "contextSentence": {
+        "ja": "部屋のドアに鍵がかかっています。",
+        "kana": "へやのかぎにかぎがかかっています。",
+        "th": "ประตูห้องล็อกอยู่",
+        "en": "The door to the room is locked."
+      }
+    },
+    "audioUrl": "ドア",
+    "emoji": "🚪",
+    "source": "generated",
+    "wordEn": "door",
+    "japaneseEquivalent": "ドア",
+    "examples": [
+      {
+        "ja": "ドアを閉めてください。",
+        "kana": "ドアをしめてください。",
+        "th": "ปิดประตูให้หน่อย",
+        "en": "Please close the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋のドアに鍵がかかっています。",
+        "kana": "へやのかぎにかぎがかかっています。",
+        "th": "ประตูห้องล็อกอยู่",
+        "en": "The door to the room is locked.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-teburu",
+    "jlptLevel": "N5",
+    "kanji": "テーブル",
+    "kana": "テーブル",
+    "romaji": "tēburu",
+    "meaningTh": "โต๊ะ",
+    "meaningEn": "table",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "テーブル",
+        "kana": "テーブル",
+        "th": "โต๊ะ",
+        "en": "table"
+      },
+      "phrase": {
+        "ja": "テーブルの上",
+        "kana": "テーブルのうえ",
+        "th": "บนโต๊ะ",
+        "en": "on top of the table"
+      },
+      "simpleSentence": {
+        "ja": "本がテーブルの上にあります。",
+        "kana": "ほんがテーブルのうえにあります。",
+        "th": "มีหนังสืออยู่บนโต๊ะ",
+        "en": "There is a book on the table."
+      },
+      "contextSentence": {
+        "ja": "家族でテーブルを囲んでご飯を食べます。",
+        "kana": "かぞくでテーブルをかこんでごはんをたべます。",
+        "th": "ครอบครัวนั่งล้อมโต๊ะกินข้าวด้วยกัน",
+        "en": "My family eats rice together around the table."
+      }
+    },
+    "audioUrl": "テーブル",
+    "emoji": "🪑",
+    "source": "generated",
+    "wordEn": "table",
+    "japaneseEquivalent": "テーブル",
+    "examples": [
+      {
+        "ja": "本がテーブルの上にあります。",
+        "kana": "ほんがテーブルのうえにあります。",
+        "th": "มีหนังสืออยู่บนโต๊ะ",
+        "en": "There is a book on the table.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家族でテーブルを囲んでご飯を食べます。",
+        "kana": "かぞくでテーブルをかこんでごはんをたべます。",
+        "th": "ครอบครัวนั่งล้อมโต๊ะกินข้าวด้วยกัน",
+        "en": "My family eats rice together around the table.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-isu",
+    "jlptLevel": "N5",
+    "kanji": "椅子",
+    "kana": "いす",
+    "romaji": "isu",
+    "meaningTh": "เก้าอี้",
+    "meaningEn": "chair",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "椅子",
+        "kana": "いす",
+        "th": "เก้าอี้",
+        "en": "chair"
+      },
+      "phrase": {
+        "ja": "椅子に座る",
+        "kana": "いすにすわる",
+        "th": "นั่งเก้าอี้",
+        "en": "sit on a chair"
+      },
+      "simpleSentence": {
+        "ja": "この椅子は気持ちいいです。",
+        "kana": "このいすはきもちいいです。",
+        "th": "เก้าอี้ตัวนี้นั่งสบายดี",
+        "en": "This chair is comfortable."
+      },
+      "contextSentence": {
+        "ja": "部屋に机と椅子があります。",
+        "kana": "へやにつくえといすがあります。",
+        "th": "ในห้องมีโต๊ะและเก้าอี้",
+        "en": "There is a desk and a chair in the room."
+      }
+    },
+    "audioUrl": "いす",
+    "emoji": "🪑",
+    "source": "generated",
+    "wordEn": "chair",
+    "japaneseEquivalent": "椅子",
+    "examples": [
+      {
+        "ja": "この椅子は気持ちいいです。",
+        "kana": "このいすはきもちいいです。",
+        "th": "เก้าอี้ตัวนี้นั่งสบายดี",
+        "en": "This chair is comfortable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋に机と椅子があります。",
+        "kana": "へやにつくえといすがあります。",
+        "th": "ในห้องมีโต๊ะและเก้าอี้",
+        "en": "There is a desk and a chair in the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "椅",
+      "子"
+    ]
+  },
+  {
+    "id": "n5-beddo",
+    "jlptLevel": "N5",
+    "kanji": "ベッド",
+    "kana": "ベッド",
+    "romaji": "beddo",
+    "meaningTh": "เตียง",
+    "meaningEn": "bed",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ベッド",
+        "kana": "ベッド",
+        "th": "เตียง",
+        "en": "bed"
+      },
+      "phrase": {
+        "ja": "ベッドに入る",
+        "kana": "ベッドにはいる",
+        "th": "เข้านอน",
+        "en": "get into bed"
+      },
+      "simpleSentence": {
+        "ja": "ベッドで本を読みます。",
+        "kana": "ベッドでほんをよみます。",
+        "th": "ฉันอ่านหนังสือบนเตียง",
+        "en": "I read a book in bed."
+      },
+      "contextSentence": {
+        "ja": "夜、ベッドで早く寝ます。",
+        "kana": "よる、ベッドではやくねます。",
+        "th": "ตอนกลางคืนฉันนอนหลับเร็วๆ บนเตียง",
+        "en": "At night, I go to sleep early in bed."
+      }
+    },
+    "audioUrl": "ベッド",
+    "emoji": "🛏️",
+    "source": "generated",
+    "wordEn": "bed",
+    "japaneseEquivalent": "ベッド",
+    "examples": [
+      {
+        "ja": "ベッドで本を読みます。",
+        "kana": "ベッドでほんをよみます。",
+        "th": "ฉันอ่านหนังสือบนเตียง",
+        "en": "I read a book in bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、ベッドで早く寝ます。",
+        "kana": "よる、ベッドではやくねます。",
+        "th": "ตอนกลางคืนฉันนอนหลับเร็วๆ บนเตียง",
+        "en": "At night, I go to sleep early in bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-terebi",
+    "jlptLevel": "N5",
+    "kanji": "テレビ",
+    "kana": "テレビ",
+    "romaji": "terebi",
+    "meaningTh": "ทีวี / โทรทัศน์",
+    "meaningEn": "TV / television",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "electronics"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "テレビ",
+        "kana": "テレビ",
+        "th": "ทีวี",
+        "en": "TV"
+      },
+      "phrase": {
+        "ja": "テレビを見る",
+        "kana": "テレビをみる",
+        "th": "ดูทีวี",
+        "en": "watch TV"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、テレビを見ます。",
+        "kana": "まいばん、テレビをみます。",
+        "th": "ทุกเย็นฉันดูทีวี",
+        "en": "Every evening, I watch TV."
+      },
+      "contextSentence": {
+        "ja": "父は部屋でテレビを見ています。",
+        "kana": "ちちはへやでテレビをみています。",
+        "th": "พ่อกำลังดูทีวีอยู่ในห้อง",
+        "en": "My father is watching TV in the room."
+      }
+    },
+    "audioUrl": "テレビ",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "TV / television",
+    "japaneseEquivalent": "テレビ",
+    "examples": [
+      {
+        "ja": "毎晩、テレビを見ます。",
+        "kana": "まいばん、テレビをみます。",
+        "th": "ทุกเย็นฉันดูทีวี",
+        "en": "Every evening, I watch TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父は部屋でテレビを見ています。",
+        "kana": "ちちはへやでテレビをみています。",
+        "th": "พ่อกำลังดูทีวีอยู่ในห้อง",
+        "en": "My father is watching TV in the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-reizoko",
+    "jlptLevel": "N5",
+    "kanji": "冷蔵庫",
+    "kana": "れいぞうこ",
+    "romaji": "reizōko",
+    "meaningTh": "ตู้เย็น",
+    "meaningEn": "refrigerator",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "kitchen",
+      "electronics"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "冷蔵庫",
+        "kana": "れいぞうこ",
+        "th": "ตู้เย็น",
+        "en": "refrigerator"
+      },
+      "phrase": {
+        "ja": "冷蔵庫を開ける",
+        "kana": "れいぞうこをあける",
+        "th": "เปิดตู้เย็น",
+        "en": "open the refrigerator"
+      },
+      "simpleSentence": {
+        "ja": "牛乳は冷蔵庫にあります。",
+        "kana": "ぎゅうにゅうはれいぞうこにあります。",
+        "th": "นมอยู่ในตู้เย็น",
+        "en": "The milk is in the refrigerator."
+      },
+      "contextSentence": {
+        "ja": "食べ物を冷蔵庫に入れてください。",
+        "kana": "たべものをれいぞうこにいれてください。",
+        "th": "วางอาหารไว้ในตู้เย็นให้หน่อย",
+        "en": "Please put the food in the refrigerator."
+      }
+    },
+    "audioUrl": "れいぞうこ",
+    "emoji": "🧊",
+    "source": "generated",
+    "wordEn": "refrigerator",
+    "japaneseEquivalent": "冷蔵庫",
+    "examples": [
+      {
+        "ja": "牛乳は冷蔵庫にあります。",
+        "kana": "ぎゅうにゅうはれいぞうこにあります。",
+        "th": "นมอยู่ในตู้เย็น",
+        "en": "The milk is in the refrigerator.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "食べ物を冷蔵庫に入れてください。",
+        "kana": "たべものをれいぞうこにいれてください。",
+        "th": "วางอาหารไว้ในตู้เย็นให้หน่อย",
+        "en": "Please put the food in the refrigerator.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "冷",
+      "蔵",
+      "庫"
+    ]
+  },
+  {
+    "id": "n5-denwa",
+    "jlptLevel": "N5",
+    "kanji": "電話",
+    "kana": "でんわ",
+    "romaji": "denwa",
+    "meaningTh": "โทรศัพท์",
+    "meaningEn": "telephone",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "electronics"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電話",
+        "kana": "でんわ",
+        "th": "โทรศัพท์",
+        "en": "telephone"
+      },
+      "phrase": {
+        "ja": "電話をかける",
+        "kana": "でんわをかける",
+        "th": "โทรศัพท์",
+        "en": "make a phone call"
+      },
+      "simpleSentence": {
+        "ja": "友達に電話をかけました。",
+        "kana": "ともだちにでんわをかけました。",
+        "th": "ฉันโทรหาเพื่อน",
+        "en": "I called my friend."
+      },
+      "contextSentence": {
+        "ja": "夜、家で母に電話します。",
+        "kana": "よる、いえではははにでんわします。",
+        "th": "ตอนเย็นฉันโทรหาแม่ที่บ้าน",
+        "en": "At night, I call my mother at home."
+      }
+    },
+    "audioUrl": "でんわ",
+    "emoji": "📞",
+    "source": "generated",
+    "wordEn": "telephone",
+    "japaneseEquivalent": "電話",
+    "examples": [
+      {
+        "ja": "友達に電話をかけました。",
+        "kana": "ともだちにでんわをかけました。",
+        "th": "ฉันโทรหาเพื่อน",
+        "en": "I called my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、家で母に電話します。",
+        "kana": "よる、いえではははにでんわします。",
+        "th": "ตอนเย็นฉันโทรหาแม่ที่บ้าน",
+        "en": "At night, I call my mother at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "話"
+    ]
+  },
+  {
+    "id": "n5-yubinko",
+    "jlptLevel": "N5",
+    "kanji": "郵便箱",
+    "kana": "ゆうびんばこ",
+    "romaji": "yūbinko",
+    "meaningTh": "กล่องจดหมาย",
+    "meaningEn": "mailbox / postbox",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "mail"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "郵便箱",
+        "kana": "ゆうびんばこ",
+        "th": "กล่องจดหมาย",
+        "en": "mailbox"
+      },
+      "phrase": {
+        "ja": "郵便箱を開ける",
+        "kana": "ゆうびんばこをあける",
+        "th": "เปิดกล่องจดหมาย",
+        "en": "open the mailbox"
+      },
+      "simpleSentence": {
+        "ja": "郵便箱に手紙が来ました。",
+        "kana": "ゆうびんばこにてがみがきました。",
+        "th": "มีจดหมายมาในกล่องจดหมาย",
+        "en": "A letter arrived in the mailbox."
+      },
+      "contextSentence": {
+        "ja": "毎日、郵便箱を確認します。",
+        "kana": "まいにち、ゆうびんばこをかくにんします。",
+        "th": "ทุกวันฉันเช็คกล่องจดหมาย",
+        "en": "Every day, I check the mailbox."
+      }
+    },
+    "audioUrl": "ゆうびんばこ",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "mailbox / postbox",
+    "japaneseEquivalent": "郵便箱",
+    "examples": [
+      {
+        "ja": "郵便箱に手紙が来ました。",
+        "kana": "ゆうびんばこにてがみがきました。",
+        "th": "มีจดหมายมาในกล่องจดหมาย",
+        "en": "A letter arrived in the mailbox.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、郵便箱を確認します。",
+        "kana": "まいにち、ゆうびんばこをかくにんします。",
+        "th": "ทุกวันฉันเช็คกล่องจดหมาย",
+        "en": "Every day, I check the mailbox.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "郵",
+      "便",
+      "箱"
+    ]
+  }
+]

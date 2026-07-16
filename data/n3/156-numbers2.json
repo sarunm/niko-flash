@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "n3-numbers2-zenbu",
+    "jlptLevel": "N3",
+    "kanji": "全部",
+    "kana": "ぜんぶ",
+    "romaji": "zenbu",
+    "meaningTh": "ทั้งหมด",
+    "meaningEn": "all / entirely",
+    "partOfSpeech": "noun / adverb",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "全部",
+        "kana": "ぜんぶ",
+        "th": "ทั้งหมด",
+        "en": "all / entirely"
+      },
+      "phrase": {
+        "ja": "全部で",
+        "kana": "ぜんぶで",
+        "th": "รวมทั้งหมด",
+        "en": "in total"
+      },
+      "simpleSentence": {
+        "ja": "全部食べました。",
+        "kana": "ぜんぶたべました。",
+        "th": "กินหมดทั้งหมดแล้ว",
+        "en": "I ate it all."
+      },
+      "contextSentence": {
+        "ja": "全部で五千円でした。",
+        "kana": "ぜんぶでごせんえんでした。",
+        "th": "รวมทั้งหมด 5,000 เยน",
+        "en": "It was 5,000 yen in total."
+      }
+    },
+    "audioUrl": "ぜんぶ",
+    "emoji": "🔢",
+    "source": "generated",
+    "wordEn": "all",
+    "japaneseEquivalent": "全部",
+    "examples": [
+      {
+        "ja": "全部食べました。",
+        "kana": "ぜんぶたべました。",
+        "th": "กินหมดทั้งหมดแล้ว",
+        "en": "I ate it all.",
+        "vocabularyBreakdown": [
+          { "word": "全部", "reading": "ぜんぶ", "meaning": "ทั้งหมด" },
+          { "word": "食べる", "reading": "たべる", "meaning": "กิน" }
+        ],
+        "grammarNotes": null
+      },
+      {
+        "ja": "全部で五千円でした。",
+        "kana": "ぜんぶでごせんえんでした。",
+        "th": "รวมทั้งหมด 5,000 เยน",
+        "en": "It was 5,000 yen in total.",
+        "vocabularyBreakdown": [
+          { "word": "全部", "reading": "ぜんぶ", "meaning": "ทั้งหมด" },
+          { "word": "五千円", "reading": "ごせんえん", "meaning": "5,000 เยน" }
+        ],
+        "grammarNotes": "〜で indicates a total/aggregate."
+      }
+    ],
+    "kanjiRefs": ["全", "部"]
+  },
+  {
+    "id": "n3-numbers2-ooku",
+    "jlptLevel": "N3",
+    "kanji": "多く",
+    "kana": "おおく",
+    "romaji": "ooku",
+    "meaningTh": "จำนวนมาก / มาก",
+    "meaningEn": "many / much / a lot",
+    "partOfSpeech": "noun / adverb",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "多く",
+        "kana": "おおく",
+        "th": "จำนวนมาก",
+        "en": "many / much"
+      },
+      "phrase": {
+        "ja": "多くの人",
+        "kana": "おおくのひと",
+        "th": "ผู้คนจำนวนมาก",
+        "en": "many people"
+      },
+      "simpleSentence": {
+        "ja": "日本語を多く話します。",
+        "kana": "にほんごをおおくはなします。",
+        "th": "พูดภาษาญี่ปุ่นมาก",
+        "en": "I speak Japanese a lot."
+      },
+      "contextSentence": {
+        "ja": "日本には多くの観光客が毎年来ます。",
+        "kana": "にほんにはおおくのかんきゃくがまいねんきます。",
+        "th": "มีนักท่องเที่ยวมากมายมาญี่ปุ่นทุกปี",
+        "en": "Many tourists come to Japan every year."
+      }
+    },
+    "audioUrl": "おおく",
+    "emoji": "👥",
+    "source": "generated",
+    "wordEn": "many",
+    "japaneseEquivalent": "多く",
+    "examples": [
+      {
+        "ja": "日本語を多く話します。",
+        "kana": "にほんごをおおくはなします。",
+        "th": "พูดภาษาญี่ปุ่นมาก",
+        "en": "I speak Japanese a lot.",
+        "vocabularyBreakdown": [
+          { "word": "日本語", "reading": "にほんご", "meaning": "ภาษาญี่ปุ่น" },
+          { "word": "話す", "reading": "はなす", "meaning": "พูด" }
+        ],
+        "grammarNotes": "多く + verb = 'do much / do a lot'."
+      },
+      {
+        "ja": "日本には多くの観光客が毎年来ます。",
+        "kana": "にほんにはおおくのかんきゃくがまいねんきます。",
+        "th": "มีนักท่องเที่ยวมากมายมาญี่ปุ่นทุกปี",
+        "en": "Many tourists come to Japan every year.",
+        "vocabularyBreakdown": [
+          { "word": "観光客", "reading": "かんきゃく", "meaning": "นักท่องเที่ยว" },
+          { "word": "毎年", "reading": "まいねん", "meaning": "ทุกปี" }
+        ],
+        "grammarNotes": "多くの + noun = 'many...'."
+      }
+    ],
+    "kanjiRefs": ["多"]
+  },
+  {
+    "id": "n3-numbers2-sukoshi",
+    "jlptLevel": "N3",
+    "kanji": "少し",
+    "kana": "すこし",
+    "romaji": "sukoshi",
+    "meaningTh": "นิดหน่อย / เล็กน้อย",
+    "meaningEn": "a little / a few / a bit",
+    "partOfSpeech": "adverb / noun",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "少し",
+        "kana": "すこし",
+        "th": "นิดหน่อย",
+        "en": "a little / a bit"
+      },
+      "phrase": {
+        "ja": "少しだけ",
+        "kana": "すこしだけ",
+        "th": "เพียงนิดเดียว",
+        "en": "just a little"
+      },
+      "simpleSentence": {
+        "ja": "少し休みましょう。",
+        "kana": "すこしやすみましょう。",
+        "th": "พักผ่อนสักหน่อยเถอะ",
+        "en": "Let's rest a little."
+      },
+      "contextSentence": {
+        "ja": "コーヒーに少し砂糖を入れました。",
+        "kana": "コーヒーにすこしさとうをいれました。",
+        "th": "ใส่น้ำตาลลงในกาแฟนิดหน่อย",
+        "en": "I put a little sugar in the coffee."
+      }
+    },
+    "audioUrl": "すこし",
+    "emoji": "🤏",
+    "source": "generated",
+    "wordEn": "a little",
+    "japaneseEquivalent": "少し",
+    "examples": [
+      {
+        "ja": "少し休みましょう。",
+        "kana": "すこしやすみましょう。",
+        "th": "พักผ่อนสักหน่อยเถอะ",
+        "en": "Let's rest a little.",
+        "vocabularyBreakdown": [
+          { "word": "少し", "reading": "すこし", "meaning": "นิดหน่อย" },
+          { "word": "休む", "reading": "やすむ", "meaning": "พักผ่อน" }
+        ],
+        "grammarNotes": null
+      },
+      {
+        "ja": "コーヒーに少し砂糖を入れました。",
+        "kana": "コーヒーにすこしさとうをいれました。",
+        "th": "ใส่น้ำตาลลงในกาแฟนิดหน่อย",
+        "en": "I put a little sugar in the coffee.",
+        "vocabularyBreakdown": [
+          { "word": "砂糖", "reading": "さとう", "meaning": "น้ำตาล" },
+          { "word": "入れる", "reading": "いれる", "meaning": "ใส่" }
+        ],
+        "grammarNotes": "少し modifies the verb 入れる to mean 'put in a little'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-chotto",
+    "jlptLevel": "N3",
+    "kanji": "ちょっと",
+    "kana": "ちょっと",
+    "romaji": "chotto",
+    "meaningTh": "สักหน่อย / นิดหน่อย / เดี๋ยว",
+    "meaningEn": "a little / just a moment / a bit",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb", "casual"],
+    "hamburger": {
+      "word": {
+        "ja": "ちょっと",
+        "kana": "ちょっと",
+        "th": "สักหน่อย",
+        "en": "a little / just a moment"
+      },
+      "phrase": {
+        "ja": "ちょっと待って",
+        "kana": "ちょっとまって",
+        "th": "รอสักครู่",
+        "en": "wait a moment"
+      },
+      "simpleSentence": {
+        "ja": "ちょっと高いです。",
+        "kana": "ちょっとたかいです。",
+        "th": "แพงไปหน่อย",
+        "en": "It's a little expensive."
+      },
+      "contextSentence": {
+        "ja": "ちょっと手伝ってもらえますか？",
+        "kana": "ちょっとてつたってもらえますか？",
+        "th": "ช่วยฉันสักหน่อยได้ไหมครับ/คะ?",
+        "en": "Could you help me a little?"
+      }
+    },
+    "audioUrl": "ちょっと",
+    "emoji": "✋",
+    "source": "generated",
+    "wordEn": "a little",
+    "japaneseEquivalent": "ちょっと",
+    "examples": [
+      {
+        "ja": "ちょっと高いです。",
+        "kana": "ちょっとたかいです。",
+        "th": "แพงไปหน่อย",
+        "en": "It's a little expensive.",
+        "vocabularyBreakdown": [
+          { "word": "ちょっと", "reading": "ちょっと", "meaning": "สักหน่อย" },
+          { "word": "高い", "reading": "たかい", "meaning": "แพง" }
+        ],
+        "grammarNotes": "ちょっと softens the statement."
+      },
+      {
+        "ja": "ちょっと手伝ってもらえますか？",
+        "kana": "ちょっとてつたってもらえますか？",
+        "th": "ช่วยฉันสักหน่อยได้ไหมครับ/คะ?",
+        "en": "Could you help me a little?",
+        "vocabularyBreakdown": [
+          { "word": "手伝う", "reading": "てつだう", "meaning": "ช่วย" },
+          { "word": "もらえる", "reading": "もらえる", "meaning": "ขอรับ / ให้ทำ" }
+        ],
+        "grammarNotes": "〜てもらえる = 'could you do for me'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-ooi",
+    "jlptLevel": "N3",
+    "kanji": "多い",
+    "kana": "おおい",
+    "romaji": "ooi",
+    "meaningTh": "มาก / เยอะ",
+    "meaningEn": "many / much / numerous",
+    "partOfSpeech": "い-adjective",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "多い",
+        "kana": "おおい",
+        "th": "มาก / เยอะ",
+        "en": "many / much"
+      },
+      "phrase": {
+        "ja": "人が多い",
+        "kana": "ひとがおおい",
+        "th": "คนเยอะ",
+        "en": "many people"
+      },
+      "simpleSentence": {
+        "ja": "この店は客が多いです。",
+        "kana": "このみせはきゃくがおおいです。",
+        "th": "ร้านนี้มีลูกค้าเยอะ",
+        "en": "This shop has many customers."
+      },
+      "contextSentence": {
+        "ja": "東京は人が多いです。",
+        "kana": "とうきょうはひとがおおいです。",
+        "th": "โตเกียวมีคนเยอะมาก",
+        "en": "Tokyo has many people."
+      }
+    },
+    "audioUrl": "おおい",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "many",
+    "japaneseEquivalent": "多い",
+    "examples": [
+      {
+        "ja": "この店は客が多いです。",
+        "kana": "このみせはきゃくがおおいです。",
+        "th": "ร้านนี้มีลูกค้าเยอะ",
+        "en": "This shop has many customers.",
+        "vocabularyBreakdown": [
+          { "word": "店", "reading": "みせ", "meaning": "ร้าน" },
+          { "word": "客", "reading": "きゃく", "meaning": "ลูกค้า" }
+        ],
+        "grammarNotes": "N が 多い = 'there are many N'."
+      },
+      {
+        "ja": "東京は人が多いです。",
+        "kana": "とうきょうはひとがおおいです。",
+        "th": "โตเกียวมีคนเยอะมาก",
+        "en": "Tokyo has many people.",
+        "vocabularyBreakdown": [
+          { "word": "東京", "reading": "とうきょう", "meaning": "โตเกียว" },
+          { "word": "人", "reading": "ひと", "meaning": "คน" }
+        ],
+        "grammarNotes": "Place は N が 多い = 'Place has many N'."
+      }
+    ],
+    "kanjiRefs": ["多"]
+  },
+  {
+    "id": "n3-numbers2-sukunai",
+    "jlptLevel": "N3",
+    "kanji": "少ない",
+    "kana": "すくない",
+    "romaji": "sukunai",
+    "meaningTh": "น้อย",
+    "meaningEn": "few / little / scarce",
+    "partOfSpeech": "い-adjective",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "少ない",
+        "kana": "すくない",
+        "th": "น้อย",
+        "en": "few / little"
+      },
+      "phrase": {
+        "ja": "時間が少ない",
+        "kana": "じかんがすくない",
+        "th": "เวลาน้อย",
+        "en": "little time"
+      },
+      "simpleSentence": {
+        "ja": "お金が少ないです。",
+        "kana": "おかねがすくないです。",
+        "th": "เงินน้อย",
+        "en": "I have little money."
+      },
+      "contextSentence": {
+        "ja": "この地域は雨が少ないです。",
+        "kana": "このちいきはあめがすくないです。",
+        "th": "ภูมิภาคนี้มีฝนตกน้อย",
+        "en": "This region has little rain."
+      }
+    },
+    "audioUrl": "すくない",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "few",
+    "japaneseEquivalent": "少ない",
+    "examples": [
+      {
+        "ja": "お金が少ないです。",
+        "kana": "おかねがすくないです。",
+        "th": "เงินน้อย",
+        "en": "I have little money.",
+        "vocabularyBreakdown": [
+          { "word": "お金", "reading": "おかね", "meaning": "เงิน" },
+          { "word": "少ない", "reading": "すくない", "meaning": "น้อย" }
+        ],
+        "grammarNotes": "N が 少ない = 'there is little N'."
+      },
+      {
+        "ja": "この地域は雨が少ないです。",
+        "kana": "このちいきはあめがすくないです。",
+        "th": "ภูมิภาคนี้มีฝนตกน้อย",
+        "en": "This region has little rain.",
+        "vocabularyBreakdown": [
+          { "word": "地域", "reading": "ちいき", "meaning": "ภูมิภาค / พื้นที่" },
+          { "word": "雨", "reading": "あめ", "meaning": "ฝน" }
+        ],
+        "grammarNotes": "Antonym of 多い."
+      }
+    ],
+    "kanjiRefs": ["少"]
+  },
+  {
+    "id": "n3-numbers2-hotondo",
+    "jlptLevel": "N3",
+    "kanji": "ほとんど",
+    "kana": "ほとんど",
+    "romaji": "hotondo",
+    "meaningTh": "เกือบทั้งหมด / ส่วนใหญ่ / แทบไม่",
+    "meaningEn": "almost / mostly / hardly (with neg.)",
+    "partOfSpeech": "adverb / noun",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "ほとんど",
+        "kana": "ほとんど",
+        "th": "เกือบทั้งหมด / ส่วนใหญ่",
+        "en": "almost / mostly"
+      },
+      "phrase": {
+        "ja": "ほとんど毎日",
+        "kana": "ほとんどまいにち",
+        "th": "เกือบทุกวัน",
+        "en": "almost every day"
+      },
+      "simpleSentence": {
+        "ja": "ほとんど勉強しました。",
+        "kana": "ほとんどべんきょうしました。",
+        "th": "อ่านหนังสือเกือบหมดแล้ว",
+        "en": "I studied almost all."
+      },
+      "contextSentence": {
+        "ja": "ケーキはほとんど残っていません。",
+        "kana": "ケーキはほとんどのこっていません。",
+        "th": "เค้กเหลืออยู่น้อยมาก",
+        "en": "There's almost no cake left."
+      }
+    },
+    "audioUrl": "ほとんど",
+    "emoji": "🥖",
+    "source": "generated",
+    "wordEn": "almost",
+    "japaneseEquivalent": "ほとんど",
+    "examples": [
+      {
+        "ja": "ほとんど勉強しました。",
+        "kana": "ほとんどべんきょうしました。",
+        "th": "อ่านหนังสือเกือบหมดแล้ว",
+        "en": "I studied almost all.",
+        "vocabularyBreakdown": [
+          { "word": "ほとんど", "reading": "ほとんど", "meaning": "เกือบทั้งหมด" },
+          { "word": "勉強する", "reading": "べんきょうする", "meaning": "อ่านหนังสือ" }
+        ],
+        "grammarNotes": "ほとんど + verb = 'almost (did)'."
+      },
+      {
+        "ja": "ケーキはほとんど残っていません。",
+        "kana": "ケーキはほとんどのこっていません。",
+        "th": "เค้กเหลืออยู่น้อยมาก",
+        "en": "There's almost no cake left.",
+        "vocabularyBreakdown": [
+          { "word": "残る", "reading": "のこる", "meaning": "เหลือ" },
+          { "word": "残っていません", "reading": "のこっていません", "meaning": "ไม่เหลือ" }
+        ],
+        "grammarNotes": "ほとんど + negative = 'hardly / almost not'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-zenzen",
+    "jlptLevel": "N3",
+    "kanji": "ぜんぜん",
+    "kana": "ぜんぜん",
+    "romaji": "zenzen",
+    "meaningTh": "ไม่...เลย (ใช้กับปฏิเสธ)",
+    "meaningEn": "not at all (with neg.) / completely",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb", "negation"],
+    "hamburger": {
+      "word": {
+        "ja": "ぜんぜん",
+        "kana": "ぜんぜん",
+        "th": "ไม่...เลย",
+        "en": "not at all"
+      },
+      "phrase": {
+        "ja": "ぜんぜん難しくない",
+        "kana": "ぜんぜんむずかしくない",
+        "th": "ไม่ยากเลย",
+        "en": "not difficult at all"
+      },
+      "simpleSentence": {
+        "ja": "ぜんぜん分かりません。",
+        "kana": "ぜんぜんわかりません。",
+        "th": "ไม่เข้าเลย",
+        "en": "I don't understand at all."
+      },
+      "contextSentence": {
+        "ja": "この料理はぜんぜん辛くないです。",
+        "kana": "このりょうりはぜんぜんからくないです。",
+        "th": "อาหารจานนี้ไม่เผ็ดเลย",
+        "en": "This dish is not spicy at all."
+      }
+    },
+    "audioUrl": "ぜんぜん",
+    "emoji": "🚫",
+    "source": "generated",
+    "wordEn": "not at all",
+    "japaneseEquivalent": "ぜんぜん",
+    "examples": [
+      {
+        "ja": "ぜんぜん分かりません。",
+        "kana": "ぜんぜんわかりません。",
+        "th": "ไม่เข้าใจเลย",
+        "en": "I don't understand at all.",
+        "vocabularyBreakdown": [
+          { "word": "ぜんぜん", "reading": "ぜんぜん", "meaning": "ไม่...เลย" },
+          { "word": "分かる", "reading": "わかる", "meaning": "เข้าใจ" }
+        ],
+        "grammarNotes": "ぜんぜん + negative = 'not at all'."
+      },
+      {
+        "ja": "この料理はぜんぜん辛くないです。",
+        "kana": "このりょうりはぜんぜんからくないです。",
+        "th": "อาหารจานนี้ไม่เผ็ดเลย",
+        "en": "This dish is not spicy at all.",
+        "vocabularyBreakdown": [
+          { "word": "料理", "reading": "りょうり", "meaning": "อาหาร" },
+          { "word": "辛い", "reading": "からい", "meaning": "เผ็ด" }
+        ],
+        "grammarNotes": "ぜんぜん emphasizes the negation."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-mada",
+    "jlptLevel": "N3",
+    "kanji": "まだ",
+    "kana": "まだ",
+    "romaji": "mada",
+    "meaningTh": "ยัง / ยังคง",
+    "meaningEn": "still / yet / not yet (with neg.)",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "time", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "まだ",
+        "kana": "まだ",
+        "th": "ยัง / ยังคง",
+        "en": "still / yet"
+      },
+      "phrase": {
+        "ja": "まだ時間がある",
+        "kana": "まだじかんがある",
+        "th": "ยังมีเวลา",
+        "en": "still have time"
+      },
+      "simpleSentence": {
+        "ja": "まだ食べていません。",
+        "kana": "まだたべていません。",
+        "th": "ยังไม่ได้กิน",
+        "en": "I haven't eaten yet."
+      },
+      "contextSentence": {
+        "ja": "電車はまだ来ていません。",
+        "kana": "でんしゃはまだきていません。",
+        "th": "รถไฟยังไม่มา",
+        "en": "The train hasn't come yet."
+      }
+    },
+    "audioUrl": "まだ",
+    "emoji": "⏳",
+    "source": "generated",
+    "wordEn": "still",
+    "japaneseEquivalent": "まだ",
+    "examples": [
+      {
+        "ja": "まだ食べていません。",
+        "kana": "まだたべていません。",
+        "th": "ยังไม่ได้กิน",
+        "en": "I haven't eaten yet.",
+        "vocabularyBreakdown": [
+          { "word": "まだ", "reading": "まだ", "meaning": "ยัง" },
+          { "word": "食べる", "reading": "たべる", "meaning": "กิน" }
+        ],
+        "grammarNotes": "まだ + negative = 'not yet'."
+      },
+      {
+        "ja": "電車はまだ来ていません。",
+        "kana": "でんしゃはまだきていません。",
+        "th": "รถไฟยังไม่มา",
+        "en": "The train hasn't come yet.",
+        "vocabularyBreakdown": [
+          { "word": "電車", "reading": "でんしゃ", "meaning": "รถไฟ" },
+          { "word": "来る", "reading": "くる", "meaning": "มา" }
+        ],
+        "grammarNotes": "まだ + 〜ていない = 'has not yet'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-mou",
+    "jlptLevel": "N3",
+    "kanji": "もう",
+    "kana": "もう",
+    "romaji": "mou",
+    "meaningTh": "แล้ว / อีก / เร็วๆ นี้",
+    "meaningEn": "already / yet / another / soon",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "time", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "もう",
+        "kana": "もう",
+        "th": "แล้ว",
+        "en": "already"
+      },
+      "phrase": {
+        "ja": "もう一度",
+        "kana": "もういちど",
+        "th": "อีกครั้ง",
+        "en": "one more time"
+      },
+      "simpleSentence": {
+        "ja": "もう帰りました。",
+        "kana": "もうかえりました。",
+        "th": "กลับแล้ว",
+        "en": "I already went home."
+      },
+      "contextSentence": {
+        "ja": "もう一杯コーヒーを飲みますか？",
+        "kana": "もういっぱいコーヒーをのみますか？",
+        "th": "ดื่มกาแฟอีกแก้วไหม?",
+        "en": "Will you have another cup of coffee?"
+      }
+    },
+    "audioUrl": "もう",
+    "emoji": "☕",
+    "source": "generated",
+    "wordEn": "already",
+    "japaneseEquivalent": "もう",
+    "examples": [
+      {
+        "ja": "もう帰りました。",
+        "kana": "もうかえりました。",
+        "th": "กลับแล้ว",
+        "en": "I already went home.",
+        "vocabularyBreakdown": [
+          { "word": "もう", "reading": "もう", "meaning": "แล้ว" },
+          { "word": "帰る", "reading": "かえる", "meaning": "กลับ" }
+        ],
+        "grammarNotes": "もう + past = 'already did'."
+      },
+      {
+        "ja": "もう一杯コーヒーを飲みますか？",
+        "kana": "もういっぱいコーヒーをのみますか？",
+        "th": "ดื่มกาแฟอีกแก้วไหม?",
+        "en": "Will you have another cup of coffee?",
+        "vocabularyBreakdown": [
+          { "word": "一杯", "reading": "いっぱい", "meaning": "หนึ่งแก้ว" },
+          { "word": "飲む", "reading": "のむ", "meaning": "ดื่ม" }
+        ],
+        "grammarNotes": "もう + counter = 'another...'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-zutto",
+    "jlptLevel": "N3",
+    "kanji": "ずっと",
+    "kana": "ずっと",
+    "romaji": "zutto",
+    "meaningTh": "ตลอดเวลา / มากกว่า (เปรียบเทียบ)",
+    "meaningEn": "all the time / always / much (comparative)",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "time", "adverb", "comparative"],
+    "hamburger": {
+      "word": {
+        "ja": "ずっと",
+        "kana": "ずっと",
+        "th": "ตลอดเวลา",
+        "en": "all the time / always"
+      },
+      "phrase": {
+        "ja": "ずっと前",
+        "kana": "ずっとまえ",
+        "th": "นานมาแล้ว",
+        "en": "long ago"
+      },
+      "simpleSentence": {
+        "ja": "ずっと日本に住んでいます。",
+        "kana": "ずっとにほんにすんでいます。",
+        "th": "อยู่ญี่ปุ่นมาตลอด",
+        "en": "I've lived in Japan all along."
+      },
+      "contextSentence": {
+        "ja": "この町は昔よりずっと静かになりました。",
+        "kana": "このまちはむかしよりずっとしずかになりました。",
+        "th": "เมืองนี้เงียบกว่าแต่ก่อนมาก",
+        "en": "This town has become much quieter than before."
+      }
+    },
+    "audioUrl": "ずっと",
+    "emoji": "⏱️",
+    "source": "generated",
+    "wordEn": "all the time",
+    "japaneseEquivalent": "ずっと",
+    "examples": [
+      {
+        "ja": "ずっと日本に住んでいます。",
+        "kana": "ずっとにほんにすんでいます。",
+        "th": "อยู่ญี่ปุ่นมาตลอด",
+        "en": "I've lived in Japan all along.",
+        "vocabularyBreakdown": [
+          { "word": "ずっと", "reading": "ずっと", "meaning": "ตลอดเวลา" },
+          { "word": "住む", "reading": "すむ", "meaning": "อาศัย / อยู่" }
+        ],
+        "grammarNotes": "ずっと emphasizes continuity."
+      },
+      {
+        "ja": "この町は昔よりずっと静かになりました。",
+        "kana": "このまちはむかしよりずっとしずかになりました。",
+        "th": "เมืองนี้เงียบกว่าแต่ก่อนมาก",
+        "en": "This town has become much quieter than before.",
+        "vocabularyBreakdown": [
+          { "word": "昔", "reading": "むかし", "meaning": "แต่ก่อน / อดีต" },
+          { "word": "静か", "reading": "しずか", "meaning": "เงียบ" }
+        ],
+        "grammarNotes": "A よりずっと B = 'much more B than A'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-daitai",
+    "jlptLevel": "N3",
+    "kanji": "だいたい",
+    "kana": "だいたい",
+    "romaji": "daitai",
+    "meaningTh": "ประมาณ / โดยทั่วไป / เกือบ",
+    "meaningEn": "roughly / about / generally / mostly",
+    "partOfSpeech": "adverb / noun",
+    "category": "numbers",
+    "tags": ["numbers", "quantity", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "だいたい",
+        "kana": "だいたい",
+        "th": "ประมาณ / โดยทั่วไป",
+        "en": "roughly / about"
+      },
+      "phrase": {
+        "ja": "だいたい分かる",
+        "kana": "だいたいわかる",
+        "th": "เข้าใจประมาณ",
+        "en": "understand roughly"
+      },
+      "simpleSentence": {
+        "ja": "だいたい終わりました。",
+        "kana": "だいたいおわりました。",
+        "th": "เสร็จประมาณหมดแล้ว",
+        "en": "I'm mostly finished."
+      },
+      "contextSentence": {
+        "ja": "会議はだいたい午後二時に終わります。",
+        "kana": "かいぎはだいたいごごじににおわります。",
+        "th": "การประชุมจะเลิกประมาณบ่ายสองโมง",
+        "en": "The meeting ends around 2 PM."
+      }
+    },
+    "audioUrl": "だいたい",
+    "emoji": "🕑",
+    "source": "generated",
+    "wordEn": "roughly",
+    "japaneseEquivalent": "だいたい",
+    "examples": [
+      {
+        "ja": "だいたい終わりました。",
+        "kana": "だいたいおわりました。",
+        "th": "เสร็จประมาณหมดแล้ว",
+        "en": "I'm mostly finished.",
+        "vocabularyBreakdown": [
+          { "word": "だいたい", "reading": "だいたい", "meaning": "ประมาณ / เกือบ" },
+          { "word": "終わる", "reading": "おわる", "meaning": "เสร็จ" }
+        ],
+        "grammarNotes": "だいたい + verb = 'mostly / roughly did'."
+      },
+      {
+        "ja": "会議はだいたい午後二時に終わります。",
+        "kana": "かいぎはだいたいごごじににおわります。",
+        "th": "การประชุมจะเลิกประมาณบ่ายสองโมง",
+        "en": "The meeting ends around 2 PM.",
+        "vocabularyBreakdown": [
+          { "word": "会議", "reading": "かいぎ", "meaning": "การประชุม" },
+          { "word": "午後二時", "reading": "ごごじに", "meaning": "บ่ายสองโมง" }
+        ],
+        "grammarNotes": "だいたい before a time = 'around / about'."
+      }
+    ],
+    "kanjiRefs": ["大", "体"]
+  },
+  {
+    "id": "n3-numbers2-mochiron",
+    "jlptLevel": "N3",
+    "kanji": "もちろん",
+    "kana": "もちろん",
+    "romaji": "mochiron",
+    "meaningTh": "แน่นอน",
+    "meaningEn": "of course / certainly / naturally",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "adverb", "emphasis"],
+    "hamburger": {
+      "word": {
+        "ja": "もちろん",
+        "kana": "もちろん",
+        "th": "แน่นอน",
+        "en": "of course"
+      },
+      "phrase": {
+        "ja": "もちろんです",
+        "kana": "もちろんです",
+        "th": "แน่นอนครับ/คะ",
+        "en": "of course"
+      },
+      "simpleSentence": {
+        "ja": "もちろん行きます。",
+        "kana": "もちろんいきます。",
+        "th": "แน่นอนว่าจะไป",
+        "en": "Of course I'll go."
+      },
+      "contextSentence": {
+        "ja": "日本に行くなら、もちろん寿司を食べます。",
+        "kana": "にほんにいくなら、もちろんすしをたべます。",
+        "th": "ถ้าไปญี่ปุ่นแน่นอนว่าจะกินซูชิ",
+        "en": "If I go to Japan, of course I'll eat sushi."
+      }
+    },
+    "audioUrl": "もちろん",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "of course",
+    "japaneseEquivalent": "もちろん",
+    "examples": [
+      {
+        "ja": "もちろん行きます。",
+        "kana": "もちろんいきます。",
+        "th": "แน่นอนว่าจะไป",
+        "en": "Of course I'll go.",
+        "vocabularyBreakdown": [
+          { "word": "もちろん", "reading": "もちろん", "meaning": "แน่นอน" },
+          { "word": "行く", "reading": "いく", "meaning": "ไป" }
+        ],
+        "grammarNotes": "もちろん affirms strongly."
+      },
+      {
+        "ja": "日本に行くなら、もちろん寿司を食べます。",
+        "kana": "にほんにいくなら、もちろんすしをたべます。",
+        "th": "ถ้าไปญี่ปุ่นแน่นอนว่าจะกินซูชิ",
+        "en": "If I go to Japan, of course I'll eat sushi.",
+        "vocabularyBreakdown": [
+          { "word": "寿司", "reading": "すし", "meaning": "ซูชิ" },
+          { "word": "食べる", "reading": "たべる", "meaning": "กิน" }
+        ],
+        "grammarNotes": "もちろん can appear mid-sentence."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-yatto",
+    "jlptLevel": "N3",
+    "kanji": "やっと",
+    "kana": "やっと",
+    "romaji": "yatto",
+    "meaningTh": "ในที่สุด",
+    "meaningEn": "finally / at last / with difficulty",
+    "partOfSpeech": "adverb",
+    "category": "numbers",
+    "tags": ["numbers", "time", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "やっと",
+        "kana": "やっと",
+        "th": "ในที่สุด",
+        "en": "finally / at last"
+      },
+      "phrase": {
+        "ja": "やっと終わった",
+        "kana": "やっとおわった",
+        "th": "ในที่สุดก็เสร็จ",
+        "en": "finally finished"
+      },
+      "simpleSentence": {
+        "ja": "やっと着きました。",
+        "kana": "やっとつきました。",
+        "th": "ในที่สุดก็ถึงแล้ว",
+        "en": "I finally arrived."
+      },
+      "contextSentence": {
+        "ja": "長いレポートをやっと書き終えました。",
+        "kana": "ながいレポートをやっとかきおえました。",
+        "th": "เขียนรายงานยาวจนในที่สุดก็เสร็จแล้ว",
+        "en": "I finally finished writing the long report."
+      }
+    },
+    "audioUrl": "やっと",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "finally",
+    "japaneseEquivalent": "やっと",
+    "examples": [
+      {
+        "ja": "やっと着きました。",
+        "kana": "やっとつきました。",
+        "th": "ในที่สุดก็ถึงแล้ว",
+        "en": "I finally arrived.",
+        "vocabularyBreakdown": [
+          { "word": "やっと", "reading": "やっと", "meaning": "ในที่สุด" },
+          { "word": "着く", "reading": "つく", "meaning": "ถึง" }
+        ],
+        "grammarNotes": "やっと implies relief after effort/waiting."
+      },
+      {
+        "ja": "長いレポートをやっと書き終えました。",
+        "kana": "ながいレポートをやっとかきおえました。",
+        "th": "เขียนรายงานยาวจนในที่สุดก็เสร็จแล้ว",
+        "en": "I finally finished writing the long report.",
+        "vocabularyBreakdown": [
+          { "word": "長い", "reading": "ながい", "meaning": "ยาว" },
+          { "word": "書き終える", "reading": "かきおえる", "meaning": "เขียนจบ" }
+        ],
+        "grammarNotes": "やっと + verb = 'finally (after effort)'."
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-numbers2-tokidoki",
+    "jlptLevel": "N3",
+    "kanji": "時々",
+    "kana": "ときどき",
+    "romaji": "tokidoki",
+    "meaningTh": "บางครั้ง / ครั้งคราว",
+    "meaningEn": "sometimes / occasionally / now and then",
+    "partOfSpeech": "adverb / noun",
+    "category": "numbers",
+    "tags": ["numbers", "frequency", "adverb"],
+    "hamburger": {
+      "word": {
+        "ja": "時々",
+        "kana": "ときどき",
+        "th": "บางครั้ง / ครั้งคราว",
+        "en": "sometimes / occasionally"
+      },
+      "phrase": {
+        "ja": "時々映画を見る",
+        "kana": "ときどきえいがをみる",
+        "th": "บางครั้งดูหนัง",
+        "en": "sometimes watch movies"
+      },
+      "simpleSentence": {
+        "ja": "時々日本語の歌を聞きます。",
+        "kana": "ときどきにほんごのうたをききます。",
+        "th": "บางครั้งฟังเพลงญี่ปุ่น",
+        "en": "I sometimes listen to Japanese songs."
+      },
+      "contextSentence": {
+        "ja": "週末は時々図書館で勉強します。",
+        "kana": "しゅうまつはときどきとしょかんでべんきょうします。",
+        "th": "สุดสัปดาห์บางครั้งอ่านหนังสือที่ห้องสมุด",
+        "en": "On weekends, I sometimes study at the library."
+      }
+    },
+    "audioUrl": "ときどき",
+    "emoji": "🔁",
+    "source": "generated",
+    "wordEn": "sometimes",
+    "japaneseEquivalent": "時々",
+    "examples": [
+      {
+        "ja": "時々日本語の歌を聞きます。",
+        "kana": "ときどきにほんごのうたをききます。",
+        "th": "บางครั้งฟังเพลงญี่ปุ่น",
+        "en": "I sometimes listen to Japanese songs.",
+        "vocabularyBreakdown": [
+          { "word": "時々", "reading": "ときどき", "meaning": "บางครั้ง" },
+          { "word": "聞く", "reading": "きく", "meaning": "ฟัง" }
+        ],
+        "grammarNotes": "時々 = 'sometimes' (not always, not never)."
+      },
+      {
+        "ja": "週末は時々図書館で勉強します。",
+        "kana": "しゅうまつはときどきとしょかんでべんきょうします。",
+        "th": "สุดสัปดาห์บางครั้งอ่านหนังสือที่ห้องสมุด",
+        "en": "On weekends, I sometimes study at the library.",
+        "vocabularyBreakdown": [
+          { "word": "週末", "reading": "しゅうまつ", "meaning": "สุดสัปดาห์" },
+          { "word": "図書館", "reading": "としょかん", "meaning": "ห้องสมุด" }
+        ],
+        "grammarNotes": "時々 can appear at the start or middle of a sentence."
+      }
+    ],
+    "kanjiRefs": ["時"]
+  }
+]

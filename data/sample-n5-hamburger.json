@@ -1,0 +1,192 @@
+[
+  {
+    "id": "n5-gohan",
+    "jlptLevel": "N5",
+    "kanji": "ご飯",
+    "kana": "ごはん",
+    "romaji": "gohan",
+    "meaningTh": "ข้าว / อาหาร",
+    "meaningEn": "rice / meal",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["everyday", "eating"],
+    "hamburger": {
+      "word": {
+        "ja": "ご飯",
+        "kana": "ごはん",
+        "th": "ข้าว / อาหาร",
+        "en": "rice / meal"
+      },
+      "phrase": {
+        "ja": "ご飯を食べる",
+        "kana": "ごはんをたべる",
+        "th": "กินข้าว",
+        "en": "eat rice / have a meal"
+      },
+      "simpleSentence": {
+        "ja": "私はご飯を食べます。",
+        "kana": "わたしはごはんをたべます。",
+        "th": "ฉันกินข้าว",
+        "en": "I eat rice."
+      },
+      "contextSentence": {
+        "ja": "毎朝、家でご飯を食べます。",
+        "kana": "まいあさ、いえでごはんをたべます。",
+        "th": "ทุกเช้าฉันกินข้าวที่บ้าน",
+        "en": "Every morning, I eat rice at home."
+      }
+    }
+  },
+  {
+    "id": "n5-nomu",
+    "jlptLevel": "N5",
+    "kanji": "飲む",
+    "kana": "のむ",
+    "romaji": "nomu",
+    "meaningTh": "ดื่ม",
+    "meaningEn": "drink",
+    "partOfSpeech": "u-verb",
+    "category": "action",
+    "tags": ["everyday", "eating"],
+    "hamburger": {
+      "word": {
+        "ja": "飲む",
+        "kana": "のむ",
+        "th": "ดื่ม",
+        "en": "drink"
+      },
+      "phrase": {
+        "ja": "水を飲む",
+        "kana": "みずをのむ",
+        "th": "ดื่มน้ำ",
+        "en": "drink water"
+      },
+      "simpleSentence": {
+        "ja": "私は水を飲みます。",
+        "kana": "わたしはみずをのみます。",
+        "th": "ฉันดื่มน้ำ",
+        "en": "I drink water."
+      },
+      "contextSentence": {
+        "ja": "暑い日は、よく冷たい水を飲みます。",
+        "kana": "あついひは、ひやいたのみずをのみます。",
+        "th": "วันที่ร้อนๆ ฉันมักดื่มน้ำเย็นๆ บ่อยๆ",
+        "en": "On hot days, I often drink cold water."
+      }
+    }
+  },
+  {
+    "id": "n5-iku",
+    "jlptLevel": "N5",
+    "kanji": "行く",
+    "kana": "いく",
+    "romaji": "iku",
+    "meaningTh": "ไป",
+    "meaningEn": "go",
+    "partOfSpeech": "u-verb",
+    "category": "movement",
+    "tags": ["everyday", "travel"],
+    "hamburger": {
+      "word": {
+        "ja": "行く",
+        "kana": "いく",
+        "th": "ไป",
+        "en": "go"
+      },
+      "phrase": {
+        "ja": "学校に行く",
+        "kana": "がっこうにいく",
+        "th": "ไปโรงเรียน",
+        "en": "go to school"
+      },
+      "simpleSentence": {
+        "ja": "私は学校に行きます。",
+        "kana": "わたしはがっこうにいきます。",
+        "th": "ฉันไปโรงเรียน",
+        "en": "I go to school."
+      },
+      "contextSentence": {
+        "ja": "毎日、電車で学校に行きます。",
+        "kana": "まいにち、でんしゃでがっこうにいきます。",
+        "th": "ทุกวันฉันไปโรงเรียนด้วยรถไฟ",
+        "en": "Every day, I go to school by train."
+      }
+    }
+  },
+  {
+    "id": "n5-hon",
+    "jlptLevel": "N5",
+    "kanji": "本",
+    "kana": "ほん",
+    "romaji": "hon",
+    "meaningTh": "หนังสือ",
+    "meaningEn": "book",
+    "partOfSpeech": "noun",
+    "category": "object",
+    "tags": ["study", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "本",
+        "kana": "ほん",
+        "th": "หนังสือ",
+        "en": "book"
+      },
+      "phrase": {
+        "ja": "本を読む",
+        "kana": "ほんをよむ",
+        "th": "อ่านหนังสือ",
+        "en": "read a book"
+      },
+      "simpleSentence": {
+        "ja": "私は本を読みます。",
+        "kana": "わたしはほんをよみます。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read a book."
+      },
+      "contextSentence": {
+        "ja": "寝る前に、ベッドで本を読みます。",
+        "kana": "ねるまえに、べっとでほんをよみます。",
+        "th": "ก่อนนอน ฉันอ่านหนังสือบนเตียง",
+        "en": "Before sleeping, I read a book in bed."
+      }
+    }
+  },
+  {
+    "id": "n5-gakkou",
+    "jlptLevel": "N5",
+    "kanji": "学校",
+    "kana": "がっこう",
+    "romaji": "gakkou",
+    "meaningTh": "โรงเรียน",
+    "meaningEn": "school",
+    "partOfSpeech": "noun",
+    "category": "place",
+    "tags": ["study", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "学校",
+        "kana": "がっこう",
+        "th": "โรงเรียน",
+        "en": "school"
+      },
+      "phrase": {
+        "ja": "学校が始まる",
+        "kana": "がっこうがはじまる",
+        "th": "โรงเรียนเปิดเริ่มต้น",
+        "en": "school starts"
+      },
+      "simpleSentence": {
+        "ja": "学校は9時からです。",
+        "kana": "がっこうはくじからです。",
+        "th": "โรงเรียนเริ่มเวลา 9 โมง",
+        "en": "School starts at 9 o'clock."
+      },
+      "contextSentence": {
+        "ja": "学校の後で、友達とカフェに行きます。",
+        "kana": "がっこうのあとで、ともだちとかふぇにいきます。",
+        "th": "หลังเลิกเรียน ฉันกับเพื่อนไปคาเฟ่",
+        "en": "After school, I go to a cafe with friends."
+      }
+    }
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n3-animals2-inu",
+    "jlptLevel": "N3",
+    "kanji": "犬",
+    "kana": "いぬ",
+    "romaji": "inu",
+    "meaningTh": "สุนัข",
+    "meaningEn": "dog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "pet", "mammal", "everyday"],
+    "hamburger": {
+      "word": { "ja": "犬", "kana": "いぬ", "th": "สุนัข", "en": "dog" },
+      "phrase": { "ja": "犬を散歩させる", "kana": "いぬをさんぽさせる", "th": "พาสุนัขเดินเล่น", "en": "walk the dog" },
+      "simpleSentence": { "ja": "昔から犬は人間の良き友と言われている", "kana": "むかしいぬはにんげんのよきともといわれている", "th": "มาตั้งแต่โบราณ สุนัขถูกเรียกว่าเพื่อนที่ดีของมนุษย์", "en": "Since long ago, dogs have been called humans' good friends" },
+      "contextSentence": { "ja": "最近は都会でも犬と一緒に暮らせるアパートが増えている", "kana": "さいきんはとかいでもいぬといっしょにくれるあぱーとがふえている", "th": "ช่วงนี้แม้ในเมืองใหญ่ก็มีอพาร์ตเมนต์ที่สามารถอยู่กับสุนัขได้เพิ่มขึ้น", "en": "Recently, apartments where you can live with dogs are increasing even in cities" }
+    },
+    "audioUrl": "いぬ",
+    "emoji": "🐕",
+    "source": "generated",
+    "wordEn": "dog",
+    "japaneseEquivalent": "犬",
+    "examples": [
+      { "ja": "近所の公園には小さな犬を連った人が多い", "kana": "きんじょのこうえんにはちいいないぬをつれたひとをおおい", "th": "ในสวนละแวกนี้มีคนพาสุนัขตัวเล็กเดินเยอะ", "en": "Many people walk small dogs in the neighborhood park", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "犬は十何年も飼い主に添い添い生きる", "kana": "いぬはじゅうなんねんもかいぬしにそいそいきる", "th": "สุนัขอยู่เคียงข้างเจ้านายได้หลายสิบปี", "en": "Dogs live alongside their owners for ten or more years", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["犬"]
+  },
+  {
+    "id": "n3-animals2-neko",
+    "jlptLevel": "N3",
+    "kanji": "猫",
+    "kana": "ねこ",
+    "romaji": "neko",
+    "meaningTh": "แมว",
+    "meaningEn": "cat",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "pet", "mammal", "everyday"],
+    "hamburger": {
+      "word": { "ja": "猫", "kana": "ねこ", "th": "แมว", "en": "cat" },
+      "phrase": { "ja": "猫が窓辺で寝そべる", "kana": "ねこがまどべでねそべる", "th": "แมวนอนแผ่ข้างหน้าต่าง", "en": "cat lounging by the window" },
+      "simpleSentence": { "ja": "猫は自由気ままに暮らす動物である", "kana": "ねこはじゆうきままにらすどうぶつである", "th": "แมวเป็นสัตว์ที่ใช้ชีวิตตามอำเภอใจ", "en": "Cats are animals that live freely as they please" },
+      "contextSentence": { "ja": "近所の猫たちは人に慣れていて、気が向けば近づいてくる", "kana": "きんじょのねこたちはひとになれていて、きがむけばちかづいてくる", "th": "แมวในละแวกนี้คุ้นเคยกับคน ถ้าพวกมันเชื่อใจก็จะเข้ามาใกล้", "en": "The neighborhood cats are used to people and approach if they feel like it" }
+    },
+    "audioUrl": "ねこ",
+    "emoji": "🐈",
+    "source": "generated",
+    "wordEn": "cat",
+    "japaneseEquivalent": "猫",
+    "examples": [
+      { "ja": "猫は狭い場所を好んで隠れる习性がある", "kana": "ねこはせまいばしょをこのんでかくれするせいせきがある", "th": "แมวมีนิสัยชอบหลบซ่อนในที่แคบ", "en": "Cats have a habit of preferring to hide in narrow places", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "猫が膝のせてくれると一日の疲れが取れる", "kana": "ねこひざのせてくれるとひのつかれがとれる", "th": "เวลาแมวกระโดดมานอนตัก ความเหนื่อยล้าทั้งวันก็หายไป", "en": "When a cat sits on your lap, the fatigue of the day melts away", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["猫"]
+  },
+  {
+    "id": "n3-animals2-tori",
+    "jlptLevel": "N3",
+    "kanji": "鳥",
+    "kana": "とり",
+    "romaji": "tori",
+    "meaningTh": "นก",
+    "meaningEn": "bird",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "wild", "flying"],
+    "hamburger": {
+      "word": { "ja": "鳥", "kana": "とり", "th": "นก", "en": "bird" },
+      "phrase": { "ja": "鳥が空を飛ぶ", "kana": "とりがそらをとぶ", "th": "นกบินบนท้องฟ้า", "en": "birds fly in the sky" },
+      "simpleSentence": { "ja": "鳥は羽を使って空を飛ぶことができる", "kana": "とりははねをつかってそらをとぶことができる", "th": "นกบินท้องฟ้าได้โดยใช้ปีก", "en": "Birds can fly using their wings" },
+      "contextSentence": { "ja": "春になると南から渡り鳥が日本にやってくる", "kana": "はるになるとみなみからわどりどりにほんにやってくる", "th": "พอฤดูใบไม้ผลิมาถึง นกอพยพจากทางใต้จะมาถึงญี่ปุ่น", "en": "When spring comes, migratory birds come to Japan from the south" }
+    },
+    "audioUrl": "とり",
+    "emoji": "🐦",
+    "source": "generated",
+    "wordEn": "bird",
+    "japaneseEquivalent": "鳥",
+    "examples": [
+      { "ja": "近くの電線に色とりどりの鳥が止まっていた", "kana": "ちかくのいとおいてにとりどりのとりがとまっていた", "th": "มีนกหลากสีจับสายไฟใกล้ๆ", "en": "Various colored birds were perched on the nearby power lines", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "都会では野鳥の姿を見かけることが少なくなった", "kana": "やまとりではやちょうのみすがをみかけることがすなくなった", "th": "ในเมืองใหญ่ โอกาสพบนกป่าน้อยลง", "en": "In cities, wild birds are seen less frequently these days", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["鳥"]
+  },
+  {
+    "id": "n3-animals2-uma",
+    "jlptLevel": "N3",
+    "kanji": "馬",
+    "kana": "うま",
+    "romaji": "uma",
+    "meaningTh": "ม้า",
+    "meaningEn": "horse",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "farm", "large", "mammal"],
+    "hamburger": {
+      "word": { "ja": "馬", "kana": "うま", "th": "ม้า", "en": "horse" },
+      "phrase": { "ja": "馬に乗る", "kana": "うまにのる", "th": "ขี่ม้า", "en": "ride a horse" },
+      "simpleSentence": { "ja": "馬は昔から人の移動や労働を助けてきた", "kana": "うまはむかしからのいどうやろうだをたすけてきた", "th": "ม้าช่วยเรื่องการคมนาคมและแรงงานของมนุษย์มาตั้งแต่โบราณ", "en": "Horses have helped people with transportation and labor since long ago" },
+      "contextSentence": { "ja": "牧場で少し馬に乗ってみたが、世話をするのは大変そうだった", "kana": "まきばでしこしうまにのっただが、せわをするのはへんそうだった", "th": "ฉันได้ขี่ม้าเล็กน้อยที่ฟาร์ม แดูแลมันดูเหมือนจะยาก", "en": "I rode a horse a little at the ranch, but taking care of them seems hard" }
+    },
+    "audioUrl": "うま",
+    "emoji": "🐴",
+    "source": "generated",
+    "wordEn": "horse",
+    "japaneseEquivalent": "馬",
+    "examples": [
+      { "ja": "馬場にいる馬たちは鞭毛並みが美しかった", "kana": "ばばにいるうまたちはばんもうなみがうつくしかった", "th": "ม้าในสนามมีขนที่ประณีตงดงาม", "en": "The horses in the paddock had beautiful manes", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "競馬場で馬が力強く走る姿は迫力がある", "kana": "きょうそうじょうでうまがちからづよくみきるすごほりょくがある", "th": "ท่าทางม้าวิ่งอย่างทรงพลังในสนามแข่งมีพลัง", "en": "Horses running powerfully at the racecourse are impressive", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["馬"]
+  },
+  {
+    "id": "n3-animals2-ushi",
+    "jlptLevel": "N3",
+    "kanji": "牛",
+    "kana": "うし",
+    "romaji": "ushi",
+    "meaningTh": "วัว",
+    "meaningEn": "cow",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "farm", "mammal"],
+    "hamburger": {
+      "word": { "ja": "牛", "kana": "うし", "th": "วัว", "en": "cow" },
+      "phrase": { "ja": "牛の乳を搾る", "kana": "うしのちちをしぼる", "th": "รีดนมวัว", "en": "milk a cow" },
+      "simpleSentence": { "ja": "牛は草原で草を食べながらゆっくり過ごす", "kana": "うしはそうげんでくさをべながらゆっくりすごす", "th": "วัวใช้ชีวิตช้าๆ กินหญ้าบนทุ่งหญ้า", "en": "Cows spend their time slowly grazing on the grassland" },
+      "contextSentence": { "ja": "この地域の牧農家では毎朝牛を搾っている", "kana": "このいきのぼくかのうかではまいあさうしをしぼっている", "th": "ฟาร์มในพื้นที่นี้รีดนมวัวทุกเช้า", "en": "The ranch farms in this area milk cows every morning" }
+    },
+    "audioUrl": "うし",
+    "emoji": "🐄",
+    "source": "generated",
+    "wordEn": "cow",
+    "japaneseEquivalent": "牛",
+    "examples": [
+      { "ja": "牛はのんびりと列を作って放牧地を歩く", "kana": "うしはのんびれつをつくってほぼくちほろあるく", "th": "วัวเดินกันเป็นแถวเอื่อยๆ ในทุ่งเลี้ยง", "en": "Cows walk leisurely in rows through the pasture", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "牛乳を飲むとカルシウムが取れて骨が丈夫になる", "kana": "ぎゅうにゅうをのむとかるしゅムがとれてほねがじょうぶになる", "th": "ดื่มนมวัวจะได้แคลเซียม กระดูกแข็งแรง", "en": "Drinking milk provides calcium and strengthens bones", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["牛"]
+  },
+  {
+    "id": "n3-animals2-buta",
+    "jlptLevel": "N3",
+    "kanji": "豚",
+    "kana": "ぶた",
+    "romaji": "buta",
+    "meaningTh": "หมู",
+    "meaningEn": "pig",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "farm", "mammal"],
+    "hamburger": {
+      "word": { "ja": "豚", "kana": "ぶた", "th": "หมู", "en": "pig" },
+      "phrase": { "ja": "豚肉を焼く", "kana": "ぶたにくをやく", "th": "ย่างเนื้อหมู", "en": "grill pork" },
+      "simpleSentence": { "ja": "豚は鼻が良く、隠された食べ物を見つけることができる", "kana": "ぶたははながよく、かくされたたべものを見つけることができる", "th": "หมูมีจมูกดี สามารถหาอาหารที่ซ่อนไว้ได้", "en": "Pigs have good noses and can find hidden food" },
+      "contextSentence": { "ja": "この地方の豚は良質な肉になることで知られている", "kana": "このちほうのぶたはりょうしつのにくになることでしられている", "th": "หมูในพื้นที่นี้เป็นที่รู้จักในเรื่องคุณภาพเนื้อที่ดี", "en": "Pigs from this region are known for producing high-quality meat" }
+    },
+    "audioUrl": "ぶた",
+    "emoji": "🐖",
+    "source": "generated",
+    "wordEn": "pig",
+    "japaneseEquivalent": "豚",
+    "examples": [
+      { "ja": "まだらの豚が泥の中で気持ちよさそうにしている", "kana": "まだらのぶたはどろのなかできもちよさそおにしている", "th": "หมูลายอยู่ในโคลนดูมีความสุข", "en": "The spotted pig looks comfortable in the mud", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "豚を飼うには広い場所と毎日の世話が必要である", "kana": "ぶたをかうにはひろいばしょとまいにちのせわがひつじである", "th": "การเลี้ยงหมูต้องการพื้นที่กว้างและการดูแลทุกวัน", "en": "Raising pigs requires a large space and daily care", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["豚"]
+  },
+  {
+    "id": "n3-animals2-hitsuji",
+    "jlptLevel": "N3",
+    "kanji": "羊",
+    "kana": "ひつじ",
+    "romaji": "hitsuji",
+    "meaningTh": "แพะ / แกะ",
+    "meaningEn": "sheep",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "farm", "mammal", "wool"],
+    "hamburger": {
+      "word": { "ja": "羊", "kana": "ひつじ", "th": "แพะ / แกะ", "en": "sheep" },
+      "phrase": { "ja": "羊の毛を刈る", "kana": "ひつじのけをかる", "th": "ตัดขนแพะ", "en": "shear sheep" },
+      "simpleSentence": { "ja": "羊はふわふわの毛に覆われ、草原で群れを作って暮らす", "kana": "ひつじはふわふわのおおわれ、そうげんんでんれにをつくってるす", "th": "แพะมีขนฟูและอยู่รวมกันเป็นฝูงบนทุ่งหญ้า", "en": "Sheep are covered in fluffy wool and live in herds on the grasslands" },
+      "contextSentence": { "ja": "羊の毛から作られるウールのセーターは暖かくて冬に重宝する", "kana": "ひつじのけからつくられるうーるのせーたーはあたたかきてゆちゅうじゆうする", "th": "เสื้อกันหนาวจากขนแพะอุ่นและมีประโยชน์ในฤดูหนาว", "en": "Wool sweaters made from sheep's wool are warm and useful in winter" }
+    },
+    "audioUrl": "ひつじ",
+    "emoji": "🐑",
+    "source": "generated",
+    "wordEn": "sheep",
+    "japaneseEquivalent": "羊",
+    "examples": [
+      { "ja": "羊は人に従順で、牧羊犬に誘導されるままに移動する", "kana": "ひつじはひとについじゅんで、ほくけけんにようどうされるまおいする", "th": "แพะเชื่อฟังคนและเคลื่อนไปตามที่สุนัขเลี้ยงแกะนำ", "en": "Sheep are docile and move as directed by sheepdogs", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "羊毛は保温性に優れているため衣類に広く使われる", "kana": "けいとうせいにゆれているためいるいにひろくつかわれる", "th": "ขนแพะมีคุณสมบัติกากันความร้อนที่ดี ใช้ในเสื้อผ้าอย่างกว้างขวาง", "en": "Sheep's wool has excellent heat retention and is widely used in clothing", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["羊"]
+  },
+  {
+    "id": "n3-animals2-usagi",
+    "jlptLevel": "N3",
+    "kanji": "兎",
+    "kana": "うさぎ",
+    "romaji": "usagi",
+    "meaningTh": "กระต่าย",
+    "meaningEn": "rabbit",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "pet", "mammal", "small"],
+    "hamburger": {
+      "word": { "ja": "兎", "kana": "うさぎ", "th": "กระต่าย", "en": "rabbit" },
+      "phrase": { "ja": "兎が畑の野菜を食べて困る", "kana": "うさぎはばたのやさいをべてこまる", "th": "กระต่ายกินผักในสนามทำให้ลำบาก", "en": "Rabbits eating garden vegetables are a problem" },
+      "simpleSentence": { "ja": "兎は長い耳とふさふさした短い尾が特徴である", "kana": "うさぎながいみみとふさふさしたみじいおがちょうである", "th": "กระต่ายมีหูยาวและหางสั้นฟูฟ่องเป็นลักษณะเฉพาะ", "en": "Rabbits are characterized by long ears and fluffy short tails" },
+      "contextSentence": { "ja": "公園の脇の茂みで親子の兎が跳ねているのに気づいた", "kana": "こうえんのみぎのしげみでのおうとのうさぎがはねているのにきづいた", "th": "ฉันสังเกตเห็นกระต่ายพ่อแม่กระโดดอยู่ในพุมไม้ริมสวน", "en": "I noticed parent and child rabbits hopping in the bushes beside the park" }
+    },
+    "audioUrl": "うさぎ",
+    "emoji": "🐇",
+    "source": "generated",
+    "wordEn": "rabbit",
+    "japaneseEquivalent": "兎",
+    "examples": [
+      { "ja": "兎は夜の静かな時間に餌を求めて動き回ることが多い", "kana": "うさぎよるのずかんなときざいをもとめてうごきまわることがおおい", "th": "กระต่ายมักขยันหาอาหารในเวลาเงียบของกลางคืน", "en": "Rabbits often move around looking for food during the quiet of night", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "小さな兎がクローバーの葉を食べている姿は愛らしい", "kana": "ちいさなうさぎがくろーばーめのへをているすごいとしやすい", "th": "กระต่ายน้อยกินในใบโลเวอร์ดูน่ารัก", "en": "A little rabbit eating clover leaves looks adorable", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["兎"]
+  },
+  {
+    "id": "n3-animals2-nezumi",
+    "jlptLevel": "N3",
+    "kanji": "鼠",
+    "kana": "ねずみ",
+    "romaji": "nezumi",
+    "meaningTh": "หนู",
+    "meaningEn": "mouse / rat",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "small", "mammal"],
+    "hamburger": {
+      "word": { "ja": "鼠", "kana": "ねずみ", "th": "หนู", "en": "mouse / rat" },
+      "phrase": { "ja": "鼠が天井裏を走り回る", "kana": "ねずみがてんじょううるはいまわる", "th": "หนูวิ่งไปมาเพดานเมื่อ", "en": "mice run around in the ceiling" },
+      "simpleSentence": { "ja": "鼠は夜中に活動し、人間の食べ物を探して歩き回る", "kana": "ねずみやちゅうに関どうし、にんげんのたべものをてすてるまわる", "th": "หนูทำงานตอนกลางคืน เดินหาอาหารของคน", "en": "Rats are active at night, wandering in search of human food" },
+      "contextSentence": { "ja": "古い家だと壁の隙間から鼠が出入りすることがある", "kana": "ふるいいえだとかべのすきまからねずみがでいりすることがある", "th": "บ้านเก่าอาจมีหนูเข้าออกจากช่องว่างในกำแพง", "en": "In old houses, mice sometimes come in and out through gaps in the walls" }
+    },
+    "audioUrl": "ねずみ",
+    "emoji": "🐁",
+    "source": "generated",
+    "wordEn": "mouse / rat",
+    "japaneseEquivalent": "鼠",
+    "examples": [
+      { "ja": "深夜に台所から音がして、鼠が出たのだと思った", "kana": "しんからおとがして、ねずみがたのだとおもった", "th": "กลางคืนดังจากห้องครัว ฉันคิดว่ามีหนูออกมา", "en": "Late at night there was a noise from the kitchen, and I thought a mouse had come out", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "農家では鼠による農作物の被害に悩まされている", "kana": "のうかではねずみよりのんさくもつひなやまされている", "th": "ฟาร์มมีปัญหาผลผลิตที่ถูกหนูทำลาย", "en": "Farms suffer from damage to agricultural products caused by rats", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["鼠"]
+  },
+  {
+    "id": "n3-animals2-cho",
+    "jlptLevel": "N3",
+    "kanji": "蝶",
+    "kana": "ちょう",
+    "romaji": "cho",
+    "meaningTh": "ผีเสื้อ",
+    "meaningEn": "butterfly",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "insect", "flying", "beautiful"],
+    "hamburger": {
+      "word": { "ja": "蝶", "kana": "ちょう", "th": "ผีเสื้อ", "en": "butterfly" },
+      "phrase": { "ja": "蝶が花と花の間を飛び回る", "kana": "ちょうははなとはなのまをとびまわる", "th": "ผีเสื้อบินไปมาระหว่างดอกไม้", "en": "butterflies flit from flower to flower" },
+      "simpleSentence": { "ja": "蝶はサナギから羽化し、美しい羽を持って飛び立つ", "kana": "ちょうはさなぎからうかうつし、うつくしいもってひたつ", "th": "ผีเสื้อฟักตัวจากดักแด้ บินด้วยปีกสวย", "en": "Butterflies emerge from cocoons and fly away with beautiful wings" },
+      "contextSentence": { "ja": "春の庭には色とりどりの蝶が花の蜜を訪れていた", "kana": "はるのりにはいとりどりのちょうははなのみつをおとずれていた", "th": "ในสวนฤดูใบไม้ผลิมีผีเสื้อหลากสีมาดูดน้ำหมักไม้", "en": "In the spring garden, colorful butterflies visited the nectar of the flowers" }
+    },
+    "audioUrl": "ちょう",
+    "emoji": "🦋",
+    "source": "generated",
+    "wordEn": "butterfly",
+    "japaneseEquivalent": "蝶",
+    "examples": [
+      { "ja": "蝶の羽の模様は種類によってさまざまだ", "kana": "ちょうはねのようはしゅるいによってさまざまだ", "th": "ลวดลายปีกผีเสื้อแตกต่างกันไปตามสายพันธุ์", "en": "The patterns on butterfly wings vary depending on the species", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "モンシロ蝶の観察は理科の授業で行われた", "kana": "もんしろちょうのかんさつはりかのきょぎょうおこなわれた", "th": "การส่องผีเสื้อสีขันทำในชั้นวิทยาศาสตร์", "en": "The observation of white butterflies was done in science class", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["蝶"]
+  },
+  {
+    "id": "n3-animals2-hana",
+    "jlptLevel": "N3",
+    "kanji": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "ดอกไม้",
+    "meaningEn": "flower",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plant", "spring", "beautiful"],
+    "hamburger": {
+      "word": { "ja": "花", "kana": "はな", "th": "ดอกไม้", "en": "flower" },
+      "phrase": { "ja": "花が咲き誇る", "kana": "はなばなさきみやぶる", "th": "ดอกไม้บานสะพัด", "en": "flowers bloom in full glory" },
+      "simpleSentence": { "ja": "花は季節とともに移り変わり、自然のめぐりを感じさせる", "kana": "はなはきせついおうにゅりつわり、しぜんのめぐりをかんじさせる", "th": "ดอกไม้เปลี่ยนไปตามฤดูกาล ทำให้รู้สึกถึงวัฏจักรของธรรมชาติ", "en": "Flowers change with the seasons, making us feel the cycle of nature" },
+      "contextSentence": { "ja": "人々は花の美しさに心を動かされ、写真を撮ったり絵に描いたりする", "kana": "についてしとはなのうつくしいしんにこころをうごさせ、しゃしんおえにいたりする", "th": "คนถูกเสน่ห์ของดอกไม้ดึงดูดใจ ถ่ายรูปหรือวาดรูป", "en": "People are moved by the beauty of flowers and take photographs or paint pictures" }
+    },
+    "audioUrl": "はな",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "flower",
+    "japaneseEquivalent": "花",
+    "examples": [
+      { "ja": "桜の時期は全国各地で花見が行われる", "kana": "さくらじきはぜんこくかくちてはなみかおこなわれる", "th": "ช่วงซากุระ มีการชมซากุระทั่วทุกมุมประเทศ", "en": "During the cherry blossom season, hanami takes place all over the country", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "この花は香りが強く、室内に置いておくと部屋がいい匂いになる", "kana": "このはなかおりがよきょうく、しつないにおおとへやがいいにおいになる", "th": "ดอกไม้นี้มีกลิ่นหอมแรง วางไว้ในห้องจะทำให้ห้องมีกลิ่นหอม", "en": "This flower has a strong scent, and keeping it indoors makes the room smell nice", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["花"]
+  },
+  {
+    "id": "n3-animals2-ki",
+    "jlptLevel": "N3",
+    "kanji": "木",
+    "kana": "き",
+    "romaji": "ki",
+    "meaningTh": "ต้นไม้",
+    "meaningEn": "tree",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plant", "large"],
+    "hamburger": {
+      "word": { "ja": "木", "kana": "き", "th": "ต้นไม้", "en": "tree" },
+      "phrase": { "ja": "木が根を張る", "kana": "きがねをはる", "th": "ต้นไม้หยั่งราก", "en": "trees put down roots" },
+      "simpleSentence": { "ja": "木は根から水分を吸い上げ、葉にまで送ることができる", "kana": "きからはんすよりもいをあいあげ、はにまでおくることができる", "th": "ต้นไม้ดูดน้ำขึ้นมาจากรากและส่งไปยังใบได้", "en": "Trees draw water up from their roots and can send it to their leaves" },
+      "contextSentence": { "ja": "道路沿いに植えられた木々は夏に涼しい日陰を作ってくれる", "kana": "ろじょうせえれたき々すずしいきかげをつくってくれる", "th": "ต้นไม้ที่ปลูกริมถนนทำร่มเงาในฤดูร้อน", "en": "Trees planted along the road create cool shade in summer" }
+    },
+    "audioUrl": "き",
+    "emoji": "🌳",
+    "source": "generated",
+    "wordEn": "tree",
+    "japaneseEquivalent": "木",
+    "examples": [
+      { "ja": "この地域には樹齢数百年の木が点在している", "kana": "このいきのじゅれいすうひゃくねんのがてんざんている", "th": "ในพื้นที่นี้มีต้นไม้ที่อายุหลายร้อยปีกระจายอยู่", "en": "There are centuries-old trees scattered throughout this region", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "木々の緑が大気中の二酸化炭素を吸収している", "kana": "き々のみどりがたいきちゅうのさんかたんそをきゅうしゅうしている", "th": "ขีวของต้นไม้ดูดซับคาร์บอนไดออกไซด์ในบรรยากาศ", "en": "The greenery of trees absorbs carbon dioxide in the atmosphere", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["木"]
+  },
+  {
+    "id": "n3-animals2-kusa",
+    "jlptLevel": "N3",
+    "kanji": "草",
+    "kana": "くさ",
+    "romaji": "kusa",
+    "meaningTh": "หญ้า",
+    "meaningEn": "grass",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plant", "ground", "green"],
+    "hamburger": {
+      "word": { "ja": "草", "kana": "くさ", "th": "หญ้า", "en": "grass" },
+      "phrase": { "ja": "草を刈る", "kana": "くさかる", "th": "ตัดหญ้า", "en": "mow the grass" },
+      "simpleSentence": { "ja": "春になると庭の草が芽を出し、短い間に生い茂る", "kana": "はるになるといにわのくさめをだし、みじかのまにしげる", "th": "พอฤดูใบไม้ผลิมาถึง หญ้าในสวนแตงออกมาและขึ้นสมบูรณ์ในเวลาอันสั้น", "en": "When spring comes, grass in the garden sprouts and grows thick in a short time" },
+      "contextSentence": { "ja": "牧草地では牛が草を食べながら一日のんびりと過ごす", "kana": "ぼくそうちではうしがくさをべながらひのんびいとすごす", "th": "ในทุ่งเลี้ยง วัวกินหญ้าอย่างเอื่อยๆ ทั้งวัน", "en": "In the pasture, cows spend the day leisurely eating grass" }
+    },
+    "audioUrl": "くさ",
+    "emoji": "🌱",
+    "source": "generated",
+    "wordEn": "grass",
+    "japaneseEquivalent": "草",
+    "examples": [
+      { "ja": "庭の草が伸び放題なので、週末に刈らなければならない", "kana": "にわのくさがのうほうなんで、しゅうまつになければならない", "th": "หญ้าในสวนยาวไร้ขีดจำกัด ต้องตัดในสุดสัปดาห์", "en": "The grass in the yard has grown wild and must be mowed this weekend", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "戦後に荒れ地だった場所は緑の草に覆われている", "kana": "せんごだったばしょはみどりのおおわれている", "th": "ที่ที่เคยรกร้างหลังสงครามถูกปกคลุมด้วยหญ้าเขียว", "en": "Places that were wastelands after the war are now covered with green grass", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["草"]
+  },
+  {
+    "id": "n3-animals2-ha",
+    "jlptLevel": "N3",
+    "kanji": "葉",
+    "kana": "は",
+    "romaji": "ha",
+    "meaningTh": "ใบไม้",
+    "meaningEn": "leaf",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plant", "tree", "autumn"],
+    "hamburger": {
+      "word": { "ja": "葉", "kana": "は", "th": "ใบไม้", "en": "leaf" },
+      "phrase": { "ja": "葉が色づく", "kana": "はがいろづく", "th": "ใบไม้เปลี่ยนสี", "en": "leaves change color" },
+      "simpleSentence": { "ja": "秋が深まると木々の葉は赤や黄色に色づいていく", "kana": "あきがふかまるとき々のはきいろやきいろにいろづいていく", "th": "เมื่อฤดูใบไม้ผลิลึกขึ้น ใบไม้ก็เริ่มเปลี่ยนเป็นสีแดงหรือเหลือง", "en": "As autumn deepens, the leaves of trees begin to turn red and yellow" },
+      "contextSentence": { "ja": "小道を歩いていると、落ちた葉がさく音が風に乗って聞こえてくる", "kana": "みちをいているると、おちたはひとくがきにのってきこえてくる", "th": "เดินตามเส้นทางโค้ง ได้ยินเสียงใบไม้ร่วงปลิวไปกับลม", "en": "Walking along the path, the sound of fallen leaves rustling in the wind can be heard" }
+    },
+    "audioUrl": "は",
+    "emoji": "🍃",
+    "source": "generated",
+    "wordEn": "leaf",
+    "japaneseEquivalent": "葉",
+    "examples": [
+      { "ja": "落ちた葉を集めて掃除するのが秋の恒例行事だ", "kana": "おちたはあつてそうじするのがあきのぎょうりぎょうじだ", "th": "การเก็บใบไม้ร่วงมาทำความสะอาดเป็นกิจวัตรประจำฤดูใบไม้ร่วง", "en": "Gathering and cleaning up fallen leaves is an autumn routine", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "木々の葉が光合成によって酸素を作り出している", "kana": "き々のはこうごうせいさんさんそのうつくしだしている", "en": "Tree leaves produce oxygen through photosynthesis", "th": "ใบไม้สร้างออกซิเจนผ่านการสังเคราะห์แสง", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["葉"]
+  },
+  {
+    "id": "n3-animals2-mori",
+    "jlptLevel": "N3",
+    "kanji": "森",
+    "kana": "もり",
+    "romaji": "mori",
+    "meaningTh": "ป่า",
+    "meaningEn": "forest",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "landscape", "trees", "wild"],
+    "hamburger": {
+      "word": { "ja": "森", "kana": "もり", "th": "ป่า", "en": "forest" },
+      "phrase": { "ja": "森を散策する", "kana": "もりするさく", "th": "เดินเล่นในป่า", "en": "stroll through the forest" },
+      "simpleSentence": { "ja": "森には多様な生物が生息し、独特の生態系が広がっている", "kana": "もりにはたようなせいものがせいどくし、とくどくのおくかひろがっている", "th": "ในป่ามีสิ่งมีชีวิตหลากหลายถิ่นที่อยู่อาศัยและระบบนิเวศเฉพาะ", "en": "Forests are home to diverse organisms and have their own unique ecosystems" },
+      "contextSentence": { "ja": "山奥の森は手が加わっておらず、苔むした巨木が静かに時を刻んでいる", "kana": "やまおくのもりはてがわたっておらず、けじゅおういしずかにとのこくをきざんでいる", "th": "ป่าในหุบเขาไม่ถูกกระทำใดๆ ต้นไม้ใหญ่ที่ปกคลุมด้วยมอสจับเวลาอย่างเงียบๆ", "en": "The deep mountain forest remains untouched, with moss-covered giants quietly marking time" }
+    },
+    "audioUrl": "もり",
+    "emoji": "🌲",
+    "source": "generated",
+    "wordEn": "forest",
+    "japaneseEquivalent": "森",
+    "examples": [
+      { "ja": "森には街のような人工物がなく、静けさしかない", "kana": "もりにはまちのようにこうぶつがず、ずけさしかない", "th": "ในป่าไม่มีสิ่งปลูกสร้างเหมือนในเมือง มีแต่ความเงียบ", "en": "In the forest there are no man-made things like in a city, only silence", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "森は地球の温暖化を防ぐ重要な役割を果たしている", "kana": "もりはちきゅうおんだんかなぐじゃうせきやくはたをたしている", "th": "ป่ามีบทบาทสำคัญในการป้องกันภาวะโลกร้อน", "en": "Forests play an important role in preventing global warming", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["森"]
+  }
+]

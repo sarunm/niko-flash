@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-coffee",
+    "jlptLevel": "N3",
+    "kanji": "コーヒー",
+    "kana": "コーヒー",
+    "romaji": "koohii",
+    "meaningTh": "กาแฟ",
+    "meaningEn": "coffee",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "caffeine", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "コーヒー",
+        "kana": "コーヒー",
+        "th": "กาแฟ",
+        "en": "coffee"
+      },
+      "phrase": {
+        "ja": "コーヒーを淹れる",
+        "kana": "コーヒーをいれる",
+        "th": "ชงกาแฟ",
+        "en": "brew coffee"
+      },
+      "simpleSentence": {
+        "ja": "朝、コーヒーを淹れて目を覚ます。",
+        "kana": "あさ、コーヒーをいれてめをさます。",
+        "th": "ตอนเช้าฉันชงกาแฟเพื่อตื่นนอน",
+        "en": "In the morning, I brew coffee to wake up."
+      },
+      "contextSentence": {
+        "ja": "疲れた時は、ゆっくりコーヒーを飲むことにしています。",
+        "kana": "つかれたときは、ゆっくりコーヒーをのむことにしています。",
+        "th": "เวลาที่เหนื่อย ฉันจะดื่มกาแฟอย่างช้าๆ",
+        "en": "When I'm tired, I make sure to drink coffee slowly."
+      }
+    },
+    "audioUrl": "コーヒー",
+    "emoji": "☕",
+    "source": "generated",
+    "wordEn": "coffee",
+    "japaneseEquivalent": "コーヒー",
+    "examples": [
+      {
+        "ja": "カフェテリアでコーヒーを買う人が多い。",
+        "kana": "カフェテリアでコーヒーをかうひとがおおい。",
+        "th": "คนส่วนใหญ่จะซื้อกาแฟที่โรงอาหาร",
+        "en": "Many people buy coffee at the cafeteria.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "コーヒーに砂糖を入れますか。",
+        "kana": "コーヒーにさとうをいれますか。",
+        "th": "คุณใส่น้ำตาลในกาแฟไหม?",
+        "en": "Do you put sugar in your coffee?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-cocoa",
+    "jlptLevel": "N3",
+    "kanji": "ココア",
+    "kana": "ココア",
+    "romaji": "kokoa",
+    "meaningTh": "โกโก้",
+    "meaningEn": "cocoa",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "warm", "sweet"],
+    "hamburger": {
+      "word": {
+        "ja": "ココア",
+        "kana": "ココア",
+        "th": "โกโก้",
+        "en": "cocoa"
+      },
+      "phrase": {
+        "ja": "ホットココアを飲む",
+        "kana": "ホットココアをのむ",
+        "th": "ดื่มโกโก้ร้อน",
+        "en": "drink hot cocoa"
+      },
+      "simpleSentence": {
+        "ja": "寒い日にホットココアを飲む。",
+        "kana": "さむいひにホットココアをのむ。",
+        "th": "ดื่มโกโก้ร้อนในวันที่หนาวเย็น",
+        "en": "I drink hot cocoa on cold days."
+      },
+      "contextSentence": {
+        "ja": "冬の夜は、部屋でホットココアを飲みながら本を読むのが好きです。",
+        "kana": "ふゆのよるは、へやでホットココアをのみながらほんをよむのがすきです。",
+        "th": "ในคืนของฤดูหนาว ฉันชอบดื่มโกโก้ร้อนในห้องพร้อมกับอ่านหนังสือ",
+        "en": "On winter nights, I like reading a book while drinking hot cocoa in my room."
+      }
+    },
+    "audioUrl": "ココア",
+    "emoji": "🍫",
+    "source": "generated",
+    "wordEn": "cocoa",
+    "japaneseEquivalent": "ココア",
+    "examples": [
+      {
+        "ja": "子供の頃、冬になるとココアを飲んだ。",
+        "kana": "こものころ、ふゆになるとココアをのんだ。",
+        "th": "ตอนเป็นเด็ก เมื่อฤดูหนาวมา ฉันจะดื่มโกโก้",
+        "en": "When I was a child, I drank cocoa when winter came.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ホットココアにマシュマロを浮かべる。",
+        "kana": "ホットココアにマシュマロをうかべる。",
+        "th": "ใส่มาชเมอโรว์ลอยหน้าโกโก้ร้อน",
+        "en": "Float marshmallows on top of hot cocoa.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-cola",
+    "jlptLevel": "N3",
+    "kanji": "コーラ",
+    "kana": "コーラ",
+    "romaji": "koora",
+    "meaningTh": "โคล่า / น้ำอัดลม",
+    "meaningEn": "cola / soda",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "carbonated", "fast-food"],
+    "hamburger": {
+      "word": {
+        "ja": "コーラ",
+        "kana": "コーラ",
+        "th": "โคล่า / น้ำอัดลม",
+        "en": "cola / soda"
+      },
+      "phrase": {
+        "ja": "コーラを注文する",
+        "kana": "コーラをちゅうもんする",
+        "th": "สั่งโคล่า",
+        "en": "order a cola"
+      },
+      "simpleSentence": {
+        "ja": "ファストフードでコーラを頼む人が多い。",
+        "kana": "ファストフードでコーラをたのむひとがおおい。",
+        "th": "หลายคนสั่งโคล่าที่ร้านอาหารจานด่วน",
+        "en": "Many people order cola at fast-food restaurants."
+      },
+      "contextSentence": {
+        "ja": "ダイエットを始めてからは、コーラを飲まないようにしています。",
+                "kana": "ダイエットをはじめてからは、コーラをのまないようにしています。",
+        "th": "ตั้งแต่เริ่มควบคุมอาหาร ฉันพยายามไม่ดื่มโคล่า",
+        "en": "Since starting my diet, I try not to drink cola."
+      }
+    },
+    "audioUrl": "コーラ",
+    "emoji": "🥤",
+    "source": "generated",
+    "wordEn": "cola",
+    "japaneseEquivalent": "コーラ",
+    "examples": [
+      {
+        "ja": "コーラとポテトチップスは相性がいい。",
+        "kana": "コーラとポテトチップスはあいしょうがいい。",
+        "th": "โคล่ากับมันฝรั่งทอดกรอบเข้ากันได้ดี",
+        "en": "Cola and potato chips go well together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近はコーラを控えています。",
+        "kana": "さいきんはコーラをひかえています。",
+        "th": "ช่วงหลังนี้ฉันลดโคล่าลง",
+        "en": "Lately I've been cutting back on cola.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-whiskey",
+    "jlptLevel": "N3",
+    "kanji": "ウイスキー",
+    "kana": "ウイスキー",
+    "romaji": "uisukii",
+    "meaningTh": "วิสกี้",
+    "meaningEn": "whiskey",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "bar", "spirits"],
+    "hamburger": {
+      "word": {
+        "ja": "ウイスキー",
+        "kana": "ウイスキー",
+        "th": "วิสกี้",
+        "en": "whiskey"
+      },
+      "phrase": {
+        "ja": "ウイスキーを少し飲む",
+        "kana": "ウイスキーをすこしのむ",
+        "th": "ดื่มวิสกี้สักนิด",
+        "en": "drink a little whiskey"
+      },
+      "simpleSentence": {
+        "ja": "彼は休みの日、家でウイスキーを楽しむ。",
+        "kana": "かれはやすみのひ、いえでウイスキーをたのしむ。",
+        "th": "เขาเพลิดเพลินกับวิสกี้ที่บ้านในวันหยุด",
+        "en": "On his days off, he enjoys whiskey at home."
+      },
+      "contextSentence": {
+        "ja": "このバーで、古いウイスキーの味わいを楽しむのが彼の趣味です。",
+        "kana": "このバーで、ふるいウイスキーのあじわいをたのしむのがかれのしゅみです。",
+        "th": "งานอดิเรกของเขาคือเพลิดเพลินกับรสชาติวิสกี้เก่าที่บาร์แห่งนี้",
+        "en": "His hobby is savoring the taste of aged whiskey at this bar."
+      }
+    },
+    "audioUrl": "ウイスキー",
+    "emoji": "🥃",
+    "source": "generated",
+    "wordEn": "whiskey",
+    "japaneseEquivalent": "ウイスキー",
+    "examples": [
+      {
+        "ja": "このウイスキーは二十年熟成させたものです。",
+        "kana": "このウイスキーはにじゅうねんじゅくせさせたものです。",
+        "th": "วิสกี้ชนิดนี้บ่มทิ้งไว้มายี่สิบปี",
+        "en": "This whiskey has been aged for twenty years.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼はウイスキーが好きで、よくバーに行く。",
+        "kana": "かれはウイスキーがすきで、よくバーにいく。",
+        "th": "เขาชอบวิสกี้และมักจะไปที่บาร์บ่อยๆ",
+        "en": "He likes whiskey and often goes to bars.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-shochu",
+    "jlptLevel": "N3",
+    "kanji": "焼酎",
+    "kana": "しょうちゅう",
+    "romaji": "shouchuu",
+    "meaningTh": "โชชู (เหลี่ยมี่ไถ้ว)",
+    "meaningEn": "shochu (Japanese spirits)",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "japanese", "spirits"],
+    "hamburger": {
+      "word": {
+        "ja": "焼酎",
+        "kana": "しょうちゅう",
+        "th": "โชชู (เหลี่ยมี่ไถ้ว)",
+        "en": "shochu (Japanese spirits)"
+      },
+      "phrase": {
+        "ja": "焼酎を割る",
+        "kana": "しょうちゅうをわる",
+        "th": "ผสมโชชู (กับน้ำ)",
+        "en": "dilute shochu with water"
+      },
+      "simpleSentence": {
+        "ja": "焼酎は麦か米から作られます。",
+        "kana": "しょうちゅうはむぎかこめからつくられます。",
+        "th": "โชชูทำจากข้าวสาลีหรือข้าว",
+        "en": "Shochu is made from barley or rice."
+      },
+      "contextSentence": {
+        "ja": "九州の焼酎は種類が多く、味もそれぞれ違います。",
+        "kana": "きゅうしゅうのしょうちゅうはしゅるいがおおく、あじもそれぞれちがいます。",
+        "th": "โชชูจากคิวชูมีหลายชนิด รสชาติแต่ละชนิดต่างกันไป",
+        "en": "Kyushu shochu comes in many varieties, each with a different taste."
+      }
+    },
+    "audioUrl": "しょうちゅう",
+    "emoji": "🍶",
+    "source": "generated",
+    "wordEn": "shochu",
+    "japaneseEquivalent": "焼酎",
+    "examples": [
+      {
+        "ja": "焼酎のお湯割りは体に優しい。",
+                "kana": "しょうちゅうのおゆわりはからだにやさしい。",
+        "th": "โชชูผสมน้ำร้อนไม่รุนแรงต่อร่างกาย",
+        "en": "Shochu mixed with hot water is gentle on the body.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "鹿児島の焼酎は全国的に有名です。",
+        "kana": "かごしまのしょうちゅうはぜんこくてきにゆうめいです。",
+        "th": "โชชูจากคาโกชิมะมีชื่อเสียงระดับประเทศ",
+        "en": "Kagoshima shochu is famous nationwide.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["焼", "酎"]
+  },
+  {
+    "id": "n3-nihonshu",
+    "jlptLevel": "N3",
+    "kanji": "日本酒",
+    "kana": "にほんしゅ",
+    "romaji": "nihonshu",
+    "meaningTh": "สาเก / เหล้าญี่ปุ่น",
+    "meaningEn": "sake / Japanese rice wine",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "japanese", "traditional"],
+    "hamburger": {
+      "word": {
+        "ja": "日本酒",
+        "kana": "にほんしゅ",
+        "th": "สาเก / เหล้าญี่ปุ่น",
+        "en": "sake / Japanese rice wine"
+      },
+      "phrase": {
+        "ja": "日本酒を楽しむ",
+        "kana": "にほんしゅをたのしむ",
+        "th": "เพลิดเพลินกับสาเก",
+        "en": "enjoy sake"
+      },
+      "simpleSentence": {
+        "ja": "日本酒は米から造られる伝統的なお酒です。",
+        "kana": "にほんしゅはこめからつくられるでんとうてきなおさけです。",
+        "th": "สาเกคือเหล้าแบบดั้งเดิมที่ผลิตจากข้าว",
+        "en": "Sake is a traditional alcoholic drink made from rice."
+      },
+      "contextSentence": {
+        "ja": "最近、若い人にも日本酒が人気になっているようです。",
+        "kana": "さいきん、わかいひとにもにほんしゅがにんきになっているようです。",
+        "th": "เมื่อเร็วๆ นี้ดูเหมือนสาเกจะเป็นที่นิยมในหมู่คนรุ่นใหม่เช่นกัน",
+        "en": "Recently, sake seems to be gaining popularity among young people too."
+      }
+    },
+    "audioUrl": "にほんしゅ",
+    "emoji": "🍶",
+    "source": "generated",
+    "wordEn": "sake",
+    "japaneseEquivalent": "日本酒",
+    "examples": [
+      {
+        "ja": "日本酒は温度によって味が変わる。",
+        "kana": "にほんしゅはおんどによってあじがかわる。",
+        "th": "รสชาติของสาเกเปลี่ยนไปตามอุณหภูมิ",
+        "en": "The taste of sake changes depending on the temperature.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お祝いの席で日本酒を振る舞う。",
+        "kana": "おいわいのせきでにほんしゅをふるまう。",
+        "th": "เสิร์ฟสาเกในงานฉลอง",
+        "en": "Serve sake at a celebration.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["日", "本", "酒"]
+  },
+  {
+    "id": "n3-wine",
+    "jlptLevel": "N3",
+    "kanji": "ワイン",
+    "kana": "ワイン",
+    "romaji": "wain",
+    "meaningTh": "ไวน์",
+    "meaningEn": "wine",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "dinner", "celebration"],
+    "hamburger": {
+      "word": {
+        "ja": "ワイン",
+        "kana": "ワイン",
+        "th": "ไวน์",
+        "en": "wine"
+      },
+      "phrase": {
+        "ja": "ワインを開ける",
+        "kana": "ワインをあける",
+        "th": "เปิดไวน์",
+        "en": "open a bottle of wine"
+      },
+      "simpleSentence": {
+        "ja": "パーティーで赤ワインを飲みました。",
+        "kana": "パーティーであかワインをのみました。",
+        "th": "ที่งานเลี้ยงฉันดื่มไวน์แดง",
+        "en": "At the party, I drank red wine."
+      },
+      "contextSentence": {
+        "ja": "ディナーの前に、いつもワインを少し飲むようにしています。",
+        "kana": "ディナーのまえに、いつもワインをすこしのむようにしています。",
+        "th": "ก่อนทานอาหารเย็น ฉันมักจะดื่มไวน์สักนิดเสมอ",
+        "en": "Before dinner, I always make sure to drink a little wine."
+      }
+    },
+    "audioUrl": "ワイン",
+    "emoji": "🍷",
+    "source": "generated",
+    "wordEn": "wine",
+    "japaneseEquivalent": "ワイン",
+    "examples": [
+      {
+        "ja": "フランスのワインは世界中で人気がある。",
+        "kana": "フランスのワインはせかいじゅうでにんきがある。",
+        "th": "ไวน์จากฝรั่งเศสเป็นที่นิยมไปทั่วโลก",
+        "en": "French wine is popular all over the world.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "赤ワインにはポリフェノールが含まれている。",
+        "kana": "あかワインにはポリフェノールがふくまれている。",
+        "th": "ไวน์แดงมีสารโพลีีนอลอยู่",
+        "en": "Red wine contains polyphenols.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-beer",
+    "jlptLevel": "N3",
+    "kanji": "ビール",
+    "kana": "ビール",
+    "romaji": "biiru",
+    "meaningTh": "เบียร์",
+    "meaningEn": "beer",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "casual", "summer"],
+    "hamburger": {
+      "word": {
+        "ja": "ビール",
+        "kana": "ビール",
+        "th": "เบียร์",
+        "en": "beer"
+      },
+      "phrase": {
+        "ja": "ビールを一杯飲む",
+        "kana": "ビールをいっぱいのむ",
+        "th": "ดื่มเบียร์หนึ่งแก้ว",
+        "en": "have a glass of beer"
+      },
+      "simpleSentence": {
+        "ja": "仕事の後に冷えたビールを飲む。",
+        "kana": "しごとのあとにひえたビールをのむ。",
+        "th": "หลังเลิกงานก็ดื่มเบียร์เย็นๆ",
+        "en": "I drink a cold beer after work."
+      },
+      "contextSentence": {
+        "ja": "暑い日は、冷えたビールが一番おいしいです。",
+        "kana": "あついひは、ひえたビールがいちばんおいしいです。",
+        "th": "ในวันที่อากาศร้อน เบียร์เย็นๆ อร่อยที่สุด",
+        "en": "On a hot day, a cold beer tastes the best."
+      }
+    },
+    "audioUrl": "ビール",
+    "emoji": "🍺",
+    "source": "generated",
+    "wordEn": "beer",
+    "japaneseEquivalent": "ビール",
+    "examples": [
+      {
+        "ja": "生ビールは喉越しがいい。",
+        "kana": "なまビールはのどごしがいい。",
+        "th": "เบียร์สดดื่มซิปนุ่มคอมาก",
+        "en": "Draft beer goes down smoothly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ビールのお供に枝豆を食べる。",
+        "kana": "ビールのにおともにえだまめをたべる。",
+        "th": "กินถั่วเขียวตามเบียร์",
+        "en": "Eat edamame as a snack with beer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-juice",
+    "jlptLevel": "N3",
+    "kanji": "ジュース",
+    "kana": "ジュース",
+    "romaji": "juusu",
+    "meaningTh": "น้ำผลไม้ / น้ำผสม",
+    "meaningEn": "juice",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "sweet", "children"],
+    "hamburger": {
+      "word": {
+        "ja": "ジュース",
+        "kana": "ジュース",
+        "th": "น้ำผลไม้",
+        "en": "juice"
+      },
+      "phrase": {
+        "ja": "オレンジジュースを飲む",
+        "kana": "オレンジジュースをのむ",
+        "th": "ดื่มน้ำส้ม",
+        "en": "drink orange juice"
+      },
+      "simpleSentence": {
+        "ja": "朝食にオレンジジュースを飲みます。",
+        "kana": "ちょうしょくにオレンジジュースをのみます。",
+        "th": "ดื่มน้ำส้มตอมื้อเช้า",
+        "en": "I drink orange juice with breakfast."
+      },
+      "contextSentence": {
+        "ja": "子供たちは、朝ごはんにオレンジジュースを飲むのが好きです。",
+        "kana": "こどもたちは、あさごはんにオレンジジュースをのむのがすきです。",
+        "th": "เด็กๆ ชอบดื่มน้ำส้มตอมื้อเช้า",
+        "en": "Children enjoy drinking orange juice at breakfast."
+      }
+    },
+    "audioUrl": "ジュース",
+    "emoji": "🧃",
+    "source": "generated",
+    "wordEn": "juice",
+    "japaneseEquivalent": "ジュース",
+    "examples": [
+      {
+        "ja": "このジュースは果汁100%です。",
+        "kana": "このジュースはかじゅうひゃくパーセントです。",
+        "th": "น้ำผลไม้ชนิดนี้เป็นน้ำผลไม้แท้ 100%",
+        "en": "This juice is 100% fruit juice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冷蔵庫でジュースを冷やしておく。",
+        "kana": "れいぞうこでジュースをひやしておく。",
+        "th": "เก็บน้ำผลไม้ไว้เย็นในตู้เย็น",
+        "en": "Chill the juice in the refrigerator beforehand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-milk",
+    "jlptLevel": "N3",
+    "kanji": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "meaningTh": "นมวัว / นม",
+    "meaningEn": "milk",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "calcium", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "牛乳",
+        "kana": "ぎゅうにゅう",
+        "th": "นมวัว / นม",
+        "en": "milk"
+      },
+      "phrase": {
+        "ja": "牛乳を飲む",
+        "kana": "ぎゅうにゅうをのむ",
+        "th": "ดื่มนม",
+        "en": "drink milk"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、コーヒーに牛乳を入れます。",
+        "kana": "まいあさ、コーヒーにぎゅうにゅうをいれます。",
+        "th": "ทุกเช้าฉันใช้นมผสมในกาแฟ",
+        "en": "Every morning I put milk in my coffee."
+      },
+      "contextSentence": {
+        "ja": "健康のために、毎日牛乳を飲むようにしています。",
+        "kana": "けんこうのために、まいにちぎゅうにゅうをのむようにしています。",
+        "th": "เพื่อสุขภาพ ฉันพยายามดื่มนมให้ได้ทุกวัน",
+        "en": "For my health, I make an effort to drink milk every day."
+      }
+    },
+    "audioUrl": "ぎゅうにゅう",
+    "emoji": "🥛",
+    "source": "generated",
+    "wordEn": "milk",
+    "japaneseEquivalent": "牛乳",
+    "examples": [
+      {
+        "ja": "牛乳はカルシウムが豊富です。",
+        "kana": "ぎゅうにゅうはカルシウムがほうふです。",
+        "th": "นมมีแคลเซียมสมบูรณ์",
+        "en": "Milk is rich in calcium.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冷蔵庫の牛乳が少なくなった。",
+        "kana": "れいぞうこのぎゅうにゅうがすくなくなった。",
+        "th": "นมในตู้เย็นเหลือน้อยแล้ว",
+        "en": "The milk in the fridge has run low.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["牛", "乳"]
+  },
+  {
+    "id": "n3-tea",
+    "jlptLevel": "N3",
+    "kanji": "お茶",
+    "kana": "おちゃ",
+    "romaji": "ocha",
+    "meaningTh": "ชา",
+    "meaningEn": "tea",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "japanese", "traditional"],
+    "hamburger": {
+      "word": {
+        "ja": "お茶",
+        "kana": "おちゃ",
+        "th": "ชา",
+        "en": "tea"
+      },
+      "phrase": {
+        "ja": "お茶を淹れる",
+        "kana": "おちゃをいれる",
+        "th": "ชงชา",
+        "en": "brew tea"
+      },
+      "simpleSentence": {
+        "ja": "お客さんが来るので、お茶を用意します。",
+        "kana": "おきゃくさんがくるので、おちゃをよういします。",
+        "th": "เพราะมารับแขก ฉันจึงเตรียมชาไว้",
+        "en": "Because guests are coming, I prepare tea."
+      },
+      "contextSentence": {
+        "ja": "日本のお茶には、緑茶やほうじ茶などいろいろな種類があります。",
+        "kana": "にほんのおちゃには、りょくちゃやほうじちゃなどいろいろなしゅるいがあります。",
+        "th": "ชาญี่ปุ่นมีหลายประเภท เช่น ชาเขียวและโฮจิชา",
+        "en": "Japanese tea has various types, such as green tea and hojicha."
+      }
+    },
+    "audioUrl": "おちゃ",
+    "emoji": "🍵",
+    "source": "generated",
+    "wordEn": "tea",
+    "japaneseEquivalent": "お茶",
+    "examples": [
+      {
+        "ja": "お茶を飲んで一息つく。",
+                "kana": "おちゃをのんでひといきつく。",
+        "th": "ดื่มชาเพื่อพักผ่อน",
+        "en": "Drink tea and take a breather.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本ではお茶を無料で出す店もある。",
+        "kana": "にほんではおちゃをむりょうでもだすみせもある。",
+        "th": "ในญี่ปุ่นมีร้านที่ให้ชาฟรีด้วย",
+        "en": "In Japan, some shops serve tea free of charge.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["茶"]
+  },
+  {
+    "id": "n3-water",
+    "jlptLevel": "N3",
+    "kanji": "水",
+    "kana": "みず",
+    "romaji": "mizu",
+    "meaningTh": "น้ำ",
+    "meaningEn": "water",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["beverage", "essential", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "水",
+        "kana": "みず",
+        "th": "น้ำ",
+        "en": "water"
+      },
+      "phrase": {
+        "ja": "水を飲む",
+        "kana": "みずをのむ",
+        "th": "ดื่มน้ำ",
+        "en": "drink water"
+      },
+      "simpleSentence": {
+        "ja": "運動した後は、水をたくさん飲みます。",
+        "kana": "うんどうしたあと、みずをたくさんのみます。",
+        "th": "หลังออกกำลังกาย ฉันจะดื่มน้ำเป็นจำนวนมาก",
+        "en": "After exercising, I drink a lot of water."
+      },
+      "contextSentence": {
+        "ja": "健康のためには、一日に二リットルの水を飲むといいそうです。",
+        "kana": "けんこうのためには、いちにちににリットルのみずをのむといいそうです。",
+        "th": "เพื่อสุขภาพที่ดี ดูเหมือนการดื่มน้ำสองลิตรต่อวันเป็นสิ่งที่ดี",
+        "en": "For your health, it seems good to drink two liters of water a day."
+      }
+    },
+    "audioUrl": "みず",
+    "emoji": "💧",
+    "source": "generated",
+    "wordEn": "water",
+    "japaneseEquivalent": "水",
+    "examples": [
+      {
+        "ja": "水を飲みすぎるとお腹が張る。",
+        "kana": "みずをのみすぎるとおなかがはる。",
+        "th": "ดื่มน้ำมากเกินไปท้องจะอืด",
+        "en": "If you drink too much water, your stomach feels bloated.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "水道の水をそのまま飲む。",
+                "kana": "すいどうのみずをそのままのむ。",
+        "th": "ดื่มน้ำก๊อกโดยตรง",
+        "en": "Drink tap water as it is.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["水"]
+  },
+  {
+    "id": "n3-alcohol",
+    "jlptLevel": "N3",
+    "kanji": "お酒",
+    "kana": "おさけ",
+    "romaji": "osake",
+    "meaningTh": "เหล้า / เครื่องดื่มแอลกอฮอล์",
+    "meaningEn": "alcohol / sake / liquor",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "general", "social"],
+    "hamburger": {
+      "word": {
+        "ja": "お酒",
+        "kana": "おさけ",
+        "th": "เหล้า / เครื่องดื่มแอลกอฮอล์",
+        "en": "alcohol / sake / liquor"
+      },
+      "phrase": {
+        "ja": "お酒が強い",
+        "kana": "おさけがつよい",
+        "th": "ดื่มเหล้าแรง / ดื่มเหล้าเก่ง",
+        "en": "strong at drinking alcohol"
+      },
+      "simpleSentence": {
+        "ja": "父はお酒に強いです。",
+        "kana": "ちちはおさけにつよいです。",
+        "th": "พ่อดื่มเหล้าเก่ง",
+        "en": "My father is a strong drinker."
+      },
+      "contextSentence": {
+        "ja": "お酒が弱い人は、飲みすぎないように気をつけたほうがいいです。",
+        "kana": "おさけがよわいひとは、のみすぎないようにきをつけたほうがいいです。",
+        "th": "คนที่ดื่มเหล้าไม่ค่อยเก่ง ควรระวังอย่าดื่มมากเกินไป",
+        "en": "People who can't hold their alcohol should be careful not to drink too much."
+      }
+    },
+    "audioUrl": "おさけ",
+    "emoji": "🍶",
+    "source": "generated",
+    "wordEn": "alcohol",
+    "japaneseEquivalent": "お酒",
+    "examples": [
+      {
+        "ja": "お酒を飲んでストレスを解消する。",
+        "kana": "おさけをのんでストレスをかいしょうする。",
+        "th": "ดื่มเหล้าเพื่อคลายเครียด",
+        "en": "Drink alcohol to relieve stress.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お酒をやめて健康になった。",
+        "kana": "おさけをやめてけんこうになった。",
+        "th": "เลิกดื่มเหล้าแล้วร่างกายแข็งแรงขึ้น",
+        "en": "I quit drinking and became healthier.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["酒"]
+  },
+  {
+    "id": "n3-seishu",
+    "jlptLevel": "N3",
+    "kanji": "清酒",
+    "kana": "せいしゅ",
+    "romaji": "seishu",
+    "meaningTh": "สาเกชั้นดี / เหล้าญี่ปุ่นแท้",
+    "meaningEn": "pure sake / refined sake",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "japanese", "premium"],
+    "hamburger": {
+      "word": {
+        "ja": "清酒",
+        "kana": "せいしゅ",
+        "th": "สาเกชั้นดี / เหล้าญี่ปุ่นแท้",
+        "en": "pure sake / refined sake"
+      },
+      "phrase": {
+        "ja": "清酒を味わう",
+        "kana": "せいしゅをあじわう",
+        "th": "ลิ้มรสสาเก",
+        "en": "savor clear sake"
+      },
+      "simpleSentence": {
+        "ja": "清酒は日本酒の一種です。",
+        "kana": "せいしゅはにほんしゅのいっしゅです。",
+        "th": "เซชูเป็นหนึ่งในประเภทของสาเก",
+        "en": "Seishu is a type of Japanese sake."
+      },
+      "contextSentence": {
+        "ja": "この蔵元では、伝統的な方法で清酒を造っています。",
+        "kana": "このくらもとでは、でんとうてきなほうほうでせいしゅをつくっています。",
+        "th": "โรงกลั่นแห่งนี้ผลิตสาเกด้วยวิธีดั้งเดิม",
+        "en": "This brewery produces sake using traditional methods."
+      }
+    },
+    "audioUrl": "せいしゅ",
+    "emoji": "🍶",
+    "source": "generated",
+    "wordEn": "refined sake",
+    "japaneseEquivalent": "清酒",
+    "examples": [
+      {
+        "ja": "清酒は食事と一緒に楽しむ。",
+        "kana": "せいしゅはしょくごといっしょにたのしむ。",
+        "th": "เพลิดเพลินกับสาเกพร้อมอาหารมื้อ",
+        "en": "Enjoy sake together with a meal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このお店は地元の清酒を扱っている。",
+        "kana": "このおみせはじもとのせいしゅをあつかっている。",
+        "th": "ร้านนี้จำหน่ายสาเกผลิตท้องถิ่น",
+        "en": "This shop handles locally produced sake.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["清", "酒"]
+  },
+  {
+    "id": "n3-umeshu",
+    "jlptLevel": "N3",
+    "kanji": "梅酒",
+    "kana": "うめしゅ",
+    "romaji": "umeshu",
+    "meaningTh": "เหลี่ยมปีศาจ (ไวน์ลูกพีช)",
+    "meaningEn": "plum wine / umeshu",
+    "partOfSpeech": "noun",
+    "category": "drinks",
+    "tags": ["alcohol", "sweet", "japanese"],
+    "hamburger": {
+      "word": {
+        "ja": "梅酒",
+        "kana": "うめしゅ",
+        "th": "เหลี่ยมปีศาจ / ไวน์ลูกพีช",
+        "en": "plum wine / umeshu"
+      },
+      "phrase": {
+        "ja": "梅酒を割る",
+        "kana": "うめしゅをわる",
+        "th": "ผสมเหลี่ยมปีศาจ (กับน้ำ)",
+        "en": "dilute umeshu with water"
+      },
+      "simpleSentence": {
+        "ja": "梅酒は梅と砂糖とお酒で作ります。",
+        "kana": "うめしゅはうめとさとうとおさけでつくります。",
+        "th": "เหลี่ยมปีศาจทำจากลูกพีช น้ำตาล และเหล้า",
+        "en": "Umeshu is made from plums, sugar, and alcohol."
+      },
+      "contextSentence": {
+        "ja": "母は毎年、梅酒を手作りしています。",
+        "kana": "はははまいとし、うめしゅをてづくりしています。",
+        "th": "แม่ทำเหลี่ยมปีศาจด้วยมือทุกปี",
+        "en": "My mother makes umeshu by hand every year."
+      }
+    },
+    "audioUrl": "うめしゅ",
+    "emoji": "🍑",
+    "source": "generated",
+    "wordEn": "umeshu",
+    "japaneseEquivalent": "梅酒",
+    "examples": [
+      {
+        "ja": "梅酒は甘くて飲みやすい。",
+        "kana": "うめしゅはあまくてのみやすい。",
+        "th": "เหลี่ยมปีศาจหวานและดื่มง่าย",
+        "en": "Umeshu is sweet and easy to drink.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "梅酒のロックは夏にぴったりだ。",
+        "kana": "うめしゅのロックはなつにぴったりだ。",
+        "th": "เหลี่ยมปีศาจใส่น้ำแข็งเหมาะกับฤดูร้อนมาก",
+        "en": "Umeshu on the rocks is perfect for summer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["梅", "酒"]
+  }
+]

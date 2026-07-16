@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-aka",
+    "jlptLevel": "N3",
+    "kanji": "赤",
+    "kana": "あか",
+    "romaji": "aka",
+    "meaningTh": "สีแดง",
+    "meaningEn": "red",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic", "adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "赤",
+        "kana": "あか",
+        "th": "สีแดง",
+        "en": "red"
+      },
+      "phrase": {
+        "ja": "赤い花",
+        "kana": "あかいはな",
+        "th": "ดอกไม้สีแดง",
+        "en": "red flower"
+      },
+      "simpleSentence": {
+        "ja": "信号が赤になりました。",
+        "kana": "しんごうがあかになりました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีแดงแล้ว",
+        "en": "The traffic light turned red."
+      },
+      "contextSentence": {
+        "ja": "交差点で信号が赤になったので、車を止めました。",
+        "kana": "こうさてんでしんごうがあかになったので、くるまをとめました。",
+        "th": "ไฟจราจรที่ทางแยกเป็นสีแดง ฉันเลยหยุดรถ",
+        "en": "The traffic light turned red at the intersection, so I stopped the car."
+      }
+    },
+    "audioUrl": "あか",
+    "emoji": "🔴",
+    "source": "generated",
+    "wordEn": "red",
+    "japaneseEquivalent": "赤",
+    "examples": [
+      {
+        "ja": "信号が赤になりました。",
+        "kana": "しんごうがあかになりました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีแดงแล้ว",
+        "en": "The traffic light turned red.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "交差点で信号が赤になったので、車を止めました。",
+        "kana": "こうさてんでしんごうがあかになったので、くるまをとめました。",
+        "th": "ไฟจราจรที่ทางแยกเป็นสีแดง ฉันเลยหยุดรถ",
+        "en": "The traffic light turned red at the intersection, so I stopped the car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["赤"]
+  },
+  {
+    "id": "n3-ao",
+    "jlptLevel": "N3",
+    "kanji": "青",
+    "kana": "あお",
+    "romaji": "ao",
+    "meaningTh": "สีน้ำเงิน / สีเขียว",
+    "meaningEn": "blue / green (traffic, young)",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic", "adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "青",
+        "kana": "あお",
+        "th": "สีน้ำเงิน / สีเขียว",
+        "en": "blue / green"
+      },
+      "phrase": {
+        "ja": "青い空",
+        "kana": "あおいそら",
+        "th": "ท้องฟ้าสีน้ำเงิน",
+        "en": "blue sky"
+      },
+      "simpleSentence": {
+        "ja": "信号が青になりました。",
+        "kana": "しんごうがあおになりました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีเขียวแล้ว",
+        "en": "The traffic light turned green."
+      },
+      "contextSentence": {
+        "ja": "信号が青に変わったので、車を走らせました。",
+        "kana": "しんごうがあおにわかったので、くるまをはしらせました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีเขียว ฉันเลยขับรถต่อไป",
+        "en": "The traffic light turned green, so I drove the car forward."
+      }
+    },
+    "audioUrl": "あお",
+    "emoji": "🔵",
+    "source": "generated",
+    "wordEn": "blue / green",
+    "japaneseEquivalent": "青",
+    "examples": [
+      {
+        "ja": "信号が青になりました。",
+        "kana": "しんごうがあおになりました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีเขียวแล้ว",
+        "en": "The traffic light turned green.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "信号が青に変わったので、車を走らせました。",
+        "kana": "しんごうがあおにわかったので、くるまをはしらせました。",
+        "th": "ไฟจราจรเปลี่ยนเป็นสีเขียว ฉันเลยขับรถต่อไป",
+        "en": "The traffic light turned green, so I drove the car forward.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["青"]
+  },
+  {
+    "id": "n3-kiiro",
+    "jlptLevel": "N3",
+    "kanji": "黄色",
+    "kana": "きいろ",
+    "romaji": "kiiro",
+    "meaningTh": "สีเหลือง",
+    "meaningEn": "yellow",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "黄色",
+        "kana": "きいろ",
+        "th": "สีเหลือง",
+        "en": "yellow"
+      },
+      "phrase": {
+        "ja": "黄色い葉",
+        "kana": "きいろいは",
+        "th": "ใบไม้สีเหลือง",
+        "en": "yellow leaf"
+      },
+      "simpleSentence": {
+        "ja": "秋になると、葉が黄色くなります。",
+        "kana": "あきになると、はがきいろくなります。",
+        "th": "พอถึงฤดูใบไม้ร่วง ใบไม้จะเปลี่ยนเป็นสีเหลือง",
+        "en": "When autumn comes, the leaves turn yellow."
+      },
+      "contextSentence": {
+        "ja": "秋になって木の葉が黄色くなって、とてもきれいでした。",
+        "kana": "あきになってきのきがきいろくなって、とてもきれいでした。",
+        "th": "พอถึงฤดูใบไม้ร่วง ใบไม้เปลี่ยนเป็นสีเหลือง สวยมาก",
+        "en": "Autumn came and the tree leaves turned yellow, it was very beautiful."
+      }
+    },
+    "audioUrl": "きいろ",
+    "emoji": "🟡",
+    "source": "generated",
+    "wordEn": "yellow",
+    "japaneseEquivalent": "黄色",
+    "examples": [
+      {
+        "ja": "秋になると、葉が黄色くなります。",
+        "kana": "あきになると、はがきいろくなります。",
+        "th": "พอถึงฤดูใบไม้ร่วง ใบไม้จะเปลี่ยนเป็นสีเหลือง",
+        "en": "When autumn comes, the leaves turn yellow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋になって木の葉が黄色くなって、とてもきれいでした。",
+        "kana": "あきになってきのきがきいろくなって、とてもきれいでした。",
+        "th": "พอถึงฤดูใบไม้ร่วง ใบไม้เปลี่ยนเป็นสีเหลือง สวยมาก",
+        "en": "Autumn came and the tree leaves turned yellow, it was very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["黄", "色"]
+  },
+  {
+    "id": "n3-midori",
+    "jlptLevel": "N3",
+    "kanji": "緑",
+    "kana": "みどり",
+    "romaji": "midori",
+    "meaningTh": "สีเขียว",
+    "meaningEn": "green",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "緑",
+        "kana": "みどり",
+        "th": "สีเขียว",
+        "en": "green"
+      },
+      "phrase": {
+        "ja": "緑の木",
+        "kana": "みどりのき",
+        "th": "ต้นไม้สีเขียว",
+        "en": "green tree"
+      },
+      "simpleSentence": {
+        "ja": "公園に緑の木がたくさんあります。",
+        "kana": "こうえんのみどりのきがたくさんあります。",
+        "th": "ในสวนสาธารณะมีต้นไม้เขียวจำนวนมาก",
+        "en": "There are many green trees in the park."
+      },
+      "contextSentence": {
+        "ja": "近くの公園には緑の木がたくさんあって、散歩にとてもいいです。",
+        "kana": "ちかくのこうえんのみどりのきがたくさんあって、さんぽにとてもいいです。",
+        "th": "ในสวนสาธารณะใกล้ๆ มีต้นไม้เขียวจำนวนมาก เหมาะกับการเดินเล่นมาก",
+        "en": "The nearby park has many green trees, it is very good for walking."
+      }
+    },
+    "audioUrl": "みどり",
+    "emoji": "🟢",
+    "source": "generated",
+    "wordEn": "green",
+    "japaneseEquivalent": "緑",
+    "examples": [
+      {
+        "ja": "公園に緑の木がたくさんあります。",
+        "kana": "こうえんのみどりのきがたくさんあります。",
+        "th": "ในสวนสาธารณะมีต้นไม้เขียวจำนวนมาก",
+        "en": "There are many green trees in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "近くの公園には緑の木がたくさんあって、散歩にとてもいいです。",
+        "kana": "ちかくのこうえんのみどりのきがたくさんあって、さんぽにとてもいいです。",
+        "th": "ในสวนสาธารณะใกล้ๆ มีต้นไม้เขียวจำนวนมาก เหมาะกับการเดินเล่นมาก",
+        "en": "The nearby park has many green trees, it is very good for walking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["緑"]
+  },
+  {
+    "id": "n3-shiro",
+    "jlptLevel": "N3",
+    "kanji": "白",
+    "kana": "しろ",
+    "romaji": "shiro",
+    "meaningTh": "สีขาว",
+    "meaningEn": "white",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "白",
+        "kana": "しろ",
+        "th": "สีขาว",
+        "en": "white"
+      },
+      "phrase": {
+        "ja": "白い猫",
+        "kana": "しろいねこ",
+        "th": "แมวสีขาว",
+        "en": "white cat"
+      },
+      "simpleSentence": {
+        "ja": "雪で地面が白くなりました。",
+        "kana": "ゆきでじめんがしろくなりました。",
+        "th": "หิมะทำให้พื้นดินเป็นสีขาว",
+        "en": "The snow made the ground white."
+      },
+      "contextSentence": {
+        "ja": "昨夜雪が降って、朝起きたら街が白くなっていました。",
+        "kana": "さくやゆきがふって、あさおきたらまちがしろくなっていました。",
+        "th": "เมื่อคืนฝนหิมะตก พอตอนเช้าตื่นมาเมืองก็เป็นสีขาวหมด",
+        "en": "It snowed last night, and when I woke up in the morning the town had turned white."
+      }
+    },
+    "audioUrl": "しろ",
+    "emoji": "⚪",
+    "source": "generated",
+    "wordEn": "white",
+    "japaneseEquivalent": "白",
+    "examples": [
+      {
+        "ja": "雪で地面が白くなりました。",
+        "kana": "ゆきでじめんがしろくなりました。",
+        "th": "หิมะทำให้พื้นดินเป็นสีขาว",
+        "en": "The snow made the ground white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨夜雪が降って、朝起きたら街が白くなっていました。",
+        "kana": "さくやゆきがふって、あさおきたらまちがしろくなっていました。",
+        "th": "เมื่อคืนฝนหิมะตก พอตอนเช้าตื่นมาเมืองก็เป็นสีขาวหมด",
+        "en": "It snowed last night, and when I woke up in the morning the town had turned white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["白"]
+  },
+  {
+    "id": "n3-kuro",
+    "jlptLevel": "N3",
+    "kanji": "黒",
+    "kana": "くろ",
+    "romaji": "kuro",
+    "meaningTh": "สีดำ",
+    "meaningEn": "black",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "黒",
+        "kana": "くろ",
+        "th": "สีดำ",
+        "en": "black"
+      },
+      "phrase": {
+        "ja": "黒い猫",
+        "kana": "くろいねこ",
+        "th": "แมวสีดำ",
+        "en": "black cat"
+      },
+      "simpleSentence": {
+        "ja": "部屋を黒く塗りました。",
+        "kana": "へやをくろくぬりました。",
+        "th": "ทาห้องด้วยสีดำแล้ว",
+        "en": "I painted the room black."
+      },
+      "contextSentence": {
+        "ja": "古い白い壁を黒く塗り直して、部屋の感じがとても変わりました。",
+        "kana": "ふるいしろいかべをくろくぬりなおして、へやのかんがとてもかわりました。",
+        "th": "ทาผนังเก่าที่เป็นสีขาวใหม่เป็นสีดำ ความรู้สึกของห้องเปลี่ยนไปมาก",
+        "en": "I repainted the old white walls black, and the feeling of the room changed a lot."
+      }
+    },
+    "audioUrl": "くろ",
+    "emoji": "⚫",
+    "source": "generated",
+    "wordEn": "black",
+    "japaneseEquivalent": "黒",
+    "examples": [
+      {
+        "ja": "部屋を黒く塗りました。",
+        "kana": "へやをくろくぬりました。",
+        "th": "ทาห้องด้วยสีดำแล้ว",
+        "en": "I painted the room black.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古い白い壁を黒く塗り直して、部屋の感じがとても変わりました。",
+        "kana": "ふるいしろいかべをくろくぬりなおして、へやのかんがとてもかわりました。",
+        "th": "ทาผนังเก่าที่เป็นสีขาวใหม่เป็นสีดำ ความรู้สึกของห้องเปลี่ยนไปมาก",
+        "en": "I repainted the old white walls black, and the feeling of the room changed a lot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["黒"]
+  },
+  {
+    "id": "n3-orange",
+    "jlptLevel": "N3",
+    "kanji": "オレンジ",
+    "kana": "おれんじ",
+    "romaji": "orenji",
+    "meaningTh": "สีส้ม",
+    "meaningEn": "orange",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "オレンジ",
+        "kana": "おれんじ",
+        "th": "สีส้ม",
+        "en": "orange"
+      },
+      "phrase": {
+        "ja": "オレンジ色の猫",
+        "kana": "おれんじいろのねこ",
+        "th": "แมวสีส้ม",
+        "en": "orange cat"
+      },
+      "simpleSentence": {
+        "ja": "オレンジは僕の好きな果物です。",
+        "kana": "おれんじはぼすいなくだものです。",
+        "th": "ส้มเป็นผลไม้ที่ฉันชอบ",
+        "en": "Orange is my favorite fruit."
+      },
+      "contextSentence": {
+        "ja": "毎朝オレンジジュースを飲むと、とても元気になれます。",
+        "kana": "まいあさおれんじジュースをのむと、とてもげんきになれます。",
+        "th": "ถ้าดื่มน้ำส้มทุกเช้า จะกระปรี้กระเปร่ามาก",
+        "en": "If I drink orange juice every morning, I can become very energetic."
+      }
+    },
+    "audioUrl": "おれんじ",
+    "emoji": "🟠",
+    "source": "generated",
+    "wordEn": "orange",
+    "japaneseEquivalent": "オレンジ",
+    "examples": [
+      {
+        "ja": "オレンジは僕の好きな果物です。",
+        "kana": "おれんじはぼすいなくだものです。",
+        "th": "ส้มเป็นผลไม้ที่ฉันชอบ",
+        "en": "Orange is my favorite fruit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝オレンジジュースを飲むと、とても元気になれます。",
+        "kana": "まいあさおれんじジュースをのむと、とてもげんきになれます。",
+        "th": "ถ้าดื่มน้ำส้มทุกเช้า จะกระปรี้กระเปร่ามาก",
+        "en": "If I drink orange juice every morning, I can become very energetic.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-murasaki",
+    "jlptLevel": "N3",
+    "kanji": "紫",
+    "kana": "むらさき",
+    "romaji": "murazaki",
+    "meaningTh": "สีม่วง",
+    "meaningEn": "purple",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "紫",
+        "kana": "むらさき",
+        "th": "สีม่วง",
+        "en": "purple"
+      },
+      "phrase": {
+        "ja": "紫の花",
+        "kana": "むらさきのはな",
+        "th": "ดอกไม้สีม่วง",
+        "en": "purple flower"
+      },
+      "simpleSentence": {
+        "ja": "あの女の子は紫の着物を着ています。",
+        "kana": "あのおんなのこはむらさきのきものをきています。",
+        "th": "เด็กผู้หญิงคนนั้นแต่งตัวด้วยกิโมโนสีม่วงอยู่",
+        "en": "That woman is wearing a purple kimono."
+      },
+      "contextSentence": {
+        "ja": "お祭りの時に、お父さんは紫の着物を着て、お母さんは黄色い着物を着ていました。",
+        "kana": "おまつりのときに、おとうさんはむらさきのきものをきて、おかあさんはきいろいきものをきていました。",
+        "th": "ตอนเทศกาล พ่อแต่งกิโมโนสีม่วง แม่แต่งกิโมโนสีเหลือง",
+        "en": "During the festival, the father wore a purple kimono and the mother wore a yellow kimono."
+      }
+    },
+    "audioUrl": "むらさき",
+    "emoji": "🟣",
+    "source": "generated",
+    "wordEn": "purple",
+    "japaneseEquivalent": "紫",
+    "examples": [
+      {
+        "ja": "あの女の子は紫の着物を着ています。",
+        "kana": "あのおんなのこはむらさきのきものをきています。",
+        "th": "เด็กผู้หญิงคนนั้นแต่งตัวด้วยกิโมโนสีม่วงอยู่",
+        "en": "That woman is wearing a purple kimono.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お祭りの時に、お父さんは紫の着物を着て、お母さんは黄色い着物を着ていました。",
+        "kana": "おまつりのときに、おとうさんはむらさきのきものをきて、おかあさんはきいろいきものをきていました。",
+        "th": "ตอนเทศกาล พ่อแต่งกิโมโนสีม่วง แม่แต่งกิโมโนสีเหลือง",
+        "en": "During the festival, the father wore a purple kimono and the mother wore a yellow kimono.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["紫"]
+  },
+  {
+    "id": "n3-chairo",
+    "jlptLevel": "N3",
+    "kanji": "茶色",
+    "kana": "ちゃいろ",
+    "romaji": "chairo",
+    "meaningTh": "สีน้ำตาล",
+    "meaningEn": "brown",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "茶色",
+        "kana": "ちゃいろ",
+        "th": "สีน้ำตาล",
+        "en": "brown"
+      },
+      "phrase": {
+        "ja": "茶色い靴",
+        "kana": "ちゃいろいくつ",
+        "th": "รองเท้าสีน้ำตาล",
+        "en": "brown shoes"
+      },
+      "simpleSentence": {
+        "ja": "茶色と黒い靴で迷っています。",
+        "kana": "ちゃいろいくろいくつでまよっています。",
+        "th": "กำลังลังเลระหว่างรองเท้าสีน้ำตาลกับสีดำ",
+        "en": "I am at a loss between brown and black shoes."
+      },
+      "contextSentence": {
+        "ja": "新しい靴を買いたかったけど、茶色か黒い靴かでなかなか決められませんでした。",
+        "kana": "あたらしいくつをかいとかったけど、ちゃいろいくろいくつかなかなかきめれませんでした。",
+        "th": "อยากซื้อรองเท้าคู่ใหม่ แต่นานๆ กว่าจะตัดสินใจได้ว่าจะเอาสีน้ำตาลหรือสีดำดี",
+        "en": "I wanted to buy new shoes, but I couldn't decide for a long time whether to get brown or black shoes."
+      }
+    },
+    "audioUrl": "ちゃいろ",
+    "emoji": "🟤",
+    "source": "generated",
+    "wordEn": "brown",
+    "japaneseEquivalent": "茶色",
+    "examples": [
+      {
+        "ja": "茶色と黒い靴で迷っています。",
+        "kana": "ちゃいろいくろいくつでまよっています。",
+        "th": "กำลังลังเลระหว่างรองเท้าสีน้ำตาลกับสีดำ",
+        "en": "I am at a loss between brown and black shoes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい靴を買いたかったけど、茶色か黒い靴かでなかなか決められませんでした。",
+        "kana": "あたらしいくつをかいとかったけど、ちゃいろいくろいくつかなかなかきめれませんでした。",
+        "th": "อยากซื้อรองเท้าคู่ใหม่ แต่นานๆ กว่าจะตัดสินใจได้ว่าจะเอาสีน้ำตาลหรือสีดำดี",
+        "en": "I wanted to buy new shoes, but I couldn't decide for a long time whether to get brown or black shoes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["茶", "色"]
+  },
+  {
+    "id": "n3-pink",
+    "jlptLevel": "N3",
+    "kanji": "ピンク",
+    "kana": "ぴんく",
+    "romaji": "pinku",
+    "meaningTh": "สีชมพู",
+    "meaningEn": "pink",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "ピンク",
+        "kana": "ぴんく",
+        "th": "สีชมพู",
+        "en": "pink"
+      },
+      "phrase": {
+        "ja": "ピンクのドレス",
+        "kana": "ぴんくのドレス",
+        "th": "ชุดเดรสสีชมพู",
+        "en": "pink dress"
+      },
+      "simpleSentence": {
+        "ja": "あの女の子はピンクの服を着ていました。",
+        "kana": "あのおんなのこはぴんくのふくをきていました。",
+        "th": "เด็กผู้หญิงคนนั้นแต่งเสื้อผ้าสีชมพูอยู่",
+        "en": "That woman was wearing a pink outfit."
+      },
+      "contextSentence": {
+        "ja": "デパートで、お母さんは私が好きな色のピンクのシャツを買ってくれました。",
+        "kana": "デパートで、おかあさんはわたしがすきないろのぴんくのシャツをかってくれました。",
+        "th": "ที่ห้างสรรพสินค้า แม่ซื้อเสื้อสีชมพูที่ฉันชอบให้",
+        "en": "At the department store, my mother bought me a pink shirt of my favorite color."
+      }
+    },
+    "audioUrl": "ぴんく",
+    "emoji": "🩷",
+    "source": "generated",
+    "wordEn": "pink",
+    "japaneseEquivalent": "ピンク",
+    "examples": [
+      {
+        "ja": "あの女の子はピンクの服を着ていました。",
+        "kana": "あのおんなのこはぴんくのふくをきていました。",
+        "th": "เด็กผู้หญิงคนนั้นแต่งเสื้อผ้าสีชมพูอยู่",
+        "en": "That woman was wearing a pink outfit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "デパートで、お母さんは私が好きな色のピンクのシャツを買ってくれました。",
+        "kana": "デパートで、おかあさんはわたしがすきないろのぴんくのシャツをかってくれました。",
+        "th": "ที่ห้างสรรพสินค้า แม่ซื้อเสื้อสีชมพูที่ฉันชอบให้",
+        "en": "At the department store, my mother bought me a pink shirt of my favorite color.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-gray",
+    "jlptLevel": "N3",
+    "kanji": "グレー",
+    "kana": "ぐれー",
+    "romaji": "guree",
+    "meaningTh": "สีเทา",
+    "meaningEn": "gray",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "グレー",
+        "kana": "ぐれー",
+        "th": "สีเทา",
+        "en": "gray"
+      },
+      "phrase": {
+        "ja": "灰色の空",
+        "kana": "はいいろのそら",
+        "th": "ท้องฟ้าสีเทา",
+        "en": "gray sky"
+      },
+      "simpleSentence": {
+        "ja": "今日はグレーのスーツを着ています。",
+        "kana": "きょうはぐれーのスーツをきています。",
+        "th": "วันนี้ฉันแต่งสูทสีเทาอยู่",
+        "en": "Today I am wearing a gray suit."
+      },
+      "contextSentence": {
+        "ja": "スーツを買おうと思っているんですが、グレーに迷っています。",
+        "kana": "スーツをかおうとおもうんですが、ぐれーにはまよっています。",
+        "th": "กำลังคิดจะซื้อสูทอยู่ แต่กำลังลังเลอยู่ว่าจะเลือกสีเทาดีไหม",
+        "en": "I am thinking about buying a suit, but I'm hesitant about choosing gray."
+      }
+    },
+    "audioUrl": "ぐれー",
+    "emoji": "\u26AB",
+    "source": "generated",
+    "wordEn": "gray",
+    "japaneseEquivalent": "グレー",
+    "examples": [
+      {
+        "ja": "今日はグレーのスーツを着ています。",
+        "kana": "きょうはぐれーのスーツをきています。",
+        "th": "วันนี้ฉันแต่งสูทสีเทาอยู่",
+        "en": "Today I am wearing a gray suit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スーツを買おうと思っているんですが、グレーに迷っています。",
+        "kana": "スーツをかおうとおもうんですが、ぐれーにはまよっています。",
+        "th": "กำลังคิดจะซื้อสูทอยู่ แต่กำลังลังเลอยู่ว่าจะเลือกสีเทาดีไหม",
+        "en": "I am thinking about buying a suit, but I'm hesitant about choosing gray.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-mizuiro",
+    "jlptLevel": "N3",
+    "kanji": "水色",
+    "kana": "みずいろ",
+    "romaji": "mizuiro",
+    "meaningTh": "สีฟ้าอ่อน / สีน้ำทะเล",
+    "meaningEn": "light blue / sky blue",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "light"],
+    "hamburger": {
+      "word": {
+        "ja": "水色",
+        "kana": "みずいろ",
+        "th": "สีฟ้าอ่อน / สีน้ำทะเล",
+        "en": "light blue / sky blue"
+      },
+      "phrase": {
+        "ja": "水色のシャツ",
+        "kana": "みずいろのシャツ",
+        "th": "เสื้อสีฟ้าอ่อน",
+        "en": "light blue shirt"
+      },
+      "simpleSentence": {
+        "ja": "水色と白が好きです。",
+        "kana": "みずいろとしろがすきです。",
+        "th": "ฉันชอบสีฟ้าอ่อนกับสีขาว",
+        "en": "I like light blue and white."
+      },
+      "contextSentence": {
+        "ja": "このショップの服は全部水色と白だけなので、もう少し色がほしいです。",
+        "kana": "このショップのふくはぜんぶみずいろとしろだけなので、もうすこしいろがほしいです。",
+        "th": "เสื้อผ้าในร้านนี้มีแค่สีฟ้าอ่อนกับสีขาวหมด อยากมีสีอื่นเพิ่มเลย",
+        "en": "All clothes in this shop are only light blue and white, so I want a few more colors."
+      }
+    },
+    "audioUrl": "みずいろ",
+    "emoji": "💧",
+    "source": "generated",
+    "wordEn": "light blue",
+    "japaneseEquivalent": "水色",
+    "examples": [
+      {
+        "ja": "水色と白が好きです。",
+        "kana": "みずいろとしろがすきです。",
+        "th": "ฉันชอบสีฟ้าอ่อนกับสีขาว",
+        "en": "I like light blue and white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このショップの服は全部水色と白だけなので、もう少し色がほしいです。",
+        "kana": "このショップのふくはぜんぶみずいろとしろだけなので、もうすこしいろがほしいです。",
+        "th": "เสื้อผ้าในร้านนี้มีแค่สีฟ้าอ่อนกับสีขาวหมด อยากมีสีอื่นเพิ่มเลย",
+        "en": "All clothes in this shop are only light blue and white, so I want a few more colors.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["水", "色"]
+  },
+  {
+    "id": "n3-gold-iro",
+    "jlptLevel": "N3",
+    "kanji": "金色",
+    "kana": "きんいろ",
+    "romaji": "kiniro",
+    "meaningTh": "สีทอง",
+    "meaningEn": "gold",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "metallic"],
+    "hamburger": {
+      "word": {
+        "ja": "金色",
+        "kana": "きんいろ",
+        "th": "สีทอง",
+        "en": "gold"
+      },
+      "phrase": {
+        "ja": "金色の指輪",
+        "kana": "きんいろのゆびわ",
+        "th": "แหวนสีทอง",
+        "en": "gold ring"
+      },
+      "simpleSentence": {
+        "ja": "夕日で空が金色になりました。",
+        "kana": "ゆうひでそらがきんいろになりました。",
+        "th": "แสงอาทิตย์ยามเย็นทำให้ท้องฟ้าเป็นสีทอง",
+        "en": "The setting sun made the sky gold."
+      },
+      "contextSentence": {
+        "ja": "海辺で見た夕日が金色で、とても素晴らしい風景でした。",
+        "kana": "うみみみたゆうひがきんいろで、とてもすばらしいふうけいでした。",
+        "th": "พระอาทิตย์ตกที่ริมทะเลที่เห็นเป็นสีทอง เป็นทิวทัศน์ที่งดงามมาก",
+        "en": "The sunset I saw at the beach was gold, it was a wonderful landscape."
+      }
+    },
+    "audioUrl": "きんいろ",
+    "emoji": "✨",
+    "source": "generated",
+    "wordEn": "gold",
+    "japaneseEquivalent": "金色",
+    "examples": [
+      {
+        "ja": "夕日で空が金色になりました。",
+        "kana": "ゆうひでそらがきんいろになりました。",
+        "th": "แสงอาทิตย์ยามเย็นทำให้ท้องฟ้าเป็นสีทอง",
+        "en": "The setting sun made the sky gold.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "海辺で見た夕日が金色で、とても素晴らしい風景でした。",
+        "kana": "うみみみたゆうひがきんいろで、とてもすばらしいふうけいでした。",
+        "th": "พระอาทิตย์ตกที่ริมทะเลที่เห็นเป็นสีทอง เป็นทิวทัศน์ที่งดงามมาก",
+        "en": "The sunset I saw at the beach was gold, it was a wonderful landscape.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["金", "色"]
+  },
+  {
+    "id": "n3-gin-iro",
+    "jlptLevel": "N3",
+    "kanji": "銀色",
+    "kana": "ぎんいろ",
+    "romaji": "giniro",
+    "meaningTh": "สีเงิน",
+    "meaningEn": "silver",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "metallic"],
+    "hamburger": {
+      "word": {
+        "ja": "銀色",
+        "kana": "ぎんいろ",
+        "th": "สีเงิน",
+        "en": "silver"
+      },
+      "phrase": {
+        "ja": "銀色のジュース",
+        "kana": "ぎんいろのジュース",
+        "th": "เครื่องดื่มสีเงิน",
+        "en": "silver drink"
+      },
+      "simpleSentence": {
+        "ja": "銀色の雲が空を覆いました。",
+        "kana": "ぎんいろのくもがそらをおおいました。",
+        "th": "ก้อนเมฆสีเงินปกคลุมท้องฟ้า",
+        "en": "Silver clouds covered the sky."
+      },
+      "contextSentence": {
+        "ja": "銀色のミラーにはった部屋は少し涼しげに見えます。",
+        "kana": "ぎんいろのミラーのったへやはすずしげにみえます。",
+        "th": "ห้องที่ติดกระจกสีเงินดูมีความรู้สึกโล่งๆ เย็นๆ นิดหน่อย",
+        "en": "A room with silver mirrors looks a bit cool and open."
+      }
+    },
+    "audioUrl": "ぎんいろ",
+    "emoji": "🪙",
+    "source": "generated",
+    "wordEn": "silver",
+    "japaneseEquivalent": "銀色",
+    "examples": [
+      {
+        "ja": "銀色の雲が空を覆いました。",
+        "kana": "ぎんいろのくもがそらをおおいました。",
+        "th": "ก้อนเมฆสีเงินปกคลุมท้องฟ้า",
+        "en": "Silver clouds covered the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "銀色のミラーにはった部屋は少し涼しげに見えます。",
+        "kana": "ぎんいろのミラーのったへやはすずしげにみえます。",
+        "th": "ห้องที่ติดกระจกสีเงินดูมีความรู้สึกโล่งๆ เย็นๆ นิดหน่อย",
+        "en": "A room with silver mirrors looks a bit cool and open.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["銀", "色"]
+  },
+  {
+    "id": "n3-kon-iro",
+    "jlptLevel": "N3",
+    "kanji": "紺色",
+    "kana": "こんいろ",
+    "romaji": "kon-iro",
+    "meaningTh": "สีกรมท่า / สีน้ำเงินเข้ม",
+    "meaningEn": "dark blue / navy",
+    "partOfSpeech": "noun",
+    "category": "colors",
+    "tags": ["colors", "dark"],
+    "hamburger": {
+      "word": {
+        "ja": "紺色",
+        "kana": "こんいろ",
+        "th": "สีกรมท่า / สีน้ำเงินเข้ม",
+        "en": "dark blue / navy"
+      },
+      "phrase": {
+        "ja": "紺色のネクタイ",
+        "kana": "こんいろのネクタイ",
+        "th": "ไนไทสีน้ำเงินเข้ม",
+        "en": "navy tie"
+      },
+      "simpleSentence": {
+        "ja": "紺色の服を着ていました。",
+        "kana": "こんいろのふくをきていました。",
+        "th": "เขาแต่งเสื้อผ้าสีกรมท่าอยู่",
+        "en": "He was wearing navy clothes."
+      },
+      "contextSentence": {
+        "ja": "会社のスーツが紺色だから、毎日同じ色のネクタイを選んでしまいます。",
+        "kana": "かいしゃのスーツがこんいろだから、まちじうおなじいろのネクタイをえらんでしまいます。",
+        "th": "สูทที่บริษัทเป็นสีกรมท่า ฉันเลยเลือกไนไทสีเดิมทุกวัน",
+        "en": "The suit at my company is navy, so I end up choosing the same color tie every day."
+      }
+    },
+    "audioUrl": "こんいろ",
+    "emoji": "🧿",
+    "source": "generated",
+    "wordEn": "dark blue / navy",
+    "japaneseEquivalent": "紺色",
+    "examples": [
+      {
+        "ja": "紺色の服を着ていました。",
+        "kana": "こんいろのふくをきていました。",
+        "th": "เขาแต่งเสื้อผ้าสีกรมท่าอยู่",
+        "en": "He was wearing navy clothes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会社のスーツが紺色だから、毎日同じ色のネクタイを選んでしまいます。",
+        "kana": "かいしゃのスーツがこんいろだから、まちじうおなじいろのネクタイをえらんでしまいます。",
+        "th": "สูทที่บริษัทเป็นสีกรมท่า ฉันเลยเลือกไนไทสีเดิมทุกวัน",
+        "en": "The suit at my company is navy, so I end up choosing the same color tie every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["紺", "色"]
+  }
+]

@@ -1,0 +1,673 @@
+[
+  {
+    "id": "n5-todoku",
+    "jlptLevel": "N5",
+    "kanji": "届く",
+    "kana": "とどく",
+    "romaji": "todoku",
+    "meaningTh": "ถึง (พัสดุ จดหมาย ฯลฯ)",
+    "meaningEn": "arrive / be delivered",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届く",
+        "kana": "とどく",
+        "th": "ถึง (สิ่งของ)",
+        "en": "arrive / be delivered"
+      },
+      "phrase": {
+        "ja": "手紙が届く",
+        "kana": "てがみがとどく",
+        "th": "จดหมายถึง",
+        "en": "a letter arrives"
+      },
+      "simpleSentence": {
+        "ja": "手紙が届きました。",
+        "kana": "てがみがとどきました。",
+        "th": "จดหมายถึงแล้ว",
+        "en": "The letter arrived."
+      },
+      "contextSentence": {
+        "ja": "昨日、友達からの手紙が届きました。",
+        "kana": "きのう、ともだちからのてがみがとどきました。",
+        "th": "เมื่อวานได้รับจดหมายจากเพื่อน",
+        "en": "Yesterday, a letter from my friend arrived."
+      }
+    },
+    "audioUrl": "とどく",
+    "emoji": "📬",
+    "source": "generated",
+    "wordEn": "arrive / be delivered",
+    "japaneseEquivalent": "届く",
+    "examples": [
+      {
+        "ja": "手紙が届きました。",
+        "kana": "てがみがとどきました。",
+        "th": "จดหมายถึงแล้ว",
+        "en": "The letter arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、友達からの手紙が届きました。",
+        "kana": "きのう、ともだちからのてがみがとどきました。",
+        "th": "เมื่อวานได้รับจดหมายจากเพื่อน",
+        "en": "Yesterday, a letter from my friend arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n5-todokeru",
+    "jlptLevel": "N5",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "meaningTh": "ส่งถึง / ส่งมอบ / แจ้ง",
+    "meaningEn": "deliver / report",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届ける",
+        "kana": "とどける",
+        "th": "ส่งถึง / ส่งมอบ",
+        "en": "deliver / report"
+      },
+      "phrase": {
+        "ja": "荷物を届ける",
+        "kana": "にもつをとどける",
+        "th": "ส่งพัสดุ",
+        "en": "deliver a package"
+      },
+      "simpleSentence": {
+        "ja": "私は荷物を届けます。",
+        "kana": "わたしはにもつをとどけます。",
+        "th": "ฉันส่งพัสดุ",
+        "en": "I deliver a package."
+      },
+      "contextSentence": {
+        "ja": "彼は毎日、荷物を届けます。",
+        "kana": "かれはまいにち、にもつをとどけます。",
+        "th": "เขาส่งพัสดุทุกวัน",
+        "en": "He delivers packages every day."
+      }
+    },
+    "audioUrl": "とどける",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "deliver / report",
+    "japaneseEquivalent": "届ける",
+    "examples": [
+      {
+        "ja": "私は荷物を届けます。",
+        "kana": "わたしはにもつをとどけます。",
+        "th": "ฉันส่งพัสดุ",
+        "en": "I deliver a package.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は毎日、荷物を届けます。",
+        "kana": "かれはまいにち、にもつをとどけます。",
+        "th": "เขาส่งพัสดุทุกวัน",
+        "en": "He delivers packages every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n5-hakobu",
+    "jlptLevel": "N5",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "romaji": "hakobu",
+    "meaningTh": "ขน / ถือ / ลาก",
+    "meaningEn": "carry / transport",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運ぶ",
+        "kana": "はこぶ",
+        "th": "ขน / ถือ",
+        "en": "carry / transport"
+      },
+      "phrase": {
+        "ja": "荷物を運ぶ",
+        "kana": "にもつをはこぶ",
+        "th": "ขนพัสดุ",
+        "en": "carry a package"
+      },
+      "simpleSentence": {
+        "ja": "私は荷物を運びます。",
+        "kana": "わたしはにもつをはこびます。",
+        "th": "ฉันขนพัสดุ",
+        "en": "I carry a package."
+      },
+      "contextSentence": {
+        "ja": "友達は重い荷物を運びます。",
+        "kana": "ともだちはおもいにもつをはこびます。",
+        "th": "เพื่อนขนพัสดุที่หนัก",
+        "en": "My friend carries a heavy package."
+      }
+    },
+    "audioUrl": "はこぶ",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "carry / transport",
+    "japaneseEquivalent": "運ぶ",
+    "examples": [
+      {
+        "ja": "私は荷物を運びます。",
+        "kana": "わたしはにもつをはこびます。",
+        "th": "ฉันขนพัสดุ",
+        "en": "I carry a package.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達は重い荷物を運びます。",
+        "kana": "ともだちはおもいにもつをはこびます。",
+        "th": "เพื่อนขนพัสดุที่หนัก",
+        "en": "My friend carries a heavy package.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運"
+    ]
+  },
+  {
+    "id": "n5-utsuru",
+    "jlptLevel": "N5",
+    "kanji": "移る",
+    "kana": "うつる",
+    "romaji": "utsuru",
+    "meaningTh": "ย้าย / เปลี่ยนที่",
+    "meaningEn": "move / transfer",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "移る",
+        "kana": "うつる",
+        "th": "ย้าย / เปลี่ยนที่",
+        "en": "move / transfer"
+      },
+      "phrase": {
+        "ja": "部屋に移る",
+        "kana": "へやにうつる",
+        "th": "ย้ายไปห้อง",
+        "en": "move to a room"
+      },
+      "simpleSentence": {
+        "ja": "私は部屋に移ります。",
+        "kana": "わたしはへやにうつります。",
+        "th": "ฉันย้ายไปห้อง",
+        "en": "I move to a room."
+      },
+      "contextSentence": {
+        "ja": "来週、新しい部屋に移ります。",
+        "kana": "らいしゅう、あたらしいへやにうつります。",
+        "th": "สัปดาห์หน้าฉันจะย้ายไปห้องใหม่",
+        "en": "Next week, I will move to a new room."
+      }
+    },
+    "audioUrl": "うつる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "move / transfer",
+    "japaneseEquivalent": "移る",
+    "examples": [
+      {
+        "ja": "私は部屋に移ります。",
+        "kana": "わたしはへやにうつります。",
+        "th": "ฉันย้ายไปห้อง",
+        "en": "I move to a room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週、新しい部屋に移ります。",
+        "kana": "らいしゅう、あたらしいへやにうつります。",
+        "th": "สัปดาห์หน้าฉันจะย้ายไปห้องใหม่",
+        "en": "Next week, I will move to a new room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "移"
+    ]
+  },
+  {
+    "id": "n5-kakaru",
+    "jlptLevel": "N5",
+    "kanji": "掛かる",
+    "kana": "かかる",
+    "romaji": "kakaru",
+    "meaningTh": "ใช้เวลา / มีค่าใช้จ่าย",
+    "meaningEn": "cost / take time",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "掛かる",
+        "kana": "かかる",
+        "th": "ใช้เวลา / มีค่าใช้จ่าย",
+        "en": "cost / take time"
+      },
+      "phrase": {
+        "ja": "時間が掛かる",
+        "kana": "じかんがかかる",
+        "th": "ใช้เวลา",
+        "en": "take time"
+      },
+      "simpleSentence": {
+        "ja": "時間が掛かります。",
+        "kana": "じかんがかかります。",
+        "th": "ใช้เวลา",
+        "en": "It takes time."
+      },
+      "contextSentence": {
+        "ja": "この料理は時間が掛かります。",
+        "kana": "このりょうりはじかんがかかります。",
+        "th": "อาหารจานนี้ใช้เวลาทำ",
+        "en": "This dish takes time to make."
+      }
+    },
+    "audioUrl": "かかる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "cost / take time",
+    "japaneseEquivalent": "掛かる",
+    "examples": [
+      {
+        "ja": "時間が掛かります。",
+        "kana": "じかんがかかります。",
+        "th": "ใช้เวลา",
+        "en": "It takes time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この料理は時間が掛かります。",
+        "kana": "このりょうりはじかんがかかります。",
+        "th": "อาหารจานนี้ใช้เวลาทำ",
+        "en": "This dish takes time to make.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "掛"
+    ]
+  },
+  {
+    "id": "n5-tsuku",
+    "jlptLevel": "N5",
+    "kanji": "着く",
+    "kana": "つく",
+    "romaji": "tsuku",
+    "meaningTh": "ถึง (สถานที่)",
+    "meaningEn": "arrive / reach",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "着く",
+        "kana": "つく",
+        "th": "ถึง (สถานที่)",
+        "en": "arrive / reach"
+      },
+      "phrase": {
+        "ja": "駅に着く",
+        "kana": "えきにつく",
+        "th": "ถึงสถานี",
+        "en": "arrive at the station"
+      },
+      "simpleSentence": {
+        "ja": "私は駅に着きました。",
+        "kana": "わたしはえきにつきました。",
+        "th": "ฉันถึงสถานีแล้ว",
+        "en": "I arrived at the station."
+      },
+      "contextSentence": {
+        "ja": "電車は駅に着きました。",
+        "kana": "でんしゃはえきにつきました。",
+        "th": "รถไฟมาถึงสถานีแล้ว",
+        "en": "The train arrived at the station."
+      }
+    },
+    "audioUrl": "つく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "arrive / reach",
+    "japaneseEquivalent": "着く",
+    "examples": [
+      {
+        "ja": "私は駅に着きました。",
+        "kana": "わたしはえきにつきました。",
+        "th": "ฉันถึงสถานีแล้ว",
+        "en": "I arrived at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車は駅に着きました。",
+        "kana": "でんしゃはえきにつきました。",
+        "th": "รถไฟมาถึงสถานีแล้ว",
+        "en": "The train arrived at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "着"
+    ]
+  },
+  {
+    "id": "n5-furu",
+    "jlptLevel": "N5",
+    "kanji": "振る",
+    "kana": "ふる",
+    "romaji": "furu",
+    "meaningTh": "โบก / สั่น / เขย่า",
+    "meaningEn": "wave / shake",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "振る",
+        "kana": "ふる",
+        "th": "โบก / เขย่า",
+        "en": "wave / shake"
+      },
+      "phrase": {
+        "ja": "手を振る",
+        "kana": "てをふる",
+        "th": "โบกมือ",
+        "en": "wave a hand"
+      },
+      "simpleSentence": {
+        "ja": "私は手を振ります。",
+        "kana": "わたしはてをふります。",
+        "th": "ฉันโบกมือ",
+        "en": "I wave my hand."
+      },
+      "contextSentence": {
+        "ja": "友達に手を振ります。",
+        "kana": "ともだちにてをふります。",
+        "th": "ฉันโบกมือให้เพื่อน",
+        "en": "I wave to my friend."
+      }
+    },
+    "audioUrl": "ふる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "wave / shake",
+    "japaneseEquivalent": "振る",
+    "examples": [
+      {
+        "ja": "私は手を振ります。",
+        "kana": "わたしはてをふります。",
+        "th": "ฉันโบกมือ",
+        "en": "I wave my hand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達に手を振ります。",
+        "kana": "ともだちにてをふります。",
+        "th": "ฉันโบกมือให้เพื่อน",
+        "en": "I wave to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "振"
+    ]
+  },
+  {
+    "id": "n5-maneku",
+    "jlptLevel": "N5",
+    "kanji": "招く",
+    "kana": "まねく",
+    "romaji": "maneku",
+    "meaningTh": "เชิญ",
+    "meaningEn": "invite",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "招く",
+        "kana": "まねく",
+        "th": "เชิญ",
+        "en": "invite"
+      },
+      "phrase": {
+        "ja": "友達を招く",
+        "kana": "ともだちをまねく",
+        "th": "เชิญเพื่อน",
+        "en": "invite a friend"
+      },
+      "simpleSentence": {
+        "ja": "私は友達を招きます。",
+        "kana": "わたしはともだちをまねきます。",
+        "th": "ฉันเชิญเพื่อน",
+        "en": "I invite a friend."
+      },
+      "contextSentence": {
+        "ja": "友達を家に招きます。",
+        "kana": "ともだちをいえにまねきます。",
+        "th": "ฉันเชิญเพื่อนมาที่บ้าน",
+        "en": "I invite a friend to my house."
+      }
+    },
+    "audioUrl": "まねく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "invite",
+    "japaneseEquivalent": "招く",
+    "examples": [
+      {
+        "ja": "私は友達を招きます。",
+        "kana": "わたしはともだちをまねきます。",
+        "th": "ฉันเชิญเพื่อน",
+        "en": "I invite a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達を家に招きます。",
+        "kana": "ともだちをいえにまねきます。",
+        "th": "ฉันเชิญเพื่อนมาที่บ้าน",
+        "en": "I invite a friend to my house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "招"
+    ]
+  },
+  {
+    "id": "n5-mukeru",
+    "jlptLevel": "N5",
+    "kanji": "向ける",
+    "kana": "むける",
+    "romaji": "mukeru",
+    "meaningTh": "หัน / มุ่ง / จ่าย",
+    "meaningEn": "point / turn toward",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "向ける",
+        "kana": "むける",
+        "th": "หัน / มุ่ง",
+        "en": "point / turn toward"
+      },
+      "phrase": {
+        "ja": "顔を向ける",
+        "kana": "かおをむける",
+        "th": "หันหน้า",
+        "en": "turn one's face"
+      },
+      "simpleSentence": {
+        "ja": "私は顔を向けます。",
+        "kana": "わたしはかおをむけます。",
+        "th": "ฉันหันหน้า",
+        "en": "I turn my face."
+      },
+      "contextSentence": {
+        "ja": "窓の方に顔を向けます。",
+        "kana": "まどのかたにかおをむけます。",
+        "th": "ฉันหันหน้าไปทางหน้าต่าง",
+        "en": "I turn my face toward the window."
+      }
+    },
+    "audioUrl": "むける",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "point / turn toward",
+    "japaneseEquivalent": "向ける",
+    "examples": [
+      {
+        "ja": "私は顔を向けます。",
+        "kana": "わたしはかおをむけます。",
+        "th": "ฉันหันหน้า",
+        "en": "I turn my face.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "窓の方に顔を向けます。",
+        "kana": "まどのかたにかおをむけます。",
+        "th": "ฉันหันหน้าไปทางหน้าต่าง",
+        "en": "I turn my face toward the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "向"
+    ]
+  },
+  {
+    "id": "n5-mochiageru",
+    "jlptLevel": "N5",
+    "kanji": "持ち上げる",
+    "kana": "もちあげる",
+    "romaji": "mochiageru",
+    "meaningTh": "ยก / ยกขึ้น",
+    "meaningEn": "lift / pick up",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "持ち上げる",
+        "kana": "もちあげる",
+        "th": "ยก / ยกขึ้น",
+        "en": "lift / pick up"
+      },
+      "phrase": {
+        "ja": "荷物を持ち上げる",
+        "kana": "にもつをもちあげる",
+        "th": "ยกพัสดุ",
+        "en": "lift a package"
+      },
+      "simpleSentence": {
+        "ja": "私は荷物を持ち上げます。",
+        "kana": "わたしはにもつをもちあげます。",
+        "th": "ฉันยกพัสดุ",
+        "en": "I lift a package."
+      },
+      "contextSentence": {
+        "ja": "私は重い荷物を持ち上げます。",
+        "kana": "わたしはおもいにもつをもちあげます。",
+        "th": "ฉันยกพัสดุที่หนัก",
+        "en": "I lift a heavy package."
+      }
+    },
+    "audioUrl": "もちあげる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "lift / pick up",
+    "japaneseEquivalent": "持ち上げる",
+    "examples": [
+      {
+        "ja": "私は荷物を持ち上げます。",
+        "kana": "わたしはにもつをもちあげます。",
+        "th": "ฉันยกพัสดุ",
+        "en": "I lift a package.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私は重い荷物を持ち上げます。",
+        "kana": "わたしはおもいにもつをもちあげます。",
+        "th": "ฉันยกพัสดุที่หนัก",
+        "en": "I lift a heavy package.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "持",
+      "上"
+    ]
+  }
+]

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "n3-time3-01-kikan",
+    "jlptLevel": "N3",
+    "kanji": "期間",
+    "kana": "きかん",
+    "romaji": "kikan",
+    "meaningTh": "ระยะเวลา / ช่วงเวลา",
+    "meaningEn": "period / term / duration",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "duration", "schedule"],
+    "hamburger": {
+      "word": {
+        "ja": "期間",
+        "kana": "きかん",
+        "th": "ระยะเวลา / ช่วงเวลา",
+        "en": "period / term / duration"
+      },
+      "phrase": {
+        "ja": "期間を決める",
+        "kana": "きかんをきめる",
+        "th": "กำหนดระยะเวลา",
+        "en": "decide the period"
+      },
+      "simpleSentence": {
+        "ja": "この期間は忙しいです。",
+        "kana": "このきかんはいそがしいです。",
+        "th": "ช่วงเวลานี้ยุ่งมาก",
+        "en": "This period is busy."
+      },
+      "contextSentence": {
+        "ja": "夏休みの期間に旅行に行きます。",
+        "kana": "なつやすみのきかんにりょこうにいきます。",
+        "th": "ฉันจะไปเที่ยวในช่วงปิดเทอมฤดูร้อน",
+        "en": "I will travel during the summer vacation period."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-02-jiki",
+    "jlptLevel": "N3",
+    "kanji": "時期",
+    "kana": "じき",
+    "romaji": "jiki",
+    "meaningTh": "ช่วงเวลา / ฤดูกาล / วาระ",
+    "meaningEn": "time / season / occasion",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "season", "occasion"],
+    "hamburger": {
+      "word": {
+        "ja": "時期",
+        "kana": "じき",
+        "th": "ช่วงเวลา / ฤดูกาล / วาระ",
+        "en": "time / season / occasion"
+      },
+      "phrase": {
+        "ja": "時期を選ぶ",
+        "kana": "じきをえらぶ",
+        "th": "เลือกช่วงเวลา",
+        "en": "choose the time"
+      },
+      "simpleSentence": {
+        "ja": "今は買う時期ではない。",
+        "kana": "いまはかうじきではない。",
+        "th": "ตอนนี้ไม่ใช่เวลาที่จะซื้อ",
+        "en": "Now is not the time to buy."
+      },
+      "contextSentence": {
+        "ja": "桜の見ごろの時期に日本へ行きます。",
+        "kana": "さくらのみごろのじきににほんへいきます。",
+        "th": "ฉันจะไปญี่ปุ่นในช่วงเวลาที่ซากุระบานสะพรั่ง",
+        "en": "I will go to Japan during the cherry blossom season."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-03-jidai",
+    "jlptLevel": "N3",
+    "kanji": "時代",
+    "kana": "じだい",
+    "romaji": "jidai",
+    "meaningTh": "ยุคสมัย / สมัย",
+    "meaningEn": "era / period / epoch",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "era", "history"],
+    "hamburger": {
+      "word": {
+        "ja": "時代",
+        "kana": "じだい",
+        "th": "ยุคสมัย / สมัย",
+        "en": "era / period / epoch"
+      },
+      "phrase": {
+        "ja": "時代が変わる",
+        "kana": "じだいがかわる",
+        "th": "ยุคสมัยเปลี่ยนไป",
+        "en": "the era changes"
+      },
+      "simpleSentence": {
+        "ja": "これは昔の時代です。",
+        "kana": "これはむかしのじだいです。",
+        "th": "นี่คือยุคสมัยเมื่อก่อน",
+        "en": "This is the old era."
+      },
+      "contextSentence": {
+        "ja": "江戸時代は日本で長く続きました。",
+        "kana": "えどじだいはにほんでながくつづきました。",
+        "th": "ยุคเอโดะในญี่ปุ่นดำรงอยู่ยาวนาน",
+        "en": "The Edo period lasted long in Japan."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-04-genzai",
+    "jlptLevel": "N3",
+    "kanji": "現在",
+    "kana": "げんざい",
+    "romaji": "genzai",
+    "meaningTh": "ปัจจุบัน / ตอนนี้",
+    "meaningEn": "present / current / now",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "present", "current"],
+    "hamburger": {
+      "word": {
+        "ja": "現在",
+        "kana": "げんざい",
+        "th": "ปัจจุบัน / ตอนนี้",
+        "en": "present / current / now"
+      },
+      "phrase": {
+        "ja": "現在地を確認する",
+        "kana": "げんざいちをかくにんする",
+        "th": "ยืนยันตำแหน่งปัจจุบัน",
+        "en": "confirm current location"
+      },
+      "simpleSentence": {
+        "ja": "現在、雨が降っています。",
+        "kana": "げんざい、あめがふっています。",
+        "th": "ตอนนี้กำลังฝนตก",
+        "en": "It is raining now."
+      },
+      "contextSentence": {
+        "ja": "彼は現在、東京に住んでいます。",
+        "kana": "かれはげんざい、とうきょうにすんでいます。",
+        "th": "ตอนนี้เขาอาศัยอยู่ที่โตเกียว",
+        "en": "He currently lives in Tokyo."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-05-mirai",
+    "jlptLevel": "N3",
+    "kanji": "未来",
+    "kana": "みらい",
+    "romaji": "mirai",
+    "meaningTh": "อนาคต",
+    "meaningEn": "future",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "future"],
+    "hamburger": {
+      "word": {
+        "ja": "未来",
+        "kana": "みらい",
+        "th": "อนาคต",
+        "en": "future"
+      },
+      "phrase": {
+        "ja": "未来を信じる",
+        "kana": "みらいをしんじる",
+        "th": "เชื่อในอนาคต",
+        "en": "believe in the future"
+      },
+      "simpleSentence": {
+        "ja": "未来は明るいです。",
+        "kana": "みらいはあかるいです。",
+        "th": "อนาคตสดใส",
+        "en": "The future is bright."
+      },
+      "contextSentence": {
+        "ja": "子供たちの未来のために勉強しています。",
+        "kana": "こどもたちのみらいのためにべんきょうしています。",
+        "th": "ฉันเรียนเพื่ออนาคตของเด็กๆ",
+        "en": "I study for the children's future."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-06-kako",
+    "jlptLevel": "N3",
+    "kanji": "過去",
+    "kana": "かこ",
+    "romaji": "kako",
+    "meaningTh": "อดีต / ที่ผ่านมา",
+    "meaningEn": "past",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "past", "history"],
+    "hamburger": {
+      "word": {
+        "ja": "過去",
+        "kana": "かこ",
+        "th": "อดีต / ที่ผ่านมา",
+        "en": "past"
+      },
+      "phrase": {
+        "ja": "過去を振り返る",
+        "kana": "かこをふりかえる",
+        "th": "ทบทวนอดีต",
+        "en": "look back at the past"
+      },
+      "simpleSentence": {
+        "ja": "過去のことを忘れました。",
+        "kana": "かこのことをわすれました。",
+        "th": "ฉันลืมเรื่องในอดีตแล้ว",
+        "en": "I forgot about the past."
+      },
+      "contextSentence": {
+        "ja": "過去に戻りたいと思ったことがあります。",
+        "kana": "かこにもどりたいとおもったことがあります。",
+        "th": "ฉันเคยคิดว่าอยากกลับไปในอดีต",
+        "en": "I have thought about wanting to go back to the past."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-07-yotei",
+    "jlptLevel": "N3",
+    "kanji": "予定",
+    "kana": "よてい",
+    "romaji": "yotei",
+    "meaningTh": "แผน / กำหนดการ / ตาราง",
+    "meaningEn": "schedule / plan / program",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "plan", "schedule"],
+    "hamburger": {
+      "word": {
+        "ja": "予定",
+        "kana": "よてい",
+        "th": "แผน / กำหนดการ / ตาราง",
+        "en": "schedule / plan / program"
+      },
+      "phrase": {
+        "ja": "予定を立てる",
+        "kana": "よていをたてる",
+        "th": "วางแผน",
+        "en": "make a plan"
+      },
+      "simpleSentence": {
+        "ja": "明日は予定があります。",
+        "kana": "あしたはよていがあります。",
+        "th": "พรุ่งนี้มีแผน",
+        "en": "I have plans tomorrow."
+      },
+      "contextSentence": {
+        "ja": "週末は友達と出かける予定です。",
+        "kana": "しゅうまつはともだちでかけるよていです。",
+        "th": "สุดสัปดาหีจะไปไหนสักแห่งกับเพื่อน",
+        "en": "I plan to go out with friends on the weekend."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-08-keikaku",
+    "jlptLevel": "N3",
+    "kanji": "計画",
+    "kana": "けいかく",
+    "romaji": "keikaku",
+    "meaningTh": "แผน / โครงการ / วางแผน",
+    "meaningEn": "plan / project / schedule",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "plan", "project"],
+    "hamburger": {
+      "word": {
+        "ja": "計画",
+        "kana": "けいかく",
+        "th": "แผน / โครงการ / วางแผน",
+        "en": "plan / project / schedule"
+      },
+      "phrase": {
+        "ja": "計画を立てる",
+        "kana": "けいかくをたてる",
+        "th": "วางแผน",
+        "en": "make a plan"
+      },
+      "simpleSentence": {
+        "ja": "旅行の計画を立てています。",
+        "kana": "りょこうのけいかくをたてています。",
+        "th": "กำลังวางแผนเที่ยวอยู่",
+        "en": "I am making travel plans."
+      },
+      "contextSentence": {
+        "ja": "来月、家を建てる計画があります。",
+        "kana": "らいげつ、いえをたてるけいかくがあります。",
+        "th": "เดือนหน้ามีแผนจะสร้างบ้าน",
+        "en": "I have plans to build a house next month."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-09-enki",
+    "jlptLevel": "N3",
+    "kanji": "延期",
+    "kana": "えんき",
+    "romaji": "enki",
+    "meaningTh": "เลื่อนออกไป / ผัดออกไป",
+    "meaningEn": "postponement / delay",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "delay", "postpone"],
+    "hamburger": {
+      "word": {
+        "ja": "延期",
+        "kana": "えんき",
+        "th": "เลื่อนออกไป / ผัดออกไป",
+        "en": "postponement / delay"
+      },
+      "phrase": {
+        "ja": "会議を延期する",
+        "kana": "かいぎをえんきする",
+        "th": "เลื่อนการประชุมออกไป",
+        "en": "postpone the meeting"
+      },
+      "simpleSentence": {
+        "ja": "試合は延期されました。",
+        "kana": "しあいはえんきされました。",
+        "th": "การแข่งขันถูกเลื่อนออกไป",
+        "en": "The game was postponed."
+      },
+      "contextSentence": {
+        "ja": "台風のため、旅行が延期になりました。",
+        "kana": "たいふうのため、りょこうがえんきになりました。",
+        "th": "เพราะไต้ฝุ่น การเที่ยวจึงถูกเลื่อนออกไป",
+        "en": "Due to the typhoon, the trip was postponed."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-10-sassoku",
+    "jlptLevel": "N3",
+    "kanji": "早速",
+    "kana": "さっそく",
+    "romaji": "sassoku",
+    "meaningTh": "ทันที / โดยทันที / รีบ",
+    "meaningEn": "immediately / right away / at once",
+    "partOfSpeech": "adverb",
+    "category": "time3",
+    "tags": ["time", "immediately", "right away"],
+    "hamburger": {
+      "word": {
+        "ja": "早速",
+        "kana": "さっそく",
+        "th": "ทันที / โดยทันที / รีบ",
+        "en": "immediately / right away / at once"
+      },
+      "phrase": {
+        "ja": "早速始める",
+        "kana": "さっそくはじめる",
+        "th": "เริ่มทันที",
+        "en": "start immediately"
+      },
+      "simpleSentence": {
+        "ja": "早速やってみましょう。",
+        "kana": "さっそくやってみましょう。",
+        "th": "เริ่มลองทำกันเถอะ",
+        "en": "Let us try it right away."
+      },
+      "contextSentence": {
+        "ja": "新しいパソコンを買って、早速使ってみました。",
+        "kana": "あたらしいパソコンをかって、さっそくつかってみました。",
+        "th": "ซื้อคอมพิวเตอร์ตัวใหม่แล้วลองใช้ทันที",
+        "en": "I bought a new computer and tried it right away."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-11-zuiji",
+    "jlptLevel": "N3",
+    "kanji": "随時",
+    "kana": "ずいじ",
+    "romaji": "zuiji",
+    "meaningTh": "ตลอดเวลา / ตามสะดวก / เมื่อไหร่ก็ได้",
+    "meaningEn": "anytime / as needed / at any time",
+    "partOfSpeech": "noun",
+    "category": "time3",
+    "tags": ["time", "anytime", "as needed"],
+    "hamburger": {
+      "word": {
+        "ja": "随時",
+        "kana": "ずいじ",
+        "th": "ตลอดเวลา / ตามสะดวก / เมื่อไหร่ก็ได้",
+        "en": "anytime / as needed / at any time"
+      },
+      "phrase": {
+        "ja": "随時受付",
+        "kana": "ずいじうけつけ",
+        "th": "รับสมัครตลอดเวลา",
+        "en": "accepting applications at any time"
+      },
+      "simpleSentence": {
+        "ja": "質問は随時どうぞ。",
+        "kana": "しつもんはずいじどうぞ。",
+        "th": "มีคำถามก็ถามได้ตลอดเวลา",
+        "en": "Feel free to ask questions anytime."
+      },
+      "contextSentence": {
+        "ja": "この店は随時新しい商品を入荷しています。",
+        "kana": "このみせはずいじあたらしいしょうにはにゅうかしています。",
+        "th": "ร้านนี้นำสินค้าใหม่เข้ามาอยู่ตลอดเวลา",
+        "en": "This store brings in new products as needed."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-12-tsune-ni",
+    "jlptLevel": "N3",
+    "kanji": "常に",
+    "kana": "つねに",
+    "romaji": "tsune ni",
+    "meaningTh": "เสมอ / ตลอดเวลา / อยู่เสมอ",
+    "meaningEn": "always / constantly / at all times",
+    "partOfSpeech": "adverb",
+    "category": "time3",
+    "tags": ["time", "always", "constantly"],
+    "hamburger": {
+      "word": {
+        "ja": "常に",
+        "kana": "つねに",
+        "th": "เสมอ / ตลอดเวลา / อยู่เสมอ",
+        "en": "always / constantly / at all times"
+      },
+      "phrase": {
+        "ja": "常に準備する",
+        "kana": "つねにじゅんびする",
+        "th": "เตรียมตัวอยู่เสมอ",
+        "en": "always be prepared"
+      },
+      "simpleSentence": {
+        "ja": "彼は常に笑っています。",
+        "kana": "かれはつねにわらっています。",
+        "th": "เขายิ้มอยู่เสมอ",
+        "en": "He is always smiling."
+      },
+      "contextSentence": {
+        "ja": "健康のために、常に運動を心がけています。",
+        "kana": "けんこうのために、つねにうんごころがけています。",
+        "th": "เพื่อสุขภาพ ฉันพยายามออกกำลังกายอยู่เสมอ",
+        "en": "For my health, I always try to exercise."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-13-tama-ni",
+    "jlptLevel": "N3",
+    "kanji": "偶々",
+    "kana": "たまに",
+    "romaji": "tama ni",
+    "meaningTh": "บางครั้ง / คาบเมื่อย / นานๆ ครั้ง",
+    "meaningEn": "occasionally / sometimes / once in a while",
+    "partOfSpeech": "adverb",
+    "category": "time3",
+    "tags": ["time", "occasionally", "sometimes"],
+    "hamburger": {
+      "word": {
+        "ja": "偶々",
+        "kana": "たまに",
+        "th": "บางครั้ง / คาบเมื่อย / นานๆ ครั้ง",
+        "en": "occasionally / sometimes / once in a while"
+      },
+      "phrase": {
+        "ja": "偶々会う",
+        "kana": "たまにあう",
+        "th": "บางครั้งก็เจอกัน",
+        "en": "meet occasionally"
+      },
+      "simpleSentence": {
+        "ja": "偶々映画を見ます。",
+        "kana": "たまにえいがをみます。",
+        "th": "บางครั้งก็ดูหนัง",
+        "en": "I sometimes watch movies."
+      },
+      "contextSentence": {
+        "ja": "仕事が終わった後、偶々友達と食事に行きます。",
+        "kana": "しごとがおわったあと、たまにともだしょくじにいきます。",
+        "th": "หลังจากทำงานเสร็จ บางครั้งก็ไปกินข้าวกับเพื่อน",
+        "en": "After work, I sometimes go to eat with friends."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-14-futatabi",
+    "jlptLevel": "N3",
+    "kanji": "再び",
+    "kana": "ふたたび",
+    "romaji": "futatabi",
+    "meaningTh": "อีกครั้ง / อีกแล้ว / ซ้ำ",
+    "meaningEn": "again / once more / anew",
+    "partOfSpeech": "adverb",
+    "category": "time3",
+    "tags": ["time", "again", "once more"],
+    "hamburger": {
+      "word": {
+        "ja": "再び",
+        "kana": "ふたたび",
+        "th": "อีกครั้ง / อีกแล้ว / ซ้ำ",
+        "en": "again / once more / anew"
+      },
+      "phrase": {
+        "ja": "再び挑戦する",
+        "kana": "ふたたびちょうせんする",
+        "th": "ท้าทายอีกครั้ง",
+        "en": "challenge again"
+      },
+      "simpleSentence": {
+        "ja": "彼は再び帰りました。",
+        "kana": "かれはふたたびかえりました。",
+        "th": "เขากลับมาอีกครั้ง",
+        "en": "He returned again."
+      },
+      "contextSentence": {
+        "ja": "失敗しても、再び頑張ろう。",
+        "kana": "しっぱいしても、ふたたびがんばろう。",
+        "th": "แม้จะล้มเหลว ก็พยายามอีกครั้ง",
+        "en": "Even if you fail, try again."
+      }
+    }
+  },
+  {
+    "id": "n3-time3-15-masu-masu",
+    "jlptLevel": "N3",
+    "kanji": "ますます",
+    "kana": "ますます",
+    "romaji": "masumasu",
+    "meaningTh": "ยิ่งขึ้นไปอีก / ยิ่งกว่าเดิม / มากขึ้นเรื่อยๆ",
+    "meaningEn": "increasingly / more and more / ever more",
+    "partOfSpeech": "adverb",
+    "category": "time3",
+    "tags": ["time", "increasingly", "more and more"],
+    "hamburger": {
+      "word": {
+        "ja": "ますます",
+        "kana": "ますます",
+        "th": "ยิ่งขึ้นไปอีก / ยิ่งกว่าเดิม / มากขึ้นเรื่อยๆ",
+        "en": "increasingly / more and more / ever more"
+      },
+      "phrase": {
+        "ja": "ますます上達する",
+        "kana": "ますますじょうたつする",
+        "th": "เก่งขึ้นไปอีก",
+        "en": "improve more and more"
+      },
+      "simpleSentence": {
+        "ja": "日本語がますます上手になりました。",
+        "kana": "にほんごがますますじょうずになりました。",
+        "th": "ภาษาญี่ปุ่นเก่งขึ้นไปอีก",
+        "en": "My Japanese is getting better and better."
+      },
+      "contextSentence": {
+        "ja": "経営が難しくなって、ますます努力しなければなりません。",
+        "kana": "けいえいがむずしくくなって、ますますどりょくしなければなりません。",
+        "th": "ธุรกิจยากขึ้น ฉันต้องพยายามยิ่งขึ้นไปอีก",
+        "en": "Business is getting harder, so I must try even harder."
+      }
+    }
+  }
+]

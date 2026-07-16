@@ -1,0 +1,665 @@
+[
+  {
+    "id": "n5-guitar",
+    "jlptLevel": "N5",
+    "kanji": "ギター",
+    "kana": "ギター",
+    "romaji": "gitaa",
+    "meaningTh": "กีตาร์",
+    "meaningEn": "guitar",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "instrument",
+      "music"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ギター",
+        "kana": "ギター",
+        "th": "กีตาร์",
+        "en": "guitar"
+      },
+      "phrase": {
+        "ja": "ギターを弾く",
+        "kana": "ギターをひく",
+        "th": "ดีดกีตาร์",
+        "en": "play the guitar"
+      },
+      "simpleSentence": {
+        "ja": "私はギターを弾きます。",
+        "kana": "わたしはギターをひきます。",
+        "th": "ฉันดีดกีตาร์",
+        "en": "I play the guitar."
+      },
+      "contextSentence": {
+        "ja": "毎晩、部屋でギターを弾きます。",
+        "kana": "ばんばん、へやでギターをひきます。",
+        "th": "ทุกเย็นฉันดีดกีตาร์ในห้อง",
+        "en": "Every evening, I play the guitar in my room."
+      }
+    },
+    "audioUrl": "ギター",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "guitar",
+    "japaneseEquivalent": "ギター",
+    "examples": [
+      {
+        "ja": "私はギターを弾きます。",
+        "kana": "わたしはギターをひきます。",
+        "th": "ฉันดีดกีตาร์",
+        "en": "I play the guitar.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、部屋でギターを弾きます。",
+        "kana": "ばんばん、へやでギターをひきます。",
+        "th": "ทุกเย็นฉันดีดกีตาร์ในห้อง",
+        "en": "Every evening, I play the guitar in my room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-piano",
+    "jlptLevel": "N5",
+    "kanji": "ピアノ",
+    "kana": "ピアノ",
+    "romaji": "piano",
+    "meaningTh": "เปียโน",
+    "meaningEn": "piano",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "instrument",
+      "music"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ピアノ",
+        "kana": "ピアノ",
+        "th": "เปียโน",
+        "en": "piano"
+      },
+      "phrase": {
+        "ja": "ピアノを弾く",
+        "kana": "ピアノをひく",
+        "th": "ตีเปียโน",
+        "en": "play the piano"
+      },
+      "simpleSentence": {
+        "ja": "妹はピアノを弾きます。",
+        "kana": "いもうとはピアノをひきます。",
+        "th": "น้องสาวตีเปียโน",
+        "en": "My younger sister plays the piano."
+      },
+      "contextSentence": {
+        "ja": "子供の時、ピアノを習いました。",
+        "kana": "どものとき、ピアノをならいました。",
+        "th": "ตอนเด็กฉันเรียนเปียโน",
+        "en": "When I was a child, I learned the piano."
+      }
+    },
+    "audioUrl": "ピアノ",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "piano",
+    "japaneseEquivalent": "ピアノ",
+    "examples": [
+      {
+        "ja": "妹はピアノを弾きます。",
+        "kana": "いもうとはピアノをひきます。",
+        "th": "น้องสาวตีเปียโน",
+        "en": "My younger sister plays the piano.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の時、ピアノを習いました。",
+        "kana": "どものとき、ピアノをならいました。",
+        "th": "ตอนเด็กฉันเรียนเปียโน",
+        "en": "When I was a child, I learned the piano.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-violin",
+    "jlptLevel": "N5",
+    "kanji": "バイオリン",
+    "kana": "バイオリン",
+    "romaji": "baiorin",
+    "meaningTh": "ไวโอลิน",
+    "meaningEn": "violin",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "instrument",
+      "music"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "バイオリン",
+        "kana": "バイオリン",
+        "th": "ไวโอลิน",
+        "en": "violin"
+      },
+      "phrase": {
+        "ja": "バイオリンを弾く",
+        "kana": "バイオリンをひく",
+        "th": "สีไวโอลิน",
+        "en": "play the violin"
+      },
+      "simpleSentence": {
+        "ja": "友達はバイオリンを弾きます。",
+        "kana": "ともだちはバイオリンをひきます。",
+        "th": "เพื่อนสีไวโอลิน",
+        "en": "My friend plays the violin."
+      },
+      "contextSentence": {
+        "ja": "学校でバイオリンを習っています。",
+        "kana": "がっこうでバイオリンをならっています。",
+        "th": "ฉันกำลังเรียนสีไวโอลินที่โรงเรียน",
+        "en": "I am learning the violin at school."
+      }
+    },
+    "audioUrl": "バイオリン",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "violin",
+    "japaneseEquivalent": "バイオリン",
+    "examples": [
+      {
+        "ja": "友達はバイオリンを弾きます。",
+        "kana": "ともだちはバイオリンをひきます。",
+        "th": "เพื่อนสีไวโอลิน",
+        "en": "My friend plays the violin.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校でバイオリンを習っています。",
+        "kana": "がっこうでバイオリンをならっています。",
+        "th": "ฉันกำลังเรียนสีไวโอลินที่โรงเรียน",
+        "en": "I am learning the violin at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-uta",
+    "jlptLevel": "N5",
+    "kanji": "歌",
+    "kana": "うた",
+    "romaji": "uta",
+    "meaningTh": "เพลง / การร้องเพลง",
+    "meaningEn": "song / singing",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歌",
+        "kana": "うた",
+        "th": "เพลง / การร้องเพลง",
+        "en": "song / singing"
+      },
+      "phrase": {
+        "ja": "歌を歌う",
+        "kana": "うたをうたう",
+        "th": "ร้องเพลง",
+        "en": "sing a song"
+      },
+      "simpleSentence": {
+        "ja": "私は歌を歌います。",
+        "kana": "わたしはうたをうたいます。",
+        "th": "ฉันร้องเพลง",
+        "en": "I sing a song."
+      },
+      "contextSentence": {
+        "ja": "カラオケで好きな歌を歌いました。",
+        "kana": "カラオケですきなうたをうたいました。",
+        "th": "ฉันร้องเพลงที่ชอบที่คาราโอเกะ",
+        "en": "I sang my favorite song at karaoke."
+      }
+    },
+    "audioUrl": "うた",
+    "emoji": "🎤",
+    "source": "generated",
+    "wordEn": "song / singing",
+    "japaneseEquivalent": "歌",
+    "examples": [
+      {
+        "ja": "私は歌を歌います。",
+        "kana": "わたしはうたをうたいます。",
+        "th": "ฉันร้องเพลง",
+        "en": "I sing a song.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "カラオケで好きな歌を歌いました。",
+        "kana": "カラオケですきなうたをうたいました。",
+        "th": "ฉันร้องเพลงที่ชอบที่คาราโอเกะ",
+        "en": "I sang my favorite song at karaoke.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歌"
+    ]
+  },
+  {
+    "id": "n5-ensou",
+    "jlptLevel": "N5",
+    "kanji": "演奏",
+    "kana": "えんそう",
+    "romaji": "ensou",
+    "meaningTh": "การแสดงดนตรี",
+    "meaningEn": "musical performance",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "performance"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "演奏",
+        "kana": "えんそう",
+        "th": "การแสดงดนตรี",
+        "en": "musical performance"
+      },
+      "phrase": {
+        "ja": "演奏する",
+        "kana": "えんそうする",
+        "th": "แสดงดนตรี / เล่นดนตรี",
+        "en": "perform music"
+      },
+      "simpleSentence": {
+        "ja": "彼は演奏します。",
+        "kana": "かれはえんそうします。",
+        "th": "เขาแสดงดนตรี",
+        "en": "He performs music."
+      },
+      "contextSentence": {
+        "ja": "日曜日に公園で演奏しました。",
+        "kana": "にちようびにこうえんでえんそうしました。",
+        "th": "เมื่อวันอาทิตย์ฉันแสดงดนตรีที่สวนสาธารณะ",
+        "en": "I performed music in the park on Sunday."
+      }
+    },
+    "audioUrl": "えんそう",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "musical performance",
+    "japaneseEquivalent": "演奏",
+    "examples": [
+      {
+        "ja": "彼は演奏します。",
+        "kana": "かれはえんそうします。",
+        "th": "เขาแสดงดนตรี",
+        "en": "He performs music.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日に公園で演奏しました。",
+        "kana": "にちようびにこうえんでえんそうしました。",
+        "th": "เมื่อวันอาทิตย์ฉันแสดงดนตรีที่สวนสาธารณะ",
+        "en": "I performed music in the park on Sunday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "演",
+      "奏"
+    ]
+  },
+  {
+    "id": "n5-kashi",
+    "jlptLevel": "N5",
+    "kanji": "歌詞",
+    "kana": "かし",
+    "romaji": "kashi",
+    "meaningTh": "เนื้อเพลง",
+    "meaningEn": "lyrics",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "language"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歌詞",
+        "kana": "かし",
+        "th": "เนื้อเพลง",
+        "en": "lyrics"
+      },
+      "phrase": {
+        "ja": "歌詞を読む",
+        "kana": "かしをよむ",
+        "th": "อ่านเนื้อเพลง",
+        "en": "read lyrics"
+      },
+      "simpleSentence": {
+        "ja": "私は歌詞を読みます。",
+        "kana": "わたしはかしをよみます。",
+        "th": "ฉันอ่านเนื้อเพลง",
+        "en": "I read lyrics."
+      },
+      "contextSentence": {
+        "ja": "この歌の歌詞はとてもいいです。",
+        "kana": "このうたのかしはとてもいいです。",
+        "th": "เนื้อเพลงเพลงนี้ดีมาก",
+        "en": "The lyrics of this song are very good."
+      }
+    },
+    "audioUrl": "かし",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "lyrics",
+    "japaneseEquivalent": "歌詞",
+    "examples": [
+      {
+        "ja": "私は歌詞を読みます。",
+        "kana": "わたしはかしをよみます。",
+        "th": "ฉันอ่านเนื้อเพลง",
+        "en": "I read lyrics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この歌の歌詞はとてもいいです。",
+        "kana": "このうたのかしはとてもいいです。",
+        "th": "เนื้อเพลงเพลงนี้ดีมาก",
+        "en": "The lyrics of this song are very good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歌",
+      "詞"
+    ]
+  },
+  {
+    "id": "n5-oto",
+    "jlptLevel": "N5",
+    "kanji": "音",
+    "kana": "おと",
+    "romaji": "oto",
+    "meaningTh": "เสียง",
+    "meaningEn": "sound",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "音",
+        "kana": "おと",
+        "th": "เสียง",
+        "en": "sound"
+      },
+      "phrase": {
+        "ja": "音を聞く",
+        "kana": "おとをきく",
+        "th": "ฟังเสียง",
+        "en": "listen to a sound"
+      },
+      "simpleSentence": {
+        "ja": "ピアノの音を聞きます。",
+        "kana": "ピアノのおとききます。",
+        "th": "ฉันฟังเสียงเปียโน",
+        "en": "I listen to the sound of the piano."
+      },
+      "contextSentence": {
+        "ja": "窓の外で鳥の音がします。",
+        "kana": "まどのそととりのおとがします。",
+        "th": "มีเสียงนอกหน้าต่างดังมาจากนก",
+        "en": "I hear the sound of birds outside the window."
+      }
+    },
+    "audioUrl": "おと",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "sound",
+    "japaneseEquivalent": "音",
+    "examples": [
+      {
+        "ja": "ピアノの音を聞きます。",
+        "kana": "ピアノのおとききます。",
+        "th": "ฉันฟังเสียงเปียโน",
+        "en": "I listen to the sound of the piano.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "窓の外で鳥の音がします。",
+        "kana": "まどのそととりのおとがします。",
+        "th": "มีเสียงนอกหน้าต่างดังมาจากนก",
+        "en": "I hear the sound of birds outside the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "音"
+    ]
+  },
+  {
+    "id": "n5-neiro",
+    "jlptLevel": "N5",
+    "kanji": "音色",
+    "kana": "ねいろ",
+    "romaji": "neiro",
+    "meaningTh": "ท่วงทำนอง / เสียง (ของเครื่องดนตรี)",
+    "meaningEn": "tone / timbre",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "音色",
+        "kana": "ねいろ",
+        "th": "ท่วงทำนอง / เสียง (ของเครื่องดนตรี)",
+        "en": "tone / timbre"
+      },
+      "phrase": {
+        "ja": "きれいな音色",
+        "kana": "きれいなねいろ",
+        "th": "เสียงที่ไพเราะ",
+        "en": "beautiful tone"
+      },
+      "simpleSentence": {
+        "ja": "バイオリンの音色はきれいです。",
+        "kana": "バイオリンのねいろはきれいです。",
+        "th": "เสียงไวโอลินไพเราะมาก",
+        "en": "The tone of the violin is beautiful."
+      },
+      "contextSentence": {
+        "ja": "彼女のギターの音色が好きです。",
+        "kana": "かのじょのギターのねいろがすきです。",
+        "th": "ฉันชอบเสียงกีตาร์ของเธอ",
+        "en": "I like the tone of her guitar."
+      }
+    },
+    "audioUrl": "ねいろ",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "tone / timbre",
+    "japaneseEquivalent": "音色",
+    "examples": [
+      {
+        "ja": "バイオリンの音色はきれいです。",
+        "kana": "バイオリンのねいろはきれいです。",
+        "th": "เสียงไวโอลินไพเราะมาก",
+        "en": "The tone of the violin is beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼女のギターの音色が好きです。",
+        "kana": "かのじょのギターのねいろがすきです。",
+        "th": "ฉันชอบเสียงกีตาร์ของเธอ",
+        "en": "I like the tone of her guitar.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "音",
+      "色"
+    ]
+  },
+  {
+    "id": "n5-rhythm",
+    "jlptLevel": "N5",
+    "kanji": "リズム",
+    "kana": "リズム",
+    "rizumu": "rizumu",
+    "meaningTh": "จังหวะ",
+    "meaningEn": "rhythm",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "リズム",
+        "kana": "リズム",
+        "th": "จังหวะ",
+        "en": "rhythm"
+      },
+      "phrase": {
+        "ja": "リズムに合う",
+        "kana": "リズムにあう",
+        "th": "เข้ากับจังหวะ",
+        "en": "match the rhythm"
+      },
+      "simpleSentence": {
+        "ja": "この歌のリズムはいいです。",
+        "kana": "このうたのリズムはいいです。",
+        "th": "จังหวะเพลงนี้ดี",
+        "en": "The rhythm of this song is good."
+      },
+      "contextSentence": {
+        "ja": "音楽を聞いて、リズムを取ります。",
+        "kana": "おんがくをきいて、リズムをとります。",
+        "th": "ฉันฟังเพลงแล้วตามจังหวะ",
+        "en": "I listen to music and keep the rhythm."
+      }
+    },
+    "audioUrl": "リズム",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "rhythm",
+    "japaneseEquivalent": "リズム",
+    "examples": [
+      {
+        "ja": "この歌のリズムはいいです。",
+        "kana": "このうたのリズムはいいです。",
+        "th": "จังหวะเพลงนี้ดี",
+        "en": "The rhythm of this song is good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "音楽を聞いて、リズムを取ります。",
+        "kana": "おんがくをきいて、リズムをとります。",
+        "th": "ฉันฟังเพลงแล้วตามจังหวะ",
+        "en": "I listen to music and keep the rhythm.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-dance",
+    "jlptLevel": "N5",
+    "kanji": "ダンス",
+    "kana": "ダンス",
+    "romaji": "dansu",
+    "meaningTh": "เต้นรำ / การเต้น",
+    "meaningEn": "dance / dancing",
+    "partOfSpeech": "noun",
+    "category": "music",
+    "tags": [
+      "music",
+      "activity"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ダンス",
+        "kana": "ダンス",
+        "th": "เต้นรำ / การเต้น",
+        "en": "dance / dancing"
+      },
+      "phrase": {
+        "ja": "ダンスをする",
+        "kana": "ダンスをする",
+        "th": "เต้นรำ",
+        "en": "dance"
+      },
+      "simpleSentence": {
+        "ja": "私はダンスをします。",
+        "kana": "わたしはダンスをします。",
+        "th": "ฉันเต้นรำ",
+        "en": "I dance."
+      },
+      "contextSentence": {
+        "ja": "パーティーで友達とダンスをしました。",
+        "kana": "パーティーでともだちとダンスをしました。",
+        "th": "ฉันเต้นรำกับเพื่อนที่ปาร์ตี้",
+        "en": "I danced with my friend at the party."
+      }
+    },
+    "audioUrl": "ダンス",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "dance / dancing",
+    "japaneseEquivalent": "ダンス",
+    "examples": [
+      {
+        "ja": "私はダンスをします。",
+        "kana": "わたしはダンスをします。",
+        "th": "ฉันเต้นรำ",
+        "en": "I dance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "パーティーで友達とダンスをしました。",
+        "kana": "パーティーでともだちとダンスをしました。",
+        "th": "ฉันเต้นรำกับเพื่อนที่ปาร์ตี้",
+        "en": "I danced with my friend at the party.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

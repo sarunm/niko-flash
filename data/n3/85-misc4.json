@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-neko",
+    "jlptLevel": "N3",
+    "kanji": "猫",
+    "kana": "ねこ",
+    "romaji": "neko",
+    "meaningTh": "แมว",
+    "meaningEn": "cat",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animals", "pets", "nature", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "猫",
+        "kana": "ねこ",
+        "th": "แมว",
+        "en": "cat"
+      },
+      "phrase": {
+        "ja": "猫が好き",
+        "kana": "ねこがすき",
+        "th": "ชอบแมว",
+        "en": "like cats"
+      },
+      "simpleSentence": {
+        "ja": "私は猫が好きです。",
+        "kana": "わたしはねこがすきです。",
+        "th": "ฉันชอบแมว",
+        "en": "I like cats."
+      },
+      "contextSentence": {
+        "ja": "昔々、小さな村に白い猫がいました。",
+        "kana": "むかしむかし、ちいさなむらにしろいねこがいました。",
+        "th": "กาลครั้งหนึ่งในหมู่บ้านเล็กๆ มีแมวขาวตัวหนึ่ง",
+        "en": "Once upon a time, there was a white cat in a small village."
+      }
+    },
+    "audioUrl": "ねこ",
+    "emoji": "🐱",
+    "source": "generated",
+    "wordEn": "cat",
+    "japaneseEquivalent": "猫",
+    "examples": [
+      {
+        "ja": "私は猫が好きです。",
+        "kana": "わたしはねこがすきです。",
+        "th": "ฉันชอบแมว",
+        "en": "I like cats.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昔々、小さな村に白い猫がいました。",
+        "kana": "むかしむかし、ちいさなむらにしろいねこがいました。",
+        "th": "กาลครั้งหนึ่งในหมู่บ้านเล็กๆ มีแมวขาวตัวหนึ่ง",
+        "en": "Once upon a time, there was a white cat in a small village.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["猫"]
+  },
+  {
+    "id": "n3-inu",
+    "jlptLevel": "N3",
+    "kanji": "犬",
+    "kana": "いぬ",
+    "romaji": "inu",
+    "meaningTh": "สุนัข",
+    "meaningEn": "dog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animals", "pets", "nature", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "犬",
+        "kana": "いぬ",
+        "th": "สุนัข",
+        "en": "dog"
+      },
+      "phrase": {
+        "ja": "犬を飼う",
+        "kana": "いぬをかう",
+        "th": "เลี้ยงสุนัข",
+        "en": "keep a dog"
+      },
+      "simpleSentence": {
+        "ja": "隣の家では大きな犬を飼っています。",
+        "kana": "となりのいえではおおきないぬをかっています。",
+        "th": "บ้านข้างๆ เลี้ยงสุนัขตัวใหญ่",
+        "en": "The house next door keeps a big dog."
+      },
+      "contextSentence": {
+        "ja": "公園で犬に餌をやるのは禁止されています。",
+        "kana": "こうえんでいぬにえさをやるのはきんしされています。",
+        "th": "ห้ามให้อาหารสุนัขในสวนสาธารณะ",
+        "en": "Feeding dogs in the park is prohibited."
+      }
+    },
+    "audioUrl": "いぬ",
+    "emoji": "🐕",
+    "source": "generated",
+    "wordEn": "dog",
+    "japaneseEquivalent": "犬",
+    "examples": [
+      {
+        "ja": "隣の家では大きな犬を飼っています。",
+        "kana": "となりのいえではおおきないぬをかっています。",
+        "th": "บ้านข้างๆ เลี้ยงสุนัขตัวใหญ่",
+        "en": "The house next door keeps a big dog.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園で犬に餌をやるのは禁止されています。",
+        "kana": "こうえんでいぬにえさをやるのはきんしされています。",
+        "th": "ห้ามให้อาหารสุนัขในสวนสาธารณะ",
+        "en": "Feeding dogs in the park is prohibited.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["犬"]
+  },
+  {
+    "id": "n3-hana",
+    "jlptLevel": "N3",
+    "kanji": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "ดอกไม้",
+    "meaningEn": "flower",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plants", "seasons", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "花",
+        "kana": "はな",
+        "th": "ดอกไม้",
+        "en": "flower"
+      },
+      "phrase": {
+        "ja": "花が咲く",
+        "kana": "はながさく",
+        "th": "ดอกไม้บาน",
+        "en": "flowers bloom"
+      },
+      "simpleSentence": {
+        "ja": "春になると、たくさんの花が咲きます。",
+        "kana": "はるになると、たくさんのはながさきます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ดอกไม้หลายดอกก็บาน",
+        "en": "When spring comes, many flowers bloom."
+      },
+      "contextSentence": {
+        "ja": "母の日に、母に花をプレゼントしました。",
+        "kana": "ははのひにははにはなをぷれぜんとしました。",
+        "th": "วันแม่ ฉันให้ดอกไม้แม่เป็นของขวัญ",
+        "en": "On Mother's Day, I gave flowers to my mother."
+      }
+    },
+    "audioUrl": "はな",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "flower",
+    "japaneseEquivalent": "花",
+    "examples": [
+      {
+        "ja": "春になると、たくさんの花が咲きます。",
+        "kana": "はるになると、たくさんのはながさきます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ดอกไม้หลายดอกก็บาน",
+        "en": "When spring comes, many flowers bloom.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母の日に、母に花をプレゼントしました。",
+        "kana": "ははのひにははにはなをぷれぜんとしました。",
+        "th": "วันแม่ ฉันให้ดอกไม้แม่เป็นของขวัญ",
+        "en": "On Mother's Day, I gave flowers to my mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["花"]
+  },
+  {
+    "id": "n3-ki",
+    "jlptLevel": "N3",
+    "kanji": "木",
+    "kana": "き",
+    "romaji": "ki",
+    "meaningTh": "ต้นไม้",
+    "meaningEn": "tree",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plants", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "木",
+        "kana": "き",
+        "th": "ต้นไม้",
+        "en": "tree"
+      },
+      "phrase": {
+        "ja": "木を植える",
+        "kana": "きをうえる",
+        "th": "ปลูกต้นไม้",
+        "en": "plant a tree"
+      },
+      "simpleSentence": {
+        "ja": "庭に大きな木があります。",
+        "kana": "にわにおおきなきがあります。",
+        "th": "มีต้นไม้ใหญ่ในสวน",
+        "en": "There is a big tree in the garden."
+      },
+      "contextSentence": {
+        "ja": "台風で庭の木が倒れてしまいました。",
+        "kana": "たいふうでにわのきがたおれてしまいました。",
+        "th": "ต้นไม้ในสวนล้มลงเพราะพายุไต้ฝุ่น",
+        "en": "The tree in the garden fell down due to the typhoon."
+      }
+    },
+    "audioUrl": "き",
+    "emoji": "🌳",
+    "source": "generated",
+    "wordEn": "tree",
+    "japaneseEquivalent": "木",
+    "examples": [
+      {
+        "ja": "庭に大きな木があります。",
+        "kana": "にわにおおきなきがあります。",
+        "th": "มีต้นไม้ใหญ่ในสวน",
+        "en": "There is a big tree in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "台風で庭の木が倒れてしまいました。",
+        "kana": "たいふうでにわのきがたおれてしまいました。",
+        "th": "ต้นไม้ในสวนล้มลงเพราะพายุไต้ฝุ่น",
+        "en": "The tree in the garden fell down due to the typhoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["木"]
+  },
+  {
+    "id": "n3-umi",
+    "jlptLevel": "N3",
+    "kanji": "海",
+    "kana": "うみ",
+    "romaji": "umi",
+    "meaningTh": "ทะเล",
+    "meaningEn": "sea",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "water", "travel", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "海",
+        "kana": "うみ",
+        "th": "ทะเล",
+        "en": "sea"
+      },
+      "phrase": {
+        "ja": "海に行く",
+        "kana": "うみにいく",
+        "th": "ไปทะเล",
+        "en": "go to the sea"
+      },
+      "simpleSentence": {
+        "ja": "夏休みに海に行きました。",
+        "kana": "なつやすみにうみにいきました。",
+        "th": "ในวันหยุดฤดูร้อนฉันไปทะเล",
+        "en": "I went to the sea during summer vacation."
+      },
+      "contextSentence": {
+        "ja": "沖縄の海はとてもきれいです。",
+        "kana": "おきなわのうみはとてもきれいです。",
+        "th": "ทะเลที่โอกินาวาสวยมาก",
+        "en": "The sea in Okinawa is very beautiful."
+      }
+    },
+    "audioUrl": "うみ",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "sea",
+    "japaneseEquivalent": "海",
+    "examples": [
+      {
+        "ja": "夏休みに海に行きました。",
+        "kana": "なつやすみにうみにいきました。",
+        "th": "ในวันหยุดฤดูร้อนฉันไปทะเล",
+        "en": "I went to the sea during summer vacation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "沖縄の海はとてもきれいです。",
+        "kana": "おきなわのうみはとてもきれいです。",
+        "th": "ทะเลที่โอกินาวาสวยมาก",
+        "en": "The sea in Okinawa is very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["海"]
+  },
+  {
+    "id": "n3-yama",
+    "jlptLevel": "N3",
+    "kanji": "山",
+    "kana": "やま",
+    "romaji": "yama",
+    "meaningTh": "ภูเขา",
+    "meaningEn": "mountain",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "travel", "outdoor", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "山",
+        "kana": "やま",
+        "th": "ภูเขา",
+        "en": "mountain"
+      },
+      "phrase": {
+        "ja": "山に登る",
+        "kana": "やまにのぼる",
+        "th": "ปีนภูเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "来年、富士山に登りたいです。",
+        "kana": "らいねん、ふじさんにのぼりたいです。",
+        "th": "ปีหน้าอยากปีนภูเขาไฟญี่ปุ่น",
+        "en": "I want to climb Mt. Fuji next year."
+      },
+      "contextSentence": {
+        "ja": "山の空気は新鮮で気持ちがいいです。",
+        "kana": "やまのくうきはしんせんできもちがいいです。",
+        "th": "อากาศบนภูเขาสดชื่นและรู้สึกดี",
+        "en": "The air in the mountains is fresh and feels good."
+      }
+    },
+    "audioUrl": "やま",
+    "emoji": "⛰️",
+    "source": "generated",
+    "wordEn": "mountain",
+    "japaneseEquivalent": "山",
+    "examples": [
+      {
+        "ja": "来年、富士山に登りたいです。",
+        "kana": "らいねん、ふじさんにのぼりたいです。",
+        "th": "ปีหน้าอยากปีนภูเขาไฟญี่ปุ่น",
+        "en": "I want to climb Mt. Fuji next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "山の空気は新鮮で気持ちがいいです。",
+        "kana": "やまのくうきはしんせんできもちがいいです。",
+        "th": "อากาศบนภูเขาสดชื่นและรู้สึกดี",
+        "en": "The air in the mountains is fresh and feels good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["山"]
+  },
+  {
+    "id": "n3-ame",
+    "jlptLevel": "N3",
+    "kanji": "雨",
+    "kana": "あめ",
+    "romaji": "ame",
+    "meaningTh": "ฝน",
+    "meaningEn": "rain",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "nature", "seasons", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "雨",
+        "kana": "あめ",
+        "th": "ฝน",
+        "en": "rain"
+      },
+      "phrase": {
+        "ja": "雨が降る",
+        "kana": "あめがふる",
+        "th": "ฝนตก",
+        "en": "it rains"
+      },
+      "simpleSentence": {
+        "ja": "今日は雨が降っています。",
+        "kana": "きょうはあめがふっています。",
+        "th": "วันนี้ฝนกำลังตก",
+        "en": "It is raining today."
+      },
+      "contextSentence": {
+        "ja": "雨の日は家で本を読むことが多いです。",
+        "kana": "あめのひはほんをよむことがおおいです。",
+        "th": "วันที่ฝนตกฉันมักจะอ่านหนังสือที่บ้าน",
+        "en": "On rainy days, I often read books at home."
+      }
+    },
+    "audioUrl": "あめ",
+    "emoji": "🌧️",
+    "source": "generated",
+    "wordEn": "rain",
+    "japaneseEquivalent": "雨",
+    "examples": [
+      {
+        "ja": "今日は雨が降っています。",
+        "kana": "きょうはあめがふっています。",
+        "th": "วันนี้ฝนกำลังตก",
+        "en": "It is raining today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日は家で本を読むことが多いです。",
+        "kana": "あめのひはほんをよむことがおおいです。",
+        "th": "วันที่ฝนตกฉันมักจะอ่านหนังสือที่บ้าน",
+        "en": "On rainy days, I often read books at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雨"]
+  },
+  {
+    "id": "n3-yuki",
+    "jlptLevel": "N3",
+    "kanji": "雪",
+    "kana": "ゆき",
+    "romaji": "yuki",
+    "meaningTh": "หิมะ",
+    "meaningEn": "snow",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "nature", "winter", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "雪",
+        "kana": "ゆき",
+        "th": "หิมะ",
+        "en": "snow"
+      },
+      "phrase": {
+        "ja": "雪が積もる",
+        "kana": "ゆきがつもる",
+        "th": "หิมะสะสม",
+        "en": "snow accumulates"
+      },
+      "simpleSentence": {
+        "ja": "昨夜、雪が降りました。",
+        "kana": "さくゆう、ゆきがふりました。",
+        "th": "เมื่อคืนหิมะตก",
+        "en": "It snowed last night."
+      },
+      "contextSentence": {
+        "ja": "北海道では冬になると雪がたくさん降ります。",
+        "kana": "ほっかいどうではふゆになるとゆきがたくさんふります。",
+        "th": "ในฮอกไกโดเมื่อฤดูหนาวมาถึงหิมะจะตกมาก",
+        "en": "In Hokkaido, it snows a lot when winter comes."
+      }
+    },
+    "audioUrl": "ゆき",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "snow",
+    "japaneseEquivalent": "雪",
+    "examples": [
+      {
+        "ja": "昨夜、雪が降りました。",
+        "kana": "さくゆう、ゆきがふりました。",
+        "th": "เมื่อคืนหิมะตก",
+        "en": "It snowed last night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "北海道では冬になると雪がたくさん降ります。",
+        "kana": "ほっかいどうではふゆになるとゆきがたくさんふります。",
+        "th": "ในฮอกไกโดเมื่อฤดูหนาวมาถึงหิมะจะตกมาก",
+        "en": "In Hokkaido, it snows a lot when winter comes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雪"]
+  },
+  {
+    "id": "n3-kaze",
+    "jlptLevel": "N3",
+    "kanji": "風",
+    "kana": "かぜ",
+    "romaji": "kaze",
+    "meaningTh": "ลม",
+    "meaningEn": "wind",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "nature", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "風",
+        "kana": "かぜ",
+        "th": "ลม",
+        "en": "wind"
+      },
+      "phrase": {
+        "ja": "風が吹く",
+        "kana": "かぜがふく",
+        "th": "ลมพัด",
+        "en": "wind blows"
+      },
+      "simpleSentence": {
+        "ja": "今日は風が強いです。",
+        "kana": "きょうはかぜがつよいです。",
+        "th": "วันนี้ลมแรง",
+        "en": "The wind is strong today."
+      },
+      "contextSentence": {
+        "ja": "秋の風は涼しくて気持ちがいいです。",
+        "kana": "あきのかぜはすずしくてきもちがいいです。",
+        "th": "ลมฤดูใบไม้ร่วงเย็นสบายและรู้สึกดี",
+        "en": "The autumn wind is cool and feels good."
+      }
+    },
+    "audioUrl": "かぜ",
+    "emoji": "💨",
+    "source": "generated",
+    "wordEn": "wind",
+    "japaneseEquivalent": "風",
+    "examples": [
+      {
+        "ja": "今日は風が強いです。",
+        "kana": "きょうはかぜがつよいです。",
+        "th": "วันนี้ลมแรง",
+        "en": "The wind is strong today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋の風は涼しくて気持ちがいいです。",
+        "kana": "あきのかぜはすずしくてきもちがいいです。",
+        "th": "ลมฤดูใบไม้ร่วงเย็นสบายและรู้สึกดี",
+        "en": "The autumn wind is cool and feels good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["風"]
+  },
+  {
+    "id": "n3-sora",
+    "jlptLevel": "N3",
+    "kanji": "空",
+    "kana": "そら",
+    "romaji": "sora",
+    "meaningTh": "ท้องฟ้า",
+    "meaningEn": "sky",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "空",
+        "kana": "そら",
+        "th": "ท้องฟ้า",
+        "en": "sky"
+      },
+      "phrase": {
+        "ja": "空を見上げる",
+        "kana": "そらをみあげる",
+        "th": "มองขึ้นไปบนท้องฟ้า",
+        "en": "look up at the sky"
+      },
+      "simpleSentence": {
+        "ja": "空がとてもきれいです。",
+        "kana": "そらがとてもきれいです。",
+        "th": "ท้องฟ้าสวยมาก",
+        "en": "The sky is very beautiful."
+      },
+      "contextSentence": {
+        "ja": "雨が上がって、空に虹が出ました。",
+        "kana": "あめがあがって、そらににじがでました。",
+        "th": "ฝนหยุดตกแล้ว มีรุ้งปรากฏบนท้องฟ้า",
+        "en": "The rain stopped and a rainbow appeared in the sky."
+      }
+    },
+    "audioUrl": "そら",
+    "emoji": "☁️",
+    "source": "generated",
+    "wordEn": "sky",
+    "japaneseEquivalent": "空",
+    "examples": [
+      {
+        "ja": "空がとてもきれいです。",
+        "kana": "そらがとてもきれいです。",
+        "th": "ท้องฟ้าสวยมาก",
+        "en": "The sky is very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨が上がって、空に虹が出ました。",
+        "kana": "あめがあがって、そらににじがでました。",
+        "th": "ฝนหยุดตกแล้ว มีรุ้งปรากฏบนท้องฟ้า",
+        "en": "The rain stopped and a rainbow appeared in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["空"]
+  },
+  {
+    "id": "n3-hoshi",
+    "jlptLevel": "N3",
+    "kanji": "星",
+    "kana": "ほし",
+    "romaji": "hoshi",
+    "meaningTh": "ดาว",
+    "meaningEn": "star",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "space", "night", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "星",
+        "kana": "ほし",
+        "th": "ดาว",
+        "en": "star"
+      },
+      "phrase": {
+        "ja": "星が光る",
+        "kana": "ほしがひかる",
+        "th": "ดาวระยิบระยับ",
+        "en": "stars shine"
+      },
+      "simpleSentence": {
+        "ja": "夜空に星がたくさん見えます。",
+        "kana": "よぞらにほしがたくさんみえます。",
+        "th": "บนท้องฟ้ายามค่ำคืนมองเห็นดาวหลายดวง",
+        "en": "Many stars are visible in the night sky."
+      },
+      "contextSentence": {
+        "ja": "都会ではなかなか星が見えません。",
+        "kana": "とかいではなかなかほしがみえません。",
+        "th": "ในเมืองใหญ่มองเห็นดาวยาก",
+        "en": "In the city, it's hard to see stars."
+      }
+    },
+    "audioUrl": "ほし",
+    "emoji": "⭐",
+    "source": "generated",
+    "wordEn": "star",
+    "japaneseEquivalent": "星",
+    "examples": [
+      {
+        "ja": "夜空に星がたくさん見えます。",
+        "kana": "よぞらにほしがたくさんみえます。",
+        "th": "บนท้องฟ้ายามค่ำคืนมองเห็นดาวหลายดวง",
+        "en": "Many stars are visible in the night sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "都会ではなかなか星が見えません。",
+        "kana": "とかいではなかなかほしがみえません。",
+        "th": "ในเมืองใหญ่มองเห็นดาวยาก",
+        "en": "In the city, it's hard to see stars.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["星"]
+  },
+  {
+    "id": "n3-tsuki",
+    "jlptLevel": "N3",
+    "kanji": "月",
+    "kana": "つき",
+    "romaji": "tsuki",
+    "meaningTh": "ดวงจันทร์",
+    "meaningEn": "moon",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "space", "night", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "月",
+        "kana": "つき",
+        "th": "ดวงจันทร์",
+        "en": "moon"
+      },
+      "phrase": {
+        "ja": "月が出る",
+        "kana": "つきがでる",
+        "th": "ดวงจันทร์ขึ้น",
+        "en": "the moon comes out"
+      },
+      "simpleSentence": {
+        "ja": "今夜の月はとても明るいです。",
+        "kana": "こんやのつきはとてもあかるいです。",
+        "th": "ดวงจันทร์คืนนี้สว่างมาก",
+        "en": "Tonight's moon is very bright."
+      },
+      "contextSentence": {
+        "ja": "満月の夜はロマンチックですね。",
+        "kana": "まんげつのよるはろまんちっくですね。",
+        "th": "คืนพระจันทร์เต็มดวงโรแมนติกจังเลย",
+        "en": "A full moon night is romantic, isn't it."
+      }
+    },
+    "audioUrl": "つき",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "moon",
+    "japaneseEquivalent": "月",
+    "examples": [
+      {
+        "ja": "今夜の月はとても明るいです。",
+        "kana": "こんやのつきはとてもあかるいです。",
+        "th": "ดวงจันทร์คืนนี้สว่างมาก",
+        "en": "Tonight's moon is very bright.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "満月の夜はロマンチックですね。",
+        "kana": "まんげつのよるはろまんちっくですね。",
+        "th": "คืนพระจันทร์เต็มดวงโรแมนติกจังเลย",
+        "en": "A full moon night is romantic, isn't it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["月"]
+  },
+  {
+    "id": "n3-taiyou",
+    "jlptLevel": "N3",
+    "kanji": "太陽",
+    "kana": "たいよう",
+    "romaji": "taiyou",
+    "meaningTh": "ดวงอาทิตย์",
+    "meaningEn": "sun",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "space", "weather", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "太陽",
+        "kana": "たいよう",
+        "th": "ดวงอาทิตย์",
+        "en": "sun"
+      },
+      "phrase": {
+        "ja": "太陽が昇る",
+        "kana": "たいようがのぼる",
+        "th": "ดวงอาทิตย์ขึ้น",
+        "en": "the sun rises"
+      },
+      "simpleSentence": {
+        "ja": "太陽が東から昇ります。",
+        "kana": "たいようがひがしからのぼります。",
+        "th": "ดวงอาทิตย์ขึ้นจากทิศตะวันออก",
+        "en": "The sun rises in the east."
+      },
+      "contextSentence": {
+        "ja": "夏は太陽が強くて暑いです。",
+        "kana": "なつはたいようがつよくてあついです。",
+        "th": "ฤดูร้อนดวงอาทิตย์แรงและร้อน",
+        "en": "In summer, the sun is strong and it's hot."
+      }
+    },
+    "audioUrl": "たいよう",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "sun",
+    "japaneseEquivalent": "太陽",
+    "examples": [
+      {
+        "ja": "太陽が東から昇ります。",
+        "kana": "たいようがひがしからのぼります。",
+        "th": "ดวงอาทิตย์ขึ้นจากทิศตะวันออก",
+        "en": "The sun rises in the east.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は太陽が強くて暑いです。",
+        "kana": "なつはたいようがつよくてあついです。",
+        "th": "ฤดูร้อนดวงอาทิตย์แรงและร้อน",
+        "en": "In summer, the sun is strong and it's hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["太", "陽"]
+  },
+  {
+    "id": "n3-kawa",
+    "jlptLevel": "N3",
+    "kanji": "川",
+    "kana": "かわ",
+    "romaji": "kawa",
+    "meaningTh": "แม่น้ำ",
+    "meaningEn": "river",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "water", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "川",
+        "kana": "かわ",
+        "th": "แม่น้ำ",
+        "en": "river"
+      },
+      "phrase": {
+        "ja": "川で泳ぐ",
+        "kana": "かわでおよぐ",
+        "th": "ว่ายน้ำในแม่น้ำ",
+        "en": "swim in the river"
+      },
+      "simpleSentence": {
+        "ja": "この川はとてもきれいです。",
+        "kana": "このかわはとてもきれいです。",
+        "th": "แม่น้ำนี้สวยมาก",
+        "en": "This river is very beautiful."
+      },
+      "contextSentence": {
+        "ja": "子供の頃、よく川で泳ぎました。",
+        "kana": "こどものころ、よくかわでおよぎました。",
+        "th": "ตอนเด็ก ฉันว่ายน้ำในแม่น้ำบ่อยๆ",
+        "en": "When I was a child, I often swam in the river."
+      }
+    },
+    "audioUrl": "かわ",
+    "emoji": "🏞️",
+    "source": "generated",
+    "wordEn": "river",
+    "japaneseEquivalent": "川",
+    "examples": [
+      {
+        "ja": "この川はとてもきれいです。",
+        "kana": "このかわはとてもきれいです。",
+        "th": "แม่น้ำนี้สวยมาก",
+        "en": "This river is very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の頃、よく川で泳ぎました。",
+        "kana": "こどものころ、よくかわでおよぎました。",
+        "th": "ตอนเด็ก ฉันว่ายน้ำในแม่น้ำบ่อยๆ",
+        "en": "When I was a child, I often swam in the river.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["川"]
+  },
+  {
+    "id": "n3-mori",
+    "jlptLevel": "N3",
+    "kanji": "森",
+    "kana": "もり",
+    "romaji": "mori",
+    "meaningTh": "ป่า",
+    "meaningEn": "forest",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "plants", "outdoor", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "森",
+        "kana": "もり",
+        "th": "ป่า",
+        "en": "forest"
+      },
+      "phrase": {
+        "ja": "森を散歩する",
+        "kana": "もりをさんぽする",
+        "th": "เดินเล่นในป่า",
+        "en": "walk in the forest"
+      },
+      "simpleSentence": {
+        "ja": "この森にはいろいろな動物がいます。",
+        "kana": "このもりにはいろいろなどうぶつがいます。",
+        "th": "ในป่านี้มีสัตว์หลากหลายชนิด",
+        "en": "There are various animals in this forest."
+      },
+      "contextSentence": {
+        "ja": "森の中は静かで、鳥の声が聞こえます。",
+        "kana": "もりのなかはしずかで、とりのこえがきこえます。",
+        "th": "ในป่าเงียบและได้ยินเสียงนก",
+        "en": "It's quiet in the forest and you can hear birds singing."
+      }
+    },
+    "audioUrl": "もり",
+    "emoji": "🌲",
+    "source": "generated",
+    "wordEn": "forest",
+    "japaneseEquivalent": "森",
+    "examples": [
+      {
+        "ja": "この森にはいろいろな動物がいます。",
+        "kana": "このもりにはいろいろなどうぶつがいます。",
+        "th": "ในป่านี้มีสัตว์หลากหลายชนิด",
+        "en": "There are various animals in this forest.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "森の中は静かで、鳥の声が聞こえます。",
+        "kana": "もりのなかはしずかで、とりのこえがきこえます。",
+        "th": "ในป่าเงียบและได้ยินเสียงนก",
+        "en": "It's quiet in the forest and you can hear birds singing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["森"]
+  }
+]

@@ -1,0 +1,807 @@
+[
+  {
+    "id": "n5-actions5-warau",
+    "jlptLevel": "N5",
+    "kanji": "笑う",
+    "kana": "わらう",
+    "romaji": "warau",
+    "meaningTh": "หัวเราะ",
+    "meaningEn": "laugh",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "emotion",
+      "conversation",
+      "expression"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "笑う",
+        "kana": "わらう",
+        "th": "หัวเราะ",
+        "en": "laugh"
+      },
+      "phrase": {
+        "ja": "友達と笑う",
+        "kana": "ともだちとわらう",
+        "th": "หัวเราะกับเพื่อน",
+        "en": "laugh with friends"
+      },
+      "simpleSentence": {
+        "ja": "一緒に笑いました。",
+        "kana": "いっしょにわらいました。",
+        "th": "เราหัวเราะด้วยกัน",
+        "en": "We laughed together."
+      },
+      "contextSentence": {
+        "ja": "おばあちゃんの話を聞いて、笑いました。",
+        "kana": "おばあちゃんのはなしをきいて、わらいました。",
+        "th": "ฉันฟังเรื่องราวของคุณยายแล้วหัวเราะ",
+        "en": "I listened to my grandma's story and laughed."
+      }
+    },
+    "audioUrl": "わらう",
+    "emoji": "😆",
+    "source": "generated",
+    "wordEn": "laugh",
+    "japaneseEquivalent": "笑う",
+    "examples": [
+      {
+        "ja": "一緒に笑いました。",
+        "kana": "いっしょにわらいました。",
+        "th": "เราหัวเราะด้วยกัน",
+        "en": "We laughed together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おばあちゃんの話を聞いて、笑いました。",
+        "kana": "おばあちゃんのはなしをきいて、わらいました。",
+        "th": "ฉันฟังเรื่องราวของคุณยายแล้วหัวเราะ",
+        "en": "I listened to my grandma's story and laughed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "笑"
+    ]
+  },
+  {
+    "id": "n5-actions5-naku",
+    "jlptLevel": "N5",
+    "kanji": "泣く",
+    "kana": "なく",
+    "romaji": "naku",
+    "meaningTh": "ร้องไห้",
+    "meaningEn": "cry",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "emotion",
+      "expression"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "泣く",
+        "kana": "なく",
+        "th": "ร้องไห้",
+        "en": "cry"
+      },
+      "phrase": {
+        "ja": "悲しい時に泣く",
+        "kana": "かなしいときになく",
+        "th": "ร้องไห้เวลาเศร้า",
+        "en": "cry when sad"
+      },
+      "simpleSentence": {
+        "ja": "子供が泣きました。",
+        "kana": "こどもがなきました。",
+        "th": "เด็กร้องไห้",
+        "en": "The child cried."
+      },
+      "contextSentence": {
+        "ja": "映画を見て、泣きました。",
+        "kana": "えいがをみて、なきました。",
+        "th": "ฉันดูหนังแล้วร้องไห้",
+        "en": "I watched a movie and cried."
+      }
+    },
+    "audioUrl": "なく",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "cry",
+    "japaneseEquivalent": "泣く",
+    "examples": [
+      {
+        "ja": "子供が泣きました。",
+        "kana": "こどもがなきました。",
+        "th": "เด็กร้องไห้",
+        "en": "The child cried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "映画を見て、泣きました。",
+        "kana": "えいがをみて、なきました。",
+        "th": "ฉันดูหนังแล้วร้องไห้",
+        "en": "I watched a movie and cried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "泣"
+    ]
+  },
+  {
+    "id": "n5-actions5-okoru",
+    "jlptLevel": "N5",
+    "kanji": "怒る",
+    "kana": "おこる",
+    "romaji": "okoru",
+    "meaningTh": "โกรธ",
+    "meaningEn": "get angry",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "emotion",
+      "expression"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "怒る",
+        "kana": "おこる",
+        "th": "โกรธ",
+        "en": "get angry"
+      },
+      "phrase": {
+        "ja": "すぐに怒る",
+        "kana": "すぐにおこる",
+        "th": "โกรธง่าย",
+        "en": "get angry quickly"
+      },
+      "simpleSentence": {
+        "ja": "先生は怒りました。",
+        "kana": "せんせいはおこりました。",
+        "th": "ครูโกรธ",
+        "en": "The teacher got angry."
+      },
+      "contextSentence": {
+        "ja": "弟が宿題を忘れて、母が怒りました。",
+        "kana": "おとうとがしゅくだいをわすれて、ははがおこりました。",
+        "th": "น้องชายลืมการบ้าน แม่เลยโกรธ",
+        "en": "My little brother forgot his homework, and mom got angry."
+      }
+    },
+    "audioUrl": "おこる",
+    "emoji": "😠",
+    "source": "generated",
+    "wordEn": "get angry",
+    "japaneseEquivalent": "怒る",
+    "examples": [
+      {
+        "ja": "先生は怒りました。",
+        "kana": "せんせいはおこりました。",
+        "th": "ครูโกรธ",
+        "en": "The teacher got angry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "弟が宿題を忘れて、母が怒りました。",
+        "kana": "おとうとがしゅくだいをわすれて、ははがおこりました。",
+        "th": "น้องชายลืมการบ้าน แม่เลยโกรธ",
+        "en": "My little brother forgot his homework, and mom got angry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "怒"
+    ]
+  },
+  {
+    "id": "n5-actions5-odoroku",
+    "jlptLevel": "N5",
+    "kanji": "驚く",
+    "kana": "おどろく",
+    "romaji": "odoroku",
+    "meaningTh": "ตกใจ / ประหลาดใจ",
+    "meaningEn": "be surprised",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "emotion",
+      "reaction"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "驚く",
+        "kana": "おどろく",
+        "th": "ตกใจ / ประหลาดใจ",
+        "en": "be surprised"
+      },
+      "phrase": {
+        "ja": "とても驚く",
+        "kana": "とてもおどろく",
+        "th": "ตกใจมาก",
+        "en": "be very surprised"
+      },
+      "simpleSentence": {
+        "ja": "私は驚きました。",
+        "kana": "わたしはおどろきました。",
+        "th": "ฉันตกใจ",
+        "en": "I was surprised."
+      },
+      "contextSentence": {
+        "ja": "プレゼントを開けて、驚きました。",
+        "kana": "プレゼントをあけて、おどろきました。",
+        "th": "ฉันเปิดของขวัญแล้วตกใจ",
+        "en": "I opened the present and was surprised."
+      }
+    },
+    "audioUrl": "おどろく",
+    "emoji": "😲",
+    "source": "generated",
+    "wordEn": "be surprised",
+    "japaneseEquivalent": "驚く",
+    "examples": [
+      {
+        "ja": "私は驚きました。",
+        "kana": "わたしはおどろきました。",
+        "th": "ฉันตกใจ",
+        "en": "I was surprised.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "プレゼントを開けて、驚きました。",
+        "kana": "プレゼントをあけて、おどろきました。",
+        "th": "ฉันเปิดของขวัญแล้วตกใจ",
+        "en": "I opened the present and was surprised.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "驚"
+    ]
+  },
+  {
+    "id": "n5-actions5-kangaeru",
+    "jlptLevel": "N5",
+    "kanji": "考える",
+    "kana": "かんがえる",
+    "romaji": "kangaeru",
+    "meaningTh": "คิด / พิจารณา",
+    "meaningEn": "think / consider",
+    "partOfSpeech": "ru-verb",
+    "category": "actions",
+    "tags": [
+      "mental",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "考える",
+        "kana": "かんがえる",
+        "th": "คิด / พิจารณา",
+        "en": "think / consider"
+      },
+      "phrase": {
+        "ja": "将来のことを考える",
+        "kana": "しょうらいのことをかんがえる",
+        "th": "คิดเกี่ยวกับอนาคต",
+        "en": "think about the future"
+      },
+      "simpleSentence": {
+        "ja": "よく考えてください。",
+        "kana": "よくかんがえてください。",
+        "th": "คิดให้ดีๆ นะ",
+        "en": "Please think carefully."
+      },
+      "contextSentence": {
+        "ja": "私はよく考えてから、答えました。",
+        "kana": "わたしはよくかんがえてから、こたえました。",
+        "th": "ฉันคิดให้ดีก่อนแล้วจึงตอบ",
+        "en": "I thought carefully and then answered."
+      }
+    },
+    "audioUrl": "かんがえる",
+    "emoji": "💭",
+    "source": "generated",
+    "wordEn": "think / consider",
+    "japaneseEquivalent": "考える",
+    "examples": [
+      {
+        "ja": "よく考えてください。",
+        "kana": "よくかんがえてください。",
+        "th": "คิดให้ดีๆ นะ",
+        "en": "Please think carefully.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私はよく考えてから、答えました。",
+        "kana": "わたしはよくかんがえてから、こたえました。",
+        "th": "ฉันคิดให้ดีก่อนแล้วจึงตอบ",
+        "en": "I thought carefully and then answered.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "考"
+    ]
+  },
+  {
+    "id": "n5-actions5-shiraberu",
+    "jlptLevel": "N5",
+    "kanji": "調べる",
+    "kana": "しらべる",
+    "romaji": "shiraberu",
+    "meaningTh": "ตรวจสอบ / ค้นหา",
+    "meaningEn": "investigate / look up",
+    "partOfSpeech": "ru-verb",
+    "category": "actions",
+    "tags": [
+      "study",
+      "research"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "調べる",
+        "kana": "しらべる",
+        "th": "ตรวจสอบ / ค้นหา",
+        "en": "investigate / look up"
+      },
+      "phrase": {
+        "ja": "インターネットで調べる",
+        "kana": "インターネットでしらべる",
+        "th": "ค้นหาในอินเทอร์เน็ต",
+        "en": "look up on the internet"
+      },
+      "simpleSentence": {
+        "ja": "地図で調べます。",
+        "kana": "ちずでしらべます。",
+        "th": "ฉันค้นหาในแผนที่",
+        "en": "I look it up on a map."
+      },
+      "contextSentence": {
+        "ja": "駅までの道を調べました。",
+        "kana": "えきまでのみちをしらべました。",
+        "th": "ฉันค้นหาเส้นทางไปสถานี",
+        "en": "I looked up how to get to the station."
+      }
+    },
+    "audioUrl": "しらべる",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "investigate / look up",
+    "japaneseEquivalent": "調べる",
+    "examples": [
+      {
+        "ja": "地図で調べます。",
+        "kana": "ちずでしらべます。",
+        "th": "ฉันค้นหาในแผนที่",
+        "en": "I look it up on a map.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅までの道を調べました。",
+        "kana": "えきまでのみちをしらべました。",
+        "th": "ฉันค้นหาเส้นทางไปสถานี",
+        "en": "I looked up how to get to the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "調"
+    ]
+  },
+  {
+    "id": "n5-actions5-kotaeru",
+    "jlptLevel": "N5",
+    "kanji": "答える",
+    "kana": "こたえる",
+    "romaji": "kotaeru",
+    "meaningTh": "ตอบ",
+    "meaningEn": "answer",
+    "partOfSpeech": "ru-verb",
+    "category": "actions",
+    "tags": [
+      "communication",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "答える",
+        "kana": "こたえる",
+        "th": "ตอบ",
+        "en": "answer"
+      },
+      "phrase": {
+        "ja": "静かに答える",
+        "kana": "しずかにこたえる",
+        "th": "ตอบเสียงเบา",
+        "en": "answer quietly"
+      },
+      "simpleSentence": {
+        "ja": "「はい」と答えました。",
+        "kana": "「はい」とこたえました。",
+        "th": "ฉันตอบว่า \"ใช่\"",
+        "en": "I answered 'yes.'"
+      },
+      "contextSentence": {
+        "ja": "先生の質問に、静かに答えました。",
+        "kana": "せんせいのしつもんに、しずかにこたえました。",
+        "th": "ฉันตอบคำถามของครูเสียงเบา",
+        "en": "I answered the teacher's question quietly."
+      }
+    },
+    "audioUrl": "こたえる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "answer",
+    "japaneseEquivalent": "答える",
+    "examples": [
+      {
+        "ja": "「はい」と答えました。",
+        "kana": "「はい」とこたえました。",
+        "th": "ฉันตอบว่า \"ใช่\"",
+        "en": "I answered 'yes.'",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生の質問に、静かに答えました。",
+        "kana": "せんせいのしつもんに、しずかにこたえました。",
+        "th": "ฉันตอบคำถามของครูเสียงเบา",
+        "en": "I answered the teacher's question quietly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "答"
+    ]
+  },
+  {
+    "id": "n5-actions5-oshieru",
+    "jlptLevel": "N5",
+    "kanji": "教える",
+    "kana": "おしえる",
+    "romaji": "oshieru",
+    "meaningTh": "สอน / บอก",
+    "meaningEn": "teach / tell",
+    "partOfSpeech": "ru-verb",
+    "category": "actions",
+    "tags": [
+      "communication",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "教える",
+        "kana": "おしえる",
+        "th": "สอน / บอก",
+        "en": "teach / tell"
+      },
+      "phrase": {
+        "ja": "道を教える",
+        "kana": "みちをおしえる",
+        "th": "บอกทาง",
+        "en": "show the way"
+      },
+      "simpleSentence": {
+        "ja": "駅までの道を教えてください。",
+        "kana": "えきまでのみちをおしえてください。",
+        "th": "ช่วยบอกทางไปสถานีหน่อย",
+        "en": "Please show me the way to the station."
+      },
+      "contextSentence": {
+        "ja": "友達に名前を教えました。",
+        "kana": "ともだちになまえをおしえました。",
+        "th": "ฉันบอกชื่อกับเพื่อน",
+        "en": "I told my friend my name."
+      }
+    },
+    "audioUrl": "おしえる",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "teach / tell",
+    "japaneseEquivalent": "教える",
+    "examples": [
+      {
+        "ja": "駅までの道を教えてください。",
+        "kana": "えきまでのみちをおしえてください。",
+        "th": "ช่วยบอกทางไปสถานีหน่อย",
+        "en": "Please show me the way to the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達に名前を教えました。",
+        "kana": "ともだちになまえをおしえました。",
+        "th": "ฉันบอกชื่อกับเพื่อน",
+        "en": "I told my friend my name.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教"
+    ]
+  },
+  {
+    "id": "n5-actions5-narau",
+    "jlptLevel": "N5",
+    "kanji": "習う",
+    "kana": "ならう",
+    "romaji": "narau",
+    "meaningTh": "เรียน / ฝึกฝน",
+    "meaningEn": "learn",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "study",
+      "skill"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "習う",
+        "kana": "ならう",
+        "th": "เรียน / ฝึกฝน",
+        "en": "learn"
+      },
+      "phrase": {
+        "ja": "ピアノを習う",
+        "kana": "ピアノをならう",
+        "th": "เรียนเปียโน",
+        "en": "learn piano"
+      },
+      "simpleSentence": {
+        "ja": "私はギターを習います。",
+        "kana": "わたしはギターをならいます。",
+        "th": "ฉันเรียนกีตาร์",
+        "en": "I learn guitar."
+      },
+      "contextSentence": {
+        "ja": "子どものとき、ピアノを習いました。",
+        "kana": "こどものとき、ピアノをならいました。",
+        "th": "ตอนเด็ก ฉันเรียนเปียโน",
+        "en": "When I was a child, I learned piano."
+      }
+    },
+    "audioUrl": "ならう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "learn",
+    "japaneseEquivalent": "習う",
+    "examples": [
+      {
+        "ja": "私はギターを習います。",
+        "kana": "わたしはギターをならいます。",
+        "th": "ฉันเรียนกีตาร์",
+        "en": "I learn guitar.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子どものとき、ピアノを習いました。",
+        "kana": "こどものとき、ピアノをならいました。",
+        "th": "ตอนเด็ก ฉันเรียนเปียโน",
+        "en": "When I was a child, I learned piano.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "習"
+    ]
+  },
+  {
+    "id": "n5-actions5-asobu",
+    "jlptLevel": "N5",
+    "kanji": "遊ぶ",
+    "kana": "あそぶ",
+    "romaji": "asobu",
+    "meaningTh": "เล่น",
+    "meaningEn": "play",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "leisure",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "遊ぶ",
+        "kana": "あそぶ",
+        "th": "เล่น",
+        "en": "play"
+      },
+      "phrase": {
+        "ja": "外で遊ぶ",
+        "kana": "そとであそぶ",
+        "th": "เล่นข้างนอก",
+        "en": "play outside"
+      },
+      "simpleSentence": {
+        "ja": "子供たちは外で遊びます。",
+        "kana": "こどもたちはそとであそびます。",
+        "th": "เด็กๆ เล่นข้างนอก",
+        "en": "Children play outside."
+      },
+      "contextSentence": {
+        "ja": "雨が降ったので、外で遊びませんでした。",
+        "kana": "あめがふったので、そとであそびませんでした。",
+        "th": "ฝนตกเลยไม่ได้เล่นข้างนอก",
+        "en": "It rained, so I didn't play outside."
+      }
+    },
+    "audioUrl": "あそぶ",
+    "emoji": "🎮",
+    "source": "generated",
+    "wordEn": "play",
+    "japaneseEquivalent": "遊ぶ",
+    "examples": [
+      {
+        "ja": "子供たちは外で遊びます。",
+        "kana": "こどもたちはそとであそびます。",
+        "th": "เด็กๆ เล่นข้างนอก",
+        "en": "Children play outside.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨が降ったので、外で遊びませんでした。",
+        "kana": "あめがふったので、そとであそびませんでした。",
+        "th": "ฝนตกเลยไม่ได้เล่นข้างนอก",
+        "en": "It rained, so I didn't play outside.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "遊"
+    ]
+  },
+  {
+    "id": "n5-actions5-oyogu",
+    "jlptLevel": "N5",
+    "kanji": "泳ぐ",
+    "kana": "およぐ",
+    "romaji": "oyogu",
+    "meaningTh": "ว่ายน้ำ",
+    "meaningEn": "swim",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "movement",
+      "sports"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "泳ぐ",
+        "kana": "およぐ",
+        "th": "ว่ายน้ำ",
+        "en": "swim"
+      },
+      "phrase": {
+        "ja": "海で泳ぐ",
+        "kana": "うみでおよぐ",
+        "th": "ว่ายน้ำที่ทะเล",
+        "en": "swim in the sea"
+      },
+      "simpleSentence": {
+        "ja": "私は海で泳ぎました。",
+        "kana": "わたしはうみでおよぎました。",
+        "th": "ฉันว่ายน้ำที่ทะเล",
+        "en": "I swam in the sea."
+      },
+      "contextSentence": {
+        "ja": "夏休みに、海で泳ぎました。",
+        "kana": "なつやすみに、うみでおよぎました。",
+        "th": "ตอนปิดเทิมฤดูร้อน ฉันว่ายน้ำที่ทะเล",
+        "en": "I swam in the sea during summer vacation."
+      }
+    },
+    "audioUrl": "およぐ",
+    "emoji": "🏊",
+    "source": "generated",
+    "wordEn": "swim",
+    "japaneseEquivalent": "泳ぐ",
+    "examples": [
+      {
+        "ja": "私は海で泳ぎました。",
+        "kana": "わたしはうみでおよぎました。",
+        "th": "ฉันว่ายน้ำที่ทะเล",
+        "en": "I swam in the sea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに、海で泳ぎました。",
+        "kana": "なつやすみに、うみでおよぎました。",
+        "th": "ตอนปิดเทิมฤดูร้อน ฉันว่ายน้ำที่ทะเล",
+        "en": "I swam in the sea during summer vacation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "泳"
+    ]
+  },
+  {
+    "id": "n5-actions5-noboru",
+    "jlptLevel": "N5",
+    "kanji": "登る",
+    "kana": "のぼる",
+    "romaji": "noboru",
+    "meaningTh": "ปีน",
+    "meaningEn": "climb",
+    "partOfSpeech": "u-verb",
+    "category": "actions",
+    "tags": [
+      "movement",
+      "outdoor"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "登る",
+        "kana": "のぼる",
+        "th": "ปีน",
+        "en": "climb"
+      },
+      "phrase": {
+        "ja": "階段を登る",
+        "kana": "かいだんをのぼる",
+        "th": "ปีนบันได",
+        "en": "climb the stairs"
+      },
+      "simpleSentence": {
+        "ja": "私は階段を登ります。",
+        "kana": "わたしはかいだんをのぼります。",
+        "th": "ฉันปีนบันได",
+        "en": "I climb the stairs."
+      },
+      "contextSentence": {
+        "ja": "毎朝、坂を登って学校に行きます。",
+        "kana": "まいあさ、さかをのぼってがっこうにいきます。",
+        "th": "ทุกเช้าฉันปีนเนินไปโรงเรียน",
+        "en": "Every morning, I climb the hill and go to school."
+      }
+    },
+    "audioUrl": "のぼる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "climb",
+    "japaneseEquivalent": "登る",
+    "examples": [
+      {
+        "ja": "私は階段を登ります。",
+        "kana": "わたしはかいだんをのぼります。",
+        "th": "ฉันปีนบันได",
+        "en": "I climb the stairs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、坂を登って学校に行きます。",
+        "kana": "まいあさ、さかをのぼってがっこうにいきます。",
+        "th": "ทุกเช้าฉันปีนเนินไปโรงเรียน",
+        "en": "Every morning, I climb the hill and go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "登"
+    ]
+  }
+]

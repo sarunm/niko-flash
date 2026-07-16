@@ -1,0 +1,472 @@
+[
+  {
+    "id": "n5-kazoku",
+    "jlptLevel": "N5",
+    "kanji": "家族",
+    "kana": "かぞく",
+    "romaji": "kazoku",
+    "meaningTh": "ครอบครัว",
+    "meaningEn": "family",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "家族",
+        "kana": "かぞく",
+        "th": "ครอบครัว",
+        "en": "family"
+      },
+      "phrase": {
+        "ja": "家族と住む",
+        "kana": "かぞくとすむ",
+        "th": "อยู่กับครอบครัว",
+        "en": "live with family"
+      },
+      "simpleSentence": {
+        "ja": "家族は四人です。",
+        "kana": "かぞくはよにんです。",
+        "th": "ครอบครัวมีสี่คน",
+        "en": "There are four people in my family."
+      },
+      "contextSentence": {
+        "ja": "休みの日は家族と一緒に過ごします。",
+        "kana": "やすみのひはかぞくといっしょにすごします。",
+        "th": "วันหยุดฉันใช้เวลากับครอบครัว",
+        "en": "On days off, I spend time with my family."
+      }
+    },
+    "audioUrl": "かぞく",
+    "emoji": "👨‍👩‍👧‍👦",
+    "source": "generated",
+    "wordEn": "family",
+    "japaneseEquivalent": "家族",
+    "examples": [
+      {
+        "ja": "家族は四人です。",
+        "kana": "かぞくはよにんです。",
+        "th": "ครอบครัวมีสี่คน",
+        "en": "There are four people in my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "休みの日は家族と一緒に過ごします。",
+        "kana": "やすみのひはかぞくといっしょにすごします。",
+        "th": "วันหยุดฉันใช้เวลากับครอบครัว",
+        "en": "On days off, I spend time with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "家",
+      "族"
+    ]
+  },
+  {
+    "id": "n5-haha",
+    "jlptLevel": "N5",
+    "kanji": "母",
+    "kana": "はは",
+    "romaji": "haha",
+    "meaningTh": "แม่",
+    "meaningEn": "mother",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "母",
+        "kana": "はは",
+        "th": "แม่",
+        "en": "mother"
+      },
+      "phrase": {
+        "ja": "母に電話する",
+        "kana": "ははにでんわする",
+        "th": "โทรหาแม่",
+        "en": "call my mother"
+      },
+      "simpleSentence": {
+        "ja": "母は優しい人です。",
+        "kana": "はははやさしいひとです。",
+        "th": "แม่เป็นคนใจดี",
+        "en": "My mother is kind."
+      },
+      "contextSentence": {
+        "ja": "母の料理はいつもおいしい。",
+        "kana": "ははのりょうりはいつもおいしい。",
+        "th": "อาหารที่แม่ทำอร่อยเสมอ",
+        "en": "Food my mother cooks is always delicious."
+      }
+    },
+    "audioUrl": "はは",
+    "emoji": "👩",
+    "source": "generated",
+    "wordEn": "mother",
+    "japaneseEquivalent": "母",
+    "examples": [
+      {
+        "ja": "母は優しい人です。",
+        "kana": "はははやさしいひとです。",
+        "th": "แม่เป็นคนใจดี",
+        "en": "My mother is kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母の料理はいつもおいしい。",
+        "kana": "ははのりょうりはいつもおいしい。",
+        "th": "อาหารที่แม่ทำอร่อยเสมอ",
+        "en": "Food my mother cooks is always delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "母"
+    ]
+  },
+  {
+    "id": "n5-chichi",
+    "jlptLevel": "N5",
+    "kanji": "父",
+    "kana": "ちち",
+    "romaji": "chichi",
+    "meaningTh": "พ่อ",
+    "meaningEn": "father",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "父",
+        "kana": "ちち",
+        "th": "พ่อ",
+        "en": "father"
+      },
+      "phrase": {
+        "ja": "父と話す",
+        "kana": "ちちとはなす",
+        "th": "คุยกับพ่อ",
+        "en": "talk with my father"
+      },
+      "simpleSentence": {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee."
+      },
+      "contextSentence": {
+        "ja": "父は毎朝6時に起きます。",
+        "kana": "ちちはまいあさろくじにおきます。",
+        "th": "พ่อตื่นนอนเวลา 6 โมงเช้าทุกวัน",
+        "en": "My father wakes up at 6 am every morning."
+      }
+    },
+    "audioUrl": "ちち",
+    "emoji": "👨",
+    "source": "generated",
+    "wordEn": "father",
+    "japaneseEquivalent": "父",
+    "examples": [
+      {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父は毎朝6時に起きます。",
+        "kana": "ちちはまいあさろくじにおきます。",
+        "th": "พ่อตื่นนอนเวลา 6 โมงเช้าทุกวัน",
+        "en": "My father wakes up at 6 am every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "父"
+    ]
+  },
+  {
+    "id": "n5-ani",
+    "jlptLevel": "N5",
+    "kanji": "兄",
+    "kana": "あに",
+    "romaji": "ani",
+    "meaningTh": "พี่ชาย",
+    "meaningEn": "older brother",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "兄",
+        "kana": "あに",
+        "th": "พี่ชาย",
+        "en": "older brother"
+      },
+      "phrase": {
+        "ja": "兄がいる",
+        "kana": "あにがいる",
+        "th": "มีพี่ชาย",
+        "en": "have an older brother"
+      },
+      "simpleSentence": {
+        "ja": "兄は大学生です。",
+        "kana": "あにはだいがくせいです。",
+        "th": "พี่ชายเป็นนักศึกษามหาวิทยาลัย",
+        "en": "My older brother is a university student."
+      },
+      "contextSentence": {
+        "ja": "兄は将来、医者になりたいそうです。",
+        "kana": "あにはいしょうらい、いしゃになりたいそうです。",
+        "th": "พี่ชายอยากเป็นหมอในอนาคต",
+        "en": "My older brother told me he wants to become a doctor in the future."
+      }
+    },
+    "audioUrl": "あに",
+    "emoji": "👦",
+    "source": "generated",
+    "wordEn": "older brother",
+    "japaneseEquivalent": "兄",
+    "examples": [
+      {
+        "ja": "兄は大学生です。",
+        "kana": "あにはだいがくせいです。",
+        "th": "พี่ชายเป็นนักศึกษามหาวิทยาลัย",
+        "en": "My older brother is a university student.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "兄は将来、医者になりたいそうです。",
+        "kana": "あにはいしょうらい、いしゃになりたいそうです。",
+        "th": "พี่ชายอยากเป็นหมอในอนาคต",
+        "en": "My older brother told me he wants to become a doctor in the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "兄"
+    ]
+  },
+  {
+    "id": "n5-otouto",
+    "jlptLevel": "N5",
+    "kanji": "弟",
+    "kana": "おとうと",
+    "romaji": "otouto",
+    "meaningTh": "น้องชาย",
+    "meaningEn": "younger brother",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "弟",
+        "kana": "おとうと",
+        "th": "น้องชาย",
+        "en": "younger brother"
+      },
+      "phrase": {
+        "ja": "弟と遊ぶ",
+        "kana": "おとうととあそぶ",
+        "th": "เล่นกับน้องชาย",
+        "en": "play with my younger brother"
+      },
+      "simpleSentence": {
+        "ja": "弟はまだ中学生です。",
+        "kana": "おとうとまだちゅうがくせいです。",
+        "th": "น้องชายยังเป็นนักเรียนมัธยมต้น",
+        "en": "My younger brother is still in junior high school."
+      },
+      "contextSentence": {
+        "ja": "弟はゲームが大好きで、よく一緒に遊びます。",
+        "kana": "おとうとがーむがだいすきで、よくいっしょにあそびます。",
+        "th": "น้องชายชอบเกมมาก เรามักเล่นด้วยกัน",
+        "en": "My younger brother loves games, and we often play together."
+      }
+    },
+    "audioUrl": "おとうと",
+    "emoji": "👦",
+    "source": "generated",
+    "wordEn": "younger brother",
+    "japaneseEquivalent": "弟",
+    "examples": [
+      {
+        "ja": "弟はまだ中学生です。",
+        "kana": "おとうとまだちゅうがくせいです。",
+        "th": "น้องชายยังเป็นนักเรียนมัธยมต้น",
+        "en": "My younger brother is still in junior high school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "弟はゲームが大好きで、よく一緒に遊びます。",
+        "kana": "おとうとがーむがだいすきで、よくいっしょにあそびます。",
+        "th": "น้องชายชอบเกมมาก เรามักเล่นด้วยกัน",
+        "en": "My younger brother loves games, and we often play together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "弟"
+    ]
+  },
+  {
+    "id": "n5-ane",
+    "jlptLevel": "N5",
+    "kanji": "姉",
+    "kana": "あね",
+    "romaji": "ane",
+    "meaningTh": "พี่สาว",
+    "meaningEn": "older sister",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "姉",
+        "kana": "あね",
+        "th": "พี่สาว",
+        "en": "older sister"
+      },
+      "phrase": {
+        "ja": "姉に聞く",
+        "kana": "あねにきく",
+        "th": "ถามพี่สาว",
+        "en": "ask my older sister"
+      },
+      "simpleSentence": {
+        "ja": "姉はOLをしています。",
+        "kana": "あねをおーえるをしています。",
+        "th": "พี่สาวทำงานเป็นพนักงานออฟฟิศ",
+        "en": "My older sister works as an office lady."
+      },
+      "contextSentence": {
+        "ja": "小さい頃、姉はいつも私の面倒を見てくれました。",
+        "kana": "ちいさいころ、あねはいつつもわたしのみてんをみてくれました。",
+        "th": "ตอนเด็กๆ พี่สาวคอยดูแลฉันเสมอ",
+        "en": "When I was little, my older sister always took care of me."
+      }
+    },
+    "audioUrl": "あね",
+    "emoji": "👧",
+    "source": "generated",
+    "wordEn": "older sister",
+    "japaneseEquivalent": "姉",
+    "examples": [
+      {
+        "ja": "姉はOLをしています。",
+        "kana": "あねをおーえるをしています。",
+        "th": "พี่สาวทำงานเป็นพนักงานออฟฟิศ",
+        "en": "My older sister works as an office lady.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "小さい頃、姉はいつも私の面倒を見てくれました。",
+        "kana": "ちいさいころ、あねはいつつもわたしのみてんをみてくれました。",
+        "th": "ตอนเด็กๆ พี่สาวคอยดูแลฉันเสมอ",
+        "en": "When I was little, my older sister always took care of me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "姉"
+    ]
+  },
+  {
+    "id": "n5-imouto",
+    "jlptLevel": "N5",
+    "kanji": "妹",
+    "kana": "いもうと",
+    "romaji": "imouto",
+    "meaningTh": "น้องสาว",
+    "meaningEn": "younger sister",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "妹",
+        "kana": "いもうと",
+        "th": "น้องสาว",
+        "en": "younger sister"
+      },
+      "phrase": {
+        "ja": "妹と買い物する",
+        "kana": "いもうとかいものする",
+        "th": "ไปซื้อของกับน้องสาว",
+        "en": "go shopping with younger sister"
+      },
+      "simpleSentence": {
+        "ja": "妹は来月結婚します。",
+        "kana": "いもうとはらいげつけっこんします。",
+        "th": "น้องสาวจะแต่งงานเดือนหน้า",
+        "en": "My younger sister will get married next month."
+      },
+      "contextSentence": {
+        "ja": "妹は料理が上手で、いつもごちそうしてくれます。",
+        "kana": "いもうとはりょうりがじょうずで、いつもごちそうしてくれます。",
+        "th": "น้องสาวทำอาหารเก่ง มักชวนกินอาหารอร่อยๆ ให้เสมอ",
+        "en": "My younger sister is good at cooking and always treats me to delicious food."
+      }
+    },
+    "audioUrl": "いもうと",
+    "emoji": "👧",
+    "source": "generated",
+    "wordEn": "younger sister",
+    "japaneseEquivalent": "妹",
+    "examples": [
+      {
+        "ja": "妹は来月結婚します。",
+        "kana": "いもうとはらいげつけっこんします。",
+        "th": "น้องสาวจะแต่งงานเดือนหน้า",
+        "en": "My younger sister will get married next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "妹は料理が上手で、いつもごちそうしてくれます。",
+        "kana": "いもうとはりょうりがじょうずで、いつもごちそうしてくれます。",
+        "th": "น้องสาวทำอาหารเก่ง มักชวนกินอาหารอร่อยๆ ให้เสมอ",
+        "en": "My younger sister is good at cooking and always treats me to delicious food.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "妹"
+    ]
+  }
+]

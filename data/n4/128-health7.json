@@ -1,0 +1,826 @@
+[
+  {
+    "id": "n4-kanja-001",
+    "jlptLevel": "N4",
+    "kanji": "患者",
+    "kana": "かんじゃ",
+    "romaji": "kanja",
+    "meaningTh": "คนไข้",
+    "meaningEn": "patient",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "hospital",
+      "people"
+    ],
+    "audioUrl": "かんじゃ",
+    "emoji": "🏥",
+    "hamburger": {
+      "word": {
+        "ja": "患者",
+        "kana": "かんじゃ",
+        "th": "คนไข้",
+        "en": "patient"
+      },
+      "phrase": {
+        "ja": "患者を診る",
+        "kana": "かんじゃをみる",
+        "th": "ตรวจคนไข้",
+        "en": "examine a patient"
+      },
+      "simpleSentence": {
+        "ja": "患者が来ました。",
+        "kana": "かんじゃがきました。",
+        "th": "คนไข้มาแล้ว",
+        "en": "A patient came."
+      },
+      "contextSentence": {
+        "ja": "今日は患者がとても多いです。",
+        "kana": "きょうはかんじゃがとてもおおいです。",
+        "th": "วันนี้คนไข้เยอะมาก",
+        "en": "There are many patients today."
+      }
+    },
+    "source": "generated",
+    "wordEn": "patient",
+    "japaneseEquivalent": "患者",
+    "examples": [
+      {
+        "ja": "患者が来ました。",
+        "kana": "かんじゃがきました。",
+        "th": "คนไข้มาแล้ว",
+        "en": "A patient came.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日は患者がとても多いです。",
+        "kana": "きょうはかんじゃがとてもおおいです。",
+        "th": "วันนี้คนไข้เยอะมาก",
+        "en": "There are many patients today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "患",
+      "者"
+    ]
+  },
+  {
+    "id": "n4-chiryo-002",
+    "jlptLevel": "N4",
+    "kanji": "治療",
+    "kana": "ちりょう",
+    "romaji": "chiryo",
+    "meaningTh": "การรักษา",
+    "meaningEn": "treatment",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "procedure",
+      "recovery"
+    ],
+    "audioUrl": "ちりょう",
+    "emoji": "💊",
+    "hamburger": {
+      "word": {
+        "ja": "治療",
+        "kana": "ちりょう",
+        "th": "การรักษา",
+        "en": "treatment"
+      },
+      "phrase": {
+        "ja": "治療を受ける",
+        "kana": "ちりょうをうける",
+        "th": "รับการรักษา",
+        "en": "receive treatment"
+      },
+      "simpleSentence": {
+        "ja": "治療を受けました。",
+        "kana": "ちりょうをうけました。",
+        "th": "รับการรักษาแล้ว",
+        "en": "I received treatment."
+      },
+      "contextSentence": {
+        "ja": "医者の治療を受けました。",
+        "kana": "いしゃのちりょうをうけました。",
+        "th": "รับการรักษาจากหมอแล้ว",
+        "en": "I received treatment from the doctor."
+      }
+    },
+    "source": "generated",
+    "wordEn": "treatment",
+    "japaneseEquivalent": "治療",
+    "examples": [
+      {
+        "ja": "治療を受けました。",
+        "kana": "ちりょうをうけました。",
+        "th": "รับการรักษาแล้ว",
+        "en": "I received treatment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "医者の治療を受けました。",
+        "kana": "いしゃのちりょうをうけました。",
+        "th": "รับการรักษาจากหมอแล้ว",
+        "en": "I received treatment from the doctor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "治",
+      "療"
+    ]
+  },
+  {
+    "id": "n4-jushin-003",
+    "jlptLevel": "N4",
+    "kanji": "受診",
+    "kana": "じゅしん",
+    "romaji": "jushin",
+    "meaningTh": "การไปตรวจจากหมอ",
+    "meaningEn": "medical consultation",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "hospital",
+      "action"
+    ],
+    "audioUrl": "じゅしん",
+    "emoji": "🩺",
+    "hamburger": {
+      "word": {
+        "ja": "受診",
+        "kana": "じゅしん",
+        "th": "การไปตรวจจากหมอ",
+        "en": "medical consultation"
+      },
+      "phrase": {
+        "ja": "受診する",
+        "kana": "じゅしんする",
+        "th": "ไปตรวจจากหมอ",
+        "en": "have a medical consultation"
+      },
+      "simpleSentence": {
+        "ja": "病院で受診します。",
+        "kana": "びょういんでじゅしんします。",
+        "th": "ไปตรวจที่โรงพยาบาล",
+        "en": "I will have a consultation at the hospital."
+      },
+      "contextSentence": {
+        "ja": "風邪で病院を受診しました。",
+        "kana": "かぜでびょういんをじゅしんしました。",
+        "th": "ไปตรวจที่โรงพยาบาลเพราะเป็นหวัด",
+        "en": "I went to the hospital for a cold."
+      }
+    },
+    "source": "generated",
+    "wordEn": "medical consultation",
+    "japaneseEquivalent": "受診",
+    "examples": [
+      {
+        "ja": "病院で受診します。",
+        "kana": "びょういんでじゅしんします。",
+        "th": "ไปตรวจที่โรงพยาบาล",
+        "en": "I will have a consultation at the hospital.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "風邪で病院を受診しました。",
+        "kana": "かぜでびょういんをじゅしんしました。",
+        "th": "ไปตรวจที่โรงพยาบาลเพราะเป็นหวัด",
+        "en": "I went to the hospital for a cold.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "受",
+      "診"
+    ]
+  },
+  {
+    "id": "n4-kansen-004",
+    "jlptLevel": "N4",
+    "kanji": "感染",
+    "kana": "かんせん",
+    "romaji": "kansen",
+    "meaningTh": "การติดเชื้อ",
+    "meaningEn": "infection",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "illness",
+      "virus"
+    ],
+    "audioUrl": "かんせん",
+    "emoji": "🦠",
+    "hamburger": {
+      "word": {
+        "ja": "感染",
+        "kana": "かんせん",
+        "th": "การติดเชื้อ",
+        "en": "infection"
+      },
+      "phrase": {
+        "ja": "感染する",
+        "kana": "かんせんする",
+        "th": "ติดเชื้อ",
+        "en": "become infected"
+      },
+      "simpleSentence": {
+        "ja": "ウイルスに感染しました。",
+        "kana": "ウイルスにかんせんしました。",
+        "th": "ติดเชื้อไวรัส",
+        "en": "I was infected with a virus."
+      },
+      "contextSentence": {
+        "ja": "インフルエンザに感染しないように気をつけています。",
+        "kana": "インフルエンザにかんせんしないようにきをつけています。",
+        "th": "ระวังไม่ให้ติดเชื้อไข้หวัดใหญ่",
+        "en": "I am careful not to get the flu."
+      }
+    },
+    "source": "generated",
+    "wordEn": "infection",
+    "japaneseEquivalent": "感染",
+    "examples": [
+      {
+        "ja": "ウイルスに感染しました。",
+        "kana": "ウイルスにかんせんしました。",
+        "th": "ติดเชื้อไวรัส",
+        "en": "I was infected with a virus.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "インフルエンザに感染しないように気をつけています。",
+        "kana": "インフルエンザにかんせんしないようにきをつけています。",
+        "th": "ระวังไม่ให้ติดเชื้อไข้หวัดใหญ่",
+        "en": "I am careful not to get the flu.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "感",
+      "染"
+    ]
+  },
+  {
+    "id": "n4-kaifuku-005",
+    "jlptLevel": "N4",
+    "kanji": "回復",
+    "kana": "かいふく",
+    "romaji": "kaifuku",
+    "meaningTh": "การฟื้นตัว",
+    "meaningEn": "recovery",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "improvement",
+      "recovery"
+    ],
+    "audioUrl": "かいふく",
+    "emoji": "💪",
+    "hamburger": {
+      "word": {
+        "ja": "回復",
+        "kana": "かいふく",
+        "th": "การฟื้นตัว",
+        "en": "recovery"
+      },
+      "phrase": {
+        "ja": "回復する",
+        "kana": "かいふくする",
+        "th": "ฟื้นตัว",
+        "en": "recover"
+      },
+      "simpleSentence": {
+        "ja": "病気が回復しました。",
+        "kana": "びょうきがかいふくしました。",
+        "th": "อาการป่วยฟื้นตัวแล้ว",
+        "en": "The illness has recovered."
+      },
+      "contextSentence": {
+        "ja": "手術後すっかり回復しました。",
+        "kana": "しゅじゅつごすっかりかいふくしました。",
+        "th": "หลังผ่าตัดฟื้นตัวหมดแล้ว",
+        "en": "I fully recovered after the surgery."
+      }
+    },
+    "source": "generated",
+    "wordEn": "recovery",
+    "japaneseEquivalent": "回復",
+    "examples": [
+      {
+        "ja": "病気が回復しました。",
+        "kana": "びょうきがかいふくしました。",
+        "th": "อาการป่วยฟื้นตัวแล้ว",
+        "en": "The illness has recovered.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手術後すっかり回復しました。",
+        "kana": "しゅじゅつごすっかりかいふくしました。",
+        "th": "หลังผ่าตัดฟื้นตัวหมดแล้ว",
+        "en": "I fully recovered after the surgery.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "回",
+      "復"
+    ]
+  },
+  {
+    "id": "n4-yobo-006",
+    "jlptLevel": "N4",
+    "kanji": "予防",
+    "kana": "よぼう",
+    "romaji": "yobo",
+    "meaningTh": "การป้องกัน",
+    "meaningEn": "prevention",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "prevention",
+      "action"
+    ],
+    "audioUrl": "よぼう",
+    "emoji": "🛡️",
+    "hamburger": {
+      "word": {
+        "ja": "予防",
+        "kana": "よぼう",
+        "th": "การป้องกัน",
+        "en": "prevention"
+      },
+      "phrase": {
+        "ja": "予防する",
+        "kana": "よぼうする",
+        "th": "ป้องกัน",
+        "en": "prevent"
+      },
+      "simpleSentence": {
+        "ja": "病気を予防します。",
+        "kana": "びょうきをよぼうします。",
+        "th": "ป้องกันโรค",
+        "en": "I prevent illness."
+      },
+      "contextSentence": {
+        "ja": "ワクチンで感染を予防できます。",
+        "kana": "ワクチンでかんせんをよぼうできます。",
+        "th": "สามารถป้องกันการติดเชื้อด้วยวัคซีน",
+        "en": "You can prevent infection with a vaccine."
+      }
+    },
+    "source": "generated",
+    "wordEn": "prevention",
+    "japaneseEquivalent": "予防",
+    "examples": [
+      {
+        "ja": "病気を予防します。",
+        "kana": "びょうきをよぼうします。",
+        "th": "ป้องกันโรค",
+        "en": "I prevent illness.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ワクチンで感染を予防できます。",
+        "kana": "ワクチンでかんせんをよぼうできます。",
+        "th": "สามารถป้องกันการติดเชื้อด้วยวัคซีน",
+        "en": "You can prevent infection with a vaccine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "予",
+      "防"
+    ]
+  },
+  {
+    "id": "n4-ketsuatsu-007",
+    "jlptLevel": "N4",
+    "kanji": "血圧",
+    "kana": "けつあつ",
+    "romaji": "ketsuatsu",
+    "meaningTh": "ความดันโลหิต",
+    "meaningEn": "blood pressure",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "body",
+      "measurement"
+    ],
+    "audioUrl": "けつあつ",
+    "emoji": "❤️",
+    "hamburger": {
+      "word": {
+        "ja": "血圧",
+        "kana": "けつあつ",
+        "th": "ความดันโลหิต",
+        "en": "blood pressure"
+      },
+      "phrase": {
+        "ja": "血圧を測る",
+        "kana": "けつあつをはかる",
+        "th": "วัดความดันโลหิต",
+        "en": "measure blood pressure"
+      },
+      "simpleSentence": {
+        "ja": "血圧が高いです。",
+        "kana": "けつあつがたかいです。",
+        "th": "ความดันโลหิตสูง",
+        "en": "My blood pressure is high."
+      },
+      "contextSentence": {
+        "ja": "毎朝血圧を測っています。",
+        "kana": "まいあさけつあつをはかっています。",
+        "th": "วัดความดันโลหิตทุกเช้า",
+        "en": "I measure my blood pressure every morning."
+      }
+    },
+    "source": "generated",
+    "wordEn": "blood pressure",
+    "japaneseEquivalent": "血圧",
+    "examples": [
+      {
+        "ja": "血圧が高いです。",
+        "kana": "けつあつがたかいです。",
+        "th": "ความดันโลหิตสูง",
+        "en": "My blood pressure is high.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝血圧を測っています。",
+        "kana": "まいあさけつあつをはかっています。",
+        "th": "วัดความดันโลหิตทุกเช้า",
+        "en": "I measure my blood pressure every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "血",
+      "圧"
+    ]
+  },
+  {
+    "id": "n4-myaku-008",
+    "jlptLevel": "N4",
+    "kanji": "脈",
+    "kana": "みゃく",
+    "romaji": "myaku",
+    "meaningTh": "ชีพจร",
+    "meaningEn": "pulse",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "body",
+      "measurement"
+    ],
+    "audioUrl": "みゃく",
+    "emoji": "💓",
+    "hamburger": {
+      "word": {
+        "ja": "脈",
+        "kana": "みゃく",
+        "th": "ชีพจร",
+        "en": "pulse"
+      },
+      "phrase": {
+        "ja": "脈を取る",
+        "kana": "みゃくをとる",
+        "th": "จับชีพจร",
+        "en": "take a pulse"
+      },
+      "simpleSentence": {
+        "ja": "脈が速いです。",
+        "kana": "みゃくがはやいです。",
+        "th": "ชีพจรเร็ว",
+        "en": "My pulse is fast."
+      },
+      "contextSentence": {
+        "ja": "看護師が脈を測ってくれました。",
+        "kana": "かんごしがみゃくをはかってくれました。",
+        "th": "พยาบาลจับชีพจรให้",
+        "en": "The nurse measured my pulse."
+      }
+    },
+    "source": "generated",
+    "wordEn": "pulse",
+    "japaneseEquivalent": "脈",
+    "examples": [
+      {
+        "ja": "脈が速いです。",
+        "kana": "みゃくがはやいです。",
+        "th": "ชีพจรเร็ว",
+        "en": "My pulse is fast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "看護師が脈を測ってくれました。",
+        "kana": "かんごしがみゃくをはかってくれました。",
+        "th": "พยาบาลจับชีพจรให้",
+        "en": "The nurse measured my pulse.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "脈"
+    ]
+  },
+  {
+    "id": "n4-taion-009",
+    "jlptLevel": "N4",
+    "kanji": "体温",
+    "kana": "たいおん",
+    "romaji": "taion",
+    "meaningTh": "อุณหภูมิร่างกาย",
+    "meaningEn": "body temperature",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "body",
+      "measurement"
+    ],
+    "audioUrl": "たいおん",
+    "emoji": "🤒",
+    "hamburger": {
+      "word": {
+        "ja": "体温",
+        "kana": "たいおん",
+        "th": "อุณหภูมิร่างกาย",
+        "en": "body temperature"
+      },
+      "phrase": {
+        "ja": "体温を測る",
+        "kana": "たいおんをはかる",
+        "th": "วัดอุณหภูมิร่างกาย",
+        "en": "measure body temperature"
+      },
+      "simpleSentence": {
+        "ja": "体温が高いです。",
+        "kana": "たいおんがたかいです。",
+        "th": "อุณหภูมิร่างกายสูง",
+        "en": "My body temperature is high."
+      },
+      "contextSentence": {
+        "ja": "毎朝体温を測っています。",
+        "kana": "まいあさたいおんをはかっています。",
+        "th": "วัดอุณหภูมิร่างกายทุกเช้า",
+        "en": "I measure my body temperature every morning."
+      }
+    },
+    "source": "generated",
+    "wordEn": "body temperature",
+    "japaneseEquivalent": "体温",
+    "examples": [
+      {
+        "ja": "体温が高いです。",
+        "kana": "たいおんがたかいです。",
+        "th": "อุณหภูมิร่างกายสูง",
+        "en": "My body temperature is high.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝体温を測っています。",
+        "kana": "まいあさたいおんをはかっています。",
+        "th": "วัดอุณหภูมิร่างกายทุกเช้า",
+        "en": "I measure my body temperature every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "体",
+      "温"
+    ]
+  },
+  {
+    "id": "n4-kensa-010",
+    "jlptLevel": "N4",
+    "kanji": "検査",
+    "kana": "けんさ",
+    "romaji": "kensa",
+    "meaningTh": "การตรวจ",
+    "meaningEn": "examination",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "test",
+      "procedure"
+    ],
+    "audioUrl": "けんさ",
+    "emoji": "🔬",
+    "hamburger": {
+      "word": {
+        "ja": "検査",
+        "kana": "けんさ",
+        "th": "การตรวจ",
+        "en": "examination"
+      },
+      "phrase": {
+        "ja": "検査を受ける",
+        "kana": "けんさをうける",
+        "th": "รับการตรวจ",
+        "en": "have an examination"
+      },
+      "simpleSentence": {
+        "ja": "血液検査を受けました。",
+        "kana": "けつえきけんさをうけました。",
+        "th": "รับการตรวจเลือด",
+        "en": "I had a blood test."
+      },
+      "contextSentence": {
+        "ja": "健康診断で様々な検査を受けました。",
+        "kana": "けんこうしんだんでさまざまなけんさをうけました。",
+        "th": "รับการตรวจต่างๆ ในการตรวจสุขภาพ",
+        "en": "I had various tests at my health checkup."
+      }
+    },
+    "source": "generated",
+    "wordEn": "examination",
+    "japaneseEquivalent": "検査",
+    "examples": [
+      {
+        "ja": "血液検査を受けました。",
+        "kana": "けつえきけんさをうけました。",
+        "th": "รับการตรวจเลือด",
+        "en": "I had a blood test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康診断で様々な検査を受けました。",
+        "kana": "けんこうしんだんでさまざまなけんさをうけました。",
+        "th": "รับการตรวจต่างๆ ในการตรวจสุขภาพ",
+        "en": "I had various tests at my health checkup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "検",
+      "査"
+    ]
+  },
+  {
+    "id": "n4-allergy-011",
+    "jlptLevel": "N4",
+    "kanji": "アレルギー",
+    "kana": "アレルギー",
+    "romaji": "arerugi",
+    "meaningTh": "ภูมิแพ้",
+    "meaningEn": "allergy",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "condition",
+      "body"
+    ],
+    "audioUrl": "アレルギー",
+    "emoji": "🤧",
+    "hamburger": {
+      "word": {
+        "ja": "アレルギー",
+        "kana": "アレルギー",
+        "th": "ภูมิแพ้",
+        "en": "allergy"
+      },
+      "phrase": {
+        "ja": "アレルギーがある",
+        "kana": "アレルギーがある",
+        "th": "เป็นภูมิแพ้",
+        "en": "have an allergy"
+      },
+      "simpleSentence": {
+        "ja": "花粉アレルギーがあります。",
+        "kana": "かふんアレルギーがあります。",
+        "th": "เป็นภูมิแพ้เกสรดอกไม้",
+        "en": "I have a pollen allergy."
+      },
+      "contextSentence": {
+        "ja": "魚アレルギーがあるので注意が必要です。",
+        "kana": "さかなアレルギーがあるのでちゅういがひつようです。",
+        "th": "เป็นภูมิแพ้ปลา จึงต้องระวัง",
+        "en": "I have a fish allergy, so I need to be careful."
+      }
+    },
+    "source": "generated",
+    "wordEn": "allergy",
+    "japaneseEquivalent": "アレルギー",
+    "examples": [
+      {
+        "ja": "花粉アレルギーがあります。",
+        "kana": "かふんアレルギーがあります。",
+        "th": "เป็นภูมิแพ้เกสรดอกไม้",
+        "en": "I have a pollen allergy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "魚アレルギーがあるので注意が必要です。",
+        "kana": "さかなアレルギーがあるのでちゅういがひつようです。",
+        "th": "เป็นภูมิแพ้ปลา จึงต้องระวัง",
+        "en": "I have a fish allergy, so I need to be careful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-hakike-012",
+    "jlptLevel": "N4",
+    "kanji": "吐き気",
+    "kana": "はきけ",
+    "romaji": "hakike",
+    "meaningTh": "คลื่นไส้",
+    "meaningEn": "nausea",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": [
+      "medical",
+      "symptom",
+      "body"
+    ],
+    "audioUrl": "はきけ",
+    "emoji": "🤢",
+    "hamburger": {
+      "word": {
+        "ja": "吐き気",
+        "kana": "はきけ",
+        "th": "คลื่นไส้",
+        "en": "nausea"
+      },
+      "phrase": {
+        "ja": "吐き気がする",
+        "kana": "はきけがする",
+        "th": "รู้สึกคลื่นไส้",
+        "en": "feel nauseous"
+      },
+      "simpleSentence": {
+        "ja": "吐き気がします。",
+        "kana": "はきけがします。",
+        "th": "รู้สึกคลื่นไส้",
+        "en": "I feel nauseous."
+      },
+      "contextSentence": {
+        "ja": "車に酔って吐き気がしました。",
+        "kana": "くるまにようてはきけがしました。",
+        "th": "เมารถจึงรู้สึกคลื่นไส้",
+        "en": "I got carsick and felt nauseous."
+      }
+    },
+    "source": "generated",
+    "wordEn": "nausea",
+    "japaneseEquivalent": "吐き気",
+    "examples": [
+      {
+        "ja": "吐き気がします。",
+        "kana": "はきけがします。",
+        "th": "รู้สึกคลื่นไส้",
+        "en": "I feel nauseous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "車に酔って吐き気がしました。",
+        "kana": "くるまにようてはきけがしました。",
+        "th": "เมารถจึงรู้สึกคลื่นไส้",
+        "en": "I got carsick and felt nauseous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "吐",
+      "気"
+    ]
+  }
+]

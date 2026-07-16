@@ -1,0 +1,669 @@
+[
+  {
+    "id": "n5-countries-1",
+    "jlptLevel": "N5",
+    "kanji": "日本",
+    "kana": "にほん",
+    "romaji": "nihon",
+    "meaningTh": "ญี่ปุ่น",
+    "meaningEn": "Japan",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "asia",
+      "self-reference"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "日本",
+        "kana": "にほん",
+        "th": "ญี่ปุ่น",
+        "en": "Japan"
+      },
+      "phrase": {
+        "ja": "日本に行く",
+        "kana": "にほんにいく",
+        "th": "ไปญี่ปุ่น",
+        "en": "go to Japan"
+      },
+      "simpleSentence": {
+        "ja": "私は日本に行きます。",
+        "kana": "わたしはにほんにいきます。",
+        "th": "ฉันจะไปญี่ปุ่น",
+        "en": "I will go to Japan."
+      },
+      "contextSentence": {
+        "ja": "日本はきれいな国です。",
+        "kana": "にほんはきれいなどりです。",
+        "th": "ญี่ปุ่นเป็นประเทศที่สวยงาม",
+        "en": "Japan is a beautiful country."
+      }
+    },
+    "audioUrl": "にほん",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "Japan",
+    "japaneseEquivalent": "日本",
+    "examples": [
+      {
+        "ja": "私は日本に行きます。",
+        "kana": "わたしはにほんにいきます。",
+        "th": "ฉันจะไปญี่ปุ่น",
+        "en": "I will go to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本はきれいな国です。",
+        "kana": "にほんはきれいなどりです。",
+        "th": "ญี่ปุ่นเป็นประเทศที่สวยงาม",
+        "en": "Japan is a beautiful country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "日",
+      "本"
+    ]
+  },
+  {
+    "id": "n5-countries-2",
+    "jlptLevel": "N5",
+    "kanji": "アメリカ",
+    "kana": "アメリカ",
+    "romaji": "amerika",
+    "meaningTh": "อเมริกา",
+    "meaningEn": "America / USA",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "north-america"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "アメリカ",
+        "kana": "アメリカ",
+        "th": "อเมริกา",
+        "en": "America / USA"
+      },
+      "phrase": {
+        "ja": "アメリカから来る",
+        "kana": "アメリカからくる",
+        "th": "มาจากอเมริกา",
+        "en": "come from America"
+      },
+      "simpleSentence": {
+        "ja": "私はアメリカから来ました。",
+        "kana": "わたしはアメリカからきました。",
+        "th": "ฉันมาจากอเมริกา",
+        "en": "I came from America."
+      },
+      "contextSentence": {
+        "ja": "アメリカは大きい国です。",
+        "kana": "アメリカはおおきいなどりです。",
+        "th": "อเมริกาเป็นประเทศที่ใหญ่",
+        "en": "America is a big country."
+      }
+    },
+    "audioUrl": "アメリカ",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "America / USA",
+    "japaneseEquivalent": "アメリカ",
+    "examples": [
+      {
+        "ja": "私はアメリカから来ました。",
+        "kana": "わたしはアメリカからきました。",
+        "th": "ฉันมาจากอเมริกา",
+        "en": "I came from America.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "アメリカは大きい国です。",
+        "kana": "アメリカはおおきいなどりです。",
+        "th": "อเมริกาเป็นประเทศที่ใหญ่",
+        "en": "America is a big country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-3",
+    "jlptLevel": "N5",
+    "kanji": "中国",
+    "kana": "ちゅうごく",
+    "romaji": "chuugoku",
+    "meaningTh": "จีน",
+    "meaningEn": "China",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "asia",
+      "language"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "中国",
+        "kana": "ちゅうごく",
+        "th": "จีน",
+        "en": "China"
+      },
+      "phrase": {
+        "ja": "中国語をべんきょうする",
+        "kana": "ちゅうごくごをべんきょうする",
+        "th": "เรียนภาษาจีน",
+        "en": "study Chinese language"
+      },
+      "simpleSentence": {
+        "ja": "私は中国語をべんきょうします。",
+        "kana": "わたしはちゅうごくごをべんきょうします。",
+        "th": "ฉันเรียนภาษาจีน",
+        "en": "I study Chinese."
+      },
+      "contextSentence": {
+        "ja": "中国はおおきい国です。",
+        "kana": "ちゅうごくはおおきいなどりです。",
+        "th": "จีนเป็นประเทศที่ใหญ่",
+        "en": "China is a big country."
+      }
+    },
+    "audioUrl": "ちゅうごく",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "China",
+    "japaneseEquivalent": "中国",
+    "examples": [
+      {
+        "ja": "私は中国語をべんきょうします。",
+        "kana": "わたしはちゅうごくごをべんきょうします。",
+        "th": "ฉันเรียนภาษาจีน",
+        "en": "I study Chinese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "中国はおおきい国です。",
+        "kana": "ちゅうごくはおおきいなどりです。",
+        "th": "จีนเป็นประเทศที่ใหญ่",
+        "en": "China is a big country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "中",
+      "国"
+    ]
+  },
+  {
+    "id": "n5-countries-4",
+    "jlptLevel": "N5",
+    "kanji": "韓国",
+    "kana": "かんこく",
+    "romaji": "kankoku",
+    "meaningTh": "เกาหลีใต้",
+    "meaningEn": "South Korea",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "asia",
+      "culture"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "韓国",
+        "kana": "かんこく",
+        "th": "เกาหลีใต้",
+        "en": "South Korea"
+      },
+      "phrase": {
+        "ja": "韓国に行く",
+        "kana": "かんこくにいく",
+        "th": "ไปเกาหลี",
+        "en": "go to Korea"
+      },
+      "simpleSentence": {
+        "ja": "私は韓国に行きました。",
+        "kana": "わたしはかんこくにいきました。",
+        "th": "ฉันเคยไปเกาหลีมาแล้ว",
+        "en": "I went to Korea."
+      },
+      "contextSentence": {
+        "ja": "韓国のドラマがすきです。",
+        "kana": "かんこくのドラマがすきです。",
+        "th": "ฉันชอบซีรีส์เกาหลี",
+        "en": "I like Korean dramas."
+      }
+    },
+    "audioUrl": "かんこく",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "South Korea",
+    "japaneseEquivalent": "韓国",
+    "examples": [
+      {
+        "ja": "私は韓国に行きました。",
+        "kana": "わたしはかんこくにいきました。",
+        "th": "ฉันเคยไปเกาหลีมาแล้ว",
+        "en": "I went to Korea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "韓国のドラマがすきです。",
+        "kana": "かんこくのドラマがすきです。",
+        "th": "ฉันชอบซีรีส์เกาหลี",
+        "en": "I like Korean dramas.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "韓",
+      "国"
+    ]
+  },
+  {
+    "id": "n5-countries-5",
+    "jlptLevel": "N5",
+    "kanji": "タイ",
+    "kana": "タイ",
+    "romaji": "tai",
+    "meaningTh": "ประเทศไทย",
+    "meaningEn": "Thailand",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "asia",
+      "self-reference",
+      "weather"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "タイ",
+        "kana": "タイ",
+        "th": "ประเทศไทย",
+        "en": "Thailand"
+      },
+      "phrase": {
+        "ja": "タイに行く",
+        "kana": "タイにいく",
+        "th": "ไปเมืองไทย",
+        "en": "go to Thailand"
+      },
+      "simpleSentence": {
+        "ja": "私はタイに行きます。",
+        "kana": "わたしはタイにいきます。",
+        "th": "ฉันจะไปเมืองไทย",
+        "en": "I will go to Thailand."
+      },
+      "contextSentence": {
+        "ja": "タイはあついです。",
+        "kana": "タイはあついです。",
+        "th": "เมืองไทยร้อนมาก",
+        "en": "Thailand is hot."
+      }
+    },
+    "audioUrl": "タイ",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "Thailand",
+    "japaneseEquivalent": "タイ",
+    "examples": [
+      {
+        "ja": "私はタイに行きます。",
+        "kana": "わたしはタイにいきます。",
+        "th": "ฉันจะไปเมืองไทย",
+        "en": "I will go to Thailand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "タイはあついです。",
+        "kana": "タイはあついです。",
+        "th": "เมืองไทยร้อนมาก",
+        "en": "Thailand is hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-6",
+    "jlptLevel": "N5",
+    "kanji": "イギリス",
+    "kana": "イギリス",
+    "romaji": "igirisu",
+    "meaningTh": "สหราชอาณาจักร / อังกฤษ",
+    "meaningEn": "United Kingdom",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "europe"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "イギリス",
+        "kana": "イギリス",
+        "th": "สหราชอาณาจักร",
+        "en": "United Kingdom"
+      },
+      "phrase": {
+        "ja": "イギリスから来る",
+        "kana": "イギリスからくる",
+        "th": "มาจากอังกฤษ",
+        "en": "come from the UK"
+      },
+      "simpleSentence": {
+        "ja": "私はイギリスから来ました。",
+        "kana": "わたしはイギリスからきました。",
+        "th": "ฉันมาจากอังกฤษ",
+        "en": "I came from the UK."
+      },
+      "contextSentence": {
+        "ja": "イギリスはきれいな国です。",
+        "kana": "イギリスはきれいなどりです。",
+        "th": "อังกฤษเป็นประเทศที่สวยงาม",
+        "en": "The UK is a beautiful country."
+      }
+    },
+    "audioUrl": "イギリス",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "United Kingdom",
+    "japaneseEquivalent": "イギリス",
+    "examples": [
+      {
+        "ja": "私はイギリスから来ました。",
+        "kana": "わたしはイギリスからきました。",
+        "th": "ฉันมาจากอังกฤษ",
+        "en": "I came from the UK.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "イギリスはきれいな国です。",
+        "kana": "イギリスはきれいなどりです。",
+        "th": "อังกฤษเป็นประเทศที่สวยงาม",
+        "en": "The UK is a beautiful country.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-7",
+    "jlptLevel": "N5",
+    "kanji": "フランス",
+    "kana": "フランス",
+    "romaji": "furansu",
+    "meaningTh": "ฝรั่งเศส",
+    "meaningEn": "France",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "europe"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "フランス",
+        "kana": "フランス",
+        "th": "ฝรั่งเศส",
+        "en": "France"
+      },
+      "phrase": {
+        "ja": "フランスに行く",
+        "kana": "フランスにいく",
+        "th": "ไปฝรั่งเศส",
+        "en": "go to France"
+      },
+      "simpleSentence": {
+        "ja": "私はフランスに行きます。",
+        "kana": "わたしはフランスにいきます。",
+        "th": "ฉันจะไปฝรั่งเศส",
+        "en": "I will go to France."
+      },
+      "contextSentence": {
+        "ja": "フランスはきれいです。",
+        "kana": "フランスはきれいです。",
+        "th": "ฝรั่งเศสสวยงาม",
+        "en": "France is beautiful."
+      }
+    },
+    "audioUrl": "フランス",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "France",
+    "japaneseEquivalent": "フランス",
+    "examples": [
+      {
+        "ja": "私はフランスに行きます。",
+        "kana": "わたしはフランスにいきます。",
+        "th": "ฉันจะไปฝรั่งเศส",
+        "en": "I will go to France.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "フランスはきれいです。",
+        "kana": "フランスはきれいです。",
+        "th": "ฝรั่งเศสสวยงาม",
+        "en": "France is beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-8",
+    "jlptLevel": "N5",
+    "kanji": "ドイツ",
+    "kana": "ドイツ",
+    "romaji": "doitsu",
+    "meaningTh": "เยอรมนี",
+    "meaningEn": "Germany",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "europe",
+      "language"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ドイツ",
+        "kana": "ドイツ",
+        "th": "เยอรมนี",
+        "en": "Germany"
+      },
+      "phrase": {
+        "ja": "ドイツ語をべんきょうする",
+        "kana": "ドイツごをべんきょうする",
+        "th": "เรียนภาษาเยอรมัน",
+        "en": "study German language"
+      },
+      "simpleSentence": {
+        "ja": "私はドイツ語をべんきょうします。",
+        "kana": "わたしはドイツごをべんきょうします。",
+        "th": "ฉันเรียนภาษาเยอรมัน",
+        "en": "I study German."
+      },
+      "contextSentence": {
+        "ja": "ドイツは面白い国です。",
+        "kana": "ドイツはおもしろいなどりです。",
+        "th": "เยอรมนีน่าสนใจ",
+        "en": "Germany is interesting."
+      }
+    },
+    "audioUrl": "ドイツ",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "Germany",
+    "japaneseEquivalent": "ドイツ",
+    "examples": [
+      {
+        "ja": "私はドイツ語をべんきょうします。",
+        "kana": "わたしはドイツごをべんきょうします。",
+        "th": "ฉันเรียนภาษาเยอรมัน",
+        "en": "I study German.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ドイツは面白い国です。",
+        "kana": "ドイツはおもしろいなどりです。",
+        "th": "เยอรมนีน่าสนใจ",
+        "en": "Germany is interesting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-9",
+    "jlptLevel": "N5",
+    "kanji": "イタリア",
+    "kana": "イタリア",
+    "romaji": "itaria",
+    "meaningTh": "อิตาลี",
+    "meaningEn": "Italy",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "europe",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "イタリア",
+        "kana": "イタリア",
+        "th": "อิตาลี",
+        "en": "Italy"
+      },
+      "phrase": {
+        "ja": "イタリアに行く",
+        "kana": "イタリアにいく",
+        "th": "ไปอิตาลี",
+        "en": "go to Italy"
+      },
+      "simpleSentence": {
+        "ja": "私はイタリアに行きます。",
+        "kana": "わたしはイタリアにいきます。",
+        "th": "ฉันจะไปอิตาลี",
+        "en": "I will go to Italy."
+      },
+      "contextSentence": {
+        "ja": "イタリアはパスタが有名です。",
+        "kana": "イタリアはパスタがゆうめいです。",
+        "th": "อิตาลีมีชื่อเสียงเรื่องพาสต้า",
+        "en": "Italy is famous for pasta."
+      }
+    },
+    "audioUrl": "イタリア",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "Italy",
+    "japaneseEquivalent": "イタリア",
+    "examples": [
+      {
+        "ja": "私はイタリアに行きます。",
+        "kana": "わたしはイタリアにいきます。",
+        "th": "ฉันจะไปอิตาลี",
+        "en": "I will go to Italy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "イタリアはパスタが有名です。",
+        "kana": "イタリアはパスタがゆうめいです。",
+        "th": "อิตาลีมีชื่อเสียงเรื่องพาสต้า",
+        "en": "Italy is famous for pasta.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-countries-10",
+    "jlptLevel": "N5",
+    "kanji": "スペイン",
+    "kana": "スペイン",
+    "romaji": "supein",
+    "meaningTh": "สเปน",
+    "meaningEn": "Spain",
+    "partOfSpeech": "noun",
+    "category": "countries",
+    "tags": [
+      "countries",
+      "europe",
+      "weather"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "スペイン",
+        "kana": "スペイン",
+        "th": "สเปน",
+        "en": "Spain"
+      },
+      "phrase": {
+        "ja": "スペインに行く",
+        "kana": "スペインにいく",
+        "th": "ไปสเปน",
+        "en": "go to Spain"
+      },
+      "simpleSentence": {
+        "ja": "私はスペインに行きました。",
+        "kana": "わたしはスペインにいきました。",
+        "th": "ฉันเคยไปสเปนมาแล้ว",
+        "en": "I went to Spain."
+      },
+      "contextSentence": {
+        "ja": "スペインはあついです。",
+        "kana": "スペインはあついです。",
+        "th": "สเปนร้อนมาก",
+        "en": "Spain is hot."
+      }
+    },
+    "audioUrl": "スペイン",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "Spain",
+    "japaneseEquivalent": "スペイン",
+    "examples": [
+      {
+        "ja": "私はスペインに行きました。",
+        "kana": "わたしはスペインにいきました。",
+        "th": "ฉันเคยไปสเปนมาแล้ว",
+        "en": "I went to Spain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スペインはあついです。",
+        "kana": "スペインはあついです。",
+        "th": "สเปนร้อนมาก",
+        "en": "Spain is hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

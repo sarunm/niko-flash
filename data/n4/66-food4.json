@@ -1,0 +1,822 @@
+[
+  {
+    "id": "n4-f4-sushi",
+    "jlptLevel": "N4",
+    "kanji": "寿司",
+    "kana": "すし",
+    "romaji": "sushi",
+    "meaningTh": "ซูชิ",
+    "meaningEn": "sushi",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "fish",
+      "rice",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "寿司",
+        "kana": "すし",
+        "th": "ซูชิ",
+        "en": "sushi"
+      },
+      "phrase": {
+        "ja": "寿司を食べる",
+        "kana": "すしをたべる",
+        "th": "กินซูชิ",
+        "en": "eat sushi"
+      },
+      "simpleSentence": {
+        "ja": "先週、寿司を食べました。",
+        "kana": "せんしゅう、すしをたべました。",
+        "th": "สัปดาห์ที่แล้วไปกินซูชิ",
+        "en": "I ate sushi last week."
+      },
+      "contextSentence": {
+        "ja": "友達と寿司を食べに行きました。",
+        "kana": "ともだちですしをたべにいきました。",
+        "th": "ไปกินซูชิกับเพื่อน",
+        "en": "I went to eat sushi with a friend."
+      }
+    },
+    "audioUrl": "すし",
+    "emoji": "🍣",
+    "source": "generated",
+    "wordEn": "sushi",
+    "japaneseEquivalent": "寿司",
+    "examples": [
+      {
+        "ja": "先週、寿司を食べました。",
+        "kana": "せんしゅう、すしをたべました。",
+        "th": "สัปดาห์ที่แล้วไปกินซูชิ",
+        "en": "I ate sushi last week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と寿司を食べに行きました。",
+        "kana": "ともだちですしをたべにいきました。",
+        "th": "ไปกินซูชิกับเพื่อน",
+        "en": "I went to eat sushi with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "寿",
+      "司"
+    ]
+  },
+  {
+    "id": "n4-f4-sashimi",
+    "jlptLevel": "N4",
+    "kanji": "刺身",
+    "kana": "さしみ",
+    "romaji": "sashimi",
+    "meaningTh": "ซาชิมิ",
+    "meaningEn": "sashimi",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "fish",
+      "raw",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "刺身",
+        "kana": "さしみ",
+        "th": "ซาชิมิ",
+        "en": "sashimi"
+      },
+      "phrase": {
+        "ja": "刺身を食べる",
+        "kana": "さしみをたべる",
+        "th": "กินซาชิมิ",
+        "en": "eat sashimi"
+      },
+      "simpleSentence": {
+        "ja": "刺身が好きじゃありません。",
+        "kana": "さしみがすきじゃありません。",
+        "th": "ไม่ค่อยชอบซาชิมิ",
+        "en": "I don't really like sashimi."
+      },
+      "contextSentence": {
+        "ja": "日本で新鮮な刺身を食べました。",
+        "kana": "にほんでしんせんなさしみをたべました。",
+        "th": "กินซาชิมิสดๆ ที่ญี่ปุ่น",
+        "en": "I ate fresh sashimi in Japan."
+      }
+    },
+    "audioUrl": "さしみ",
+    "emoji": "🐟",
+    "source": "generated",
+    "wordEn": "sashimi",
+    "japaneseEquivalent": "刺身",
+    "examples": [
+      {
+        "ja": "刺身が好きじゃありません。",
+        "kana": "さしみがすきじゃありません。",
+        "th": "ไม่ค่อยชอบซาชิมิ",
+        "en": "I don't really like sashimi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本で新鮮な刺身を食べました。",
+        "kana": "にほんでしんせんなさしみをたべました。",
+        "th": "กินซาชิมิสดๆ ที่ญี่ปุ่น",
+        "en": "I ate fresh sashimi in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "刺",
+      "身"
+    ]
+  },
+  {
+    "id": "n4-f4-tempura",
+    "jlptLevel": "N4",
+    "kanji": "天ぷら",
+    "kana": "てんぷら",
+    "romaji": "tenpura",
+    "meaningTh": "เทมปุระ",
+    "meaningEn": "tempura",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "fried",
+      "seafood",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "天ぷら",
+        "kana": "てんぷら",
+        "th": "เทมปุระ",
+        "en": "tempura"
+      },
+      "phrase": {
+        "ja": "天ぷらを食べる",
+        "kana": "てんぷらをたべる",
+        "th": "กินเทมปุระ",
+        "en": "eat tempura"
+      },
+      "simpleSentence": {
+        "ja": "天ぷらはおいしいです。",
+        "kana": "てんぷらはおいしいです。",
+        "th": "เทมปุระอร่อยมาก",
+        "en": "Tempura is delicious."
+      },
+      "contextSentence": {
+        "ja": "天ぷらの作り方を習いました。",
+        "kana": "てんぷらのつくりかたをならいました。",
+        "th": "เรียนวิธีทำเทมปุระมา",
+        "en": "I learned how to make tempura."
+      }
+    },
+    "audioUrl": "てんぷら",
+    "emoji": "🍤",
+    "source": "generated",
+    "wordEn": "tempura",
+    "japaneseEquivalent": "天ぷら",
+    "examples": [
+      {
+        "ja": "天ぷらはおいしいです。",
+        "kana": "てんぷらはおいしいです。",
+        "th": "เทมปุระอร่อยมาก",
+        "en": "Tempura is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "天ぷらの作り方を習いました。",
+        "kana": "てんぷらのつくりかたをならいました。",
+        "th": "เรียนวิธีทำเทมปุระมา",
+        "en": "I learned how to make tempura.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "天"
+    ]
+  },
+  {
+    "id": "n4-f4-soba",
+    "jlptLevel": "N4",
+    "kanji": "そば",
+    "kana": "そば",
+    "romaji": "soba",
+    "meaningTh": "โซบะ (เส้นบัควีธัญพืช)",
+    "meaningEn": "soba (buckwheat noodles)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "noodles",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "そば",
+        "kana": "そば",
+        "th": "โซบะ",
+        "en": "soba noodles"
+      },
+      "phrase": {
+        "ja": "そばを食べる",
+        "kana": "そばをたべる",
+        "th": "กินโซบะ",
+        "en": "eat soba"
+      },
+      "simpleSentence": {
+        "ja": "そばを注文しました。",
+        "kana": "そばをちゅうもんしました。",
+        "th": "สั่งโซบะ",
+        "en": "I ordered soba."
+      },
+      "contextSentence": {
+        "ja": "寒い日は温かいそばを食べます。",
+        "kana": "さむいひはあたたかいそばをたべます。",
+        "th": "วันหนาวชอบกินโซบะร้อนๆ",
+        "en": "On cold days, I eat warm soba."
+      }
+    },
+    "audioUrl": "そば",
+    "emoji": "🍜",
+    "source": "generated",
+    "wordEn": "soba (buckwheat noodles)",
+    "japaneseEquivalent": "そば",
+    "examples": [
+      {
+        "ja": "そばを注文しました。",
+        "kana": "そばをちゅうもんしました。",
+        "th": "สั่งโซบะ",
+        "en": "I ordered soba.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寒い日は温かいそばを食べます。",
+        "kana": "さむいひはあたたかいそばをたべます。",
+        "th": "วันหนาวชอบกินโซบะร้อนๆ",
+        "en": "On cold days, I eat warm soba.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-f4-udon",
+    "jlptLevel": "N4",
+    "kanji": "うどん",
+    "kana": "うどん",
+    "romaji": "udon",
+    "meaningTh": "อุด้ง (เส้นข้าวญี่ปุ่น)",
+    "meaningEn": "udon (thick wheat noodles)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "noodles",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "うどん",
+        "kana": "うどん",
+        "th": "อุด้ง",
+        "en": "udon noodles"
+      },
+      "phrase": {
+        "ja": "うどんを食べる",
+        "kana": "うどんをたべる",
+        "th": "กินอุด้ง",
+        "en": "eat udon"
+      },
+      "simpleSentence": {
+        "ja": "うどんが大好きです。",
+        "kana": "うどんがだいすきです。",
+        "th": "ชอบอุด้งมาก",
+        "en": "I love udon."
+      },
+      "contextSentence": {
+        "ja": "昼休みにうどん屋さんに行きました。",
+        "kana": "ひるやすみにうどんやさんにいきました。",
+        "th": "พักกลางวันไปร้านอุด้ง",
+        "en": "I went to an udon shop during lunch break."
+      }
+    },
+    "audioUrl": "うどん",
+    "emoji": "🍜",
+    "source": "generated",
+    "wordEn": "udon (thick wheat noodles)",
+    "japaneseEquivalent": "うどん",
+    "examples": [
+      {
+        "ja": "うどんが大好きです。",
+        "kana": "うどんがだいすきです。",
+        "th": "ชอบอุด้งมาก",
+        "en": "I love udon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼休みにうどん屋さんに行きました。",
+        "kana": "ひるやすみにうどんやさんにいきました。",
+        "th": "พักกลางวันไปร้านอุด้ง",
+        "en": "I went to an udon shop during lunch break.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-f4-ramen",
+    "jlptLevel": "N4",
+    "kanji": "ラーメン",
+    "kana": "ラーメン",
+    "romaji": "ramen",
+    "meaningTh": "ราเมน",
+    "meaningEn": "ramen (noodle soup)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "noodles",
+      "soup",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ラーメン",
+        "kana": "ラーメン",
+        "th": "ราเมน",
+        "en": "ramen"
+      },
+      "phrase": {
+        "ja": "ラーメンを食べる",
+        "kana": "ラーメンをたべる",
+        "th": "กินราเมน",
+        "en": "eat ramen"
+      },
+      "simpleSentence": {
+        "ja": "ラーメンを食べに行きます。",
+        "kana": "ラーメンをたべにいきます。",
+        "th": "กำลังจะไปกินราเมน",
+        "en": "I'm going to go eat ramen."
+      },
+      "contextSentence": {
+        "ja": "夜遅く友達とラーメンを食べました。",
+        "kana": "よるおそくともだちとラーメンをたべました。",
+        "th": "ดึกๆ ไปกินราเมนกับเพื่อน",
+        "en": "Late at night, I ate ramen with friends."
+      }
+    },
+    "audioUrl": "ラーメン",
+    "emoji": "🍜",
+    "source": "generated",
+    "wordEn": "ramen (noodle soup)",
+    "japaneseEquivalent": "ラーメン",
+    "examples": [
+      {
+        "ja": "ラーメンを食べに行きます。",
+        "kana": "ラーメンをたべにいきます。",
+        "th": "กำลังจะไปกินราเมน",
+        "en": "I'm going to go eat ramen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜遅く友達とラーメンを食べました。",
+        "kana": "よるおそくともだちとラーメンをたべました。",
+        "th": "ดึกๆ ไปกินราเมนกับเพื่อน",
+        "en": "Late at night, I ate ramen with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-f4-curry",
+    "jlptLevel": "N4",
+    "kanji": "カレー",
+    "kana": "カレー",
+    "romaji": "karee",
+    "meaningTh": "แกงกะหรี่",
+    "meaningEn": "curry (curry rice)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "rice",
+      "spicy",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "カレー",
+        "kana": "カレー",
+        "th": "แกงกะหรี่",
+        "en": "curry"
+      },
+      "phrase": {
+        "ja": "カレーを作る",
+        "kana": "カレーをつくる",
+        "th": "ทำแกงกะหรี่",
+        "en": "make curry"
+      },
+      "simpleSentence": {
+        "ja": "カレーを作りました。",
+        "kana": "カレーをつくりました。",
+        "th": "เมื่อวานทำแกงกะหรี่",
+        "en": "I made curry yesterday."
+      },
+      "contextSentence": {
+        "ja": "毎週カレーを作っています。",
+        "kana": "まいしゅうカレーをつくっています。",
+        "th": "ทำแกงกะหรี่ทุกสัปดาห์",
+        "en": "I make curry every week."
+      }
+    },
+    "audioUrl": "カレー",
+    "emoji": "🍛",
+    "source": "generated",
+    "wordEn": "curry (curry rice)",
+    "japaneseEquivalent": "カレー",
+    "examples": [
+      {
+        "ja": "カレーを作りました。",
+        "kana": "カレーをつくりました。",
+        "th": "เมื่อวานทำแกงกะหรี่",
+        "en": "I made curry yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎週カレーを作っています。",
+        "kana": "まいしゅうカレーをつくっています。",
+        "th": "ทำแกงกะหรี่ทุกสัปดาห์",
+        "en": "I make curry every week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-f4-donburi",
+    "jlptLevel": "N4",
+    "kanji": "丼",
+    "kana": "どんぶり",
+    "romaji": "donburi",
+    "meaningTh": "ข้าวหน้า (สำหรับชามใส่ข้าวหน้า)",
+    "meaningEn": "rice bowl (dish) / bowl for donburi",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "rice-bowl",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "丼",
+        "kana": "どんぶり",
+        "th": "ชามข้าวหน้า",
+        "en": "rice bowl"
+      },
+      "phrase": {
+        "ja": "丼を食べる",
+        "kana": "どんぶりをたべる",
+        "th": "กินข้าวหน้า",
+        "en": "eat a rice bowl (donburi)"
+      },
+      "simpleSentence": {
+        "ja": "丼は一杯五百円です。",
+        "kana": "どんぶりはいっぱいごひゃくえんです。",
+        "th": "ข้าวหน้าหนึ่งชามห้าร้อยเยน",
+        "en": "A rice bowl dish is 500 yen."
+      },
+      "contextSentence": {
+        "ja": "昼ごはんに丼を食べました。",
+        "kana": "ひるごはんにどんぶりをたべました。",
+        "th": "กินข้าวหน้าเป็นอาหารกลางวัน",
+        "en": "I ate a donburi for lunch."
+      }
+    },
+    "audioUrl": "どんぶり",
+    "emoji": "🍚",
+    "source": "generated",
+    "wordEn": "rice bowl (dish) / bowl for donburi",
+    "japaneseEquivalent": "丼",
+    "examples": [
+      {
+        "ja": "丼は一杯五百円です。",
+        "kana": "どんぶりはいっぱいごひゃくえんです。",
+        "th": "ข้าวหน้าหนึ่งชามห้าร้อยเยน",
+        "en": "A rice bowl dish is 500 yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼ごはんに丼を食べました。",
+        "kana": "ひるごはんにどんぶりをたべました。",
+        "th": "กินข้าวหน้าเป็นอาหารกลางวัน",
+        "en": "I ate a donburi for lunch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "丼"
+    ]
+  },
+  {
+    "id": "n4-f4-nabe",
+    "jlptLevel": "N4",
+    "kanji": "鍋",
+    "kana": "なべ",
+    "romaji": "nabe",
+    "meaningTh": "นาเบะ (อาหารหม้อไฟญี่ปุ่น)",
+    "meaningEn": "hot pot (nabe)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "hot-pot",
+      "winter",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鍋",
+        "kana": "なべ",
+        "th": "นาเべะ",
+        "en": "hot pot (nabe)"
+      },
+      "phrase": {
+        "ja": "鍋を食べる",
+        "kana": "なべをたべる",
+        "th": "กินนาเべะ",
+        "en": "eat hot pot"
+      },
+      "simpleSentence": {
+        "ja": "冬に鍋を食べます。",
+        "kana": "ふゆになべをたべます。",
+        "th": "ฤดูหนาวกินนาเべะ",
+        "en": "I eat hot pot in winter."
+      },
+      "contextSentence": {
+        "ja": "みんなで鍋を食べました。",
+        "kana": "みんなでなべをたべました。",
+        "th": "นั่งกินนาเืะกันหมดคน",
+        "en": "We all ate hot pot together."
+      }
+    },
+    "audioUrl": "なべ",
+    "emoji": "🍲",
+    "source": "generated",
+    "wordEn": "hot pot (nabe)",
+    "japaneseEquivalent": "鍋",
+    "examples": [
+      {
+        "ja": "冬に鍋を食べます。",
+        "kana": "ふゆになべをたべます。",
+        "th": "ฤดูหนาวกินนาเべะ",
+        "en": "I eat hot pot in winter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "みんなで鍋を食べました。",
+        "kana": "みんなでなべをたべました。",
+        "th": "นั่งกินนาเืะกันหมดคน",
+        "en": "We all ate hot pot together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鍋"
+    ]
+  },
+  {
+    "id": "n4-f4-onigiri",
+    "jlptLevel": "N4",
+    "kanji": "おにぎり",
+    "kana": "おにぎり",
+    "romaji": "onigiri",
+    "meaningTh": "ข้าวปั้น",
+    "meaningEn": "rice ball",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "rice",
+      "snack",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "おにぎり",
+        "kana": "おにぎり",
+        "th": "ข้าวปั้น",
+        "en": "rice ball"
+      },
+      "phrase": {
+        "ja": "おにぎりを作る",
+        "kana": "おにぎりをつくる",
+        "th": "ทำข้าวปั้น",
+        "en": "make rice balls"
+      },
+      "simpleSentence": {
+        "ja": "おにぎりを買いました。",
+        "kana": "おにぎりをかいました。",
+        "th": "ซื้อข้าวปั้น",
+        "en": "I bought a rice ball."
+      },
+      "contextSentence": {
+        "ja": "ピクニックにおにぎりを持っていきました。",
+        "kana": "ピクニックにおにぎりをもっていきました。",
+        "th": "เอาข้าวปั้นไปปิกนิก",
+        "en": "I took rice balls to the picnic."
+      }
+    },
+    "audioUrl": "おにぎり",
+    "emoji": "🍙",
+    "source": "generated",
+    "wordEn": "rice ball",
+    "japaneseEquivalent": "おにぎり",
+    "examples": [
+      {
+        "ja": "おにぎりを買いました。",
+        "kana": "おにぎりをかいました。",
+        "th": "ซื้อข้าวปั้น",
+        "en": "I bought a rice ball.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ピクニックにおにぎりを持っていきました。",
+        "kana": "ピクニックにおにぎりをもっていきました。",
+        "th": "เอาข้าวปั้นไปปิกนิก",
+        "en": "I took rice balls to the picnic.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-f4-misoshiru",
+    "jlptLevel": "N4",
+    "kanji": "味噌汁",
+    "kana": "みそしる",
+    "romaji": "misoshiru",
+    "meaningTh": "ซุปมิโซะ",
+    "meaningEn": "miso soup",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "soup",
+      "breakfast",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "味噌汁",
+        "kana": "みそしる",
+        "th": "ซุปมิโซะ",
+        "en": "miso soup"
+      },
+      "phrase": {
+        "ja": "味噌汁を飲む",
+        "kana": "みそしるをのむ",
+        "th": "ดื่มซุปมิโซะ",
+        "en": "drink miso soup"
+      },
+      "simpleSentence": {
+        "ja": "毎朝味噌汁を飲みます。",
+        "kana": "まいあさみそしるをのみます。",
+        "th": "ดื่มซุปมิโซะทุกเช้า",
+        "en": "I drink miso soup every morning."
+      },
+      "contextSentence": {
+        "ja": "今朝、味噌汁を作りました。",
+        "kana": "けさ、みそしるをつくりました。",
+        "th": "เช้านี้ช่วยทำซุปมิโซะ",
+        "en": "This morning I made miso soup."
+      }
+    },
+    "audioUrl": "みそしる",
+    "emoji": "🥣",
+    "source": "generated",
+    "wordEn": "miso soup",
+    "japaneseEquivalent": "味噌汁",
+    "examples": [
+      {
+        "ja": "毎朝味噌汁を飲みます。",
+        "kana": "まいあさみそしるをのみます。",
+        "th": "ดื่มซุปมิโซะทุกเช้า",
+        "en": "I drink miso soup every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今朝、味噌汁を作りました。",
+        "kana": "けさ、みそしるをつくりました。",
+        "th": "เช้านี้ช่วยทำซุปมิโซะ",
+        "en": "This morning I made miso soup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "味",
+      "噌",
+      "汁"
+    ]
+  },
+  {
+    "id": "n4-f4-natto",
+    "jlptLevel": "N4",
+    "kanji": "納豆",
+    "kana": "なっとう",
+    "romaji": "natto",
+    "meaningTh": "นัตโตะ (ถั่วเหลืองหมัก)",
+    "meaningEn": "natto (fermented soybeans)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "japanese-food",
+      "fermented",
+      "breakfast",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "納豆",
+        "kana": "なっとう",
+        "th": "นัตโตะ",
+        "en": "natto"
+      },
+      "phrase": {
+        "ja": "納豆を食べる",
+        "kana": "なっとうをたべる",
+        "th": "กินนัตโตะ",
+        "en": "eat natto"
+      },
+      "simpleSentence": {
+        "ja": "納豆が体にいいです。",
+        "kana": "なっとうがからだにいいです。",
+        "th": "นัตโตะดีต่อร่างกาย",
+        "en": "Natto is good for your body."
+      },
+      "contextSentence": {
+        "ja": "毎朝納豆を食べています。",
+        "kana": "まいあさなっとうをたべています。",
+        "th": "กินนัตโตะทุกเช้า",
+        "en": "I eat natto every morning."
+      }
+    },
+    "audioUrl": "なっとう",
+    "emoji": "🫘",
+    "source": "generated",
+    "wordEn": "natto (fermented soybeans)",
+    "japaneseEquivalent": "納豆",
+    "examples": [
+      {
+        "ja": "納豆が体にいいです。",
+        "kana": "なっとうがからだにいいです。",
+        "th": "นัตโตะดีต่อร่างกาย",
+        "en": "Natto is good for your body.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝納豆を食べています。",
+        "kana": "まいあさなっとうをたべています。",
+        "th": "กินนัตโตะทุกเช้า",
+        "en": "I eat natto every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "納",
+      "豆"
+    ]
+  }
+]

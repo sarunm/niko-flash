@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-edu4-01-gakkou",
+    "jlptLevel": "N3",
+    "kanji": "学校",
+    "kana": "がっこう",
+    "romaji": "gakkou",
+    "meaningTh": "โรงเรียน",
+    "meaningEn": "school",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "everyday", "place", "institution"],
+    "hamburger": {
+      "word": {
+        "ja": "学校",
+        "kana": "がっこう",
+        "th": "โรงเรียน",
+        "en": "school"
+      },
+      "phrase": {
+        "ja": "学校生活",
+        "kana": "がっこうせいかつ",
+        "th": "ชีวิตในโรงเรียน",
+        "en": "school life"
+      },
+      "simpleSentence": {
+        "ja": "私の学校は古い建物ですが、新しい体育館があります。",
+        "kana": "わたしのがっこうはふるいたてものですが、あたらしいたいいくかんがあります。",
+        "th": "โรงเรียนของฉันอาคารเก่า แต่มีโรงยิมใหม่",
+        "en": "My school has an old building, but it also has a new gymnasium."
+      },
+      "contextSentence": {
+        "ja": "学校の勉強だけでなく、友達と過ごす時間も大切にしよう。",
+        "kana": "がっこうのべんきょうだけでなく、ともだちとすごすじかんもたいせつにしよう。",
+        "th": "ไม่ใช่แค่การเรียนที่โรงเรียน เวลาที่ใช้ร่วมกับเพื่อนก็สำคัญเช่นกัน",
+        "en": "Not only studying at school, but also the time you spend with friends is important."
+      }
+    },
+    "audioUrl": "がっこう",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "school",
+    "japaneseEquivalent": "学校",
+    "examples": [
+      {
+        "ja": "私の学校は古い建物ですが、新しい体育館があります。",
+        "kana": "わたしのがっこうはふるいたてものですが、あたらしいたいいくかんがあります。",
+        "th": "โรงเรียนของฉันอาคารเก่า แต่มีโรงยิมใหม่",
+        "en": "My school has an old building, but it also has a new gymnasium.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校の勉強だけでなく、他の経験も大切です。",
+        "kana": "がっこうのべんきょうだけでなく、ほかのけいけんもたいせつです。",
+        "th": "ไม่ใช่แค่การเรียนที่โรงเรียน ประสบการณ์อื่น ๆ ก็สำคัญเช่นกัน",
+        "en": "Not only studying at school, but other experiences are also important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["学", "校"]
+  },
+  {
+    "id": "n3-edu4-02-kyoushitsu",
+    "jlptLevel": "N3",
+    "kanji": "教室",
+    "kana": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "meaningTh": "ห้องเรียน",
+    "meaningEn": "classroom",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "place", "school"],
+    "hamburger": {
+      "word": {
+        "ja": "教室",
+        "kana": "きょうしつ",
+        "th": "ห้องเรียน",
+        "en": "classroom"
+      },
+      "phrase": {
+        "ja": "教室の外",
+        "kana": "きょうしつのそと",
+        "th": "ข้างนอกห้องเรียน",
+        "en": "outside the classroom"
+      },
+      "simpleSentence": {
+        "ja": "教室に学生がまだ残っていました。",
+        "kana": "きょうしつのがくせいがまだのこっていました。",
+        "th": "นักเรียนยังคงอยู่ในห้องเรียน",
+        "en": "Students were still remaining in the classroom."
+      },
+      "contextSentence": {
+        "ja": "この教室は南向きなので、日当たりが良いです。",
+        "kana": "このきょうしつはみなむきなので、ひあたりがよいです。",
+        "th": "ห้องเรียนนี้หันไปทางใต้ จึงมีแสงแดดส่องลงมาดี",
+        "en": "This classroom faces south, so it gets good sunlight."
+      }
+    },
+    "audioUrl": "きょうしつ",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "classroom",
+    "japaneseEquivalent": "教室",
+    "examples": [
+      {
+        "ja": "教室に学生がまだ残っていました。",
+        "kana": "きょうしつのがくせいがまだのこっていました。",
+        "th": "นักเรียนยังคงอยู่ในห้องเรียน",
+        "en": "Students were still remaining in the classroom.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "教室の窓から桜の木が見えます。",
+        "kana": "きょうしつのまくからさくらのがみえます。",
+        "th": "จากหน้าต่างห้องเรียน มองเห็นต้นซากุระ",
+        "en": "From the classroom window, you can see cherry blossom trees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["教", "室"]
+  },
+  {
+    "id": "n3-edu4-03-sensei",
+    "jlptLevel": "N3",
+    "kanji": "先生",
+    "kana": "せんせい",
+    "romaji": "sensei",
+    "meaningTh": "ครู / อาจารย์",
+    "meaningEn": "teacher",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["person", "occupation", "respect"],
+    "hamburger": {
+      "word": {
+        "ja": "先生",
+        "kana": "せんせい",
+        "th": "ครู / อาจารย์",
+        "en": "teacher"
+      },
+      "phrase": {
+        "ja": "先生を尊敬する",
+        "kana": "せんせいをそんけいする",
+        "th": "เคารพครู",
+        "en": "respect the teacher"
+      },
+      "simpleSentence": {
+        "ja": "先生のおかげで、難しい文法が分かるようになりました。",
+        "kana": "せんせいのおかげで、むずかしいぶんぽうがわかるようになりました。",
+        "th": "ด้วยความช่วยเหลือของครู ฉันเข้าใจหลักไวยากรณ์ที่ยากลงได้แล้ว",
+        "en": "Thanks to the teacher, I came to understand difficult grammar."
+      },
+      "contextSentence": {
+        "ja": "先生に質問すれば、優しく答えてくれます。",
+        "kana": "せんせいにつもんすれば、やさしくこたえてくれます。",
+        "th": "ถ้าคุณถามครู เขาจะตอบอย่างใจดีให้คุณ",
+        "en": "If you ask the teacher, they will kindly answer you."
+      }
+    },
+    "audioUrl": "せんせい",
+    "emoji": "👨‍🏫",
+    "source": "generated",
+    "wordEn": "teacher",
+    "japaneseEquivalent": "先生",
+    "examples": [
+      {
+        "ja": "先生のおかげで、難しい文法が分かるようになりました。",
+        "kana": "せんせいのおかげで、むずかしいぶんぽうがわかるようになりました。",
+        "th": "ด้วยความช่วยเหลือของครู ฉันเข้าใจหลักไวยากรณ์ที่ยากลงได้แล้ว",
+        "en": "Thanks to the teacher, I came to understand difficult grammar.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生は毎日遅くまでテストの採点をしてくれます。",
+        "kana": "せんせいにまいにちおそくまでのてさんしてくれます。",
+        "th": "ครูจะตรวจข้อสอบให้จนดึกทุกวัน",
+        "en": "The teacher grades tests until late every day for us.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["先", "生"]
+  },
+  {
+    "id": "n3-edu4-04-gakusei",
+    "jlptLevel": "N3",
+    "kanji": "学生",
+    "kana": "がくせい",
+    "romaji": "gakusei",
+    "meaningTh": "นักศึกษา",
+    "meaningEn": "student",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["person", "study", "status"],
+    "hamburger": {
+      "word": {
+        "ja": "学生",
+        "kana": "がくせい",
+        "th": "นักศึกษา",
+        "en": "student"
+      },
+      "phrase": {
+        "ja": "学生時代",
+        "kana": "がくせいじだい",
+        "th": "ยุคนักศึกษา",
+        "en": "student days / one's student era"
+      },
+      "simpleSentence": {
+        "ja": "彼女は日本語学校で学生として勉強しています。",
+        "kana": "かのじょはにほんごがっこうでがくせいとしてべんきょうしています。",
+        "th": "เธอกำลังเรียนอยู่ในฐานะนักศึกษาที่โรงเรียนสอนภาษาญี่ปุ่น",
+        "en": "She is studying as a student at a Japanese language school."
+      },
+      "contextSentence": {
+        "ja": "新生活に慣れるために、学生同士で情報交換をしました。",
+        "kana": "しんせいかつになれるために、がくせいどうしでじょうほうこうかんをしました。",
+        "th": "เพื่อคุ้นเคยกับชีวิตใหม่ นักศึกษาแลกเปลี่ยนข้อมูลกัน",
+        "en": "To get used to the new life, students exchanged information with each other."
+      }
+    },
+    "audioUrl": "がくせい",
+    "emoji": "🎓",
+    "source": "generated",
+    "wordEn": "student",
+    "japaneseEquivalent": "学生",
+    "examples": [
+      {
+        "ja": "彼女は日本語学校で学生として勉強しています。",
+        "kana": "かのじょはにほんごがっこうでがくせいとしてべんきょうしています。",
+        "th": "เธอกำลังเรียนอยู่ในฐานะนักศึกษาที่โรงเรียนสอนภาษาญี่ปุ่น",
+        "en": "She is studying as a student at a Japanese language school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学生時代を思い出します。",
+        "kana": "がくせいじだいをおもいだします。",
+        "th": "นึกถึงยุคนักศึกษาอีกครั้ง",
+        "en": "I recall my student days.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["学", "生"]
+  },
+  {
+    "id": "n3-edu4-05-kyoukasho",
+    "jlptLevel": "N3",
+    "kanji": "教科書",
+    "kana": "きょうかしょ",
+    "romaji": "kyoukasho",
+    "meaningTh": "หนังสือเรียน",
+    "meaningEn": "textbook",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "book", "tool"],
+    "hamburger": {
+      "word": {
+        "ja": "教科書",
+        "kana": "きょうかしょ",
+        "th": "หนังสือเรียน",
+        "en": "textbook"
+      },
+      "phrase": {
+        "ja": "教科書を開く",
+        "kana": "きょうかしょをひらく",
+        "th": "เปิดหนังสือเรียน",
+        "en": "open a textbook"
+      },
+      "simpleSentence": {
+        "ja": "教科書の複雑な内容は嫌になるかもしれません。",
+        "kana": "きょうかしょのふぐあいはんないようはやになるかもしれません。",
+        "th": "บทเรียนที่ซับซ้อนในหนังสือเรียนอาจทำให้เบื่อได้",
+        "en": "The complex content in the textbook may make you feel fed up."
+      },
+      "contextSentence": {
+        "ja": "教科書を買いに行ったら、同じ内容の本をもう一冊持っていることに気がつきました。",
+        "kana": "きょうかしょをかいにいったら、おないないようのほんをもういっさつもっていることにきがつきました。",
+        "th": "เมื่อไปซื้อหนังสือเรียน ฉันพบว่ามีหนังสือที่มีเนื้อหาเหมือนกันอยู่แล้วอีกหนึ่งเล่ม",
+        "en": "When I went to buy a textbook, I noticed I already had another book with the same content."
+      }
+    },
+    "audioUrl": "きょうかしよ",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "textbook",
+    "japaneseEquivalent": "教科書",
+    "examples": [
+      {
+        "ja": "教科書の複雑な内容は嫌になるかもしれません。",
+        "kana": "きょうかしょのふくざつないようはいやになるかもしれません。",
+        "th": "เนื้อหาซับซ้อนในหนังสือเรียนอาจทำให้คุณเบื่อได้",
+        "en": "The complex content in the textbook may make you feel fed up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生が言ったとおり、教科書の三章を読んでください。",
+        "kana": "せんせいがいったとおり、きょうかしょのをさんしょうを読んでください。",
+        "th": "ตามที่ครูบอก อ่านบทที่สามของหนังสือเรียน",
+        "en": "As the teacher said, please read chapter three of the textbook.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["教", "科", "書"]
+  },
+  {
+    "id": "n3-edu4-06-shukudai",
+    "jlptLevel": "N3",
+    "kanji": "宿題",
+    "kana": "しゅくだい",
+    "romaji": "shukudai",
+    "meaningTh": "การบ้าน",
+    "meaningEn": "homework",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "task", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "宿題",
+        "kana": "しゅくだい",
+        "th": "การบ้าน",
+        "en": "homework"
+      },
+      "phrase": {
+        "ja": "宿題を忘れる",
+        "kana": "しゅくだいをわすれる",
+        "th": "ลืมการบ้าน",
+        "en": "forget (one's) homework"
+      },
+      "simpleSentence": {
+        "ja": "宿題が終わったら、友達に電話をして外に出かけます。",
+        "kana": "しゅくだいがおわったら、ともだちにでんわをしてそとをでかけます。",
+        "th": "เมื่อการบ้านเสร็จแล้ว จะโทรหาเพื่อนแล้วออกไปข้างนอก",
+        "en": "After finishing my homework, I call my friend and go outside."
+      },
+      "contextSentence": {
+        "ja": "先生から出された宿題はどれも難しく、今日中に終わらせるのは無理だと思いました。",
+        "kana": "せんせいからだされたしゅくだいはれもむずかしく、きょうちうにおわらせるのはむりだをおもいました。",
+        "th": "การบ้านที่ครูให้มาทุกอย่างยากมาก ฉันคิดว่าไม่มีทางทำเสร็จภายในวันนี้",
+        "en": "All the homework given by the teacher was difficult, and I thought it was impossible to finish it today."
+      }
+    },
+    "audioUrl": "しゅくだい",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "homework",
+    "japaneseEquivalent": "宿題",
+    "examples": [
+      {
+        "ja": "宿題が終わったら、友達に電話をして外に出かけます。",
+        "kana": "しゅくだいがおわったら、ともだちにでんわをしてそとをでかけます。",
+        "th": "เมื่อการบ้านเสร็จแล้ว จะโทรหาเพื่อนแล้วออกไปข้างนอก",
+        "en": "After finishing my homework, I call my friend and go outside.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この宿題は量が多いだけでなく、内容もかなり難しいです。",
+        "kana": "このしゅくだいはりょうが多いだけでない、ないようもかなりむずかしいです。",
+        "th": "การบ้านนี้ไมีแค่ปริมาณเยอะ แต่เนื้อหาก็ค่อนข้างยาก",
+        "en": "This homework is not only large in volume, but also quite difficult in content.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["宿", "題"]
+  },
+  {
+    "id": "n3-edu4-07-shiken",
+    "jlptLevel": "N3",
+    "kanji": "試験",
+    "kana": "しけん",
+    "romaji": "shiken",
+    "meaningTh": "การสอบ",
+    "meaningEn": "exam / test",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "test", "achievement"],
+    "hamburger": {
+      "word": {
+        "ja": "試験",
+        "kana": "しけん",
+        "th": "การสอบ",
+        "en": "exam / test"
+      },
+      "phrase": {
+        "ja": "試験を受ける",
+        "kana": "しけんをうける",
+        "th": "สอบ",
+        "en": "take an exam"
+      },
+      "simpleSentence": {
+        "ja": "試験の結果が気になって、夜も眠れませんでした。",
+        "kana": "しけんのけかがになるで、よるもねむれませんでした。",
+        "th": "กังวลเรื่องผลการสอบ ฉันไม่อนอนเลยในค่ำคืน",
+        "en": "I was so worried about the exam results that I couldn't sleep at night."
+      },
+      "contextSentence": {
+        "ja": "来週の試験に向けて、毎日図書館に通っています。",
+        "kana": "らいしゅうのしけんにむけて、まいにちとしょおよっています。",
+        "th": "เพื่อเตรียมตัวสอบสัปดาห์หน้า ฉันไปห้องสมุดทุกวัน",
+        "en": "I go to the library every day to prepare for next week's exam."
+      }
+    },
+    "audioUrl": "しけん",
+    "emoji": "✏️",
+    "source": "generated",
+    "wordEn": "exam / test",
+    "japaneseEquivalent": "試験",
+    "examples": [
+      {
+        "ja": "試験の結果が気になって、夜も眠れませんでした。",
+        "kana": "しけんのかけつがきなで、よるもねむれませんでした。",
+        "th": "ฉันกังวลเรื่องผลสอบมากจนนอนไม่หลับทั้งคืน",
+        "en": "I was so worried about the exam results that I couldn't sleep at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この試験は難しいので、もっと練習問題を解かなければなりません。",
+        "kana": "このしけんはむずかしいので、もっとれんしゅうもんだいをとかなければりません。",
+        "th": "การสอบครั้งนี้ยากมาก ดังนั้นฉันต้องแก้โจทย์ฝึกหัดเพิ่มเติม",
+        "en": "This exam is difficult, so I need to solve more practice problems.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["試", "験"]
+  },
+  {
+    "id": "n3-edu4-08-mondai",
+    "jlptLevel": "N3",
+    "kanji": "問題",
+    "kana": "もんだい",
+    "romaji": "mondai",
+    "meaningTh": "ปัญหา / คำถาม / ข้อสอบ",
+    "meaningEn": "problem / question / issue",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "challenge", "test"],
+    "hamburger": {
+      "word": {
+        "ja": "問題",
+        "kana": "もんだい",
+        "th": "ปัญหา / คำถาม",
+        "en": "problem / question"
+      },
+      "phrase": {
+        "ja": "問題を解く",
+        "kana": "もんだいをとく",
+        "th": "แก้ปัญหา",
+        "en": "solve a problem"
+      },
+      "simpleSentence": {
+        "ja": "この問題がどうしても解けなくて、頭を抱えてしまいました。",
+        "kana": "このもんだいがどうしてもとけなくて、あたまをかかえてしまいました。",
+        "th": "ปัญหาข้อนี้ไม่ว่าจะพยายามแค่ไหนก็แก้ไม่ได้ จนฉันต้องกุมหัว",
+        "en": "I just couldn't solve this problem no matter what, and ended up holding my head."
+      },
+      "contextSentence": {
+        "ja": "環境問題について資料を集めて、レポートを書きました。",
+        "kana": "かんきょうもんだいにいてしりょうをあつめて、れぽーをかきました。",
+        "th": "ฉันรวบรวมข้อมูลเกี่ยวกับปัญหาสิ่งแวดล้อม แล้วเขียนรายงาน",
+        "en": "I gathered materials about environmental issues and wrote a report."
+      }
+    },
+    "audioUrl": "もんだい",
+    "emoji": "❓",
+    "source": "generated",
+    "wordEn": "problem / question / issue",
+    "japaneseEquivalent": "問題",
+    "examples": [
+      {
+        "ja": "この問題がどうしても解けなくて、頭を抱えてしまいました。",
+        "kana": "このもんだいがどうしてもとけなくて、あたまをかかえてしまいました。",
+        "th": "ปัญหาข้อนี้ไม่ว่าจะพยายามแค่ไหนก็แก้ไม่ได้ จนฉันต้องกุมหัว",
+        "en": "I just couldn't solve this problem no matter what, and ended up holding my head.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "環境問題について資料を集めて、レポートを書きました。",
+        "kana": "かんきょうもんだいにいてしりょうをあつめて、れぽーをかきました。",
+        "th": "ฉันรวบรวมข้อมูลเกี่ยวกับปัญหาสิ่งแวดล้อม แล้วเขียนรายงาน",
+        "en": "I gathered materials about environmental issues and wrote a report.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["問", "題"]
+  },
+  {
+    "id": "n3-edu4-09-shitsumon",
+    "jlptLevel": "N3",
+    "kanji": "質問",
+    "kana": "しつもん",
+    "romaji": "shitsumon",
+    "meaningTh": "คำถาม",
+    "meaningEn": "question",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "communication", "ask"],
+    "hamburger": {
+      "word": {
+        "ja": "質問",
+        "kana": "しつもん",
+        "th": "คำถาม",
+        "en": "question"
+      },
+      "phrase": {
+        "ja": "質問に答える",
+        "kana": "しつもんにこたえる",
+        "th": "ตอบคำถาม",
+        "en": "answer a question"
+      },
+      "simpleSentence": {
+        "ja": "授業中に質問するのは大切なことです。",
+        "kana": "じゅぎょうちゅうにつもんするのはたいせつなことです。",
+        "th": "การถามในชั้นเรียนเป็นสิ่งสำคัญ",
+        "en": "Asking questions in class is important."
+      },
+      "contextSentence": {
+        "ja": "分からない時は、遠慮なく質問してください。",
+        "kana": "わからないときは、えんりょなしつもんしてください。",
+        "th": "เวลาไม่เข้าใจ กรุณาถามได้เลยโดยไม่ต้องเกรงใจ",
+        "en": "When you don't understand, please feel free to ask without hesitation."
+      }
+    },
+    "audioUrl": "しつもん",
+    "emoji": "🙋",
+    "source": "generated",
+    "wordEn": "question",
+    "japaneseEquivalent": "質問",
+    "examples": [
+      {
+        "ja": "授業中に質問するのは大切なことです。",
+        "kana": "じゅぎょうちゅうにつもんするのはたいせつなことです。",
+        "th": "การถามในชั้นเรียนเป็นสิ่งสำคัญ",
+        "en": "Asking questions in class is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業の後で、先生に個人的な質問をしてしまいました。",
+        "kana": "じゅぎょうのあとで、せんせいにこじんしきつもんをしてしまいました。",
+        "th": "หลังจบคาบเรียน ฉันได้ถามคำถามส่วนตัวครู",
+        "en": "After class, I asked the teacher a personal question.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["質", "問"]
+  },
+  {
+    "id": "n3-edu4-10-kotae",
+    "jlptLevel": "N3",
+    "kanji": "答え",
+    "kana": "こたえ",
+    "romaji": "kotae",
+    "meaningTh": "คำตอบ",
+    "meaningEn": "answer",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "solution", "response"],
+    "hamburger": {
+      "word": {
+        "ja": "答え",
+        "kana": "こたえ",
+        "th": "คำตอบ",
+        "en": "answer"
+      },
+      "phrase": {
+        "ja": "答えを見つける",
+        "kana": "こたえをまつける",
+        "th": "หาคำตอบ",
+        "en": "find the answer"
+      },
+      "simpleSentence": {
+        "ja": "この問題の答えは C だと思いますが、自信がありません。",
+        "kana": "このもんだいのこたえは C だといますが、じしんがありません。",
+        "th": "คำตอบของข้อนี้น่าจะเป็น C แต่ฉันไม่มั่นใจ",
+        "en": "I think the answer to this question is C, but I'm not confident."
+      },
+      "contextSentence": {
+        "ja": "しばらく考えた後、やっと正解の答えにたどり着きました。",
+        "kana": "しかくかんがえたあと、やったせいかいのこたえにとりつきました。",
+        "th": "หลังจากคิดอยู่พักหนึ่ง ในที่สุดฉันก็หาคำตอบที่ถูกต้องเจอ",
+        "en": "After thinking for a while, I finally arrived at the correct answer."
+      }
+    },
+    "audioUrl": "こたえ",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "answer",
+    "japaneseEquivalent": "答え",
+    "examples": [
+      {
+        "ja": "この問題の答えは C だと思いますが、自信がありません。",
+        "kana": "このもんだいのこたえは C だといますが、じしんがありません。",
+        "th": "คำตอบของข้อนี้น่าจะเป็น C แต่ฉันไม่มั่นใจ",
+        "en": "I think the answer to this question is C, but I'm not confident.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "しばらく考えた後、やっと正解の答えにたどり着きました。",
+        "kana": "しばらくかんがえたあと、やったせいかいのこたえにとりつきました。",
+        "th": "หลังจากคิดอยู่พักหนึ่ง ในที่สุดฉันก็ไปถึงคำตอบที่ถูกต้อง",
+        "en": "After thinking for a while, I finally arrived at the correct answer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["答"]
+  },
+  {
+    "id": "n3-edu4-11-benkyou",
+    "jlptLevel": "N3",
+    "kanji": "勉強",
+    "kana": "べんきょう",
+    "romaji": "benkyou",
+    "meaningTh": "การเรียน / การศึกษา",
+    "meaningEn": "study",
+    "partOfSpeech": "noun / suru verb",
+    "category": "education",
+    "tags": ["study", "activity", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "勉強",
+        "kana": "べんきょう",
+        "th": "การเรียน / การศึกษา",
+        "en": "study"
+      },
+      "phrase": {
+        "ja": "勉強に集中する",
+        "kana": "べんきょうにしゅうちゅうする",
+        "th": "ตั้งใจเรียน",
+        "en": "concentrate on studying"
+      },
+      "simpleSentence": {
+        "ja": "時間を上手に使って、勉強する習慣をつけることが大切です。",
+        "kana": "ときをじょうずにたっべんきょうするかしれうをつけることがたいせつです。",
+        "th": "สิ่งสำคัญคือการใช้เวลาให้เกิดประโยชน์และสร้างนิสัยการเรียน",
+        "en": "It is important to use your time well and build a study habit."
+      },
+      "contextSentence": {
+        "ja": "彼は日本語を勉強して三年になりますが、まだ敬語は苦手なようです。",
+        "kana": "かれいにほんごをべんきょうしてさんねんになりますが、まだけいごはなてなようです。",
+        "th": "เขาศึกษาภาษาญี่ปุ่นมาสามปีแล้ว แต่ดูเหมือง่ายังไม่เก่งภาษาสุภาพ",
+        "en": "He has been studying Japanese for three years, but it seems he is still not good at keigo."
+      }
+    },
+    "audioUrl": "べんきょう",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "study",
+    "japaneseEquivalent": "勉強",
+    "examples": [
+      {
+        "ja": "時間を上手に使って、勉強する習慣をつけることが大切です。",
+        "kana": "ときをじょうずにっつぁべんきょうするかしれうをつけることがたいせつです。",
+        "th": "สิ่งสำคัญคือใช้เวลาให้เกิดประโยชน์และสร้างนิสัยการเรียน",
+        "en": "It is important to use your time well and build a study habit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は日本語を勉強して三年になります。",
+        "kana": "かれはにほんごをべんきょうしてさんねんになります。",
+        "th": "เขาศึกษาภาษาญี่ปุ่นมาสามปีแล้ว",
+        "en": "He has been studying Japanese for three years.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["勉", "強"]
+  },
+  {
+    "id": "n3-edu4-12-kanji",
+    "jlptLevel": "N3",
+    "kanji": "漢字",
+    "kana": "かんじ",
+    "romaji": "kanji",
+    "meaningTh": "คันจิ / ตัวอักษรจีน",
+    "meaningEn": "kanji / Chinese character",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["language", "writing", "study"],
+    "hamburger": {
+      "word": {
+        "ja": "漢字",
+        "kana": "かんじ",
+        "th": "ตัวอักษรจีน (คันจิ)",
+        "en": "kanji / Chinese character"
+      },
+      "phrase": {
+        "ja": "漢字を覚える",
+        "kana": "かんじをおぼえる",
+        "th": "จำคันจิ",
+        "en": "memorize kanji"
+      },
+      "simpleSentence": {
+        "ja": "漢字を一人で練習するとき、書き順を守るようにしています。",
+        "kana": "かんじをくりんでれんしゅうする、かきじゅんをまれるようにしています。",
+        "th": "เมื่อคุณฝึกคันจิด้วยตัวเอง พยายามรักษาลำดับการเขียน",
+        "en": "When practicing kanji by myself, I try to follow the stroke order."
+      },
+      "contextSentence": {
+        "ja": "N1 レベルの漢字は特に難しいと思います。",
+        "kana": "N1 のかいのかんじはとくにむずかしいといます。",
+        "th": "คันจิระดับ N1 นั้นยากเป็นพิเศษ",
+        "en": "I think N1-level kanji are especially difficult."
+      }
+    },
+    "audioUrl": "かんじ",
+    "emoji": "🀄",
+    "source": "generated",
+    "wordEn": "kanji / Chinese character",
+    "japaneseEquivalent": "漢字",
+    "examples": [
+      {
+        "ja": "漢字を一人で練習するとき、書き順を守るようにしています。",
+        "kana": "かんじをくりんでれんしゅうする、かきじゅんをまれるようにしています。",
+        "th": "เมื่อคุณฝึกคันจิด้วยตัวเอง พยายามรักษาลำดับการเขียน",
+        "en": "When practicing kanji by myself, I try to follow the stroke order.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "漢字の読み方には、音読みと訓読みがあります。",
+        "kana": "かんじのはみかたに、おんよみとくにょみがあります。",
+        "th": "การอ่านคันจิมีสองแบบ คือ เสียงจีนและเสียงญี่ปุ่น",
+        "en": "There are two ways to read kanji: on'yomi and kun'yomi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["漢", "字"]
+  },
+  {
+    "id": "n3-edu4-13-seiseki",
+    "jlptLevel": "N3",
+    "kanji": "成績",
+    "kana": "せいせき",
+    "romaji": "seiseki",
+    "meaningTh": "ผลการเรียน / คะแนนสอบ",
+    "meaningEn": "grades / academic record",
+    "partOfSpeech": "noun",
+    "category": "education",
+    "tags": ["study", "achievement", "result"],
+    "hamburger": {
+      "word": {
+        "ja": "成績",
+        "kana": "せいせき",
+        "th": "ผลการเรียน",
+        "en": "grades / academic record"
+      },
+      "phrase": {
+        "ja": "成績が上がる",
+        "kana": "せいせきがあがる",
+        "th": "ผลการเรียนดีขึ้น",
+        "en": "grades improve"
+      },
+      "simpleSentence": {
+        "ja": "成績が上がったのを先生に報告したら、褒めていただきました。",
+        "kana": "せいせきがあがたのをせんせいんほうこくしたら、ほめていただきました。",
+        "th": "เมื่อฉันแจ้งครูว่าผลการเรียนดีขึ้น ครูก็ชมเชยฉัน",
+        "en": "When I reported to the teacher that my grades had improved, they praised me."
+      },
+      "contextSentence": {
+        "ja": "学生にとって成績は大切ですが、努力することも同じくらい大切です。",
+        "kana": "がくせいてはせいせきたいせつですが、どりょくすることもおなじかいだいたいせつです。",
+        "th": "สำหรับนักศึกษาแล้วผลการเรียนสำคัญ แต่ความพยายามก็สำคัญเท่าเทียมกัน",
+        "en": "Grades are important for students, but making an effort is just as important."
+      }
+    },
+    "audioUrl": "せいせき",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "grades / academic record",
+    "japaneseEquivalent": "成績",
+    "examples": [
+      {
+        "ja": "成績が上がったのを先生に報告したら、褒めていただきました。",
+        "kana": "せいせきがあがたのをせんせいんほうこくしたら、ほめていただきました。",
+        "th": "เมื่อฉันแจ้งครูว่าผลการเรียนดีขึ้น ครูก็ชมเชยฉัน",
+        "en": "When I reported to the teacher that my grades had improved, they praised me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この学校では成績が良い学生には奨学金がもらえます。",
+        "kana": "このがっこうではよいがくせいしゅうがくきんをもらえます。",
+        "th": "ที่โรงเรียนนี้ นักศึกษาที่มีผลการเรียนดีจะได้รับทุนการศึกษา",
+        "en": "At this school, students with good grades can receive scholarships.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["成", "績"]
+  },
+  {
+    "id": "n3-edu4-14-nyuugaku",
+    "jlptLevel": "N3",
+    "kanji": "入学",
+    "kana": "にゅうがく",
+    "romaji": "nyuugaku",
+    "meaningTh": "เข้าศึกษา / สมัครเรียน",
+    "meaningEn": "entrance / enrollment (to a school)",
+    "partOfSpeech": "noun / suru verb",
+    "category": "education",
+    "tags": ["study", "event", "milestone"],
+    "hamburger": {
+      "word": {
+        "ja": "入学",
+        "kana": "にゅうがく",
+        "th": "เข้าศึกษา / สมัครเรียน",
+        "en": "entrance / enrollment"
+      },
+      "phrase": {
+        "ja": "入学を祝う",
+        "kana": "にゅうがくをいわう",
+        "th": "แสดงความยินดีกับการเข้าศึกษา",
+        "en": "celebrate (someone's) enrollment"
+      },
+      "simpleSentence": {
+        "ja": "妹は来年、私と同じ大学に入学する予定です。",
+        "kana": "いもうとねんらい、わたしおなじだいがくににゅうがくするよです。",
+        "th": "น้องสาวของฉันแผนจะเข้าศึกษาในมหาวิทยาลัยเดียวกับฉันปีหน้า",
+        "en": "My younger sister plans to enroll in the same university as me next year."
+      },
+      "contextSentence": {
+        "ja": "大学に入学したばかりの頃は寮生活に慣れなくて大変でしたが、今は友達もできて楽しくなりました。",
+        "kana": "だいがくににゅうがくしたばかりのころはりょうせいかつになれなくてたいへんでしたが、いまはともだちもでけてたのしくなりました。",
+        "th": "ในช่วงแรกที่เข้าศึกษาในมหาวิทยาลัย มีความยากลำบากที่จะคุ้นเคยกับชีวิตในหอพัก แต่ตอนนี้มีเพื่อนแล้วสนุกขึ้น",
+        "en": "When I first entered university, it was hard because I wasn't used to dorm life, but now I have friends and it's become fun."
+      }
+    },
+    "audioUrl": "にゅうがく",
+    "emoji": "🎒",
+    "source": "generated",
+    "wordEn": "entrance / enrollment",
+    "japaneseEquivalent": "入学",
+    "examples": [
+      {
+        "ja": "妹は来年、私と同じ大学に入学する予定です。",
+        "kana": "いもうとねんらい、わたしとおないだいがくににゅうがくするよていです。",
+        "th": "น้องสาวของฉันแผนจะเข้าศึกษาในมหาวิทยาลัยเดียวกับฉันปีหน้า",
+        "en": "My younger sister plans to enroll in the same university as me next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学に入学したばかりの頃は寮生活に慣れなくて大変でした。",
+        "kana": "だいがくににゅうがくしたばかりのころはりょうせいかつになれなくてたいへんでした。",
+        "th": "ในช่วงแรกที่เข้าศึกษาในมหาวิทยาลัย มีความยากลำบากที่จะคุ้นเคยกับชีวิตในหอพัก",
+        "en": "When I first entered university, it was hard because I wasn't used to dorm life.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["入", "学"]
+  },
+  {
+    "id": "n3-edu4-15-sotsugyou",
+    "jlptLevel": "N3",
+    "kanji": "卒業",
+    "kana": "そつぎょう",
+    "romaji": "sotsugyou",
+    "meaningTh": "จบการศึกษา",
+    "meaningEn": "graduation",
+    "partOfSpeech": "noun / suru verb",
+    "category": "education",
+    "tags": ["study", "event", "milestone"],
+    "hamburger": {
+      "word": {
+        "ja": "卒業",
+        "kana": "そつぎょう",
+        "th": "จบการศึกษา",
+        "en": "graduation"
+      },
+      "phrase": {
+        "ja": "卒業を祝う",
+        "kana": "そつぎょうをいわう",
+        "th": "แสดงความยินดีกับการจบการศึกษา",
+        "en": "celebrate graduation"
+      },
+      "simpleSentence": {
+        "ja": "来月大学を卒業したら、地元で働きたいと思っています。",
+        "kana": "らいげつだいがくをそつぎょうしたら、じもとでらばいしたいとおもっています。",
+        "th": "เมื่อจบมหาวิทยาลัยเดือนหน้า ฉันอยากจะไปทำงานที่บ้านเกิด",
+        "en": "After graduating from university next month, I want to work in my hometown."
+      },
+      "contextSentence": {
+        "ja": "大学を卒業して五年が経ちますが、今でも先生の教えを覚えています。",
+        "kana": "だいがくをそつぎょうしてごねんがたちますが、いまでもせんせいのをおしえをおぼえています。",
+        "th": "จบมหาวิทยาลัยมาห้าปีแล้ว แต่ฉันยังจำคำสอนของครูได้",
+        "en": "Five years have passed since I graduated from university, but I still remember the teacher's lessons."
+      }
+    },
+    "audioUrl": "そつぎょう",
+    "emoji": "🎓",
+    "source": "generated",
+    "wordEn": "graduation",
+    "japaneseEquivalent": "卒業",
+    "examples": [
+      {
+        "ja": "来月大学を卒業したら、地元で働きたいと思っています。",
+        "kana": "らいげつだいがくをそつぎょうしたら、じもとでらばいしたいとおもっています。",
+        "th": "เมื่อจบมหาวิทยาลัยเดือนหน้า ฉันอยากจะไปทำงานที่บ้านเกิด",
+        "en": "After graduating from university next month, I want to work in my hometown.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学を卒業して五年が経ちますが、今でも先生の教えを覚えています。",
+        "kana": "だいがくをそつぎょうしてごねんがたちますが、いまでもせんせいのをおしえをおぼえています。",
+        "th": "จบมหาวิทยาลัยมาห้าปีแล้ว แต่ฉันยังจำคำสอนของครูได้",
+        "en": "Five years have passed since I graduated from university, but I still remember the teacher's lessons.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["卒", "業"]
+  }
+]

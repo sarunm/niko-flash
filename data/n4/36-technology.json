@@ -1,0 +1,200 @@
+[
+  {
+    "id": "n4-intanetto",
+    "jlptLevel": "N4",
+    "kanji": "インターネット",
+    "kana": "いんたーねっと",
+    "romaji": "intanetto",
+    "meaningTh": "อินเทอร์เน็ต",
+    "meaningEn": "internet",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": [
+      "electronics",
+      "everyday",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "インターネット",
+        "kana": "いんたーねっと",
+        "th": "อินเทอร์เน็ต",
+        "en": "internet"
+      },
+      "phrase": {
+        "ja": "インターネットで検索する",
+        "kana": "いんたーねっとでけんさくする",
+        "th": "ค้นหาในอินเทอร์เน็ต",
+        "en": "search on the internet"
+      },
+      "simpleSentence": {
+        "ja": "わからない言葉をインターネットで調べました。",
+        "kana": "わからないことばをいんたーねっとでしらべました。",
+        "th": "ค้นหาคำที่ไม่เข้าใจในอินเทอร์เน็ต",
+        "en": "I looked up words I didn't understand on the internet."
+      },
+      "contextSentence": {
+        "ja": "わからないことはインターネットで調べるようにしています。",
+        "kana": "わからないことはいんたーねっとでしらべるようにしています。",
+        "th": "ฉันพยายามค้นหาสิ่งที่ไม่เข้าใจในอินเทอร์เน็ตเสมอ",
+        "en": "I make sure to look up things I don't understand on the internet."
+      }
+    },
+    "audioUrl": "いんたーねっと",
+    "emoji": "🌐",
+    "source": "generated",
+    "wordEn": "internet",
+    "japaneseEquivalent": "インターネット",
+    "examples": [
+      {
+        "ja": "わからない言葉をインターネットで調べました。",
+        "kana": "わからないことばをいんたーねっとでしらべました。",
+        "th": "ค้นหาคำที่ไม่เข้าใจในอินเทอร์เน็ต",
+        "en": "I looked up words I didn't understand on the internet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "わからないことはインターネットで調べるようにしています。",
+        "kana": "わからないことはいんたーねっとでしらべるようにしています。",
+        "th": "ฉันพยายามค้นหาสิ่งที่ไม่เข้าใจในอินเทอร์เน็ตเสมอ",
+        "en": "I make sure to look up things I don't understand on the internet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-meru",
+    "jlptLevel": "N4",
+    "kanji": "メール",
+    "kana": "メール",
+    "romaji": "meru",
+    "meaningTh": "อีเมล",
+    "meaningEn": "email",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": [
+      "electronics",
+      "everyday",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "メール",
+        "kana": "メール",
+        "th": "อีเมล",
+        "en": "email"
+      },
+      "phrase": {
+        "ja": "メールを送る",
+        "kana": "メールをおくる",
+        "th": "ส่งอีเมล",
+        "en": "send an email"
+      },
+      "simpleSentence": {
+        "ja": "友達にメールを送りました。",
+        "kana": "ともだちにメールをおくりました。",
+        "th": "ส่งอีเมลให้เพื่อน",
+        "en": "I sent an email to my friend."
+      },
+      "contextSentence": {
+        "ja": "仕事が終わってから、メールをチェックします。",
+        "kana": "しごとがおわってから、メールをちぇっくします。",
+        "th": "หลังเลิกงานแล้วจะเช็คอีเมล",
+        "en": "After work finishes, I check my emails."
+      }
+    },
+    "audioUrl": "メール",
+    "emoji": "📧",
+    "source": "generated",
+    "wordEn": "email",
+    "japaneseEquivalent": "メール",
+    "examples": [
+      {
+        "ja": "友達にメールを送りました。",
+        "kana": "ともだちにメールをおくりました。",
+        "th": "ส่งอีเมลให้เพื่อน",
+        "en": "I sent an email to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事が終わってから、メールをチェックします。",
+        "kana": "しごとがおわってから、メールをちぇっくします。",
+        "th": "หลังเลิกงานแล้วจะเช็คอีเมล",
+        "en": "After work finishes, I check my emails.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-purinta",
+    "jlptLevel": "N4",
+    "kanji": "プリンター",
+    "kana": "プリンター",
+    "romaji": "purinta",
+    "meaningTh": "เครื่องพิมพ์",
+    "meaningEn": "printer",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": [
+      "electronics",
+      "work",
+      "office"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "プリンター",
+        "kana": "プリンター",
+        "th": "เครื่องพิมพ์",
+        "en": "printer"
+      },
+      "phrase": {
+        "ja": "プリンターで印刷する",
+        "kana": "プリンターでいんさつする",
+        "th": "พิมพ์ด้วยเครื่องพิมพ์",
+        "en": "print with a printer"
+      },
+      "simpleSentence": {
+        "ja": "プリンターで書類を印刷しました。",
+        "kana": "プリンターでしょるいをいんさつしました。",
+        "th": "พิมพ์เอกสารด้วยเครื่องพิมพ์",
+        "en": "I printed documents with the printer."
+      },
+      "contextSentence": {
+        "ja": "プリンターのインクがなくなったので、買いに行かなければなりません。",
+        "kana": "プリンターのインクがなくなったので、かいにいかなければなりません。",
+        "th": "หมึกเครื่องพิมพ์หมดแล้ว ต้องไปซื้อมาเติม",
+        "en": "The printer ink ran out, so I have to go buy some."
+      }
+    },
+    "audioUrl": "プリンター",
+    "emoji": "🖨️",
+    "source": "generated",
+    "wordEn": "printer",
+    "japaneseEquivalent": "プリンター",
+    "examples": [
+      {
+        "ja": "プリンターで書類を印刷しました。",
+        "kana": "プリンターでしょるいをいんさつしました。",
+        "th": "พิมพ์เอกสารด้วยเครื่องพิมพ์",
+        "en": "I printed documents with the printer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "プリンターのインクがなくなったので、買いに行かなければなりません。",
+        "kana": "プリンターのインクがなくなったので、かいにいかなければなりません。",
+        "th": "หมึกเครื่องพิมพ์หมดแล้ว ต้องไปซื้อมาเติม",
+        "en": "The printer ink ran out, so I have to go buy some.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

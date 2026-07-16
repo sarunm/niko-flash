@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-seiji-pol139",
+    "jlptLevel": "N3",
+    "kanji": "政治",
+    "kana": "せいじ",
+    "romaji": "seiji",
+    "meaningTh": "การเมือง",
+    "meaningEn": "politics",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["society", "government", "news"],
+    "hamburger": {
+      "word": {
+        "ja": "政治",
+        "kana": "せいじ",
+        "th": "การเมือง",
+        "en": "politics"
+      },
+      "phrase": {
+        "ja": "政治に興味がある",
+        "kana": "せいじにきょうみがある",
+        "th": "สนใจการเมือง",
+        "en": "be interested in politics"
+      },
+      "simpleSentence": {
+        "ja": "先生は政治の話をしました。",
+        "kana": "せんせいはせいじのはなしをしました。",
+        "th": "ครูพูดคุยเรื่องการเมือง",
+        "en": "The teacher talked about politics."
+      },
+      "contextSentence": {
+        "ja": "日本の政治について勉強しています。",
+        "kana": "にほんのせいじについてべんきょうしています。",
+        "th": "ฉันกำลังศึกษาเกี่ยวกับการเมืองญี่ปุ่น",
+        "en": "I am studying about Japanese politics."
+      }
+    },
+    "audioUrl": "せいじ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "politics",
+    "japaneseEquivalent": "政治",
+    "examples": [
+      {
+        "ja": "先生は政治の話をしました。",
+        "kana": "せんせいはせいじのはなしをしました。",
+        "th": "ครูพูดคุยเรื่องการเมือง",
+        "en": "The teacher talked about politics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本の政治について勉強しています。",
+        "kana": "にほんのせいじについてべんきょうしています。",
+        "th": "ฉันกำลังศึกษาเกี่ยวกับการเมืองญี่ปุ่น",
+        "en": "I am studying about Japanese politics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "治"]
+  },
+  {
+    "id": "n3-keizai-pol139",
+    "jlptLevel": "N3",
+    "kanji": "経済",
+    "kana": "けいざい",
+    "romaji": "keizai",
+    "meaningTh": "เศรษฐกิจ",
+    "meaningEn": "economy",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["finance", "news", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "経済",
+        "kana": "けいざい",
+        "th": "เศรษฐกิจ",
+        "en": "economy"
+      },
+      "phrase": {
+        "ja": "経済が成長する",
+        "kana": "けいざいがせいちょうする",
+        "th": "เศรษฐกิจเติบโต",
+        "en": "the economy grows"
+      },
+      "simpleSentence": {
+        "ja": "日本の経済は強いです。",
+        "kana": "にほんのけいざいはつよいです。",
+        "th": "เศรษฐกิจญี่ปุ่นแข็งแกร่ง",
+        "en": "Japan's economy is strong."
+      },
+      "contextSentence": {
+        "ja": "経済のニュースを毎日読みます。",
+        "kana": "けいざいのニュースをまいにちよみます。",
+        "th": "ฉันอ่านข่าวเศรษฐกิจทุกวัน",
+        "en": "I read economic news every day."
+      }
+    },
+    "audioUrl": "けいざい",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "economy",
+    "japaneseEquivalent": "経済",
+    "examples": [
+      {
+        "ja": "日本の経済は強いです。",
+        "kana": "にほんのけいざいはつよいです。",
+        "th": "เศรษฐกิจญี่ปุ่นแข็งแกร่ง",
+        "en": "Japan's economy is strong.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "経済のニュースを毎日読みます。",
+        "kana": "けいざいのニュースをまいにちよみます。",
+        "th": "ฉันอ่านข่าวเศรษฐกิจทุกวัน",
+        "en": "I read economic news every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["経", "済"]
+  },
+  {
+    "id": "n3-shakai-pol139",
+    "jlptLevel": "N3",
+    "kanji": "社会",
+    "kana": "しゃかい",
+    "romaji": "shakai",
+    "meaningTh": "สังคม",
+    "meaningEn": "society",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["society", "people", "community"],
+    "hamburger": {
+      "word": {
+        "ja": "社会",
+        "kana": "しゃかい",
+        "th": "สังคม",
+        "en": "society"
+      },
+      "phrase": {
+        "ja": "社会に出る",
+        "kana": "しゃかいにでる",
+        "th": "ออกไปทำงานในสังคม",
+        "en": "enter society"
+      },
+      "simpleSentence": {
+        "ja": "日本は安全な社会です。",
+        "kana": "にほんはあんぜんなしゃかいです。",
+        "th": "ญี่ปุ่นเป็นสังคมที่ปลอดภัย",
+        "en": "Japan is a safe society."
+      },
+      "contextSentence": {
+        "ja": "社会の問題について考えました。",
+        "kana": "しゃかいのもんだいについてかんがえました。",
+        "th": "ฉันคิดเกี่ยวกับปัญหาสังคม",
+        "en": "I thought about social problems."
+      }
+    },
+    "audioUrl": "しゃかい",
+    "emoji": "👥",
+    "source": "generated",
+    "wordEn": "society",
+    "japaneseEquivalent": "社会",
+    "examples": [
+      {
+        "ja": "日本は安全な社会です。",
+        "kana": "にほんはあんぜんなしゃかいです。",
+        "th": "ญี่ปุ่นเป็นสังคมที่ปลอดภัย",
+        "en": "Japan is a safe society.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "社会の問題について考えました。",
+        "kana": "しゃかいのもんだいについてかんがえました。",
+        "th": "ฉันคิดเกี่ยวกับปัญหาสังคม",
+        "en": "I thought about social problems.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["社", "会"]
+  },
+  {
+    "id": "n3-houritsu-pol139",
+    "jlptLevel": "N3",
+    "kanji": "法律",
+    "kana": "ほうりつ",
+    "romaji": "houritsu",
+    "meaningTh": "กฎหมาย",
+    "meaningEn": "law",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["law", "rules", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "法律",
+        "kana": "ほうりつ",
+        "th": "กฎหมาย",
+        "en": "law"
+      },
+      "phrase": {
+        "ja": "法律を守る",
+        "kana": "ほうりつをまもる",
+        "th": "ปฏิบัติตามกฎหมาย",
+        "en": "obey the law"
+      },
+      "simpleSentence": {
+        "ja": "新しい法律ができました。",
+        "kana": "あたらしいほうりつができました。",
+        "th": "มีกฎหมายใหม่ออกมา",
+        "en": "A new law was made."
+      },
+      "contextSentence": {
+        "ja": "法律を知らないと困ることがあります。",
+        "kana": "ほうりつをしらないとこまることがあります。",
+        "th": "ถ้าไม่รู้กฎหมายอาจจะลำบากได้",
+        "en": "If you don't know the law, you may have trouble."
+      }
+    },
+    "audioUrl": "ほうりつ",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "law",
+    "japaneseEquivalent": "法律",
+    "examples": [
+      {
+        "ja": "新しい法律ができました。",
+        "kana": "あたらしいほうりつができました。",
+        "th": "มีกฎหมายใหม่ออกมา",
+        "en": "A new law was made.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "法律を知らないと困ることがあります。",
+        "kana": "ほうりつをしらないとこまることがあります。",
+        "th": "ถ้าไม่รู้กฎหมายอาจจะลำบากได้",
+        "en": "If you don't know the law, you may have trouble.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["法", "律"]
+  },
+  {
+    "id": "n3-seifu-pol139",
+    "jlptLevel": "N3",
+    "kanji": "政府",
+    "kana": "せいふ",
+    "romaji": "seifu",
+    "meaningTh": "รัฐบาล",
+    "meaningEn": "government",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["government", "politics", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "政府",
+        "kana": "せいふ",
+        "th": "รัฐบาล",
+        "en": "government"
+      },
+      "phrase": {
+        "ja": "政府の決定",
+        "kana": "せいふのけってい",
+        "th": "การตัดสินใจของรัฐบาล",
+        "en": "government decision"
+      },
+      "simpleSentence": {
+        "ja": "政府は新しい政策を発表しました。",
+        "kana": "せいふはあたらしいせいさくをはっぴょうしました。",
+        "th": "รัฐบาลประกาศนโยบายใหม่",
+        "en": "The government announced a new policy."
+      },
+      "contextSentence": {
+        "ja": "政府の対応について話し合いました。",
+        "kana": "せいふのたいおうについてはなしあいました。",
+        "th": "เราหารือเกี่ยวกับการรับมือของรัฐบาล",
+        "en": "We discussed the government's response."
+      }
+    },
+    "audioUrl": "せいふ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "government",
+    "japaneseEquivalent": "政府",
+    "examples": [
+      {
+        "ja": "政府は新しい政策を発表しました。",
+        "kana": "せいふはあたらしいせいさくをはっぴょうしました。",
+        "th": "รัฐบาลประกาศนโยบายใหม่",
+        "en": "The government announced a new policy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "政府の対応について話し合いました。",
+        "kana": "せいふのたいおうについてはなしあいました。",
+        "th": "เราหารือเกี่ยวกับการรับมือของรัฐบาล",
+        "en": "We discussed the government's response.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "府"]
+  },
+  {
+    "id": "n3-seitou-pol139",
+    "jlptLevel": "N3",
+    "kanji": "政党",
+    "kana": "せいとう",
+    "romaji": "seitou",
+    "meaningTh": "พรรคการเมือง",
+    "meaningEn": "political party",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["politics", "government", "election"],
+    "hamburger": {
+      "word": {
+        "ja": "政党",
+        "kana": "せいとう",
+        "th": "พรรคการเมือง",
+        "en": "political party"
+      },
+      "phrase": {
+        "ja": "政党に加入する",
+        "kana": "せいとうかにゅうする",
+        "th": "เข้าร่วมพรรคการเมือง",
+        "en": "join a political party"
+      },
+      "simpleSentence": {
+        "ja": "日本の政党はいくつありますか。",
+        "kana": "にほんのせいとうはいくつありますか。",
+        "th": "ญี่ปุ่นมีพรรคการเมืองกี่พรรค",
+        "en": "How many political parties are there in Japan?"
+      },
+      "contextSentence": {
+        "ja": "どの政党に投票するか迷っています。",
+        "kana": "どのせいとうにとうひょうするかまよっています。",
+        "th": "ฉันลังเลว่าจะลงคะแนนให้พรรคไหน",
+        "en": "I'm undecided which party to vote for."
+      }
+    },
+    "audioUrl": "せいとう",
+    "emoji": "🎌",
+    "source": "generated",
+    "wordEn": "political party",
+    "japaneseEquivalent": "政党",
+    "examples": [
+      {
+        "ja": "日本の政党はいくつありますか。",
+        "kana": "にほんのせいとうはいくつありますか。",
+        "th": "ญี่ปุ่นมีพรรคการเมืองกี่พรรค",
+        "en": "How many political parties are there in Japan?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "どの政党に投票するか迷っています。",
+        "kana": "どのせいとうにとうひょうするかまよっています。",
+        "th": "ฉันลังเลว่าจะลงคะแนนให้พรรคไหน",
+        "en": "I'm undecided which party to vote for.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "党"]
+  },
+  {
+    "id": "n3-senkyo-pol139",
+    "jlptLevel": "N3",
+    "kanji": "選挙",
+    "kana": "せんきょ",
+    "romaji": "senkyo",
+    "meaningTh": "การเลือกตั้ง",
+    "meaningEn": "election",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["politics", "election", "government"],
+    "hamburger": {
+      "word": {
+        "ja": "選挙",
+        "kana": "せんきょ",
+        "th": "การเลือกตั้ง",
+        "en": "election"
+      },
+      "phrase": {
+        "ja": "選挙で勝つ",
+        "kana": "せんきょでかつ",
+        "th": "ชนะการเลือกตั้ง",
+        "en": "win an election"
+      },
+      "simpleSentence": {
+        "ja": "来月、選挙があります。",
+        "kana": "らいげつ、せんきょがあります。",
+        "th": "เดือนหน้ามีการเลือกตั้ง",
+        "en": "There is an election next month."
+      },
+      "contextSentence": {
+        "ja": "選挙の結果をテレビで見ました。",
+        "kana": "せんきょのけいかをテレビでみました。",
+        "th": "ฉันดูผลการเลือกตั้งทางทีวี",
+        "en": "I watched the election results on TV."
+      }
+    },
+    "audioUrl": "せんきょ",
+    "emoji": "🗳️",
+    "source": "generated",
+    "wordEn": "election",
+    "japaneseEquivalent": "選挙",
+    "examples": [
+      {
+        "ja": "来月、選挙があります。",
+        "kana": "らいげつ、せんきょがあります。",
+        "th": "เดือนหน้ามีการเลือกตั้ง",
+        "en": "There is an election next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "選挙の結果をテレビで見ました。",
+        "kana": "せんきょのけいかをテレビでみました。",
+        "th": "ฉันดูผลการเลือกตั้งทางทีวี",
+        "en": "I watched the election results on TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["選", "挙"]
+  },
+  {
+    "id": "n3-gikai-pol139",
+    "jlptLevel": "N3",
+    "kanji": "議会",
+    "kana": "ぎかい",
+    "romaji": "gikai",
+    "meaningTh": "รัฐสภา",
+    "meaningEn": "parliament",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["politics", "government", "law"],
+    "hamburger": {
+      "word": {
+        "ja": "議会",
+        "kana": "ぎかい",
+        "th": "รัฐสภา",
+        "en": "parliament"
+      },
+      "phrase": {
+        "ja": "議会で決める",
+        "kana": "ぎかいできめる",
+        "th": "ตัดสินใจในรัฐสภา",
+        "en": "decide in parliament"
+      },
+      "simpleSentence": {
+        "ja": "議会が新しい法律を決めました。",
+        "kana": "ぎかいがあたらしいほうりつをきめました。",
+        "th": "รัฐสภาตัดสินใจออกกฎหมายใหม่",
+        "en": "Parliament decided on a new law."
+      },
+      "contextSentence": {
+        "ja": "議会の討論は長く続きました。",
+        "kana": "ぎかいのとうろんはながくつづきました。",
+        "th": "การอภิปรายในรัฐสภายาวนาน",
+        "en": "The parliamentary debate continued for a long time."
+      }
+    },
+    "audioUrl": "ぎかい",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "parliament",
+    "japaneseEquivalent": "議会",
+    "examples": [
+      {
+        "ja": "議会が新しい法律を決めました。",
+        "kana": "ぎかいがあたらしいほうりつをきめました。",
+        "th": "รัฐสภาตัดสินใจออกกฎหมายใหม่",
+        "en": "Parliament decided on a new law.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "議会の討論は長く続きました。",
+        "kana": "ぎかいのとうろんはながくつづきました。",
+        "th": "การอภิปรายในรัฐสภายาวนาน",
+        "en": "The parliamentary debate continued for a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["議", "会"]
+  },
+  {
+    "id": "n3-gaikou-pol139",
+    "jlptLevel": "N3",
+    "kanji": "外交",
+    "kana": "がいこう",
+    "romaji": "gaikou",
+    "meaningTh": "การทูต",
+    "meaningEn": "diplomacy",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["politics", "international", "government"],
+    "hamburger": {
+      "word": {
+        "ja": "外交",
+        "kana": "がいこう",
+        "th": "การทูต",
+        "en": "diplomacy"
+      },
+      "phrase": {
+        "ja": "外交関係",
+        "kana": "がいこうかんけい",
+        "th": "ความสัมพันธ์ทางการทูต",
+        "en": "diplomatic relations"
+      },
+      "simpleSentence": {
+        "ja": "日本は外交に力を入れています。",
+        "kana": "にほんはがいこうにちからをいれています。",
+        "th": "ญี่ปุ่นให้ความสำคัญกับการทูต",
+        "en": "Japan puts effort into diplomacy."
+      },
+      "contextSentence": {
+        "ja": "外交の問題は複雑です。",
+        "kana": "がいこうのもんだいはふくざつです。",
+        "th": "ปัญหาทางการทูตซับซ้อน",
+        "en": "Diplomatic issues are complex."
+      }
+    },
+    "audioUrl": "がいこう",
+    "emoji": "🌍",
+    "source": "generated",
+    "wordEn": "diplomacy",
+    "japaneseEquivalent": "外交",
+    "examples": [
+      {
+        "ja": "日本は外交に力を入れています。",
+        "kana": "にほんはがいこうにちからをいれています。",
+        "th": "ญี่ปุ่นให้ความสำคัญกับการทูต",
+        "en": "Japan puts effort into diplomacy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "外交の問題は複雑です。",
+        "kana": "がいこうのもんだいはふくざつです。",
+        "th": "ปัญหาทางการทูตซับซ้อน",
+        "en": "Diplomatic issues are complex.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["外", "交"]
+  },
+  {
+    "id": "n3-seisaku-pol139",
+    "jlptLevel": "N3",
+    "kanji": "政策",
+    "kana": "せいさく",
+    "romaji": "seisaku",
+    "meaningTh": "นโยบาย",
+    "meaningEn": "policy",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["politics", "government", "economy"],
+    "hamburger": {
+      "word": {
+        "ja": "政策",
+        "kana": "せいさく",
+        "th": "นโยบาย",
+        "en": "policy"
+      },
+      "phrase": {
+        "ja": "政策を変える",
+        "kana": "せいさくをかえる",
+        "th": "เปลี่ยนนโยบาย",
+        "en": "change policy"
+      },
+      "simpleSentence": {
+        "ja": "政府は新しい政策を始めました。",
+        "kana": "せいふはあたらしいせいさくをはじめました。",
+        "th": "รัฐบาลเริ่มนโยบายใหม่",
+        "en": "The government started a new policy."
+      },
+      "contextSentence": {
+        "ja": "この政策は経済に良い影響を与えます。",
+        "kana": "このせいさくはけいざいによいえいきょうをあたえます。",
+        "th": "นโยบายนี้ส่งผลดีต่อเศรษฐกิจ",
+        "en": "This policy has a good influence on the economy."
+      }
+    },
+    "audioUrl": "せいさく",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "policy",
+    "japaneseEquivalent": "政策",
+    "examples": [
+      {
+        "ja": "政府は新しい政策を始めました。",
+        "kana": "せいふはあたらしいせいさくをはじめました。",
+        "th": "รัฐบาลเริ่มนโยบายใหม่",
+        "en": "The government started a new policy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この政策は経済に良い影響を与えます。",
+        "kana": "このせいさくはけいざいによいえいきょうをあたえます。",
+        "th": "นโยบายนี้ส่งผลดีต่อเศรษฐกิจ",
+        "en": "This policy has a good influence on the economy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["政", "策"]
+  },
+  {
+    "id": "n3-fukushi-pol139",
+    "jlptLevel": "N3",
+    "kanji": "福祉",
+    "kana": "ふくし",
+    "romaji": "fukushi",
+    "meaningTh": "สวัสดิการ",
+    "meaningEn": "welfare",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["society", "welfare", "people"],
+    "hamburger": {
+      "word": {
+        "ja": "福祉",
+        "kana": "ふくし",
+        "th": "สวัสดิการ",
+        "en": "welfare"
+      },
+      "phrase": {
+        "ja": "福祉サービス",
+        "kana": "ふくしサービス",
+        "th": "บริการสวัสดิการ",
+        "en": "welfare services"
+      },
+      "simpleSentence": {
+        "ja": "日本は福祉が充実しています。",
+        "kana": "にほんはふくしがじゅうじつしています。",
+        "th": "ญี่ปุ่นมีสวัสดิการที่ดี",
+        "en": "Japan has good welfare."
+      },
+      "contextSentence": {
+        "ja": "福祉の仕事をしている友達がいます。",
+        "kana": "ふくしのしごとをしているともだちがいます。",
+        "th": "ฉันมีเพื่อนทำงานด้านสวัสดิการ",
+        "en": "I have a friend who works in welfare."
+      }
+    },
+    "audioUrl": "ふくし",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "welfare",
+    "japaneseEquivalent": "福祉",
+    "examples": [
+      {
+        "ja": "日本は福祉が充実しています。",
+        "kana": "にほんはふくしがじゅうじつしています。",
+        "th": "ญี่ปุ่นมีสวัสดิการที่ดี",
+        "en": "Japan has good welfare.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "福祉の仕事をしている友達がいます。",
+        "kana": "ふくしのしごとをしているともだちがいます。",
+        "th": "ฉันมีเพื่อนทำงานด้านสวัสดิการ",
+        "en": "I have a friend who works in welfare.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["福", "祉"]
+  },
+  {
+    "id": "n3-kankyou-pol139",
+    "jlptLevel": "N3",
+    "kanji": "環境",
+    "kana": "かんきょう",
+    "romaji": "kankyou",
+    "meaningTh": "สิ่งแวดล้อม",
+    "meaningEn": "environment",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["nature", "society", "science"],
+    "hamburger": {
+      "word": {
+        "ja": "環境",
+        "kana": "かんきょう",
+        "th": "สิ่งแวดล้อม",
+        "en": "environment"
+      },
+      "phrase": {
+        "ja": "環境を守る",
+        "kana": "かんきょうをまもる",
+        "th": "ปกป้องสิ่งแวดล้อม",
+        "en": "protect the environment"
+      },
+      "simpleSentence": {
+        "ja": "環境問題は大切です。",
+        "kana": "かんきょうもんだいはたいせつです。",
+        "th": "ปัญหาสิ่งแวดล้อมเป็นเรื่องสำคัญ",
+        "en": "Environmental problems are important."
+      },
+      "contextSentence": {
+        "ja": "リサイクルは環境に良いです。",
+        "kana": "リサイクルはかんきょうによいです。",
+        "th": "การรีไซเคิลดีต่อสิ่งแวดล้อม",
+        "en": "Recycling is good for the environment."
+      }
+    },
+    "audioUrl": "かんきょう",
+    "emoji": "🌱",
+    "source": "generated",
+    "wordEn": "environment",
+    "japaneseEquivalent": "環境",
+    "examples": [
+      {
+        "ja": "環境問題は大切です。",
+        "kana": "かんきょうもんだいはたいせつです。",
+        "th": "ปัญหาสิ่งแวดล้อมเป็นเรื่องสำคัญ",
+        "en": "Environmental problems are important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "リサイクルは環境に良いです。",
+        "kana": "リサイクルはかんきょうによいです。",
+        "th": "การรีไซเคิลดีต่อสิ่งแวดล้อม",
+        "en": "Recycling is good for the environment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["環", "境"]
+  },
+  {
+    "id": "n3-shigen-pol139",
+    "jlptLevel": "N3",
+    "kanji": "資源",
+    "kana": "しげん",
+    "romaji": "shigen",
+    "meaningTh": "ทรัพยากร",
+    "meaningEn": "resources",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["nature", "economy", "science"],
+    "hamburger": {
+      "word": {
+        "ja": "資源",
+        "kana": "しげん",
+        "th": "ทรัพยากร",
+        "en": "resources"
+      },
+      "phrase": {
+        "ja": "資源を節約する",
+        "kana": "しげんをせつやくする",
+        "th": "ประหยัดทรัพยากร",
+        "en": "save resources"
+      },
+      "simpleSentence": {
+        "ja": "日本は資源が少ないです。",
+        "kana": "にほんはしげんがすくないです。",
+        "th": "ญี่ปุ่นมีทรัพยากรน้อย",
+        "en": "Japan has few resources."
+      },
+      "contextSentence": {
+        "ja": "資源を大切に使うべきです。",
+        "kana": "しげんをたいせつにつかうべきです。",
+        "th": "เราควรใช้ทรัพยากรอย่างระมัดระวัง",
+        "en": "We should use resources carefully."
+      }
+    },
+    "audioUrl": "しげん",
+    "emoji": "⛏️",
+    "source": "generated",
+    "wordEn": "resources",
+    "japaneseEquivalent": "資源",
+    "examples": [
+      {
+        "ja": "日本は資源が少ないです。",
+        "kana": "にほんはしげんがすくないです。",
+        "th": "ญี่ปุ่นมีทรัพยากรน้อย",
+        "en": "Japan has few resources.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "資源を大切に使うべきです。",
+        "kana": "しげんをたいせつにつかうべきです。",
+        "th": "เราควรใช้ทรัพยากรอย่างระมัดระวัง",
+        "en": "We should use resources carefully.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["資", "源"]
+  },
+  {
+    "id": "n3-sangyou-pol139",
+    "jlptLevel": "N3",
+    "kanji": "産業",
+    "kana": "さんぎょう",
+    "romaji": "sangyou",
+    "meaningTh": "อุตสาหกรรม",
+    "meaningEn": "industry",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["economy", "business", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "産業",
+        "kana": "さんぎょう",
+        "th": "อุตสาหกรรม",
+        "en": "industry"
+      },
+      "phrase": {
+        "ja": "産業が発展する",
+        "kana": "さんぎょうがはってんする",
+        "th": "อุตสาหกรรมเติบโต",
+        "en": "industry develops"
+      },
+      "simpleSentence": {
+        "ja": "日本の産業は進んでいます。",
+        "kana": "にほんのさんぎょうはすすんでいます。",
+        "th": "อุตสาหกรรมญี่ปุ่นก้าวหน้า",
+        "en": "Japan's industry is advanced."
+      },
+      "contextSentence": {
+        "ja": "観光産業が地域を活性化させました。",
+        "kana": "かんこうさんぎょうがちいきをかっかくさせました。",
+        "th": "อุตสาหกรรมการท่องเที่ยวทำให้ภูมิภาคมีชีวิตชีวา",
+        "en": "The tourism industry revitalized the region."
+      }
+    },
+    "audioUrl": "さんぎょう",
+    "emoji": "🏭",
+    "source": "generated",
+    "wordEn": "industry",
+    "japaneseEquivalent": "産業",
+    "examples": [
+      {
+        "ja": "日本の産業は進んでいます。",
+        "kana": "にほんのさんぎょうはすすんでいます。",
+        "th": "อุตสาหกรรมญี่ปุ่นก้าวหน้า",
+        "en": "Japan's industry is advanced.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "観光産業が地域を活性化させました。",
+        "kana": "かんこうさんぎょうがちいきをかっかくさせました。",
+        "th": "อุตสาหกรรมการท่องเที่ยวทำให้ภูมิภาคมีชีวิตชีวา",
+        "en": "The tourism industry revitalized the region.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["産", "業"]
+  },
+  {
+    "id": "n3-nougyou-pol139",
+    "jlptLevel": "N3",
+    "kanji": "農業",
+    "kana": "のうぎょう",
+    "romaji": "nougyou",
+    "meaningTh": "การเกษตร",
+    "meaningEn": "agriculture",
+    "partOfSpeech": "noun",
+    "category": "politics",
+    "tags": ["nature", "economy", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "農業",
+        "kana": "のうぎょう",
+        "th": "การเกษตร",
+        "en": "agriculture"
+      },
+      "phrase": {
+        "ja": "農業をする",
+        "kana": "のうぎょうをする",
+        "th": "ทำการเกษตร",
+        "en": "do agriculture"
+      },
+      "simpleSentence": {
+        "ja": "祖父は農業をしています。",
+        "kana": "そふはのうぎょうをしています。",
+        "th": "ปู่ทำการเกษตร",
+        "en": "My grandfather does agriculture."
+      },
+      "contextSentence": {
+        "ja": "この地域は農業が盛んです。",
+        "kana": "このちいきはのうぎょうがさかんです。",
+        "th": "ภูมิภาคนี้มีการเกษตรคึกคัก",
+        "en": "Agriculture is thriving in this region."
+      }
+    },
+    "audioUrl": "のうぎょう",
+    "emoji": "🌾",
+    "source": "generated",
+    "wordEn": "agriculture",
+    "japaneseEquivalent": "農業",
+    "examples": [
+      {
+        "ja": "祖父は農業をしています。",
+        "kana": "そふはのうぎょうをしています。",
+        "th": "ปู่ทำการเกษตร",
+        "en": "My grandfather does agriculture.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この地域は農業が盛んです。",
+        "kana": "このちいきはのうぎょうがさかんです。",
+        "th": "ภูมิภาคนี้มีการเกษตรคึกคัก",
+        "en": "Agriculture is thriving in this region.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["農", "業"]
+  }
+]

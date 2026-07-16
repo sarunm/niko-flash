@@ -1,0 +1,828 @@
+[
+  {
+    "id": "n4-kaigi",
+    "jlptLevel": "N4",
+    "kanji": "会議",
+    "kana": "かいぎ",
+    "romaji": "kaigi",
+    "meaningTh": "การประชุม",
+    "meaningEn": "meeting / conference",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "meeting",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "会議",
+        "kana": "かいぎ",
+        "th": "การประชุม",
+        "en": "meeting"
+      },
+      "phrase": {
+        "ja": "会議に参加する",
+        "kana": "かいぎにさんかする",
+        "th": "เข้าร่วมประชุม",
+        "en": "participate in a meeting"
+      },
+      "simpleSentence": {
+        "ja": "明日、重要な会議があります。",
+        "kana": "あした、じゅうようなかいぎがあります。",
+        "th": "พรุ่งนี้มีประชุมสำคัญ",
+        "en": "There is an important meeting tomorrow."
+      },
+      "contextSentence": {
+        "ja": "来週の会議の準備をしています。",
+        "kana": "らいしゅうのかいぎのじゅんびをしています。",
+        "th": "กำลังเตรียมตัวสำหรับประชุมสัปดาห์หน้า",
+        "en": "I'm preparing for next week's meeting."
+      }
+    },
+    "audioUrl": "かいぎ",
+    "emoji": "👥",
+    "source": "generated",
+    "wordEn": "meeting / conference",
+    "japaneseEquivalent": "会議",
+    "examples": [
+      {
+        "ja": "明日、重要な会議があります。",
+        "kana": "あした、じゅうようなかいぎがあります。",
+        "th": "พรุ่งนี้มีประชุมสำคัญ",
+        "en": "There is an important meeting tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週の会議の準備をしています。",
+        "kana": "らいしゅうのかいぎのじゅんびをしています。",
+        "th": "กำลังเตรียมตัวสำหรับประชุมสัปดาห์หน้า",
+        "en": "I'm preparing for next week's meeting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "会",
+      "議"
+    ]
+  },
+  {
+    "id": "n4-kaisyain",
+    "jlptLevel": "N4",
+    "kanji": "会社員",
+    "kana": "かいしゃいん",
+    "romaji": "kaisyain",
+    "meaningTh": "พนักงานบริษัท",
+    "meaningEn": "company employee / office worker",
+    "partOfSpeech": "noun",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "会社員",
+        "kana": "かいしゃいん",
+        "th": "พนักงานบริษัท",
+        "en": "company employee"
+      },
+      "phrase": {
+        "ja": "会社員として働く",
+        "kana": "かいしゃいんとしてはたらく",
+        "th": "ทำงานเป็นพนักงานบริษัท",
+        "en": "work as a company employee"
+      },
+      "simpleSentence": {
+        "ja": "私の兄は会社員です。",
+        "kana": "わたしのあにはかいしゃいんです。",
+        "th": "พี่ชายของฉันเป็นพนักงานบริษัท",
+        "en": "My older brother is a company employee."
+      },
+      "contextSentence": {
+        "ja": "彼は大手会社の会社員です。",
+        "kana": "かれはおおてがいしゃのかいしゃいんです。",
+        "th": "เขาเป็นพนักงานบริษัทใหญ่",
+        "en": "He is an employee of a major company."
+      }
+    },
+    "audioUrl": "かいしゃいん",
+    "emoji": "🧑‍💼",
+    "source": "generated",
+    "wordEn": "company employee / office worker",
+    "japaneseEquivalent": "会社員",
+    "examples": [
+      {
+        "ja": "私の兄は会社員です。",
+        "kana": "わたしのあにはかいしゃいんです。",
+        "th": "พี่ชายของฉันเป็นพนักงานบริษัท",
+        "en": "My older brother is a company employee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は大手会社の会社員です。",
+        "kana": "かれはおおてがいしゃのかいしゃいんです。",
+        "th": "เขาเป็นพนักงานบริษัทใหญ่",
+        "en": "He is an employee of a major company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "会",
+      "社",
+      "員"
+    ]
+  },
+  {
+    "id": "n4-syachou",
+    "jlptLevel": "N4",
+    "kanji": "社長",
+    "kana": "しゃちょう",
+    "romaji": "syachou",
+    "meaningTh": "ประธานบริษัท / ผู้จัดการใหญ่",
+    "meaningEn": "president / CEO / company president",
+    "partOfSpeech": "noun",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "社長",
+        "kana": "しゃちょう",
+        "th": "ประธานบริษัท",
+        "en": "president / CEO"
+      },
+      "phrase": {
+        "ja": "社長に会う",
+        "kana": "しゃちょうにあう",
+        "th": "พบประธาน",
+        "en": "meet the president"
+      },
+      "simpleSentence": {
+        "ja": "社長は今、会議中です。",
+        "kana": "しゃちょうはいま、かいぎちゅうです。",
+        "th": "ตอนนี้ประธานกำลังประชุมอยู่",
+        "en": "The president is in a meeting now."
+      },
+      "contextSentence": {
+        "ja": "父は小さな会社の社長です。",
+        "kana": "ちちはちいさなかいしゃのしゃちょうです。",
+        "th": "พ่อเป็นประธานบริษัทเล็กๆ",
+        "en": "My father is the president of a small company."
+      }
+    },
+    "audioUrl": "しゃちょう",
+    "emoji": "👔",
+    "source": "generated",
+    "wordEn": "president / CEO / company president",
+    "japaneseEquivalent": "社長",
+    "examples": [
+      {
+        "ja": "社長は今、会議中です。",
+        "kana": "しゃちょうはいま、かいぎちゅうです。",
+        "th": "ตอนนี้ประธานกำลังประชุมอยู่",
+        "en": "The president is in a meeting now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父は小さな会社の社長です。",
+        "kana": "ちちはちいさなかいしゃのしゃちょうです。",
+        "th": "พ่อเป็นประธานบริษัทเล็กๆ",
+        "en": "My father is the president of a small company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "社",
+      "長"
+    ]
+  },
+  {
+    "id": "n4-douryou",
+    "jlptLevel": "N4",
+    "kanji": "同僚",
+    "kana": "どうりょう",
+    "romaji": "douryou",
+    "meaningTh": "เพื่อนร่วมงาน",
+    "meaningEn": "colleague / co-worker",
+    "partOfSpeech": "noun",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "同僚",
+        "kana": "どうりょう",
+        "th": "เพื่อนร่วมงาน",
+        "en": "colleague"
+      },
+      "phrase": {
+        "ja": "同僚と話す",
+        "kana": "どうりょうとはなす",
+        "th": "คุยกับเพื่อนร่วมงาน",
+        "en": "talk with a colleague"
+      },
+      "simpleSentence": {
+        "ja": "同僚と一緒に仕事をします。",
+        "kana": "どうりょうといっしょにしごとをします。",
+        "th": "ทำงานกับเพื่อนร่วมงาน",
+        "en": "I work with my colleagues."
+      },
+      "contextSentence": {
+        "ja": "新しい同僚が入社しました。",
+        "kana": "あたらしいどうりょうがにゅうしゃしました。",
+        "th": "มีเพื่อนร่วมงานใหม่เข้ามา",
+        "en": "A new colleague joined the company."
+      }
+    },
+    "audioUrl": "どうりょう",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "colleague / co-worker",
+    "japaneseEquivalent": "同僚",
+    "examples": [
+      {
+        "ja": "同僚と一緒に仕事をします。",
+        "kana": "どうりょうといっしょにしごとをします。",
+        "th": "ทำงานกับเพื่อนร่วมงาน",
+        "en": "I work with my colleagues.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい同僚が入社しました。",
+        "kana": "あたらしいどうりょうがにゅうしゃしました。",
+        "th": "มีเพื่อนร่วมงานใหม่เข้ามา",
+        "en": "A new colleague joined the company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "同",
+      "僚"
+    ]
+  },
+  {
+    "id": "n4-syuttyou",
+    "jlptLevel": "N4",
+    "kanji": "出張",
+    "kana": "しゅっちょう",
+    "romaji": "syuttyou",
+    "meaningTh": "การเดินทางไปทำงาน / การออกเดินทางธุรกิจ",
+    "meaningEn": "business trip",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "出張",
+        "kana": "しゅっちょう",
+        "th": "การเดินทางไปทำงาน",
+        "en": "business trip"
+      },
+      "phrase": {
+        "ja": "出張に行く",
+        "kana": "しゅっちょうにいく",
+        "th": "ไปเดินทางธุรกิจ",
+        "en": "go on a business trip"
+      },
+      "simpleSentence": {
+        "ja": "来週、大阪へ出張します。",
+        "kana": "らいしゅう、おおさかへしゅっちょうします。",
+        "th": "สัปดาห์หน้าจะไปเดินทางธุรกิจที่โอซาก้า",
+        "en": "I will go on a business trip to Osaka next week."
+      },
+      "contextSentence": {
+        "ja": "出張から帰ったら、疲れていました。",
+        "kana": "しゅっちょうからかえったら、つかれていました。",
+        "th": "กลับมาจากการเดินทางธุรกิจแล้วเหนื่อยมาก",
+        "en": "When I returned from the business trip, I was tired."
+      }
+    },
+    "audioUrl": "しゅっちょう",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "business trip",
+    "japaneseEquivalent": "出張",
+    "examples": [
+      {
+        "ja": "来週、大阪へ出張します。",
+        "kana": "らいしゅう、おおさかへしゅっちょうします。",
+        "th": "สัปดาห์หน้าจะไปเดินทางธุรกิจที่โอซาก้า",
+        "en": "I will go on a business trip to Osaka next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "出張から帰ったら、疲れていました。",
+        "kana": "しゅっちょうからかえったら、つかれていました。",
+        "th": "กลับมาจากการเดินทางธุรกิจแล้วเหนื่อยมาก",
+        "en": "When I returned from the business trip, I was tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "出",
+      "張"
+    ]
+  },
+  {
+    "id": "n4-kyuukei",
+    "jlptLevel": "N4",
+    "kanji": "休憩",
+    "kana": "きゅうけい",
+    "romaji": "kyuukei",
+    "meaningTh": "การพักผ่อน / เวลาพัก",
+    "meaningEn": "break / rest / recess",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "rest",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "休憩",
+        "kana": "きゅうけい",
+        "th": "การพักผ่อน",
+        "en": "break / rest"
+      },
+      "phrase": {
+        "ja": "休憩を取る",
+        "kana": "きゅうけいをとる",
+        "th": "พักผ่อน",
+        "en": "take a break"
+      },
+      "simpleSentence": {
+        "ja": "少し休憩しましょう。",
+        "kana": "すこしきゅうけいしましょう。",
+        "th": "มาพักผ่อนสักหน่อย",
+        "en": "Let's take a short break."
+      },
+      "contextSentence": {
+        "ja": "仕事の合間に休憩を取ります。",
+        "kana": "しごとのあいだにきゅうけいをとります。",
+        "th": "พักผ่อนระหว่างงาน",
+        "en": "I take breaks between work."
+      }
+    },
+    "audioUrl": "きゅうけい",
+    "emoji": "☕",
+    "source": "generated",
+    "wordEn": "break / rest / recess",
+    "japaneseEquivalent": "休憩",
+    "examples": [
+      {
+        "ja": "少し休憩しましょう。",
+        "kana": "すこしきゅうけいしましょう。",
+        "th": "มาพักผ่อนสักหน่อย",
+        "en": "Let's take a short break.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事の合間に休憩を取ります。",
+        "kana": "しごとのあいだにきゅうけいをとります。",
+        "th": "พักผ่อนระหว่างงาน",
+        "en": "I take breaks between work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "休",
+      "憩"
+    ]
+  },
+  {
+    "id": "n4-zangyou",
+    "jlptLevel": "N4",
+    "kanji": "残業",
+    "kana": "ざんぎょう",
+    "romaji": "zangyou",
+    "meaningTh": "การทำงานล่วงเวลา",
+    "meaningEn": "overtime work",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "残業",
+        "kana": "ざんぎょう",
+        "th": "การทำงานล่วงเวลา",
+        "en": "overtime work"
+      },
+      "phrase": {
+        "ja": "残業をする",
+        "kana": "ざんぎょうをする",
+        "th": "ทำงานล่วงเวลา",
+        "en": "work overtime"
+      },
+      "simpleSentence": {
+        "ja": "今日は残業があります。",
+        "kana": "きょうはざんぎょうがあります。",
+        "th": "วันนี้มีงานล่วงเวลา",
+        "en": "I have overtime work today."
+      },
+      "contextSentence": {
+        "ja": "毎日残業していて、疲れます。",
+        "kana": "まいにちざんぎょうしていて、つかれます。",
+        "th": "ทำงานล่วงเวลาทุกวันเหนื่อยมาก",
+        "en": "I work overtime every day and I'm tired."
+      }
+    },
+    "audioUrl": "ざんぎょう",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "overtime work",
+    "japaneseEquivalent": "残業",
+    "examples": [
+      {
+        "ja": "今日は残業があります。",
+        "kana": "きょうはざんぎょうがあります。",
+        "th": "วันนี้มีงานล่วงเวลา",
+        "en": "I have overtime work today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日残業していて、疲れます。",
+        "kana": "まいにちざんぎょうしていて、つかれます。",
+        "th": "ทำงานล่วงเวลาทุกวันเหนื่อยมาก",
+        "en": "I work overtime every day and I'm tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "残",
+      "業"
+    ]
+  },
+  {
+    "id": "n4-kyuuryou",
+    "jlptLevel": "N4",
+    "kanji": "給料",
+    "kana": "きゅうりょう",
+    "romaji": "kyuuryou",
+    "meaningTh": "เงินเดือน",
+    "meaningEn": "salary / wages",
+    "partOfSpeech": "noun",
+    "category": "work",
+    "tags": [
+      "work",
+      "money",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "給料",
+        "kana": "きゅうりょう",
+        "th": "เงินเดือน",
+        "en": "salary / wages"
+      },
+      "phrase": {
+        "ja": "給料をもらう",
+        "kana": "きゅうりょうをもらう",
+        "th": "รับเงินเดือน",
+        "en": "receive salary"
+      },
+      "simpleSentence": {
+        "ja": "給料が上がりました。",
+        "kana": "きゅうりょうがあがりました。",
+        "th": "เงินเดือนเพิ่มขึ้น",
+        "en": "My salary went up."
+      },
+      "contextSentence": {
+        "ja": "給料の一部を貯金しています。",
+        "kana": "きゅうりょうのいちぶをちょきんしています。",
+        "th": "ออมเงินส่วนหนึ่งจากเงินเดือน",
+        "en": "I'm saving part of my salary."
+      }
+    },
+    "audioUrl": "きゅうりょう",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "salary / wages",
+    "japaneseEquivalent": "給料",
+    "examples": [
+      {
+        "ja": "給料が上がりました。",
+        "kana": "きゅうりょうがあがりました。",
+        "th": "เงินเดือนเพิ่มขึ้น",
+        "en": "My salary went up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "給料の一部を貯金しています。",
+        "kana": "きゅうりょうのいちぶをちょきんしています。",
+        "th": "ออมเงินส่วนหนึ่งจากเงินเดือน",
+        "en": "I'm saving part of my salary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "給",
+      "料"
+    ]
+  },
+  {
+    "id": "n4-keiken",
+    "jlptLevel": "N4",
+    "kanji": "経験",
+    "kana": "けいけん",
+    "romaji": "keiken",
+    "meaningTh": "ประสบการณ์",
+    "meaningEn": "experience",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "life",
+      "learning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "経験",
+        "kana": "けいけん",
+        "th": "ประสบการณ์",
+        "en": "experience"
+      },
+      "phrase": {
+        "ja": "経験を積む",
+        "kana": "けいけんをつむ",
+        "th": "สั่งสมประสบการณ์",
+        "en": "accumulate experience"
+      },
+      "simpleSentence": {
+        "ja": "いい経験になりました。",
+        "kana": "いいけいけんになりました。",
+        "th": "เป็นประสบการณ์ที่ดี",
+        "en": "It was a good experience."
+      },
+      "contextSentence": {
+        "ja": "日本で働いた経験があります。",
+        "kana": "にほんではたらいたけいけんがあります。",
+        "th": "มีประสบการณ์ทำงานที่ญี่ปุ่น",
+        "en": "I have experience working in Japan."
+      }
+    },
+    "audioUrl": "けいけん",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "experience",
+    "japaneseEquivalent": "経験",
+    "examples": [
+      {
+        "ja": "いい経験になりました。",
+        "kana": "いいけいけんになりました。",
+        "th": "เป็นประสบการณ์ที่ดี",
+        "en": "It was a good experience.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本で働いた経験があります。",
+        "kana": "にほんではたらいたけいけんがあります。",
+        "th": "มีประสบการณ์ทำงานที่ญี่ปุ่น",
+        "en": "I have experience working in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "経",
+      "験"
+    ]
+  },
+  {
+    "id": "n4-doryoku",
+    "jlptLevel": "N4",
+    "kanji": "努力",
+    "kana": "どりょく",
+    "romaji": "doryoku",
+    "meaningTh": "ความพยายาม",
+    "meaningEn": "effort / endeavor",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "life",
+      "learning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "努力",
+        "kana": "どりょく",
+        "th": "ความพยายาม",
+        "en": "effort"
+      },
+      "phrase": {
+        "ja": "努力する",
+        "kana": "どりょくする",
+        "th": "พยายาม",
+        "en": "make an effort"
+      },
+      "simpleSentence": {
+        "ja": "努力は大切です。",
+        "kana": "どりょくはたいせつです。",
+        "th": "ความพยายามเป็นสิ่งสำคัญ",
+        "en": "Effort is important."
+      },
+      "contextSentence": {
+        "ja": "日本語の勉強に努力しています。",
+        "kana": "にほんごのべんきょうにどりょくしています。",
+        "th": "พยายามเรียนภาษาญี่ปุ่นอยู่",
+        "en": "I'm making an effort to study Japanese."
+      }
+    },
+    "audioUrl": "どりょく",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "effort / endeavor",
+    "japaneseEquivalent": "努力",
+    "examples": [
+      {
+        "ja": "努力は大切です。",
+        "kana": "どりょくはたいせつです。",
+        "th": "ความพยายามเป็นสิ่งสำคัญ",
+        "en": "Effort is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の勉強に努力しています。",
+        "kana": "にほんごのべんきょうにどりょくしています。",
+        "th": "พยายามเรียนภาษาญี่ปุ่นอยู่",
+        "en": "I'm making an effort to study Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "努",
+      "力"
+    ]
+  },
+  {
+    "id": "n4-saabisu",
+    "jlptLevel": "N4",
+    "kanji": "サービス",
+    "kana": "サービス",
+    "romaji": "saabisu",
+    "meaningTh": "บริการ / การบริการ",
+    "meaningEn": "service",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "サービス",
+        "kana": "サービス",
+        "th": "บริการ",
+        "en": "service"
+      },
+      "phrase": {
+        "ja": "サービスがいい",
+        "kana": "サービスがいい",
+        "th": "บริการดี",
+        "en": "good service"
+      },
+      "simpleSentence": {
+        "ja": "この店のサービスはいいです。",
+        "kana": "このみせのサービスはいいです。",
+        "th": "บริการของร้านนี้ดี",
+        "en": "The service at this store is good."
+      },
+      "contextSentence": {
+        "ja": "レストランでサービスをもらいました。",
+        "kana": "れすとらんでもらいました。",
+        "th": "ได้รับบริการที่ร้านอาหาร",
+        "en": "I received service at the restaurant."
+      }
+    },
+    "audioUrl": "サービス",
+    "emoji": "🛎️",
+    "source": "generated",
+    "wordEn": "service",
+    "japaneseEquivalent": "サービス",
+    "examples": [
+      {
+        "ja": "この店のサービスはいいです。",
+        "kana": "このみせのサービスはいいです。",
+        "th": "บริการของร้านนี้ดี",
+        "en": "The service at this store is good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランでサービスをもらいました。",
+        "kana": "れすとらんでもらいました。",
+        "th": "ได้รับบริการที่ร้านอาหาร",
+        "en": "I received service at the restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-syoubai",
+    "jlptLevel": "N4",
+    "kanji": "商売",
+    "kana": "しょうばい",
+    "romaji": "syoubai",
+    "meaningTh": "ธุรกิจ / การค้าขาย",
+    "meaningEn": "business / trade",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "work",
+    "tags": [
+      "work",
+      "business",
+      "money"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "商売",
+        "kana": "しょうばい",
+        "th": "ธุรกิจ / การค้าขาย",
+        "en": "business / trade"
+      },
+      "phrase": {
+        "ja": "商売をする",
+        "kana": "しょうばいをする",
+        "th": "ทำธุรกิจ",
+        "en": "do business"
+      },
+      "simpleSentence": {
+        "ja": "祖父は商売をしています。",
+        "kana": "そふはしょうばいをしています。",
+        "th": "ปู่ทำธุรกิจอยู่",
+        "en": "My grandfather runs a business."
+      },
+      "contextSentence": {
+        "ja": "この辺りは商売が盛んです。",
+        "kana": "このあたりはしょうばいがさかんです。",
+        "th": "บริเวณนี้ธุรกิจคึกคักมาก",
+        "en": "Business is thriving around here."
+      }
+    },
+    "audioUrl": "しょうばい",
+    "emoji": "🏪",
+    "source": "generated",
+    "wordEn": "business / trade",
+    "japaneseEquivalent": "商売",
+    "examples": [
+      {
+        "ja": "祖父は商売をしています。",
+        "kana": "そふはしょうばいをしています。",
+        "th": "ปู่ทำธุรกิจอยู่",
+        "en": "My grandfather runs a business.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この辺りは商売が盛んです。",
+        "kana": "このあたりはしょうばいがさかんです。",
+        "th": "บริเวณนี้ธุรกิจคึกคักมาก",
+        "en": "Business is thriving around here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "商",
+      "売"
+    ]
+  }
+]

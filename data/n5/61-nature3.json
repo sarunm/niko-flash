@@ -1,0 +1,693 @@
+[
+  {
+    "id": "n5-koori",
+    "jlptLevel": "N5",
+    "kanji": "氷",
+    "kana": "こおり",
+    "romaji": "koori",
+    "meaningTh": "น้ำแข็ง",
+    "meaningEn": "ice",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "cold",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "氷",
+        "kana": "こおり",
+        "th": "น้ำแข็ง",
+        "en": "ice"
+      },
+      "phrase": {
+        "ja": "氷がとける",
+        "kana": "こおりがとける",
+        "th": "น้ำแข็งละลาย",
+        "en": "ice melts"
+      },
+      "simpleSentence": {
+        "ja": "水が氷になりました。",
+        "kana": "みずがこおりになりました。",
+        "th": "น้ำกลายเป็นน้ำแข็งแล้ว",
+        "en": "Water turned into ice."
+      },
+      "contextSentence": {
+        "ja": "暑い日に飲み物に氷を入れます。",
+        "kana": "あついひにのみものにこおりをいれます。",
+        "th": "วันที่ร้อนๆ ฉันใส่น้ำแข็งในเครื่องดื่ม",
+        "en": "On hot days, I put ice in my drink."
+      }
+    },
+    "audioUrl": "こおり",
+    "emoji": "🧊",
+    "source": "generated",
+    "wordEn": "ice",
+    "japaneseEquivalent": "氷",
+    "examples": [
+      {
+        "ja": "水が氷になりました。",
+        "kana": "みずがこおりになりました。",
+        "th": "น้ำกลายเป็นน้ำแข็งแล้ว",
+        "en": "Water turned into ice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "暑い日に飲み物に氷を入れます。",
+        "kana": "あついひにのみものにこおりをいれます。",
+        "th": "วันที่ร้อนๆ ฉันใส่น้ำแข็งในเครื่องดื่ม",
+        "en": "On hot days, I put ice in my drink.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "氷"
+    ]
+  },
+  {
+    "id": "n5-nami",
+    "jlptLevel": "N5",
+    "kanji": "波",
+    "kana": "なみ",
+    "romaji": "nami",
+    "meaningTh": "คลื่น",
+    "meaningEn": "wave",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "sea",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "波",
+        "kana": "なみ",
+        "th": "คลื่น",
+        "en": "wave"
+      },
+      "phrase": {
+        "ja": "波が高い",
+        "kana": "なみがたかい",
+        "th": "คลื่นสูง",
+        "en": "waves are high"
+      },
+      "simpleSentence": {
+        "ja": "海の波がきれいです。",
+        "kana": "うみのなみがきれいです。",
+        "th": "คลื่นทะเลสวยงาม",
+        "en": "The waves in the sea are beautiful."
+      },
+      "contextSentence": {
+        "ja": "風で波が高くなりました。",
+        "kana": "かぜでなみがたかくなりました。",
+        "th": "ลมทำให้คลื่นสูงขึ้น",
+        "en": "The wind made the waves high."
+      }
+    },
+    "audioUrl": "なみ",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "wave",
+    "japaneseEquivalent": "波",
+    "examples": [
+      {
+        "ja": "海の波がきれいです。",
+        "kana": "うみのなみがきれいです。",
+        "th": "คลื่นทะเลสวยงาม",
+        "en": "The waves in the sea are beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "風で波が高くなりました。",
+        "kana": "かぜでなみがたかくなりました。",
+        "th": "ลมทำให้คลื่นสูงขึ้น",
+        "en": "The wind made the waves high.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "波"
+    ]
+  },
+  {
+    "id": "n5-sabaku",
+    "jlptLevel": "N5",
+    "kanji": "砂漠",
+    "kana": "さばく",
+    "romaji": "sabaku",
+    "meaningTh": "ทะเลทราย",
+    "meaningEn": "desert",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "land",
+      "hot"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "砂漠",
+        "kana": "さばく",
+        "th": "ทะเลทราย",
+        "en": "desert"
+      },
+      "phrase": {
+        "ja": "砂漠をあるく",
+        "kana": "さばくをあるく",
+        "th": "เดินในทะเลทราย",
+        "en": "walk in the desert"
+      },
+      "simpleSentence": {
+        "ja": "砂漠は暑いです。",
+        "kana": "さばくはあついです。",
+        "th": "ทะเลทรายร้อนมาก",
+        "en": "The desert is hot."
+      },
+      "contextSentence": {
+        "ja": "砂漠では水がとても大切です。",
+        "kana": "さばくではみずがとてもたいせつです。",
+        "th": "ในทะเลทรายน้ำสำคัญมาก",
+        "en": "Water is very important in the desert."
+      }
+    },
+    "audioUrl": "さばく",
+    "emoji": "🏜️",
+    "source": "generated",
+    "wordEn": "desert",
+    "japaneseEquivalent": "砂漠",
+    "examples": [
+      {
+        "ja": "砂漠は暑いです。",
+        "kana": "さばくはあついです。",
+        "th": "ทะเลทรายร้อนมาก",
+        "en": "The desert is hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "砂漠では水がとても大切です。",
+        "kana": "さばくではみずがとてもたいせつです。",
+        "th": "ในทะเลทรายน้ำสำคัญมาก",
+        "en": "Water is very important in the desert.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "砂",
+      "漠"
+    ]
+  },
+  {
+    "id": "n5-tsuchi",
+    "jlptLevel": "N5",
+    "kanji": "土",
+    "kana": "つち",
+    "romaji": "tsuchi",
+    "meaningTh": "ดิน",
+    "meaningEn": "soil / earth",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "land",
+      "ground"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "土",
+        "kana": "つち",
+        "th": "ดิน",
+        "en": "soil / earth"
+      },
+      "phrase": {
+        "ja": "土をほる",
+        "kana": "つちをほる",
+        "th": "ขุดดิน",
+        "en": "dig soil"
+      },
+      "simpleSentence": {
+        "ja": "庭に土があります。",
+        "kana": "にわにつちがあります。",
+        "th": "ในสวนมีดิน",
+        "en": "There is soil in the garden."
+      },
+      "contextSentence": {
+        "ja": "土に水をやります。",
+        "kana": "つちにみずをやります。",
+        "th": "รดน้ำดิน",
+        "en": "I water the soil."
+      }
+    },
+    "audioUrl": "つち",
+    "emoji": "🟫",
+    "source": "generated",
+    "wordEn": "soil / earth",
+    "japaneseEquivalent": "土",
+    "examples": [
+      {
+        "ja": "庭に土があります。",
+        "kana": "にわにつちがあります。",
+        "th": "ในสวนมีดิน",
+        "en": "There is soil in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "土に水をやります。",
+        "kana": "つちにみずをやります。",
+        "th": "รดน้ำดิน",
+        "en": "I water the soil.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "土"
+    ]
+  },
+  {
+    "id": "n5-iwa",
+    "jlptLevel": "N5",
+    "kanji": "岩",
+    "kana": "いわ",
+    "romaji": "iwa",
+    "meaningTh": "หิน / โขดหิน",
+    "meaningEn": "rock",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "land",
+      "hard"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "岩",
+        "kana": "いわ",
+        "th": "หิน / โขดหิน",
+        "en": "rock"
+      },
+      "phrase": {
+        "ja": "岩にのぼる",
+        "kana": "いわにのぼる",
+        "th": "ปีนหิน",
+        "en": "climb a rock"
+      },
+      "simpleSentence": {
+        "ja": "山に岩があります。",
+        "kana": "やまにいわがあります。",
+        "th": "บนภูเขามีหิน",
+        "en": "There are rocks on the mountain."
+      },
+      "contextSentence": {
+        "ja": "岩の下で休みました。",
+        "kana": "いわのしたでやすみました。",
+        "th": "นั่งพักใต้โขดหิน",
+        "en": "I rested under the rock."
+      }
+    },
+    "audioUrl": "いわ",
+    "emoji": "🪨",
+    "source": "generated",
+    "wordEn": "rock",
+    "japaneseEquivalent": "岩",
+    "examples": [
+      {
+        "ja": "山に岩があります。",
+        "kana": "やまにいわがあります。",
+        "th": "บนภูเขามีหิน",
+        "en": "There are rocks on the mountain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "岩の下で休みました。",
+        "kana": "いわのしたでやすみました。",
+        "th": "นั่งพักใต้โขดหิน",
+        "en": "I rested under the rock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "岩"
+    ]
+  },
+  {
+    "id": "n5-tokeru",
+    "jlptLevel": "N5",
+    "kanji": "溶ける",
+    "kana": "とける",
+    "romaji": "tokeru",
+    "meaningTh": "ละลาย",
+    "meaningEn": "melt",
+    "partOfSpeech": "verb",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "action",
+      "change",
+      "heat"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "溶ける",
+        "kana": "とける",
+        "th": "ละลาย",
+        "en": "melt"
+      },
+      "phrase": {
+        "ja": "雪が溶ける",
+        "kana": "ゆきがとける",
+        "th": "หิมะละลาย",
+        "en": "snow melts"
+      },
+      "simpleSentence": {
+        "ja": "春は雪が溶けます。",
+        "kana": "はるはゆきがとけます。",
+        "th": "ฤดูใบไม้ผลิหิมะละลาย",
+        "en": "Snow melts in spring."
+      },
+      "contextSentence": {
+        "ja": "太陽で雪が溶けました。",
+        "kana": "たいようでゆきがとけました。",
+        "th": "ดวงอาทิตย์ทำให้หิมะละลาย",
+        "en": "The sun melted the snow."
+      }
+    },
+    "audioUrl": "とける",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "melt",
+    "japaneseEquivalent": "溶ける",
+    "examples": [
+      {
+        "ja": "春は雪が溶けます。",
+        "kana": "はるはゆきがとけます。",
+        "th": "ฤดูใบไม้ผลิหิมะละลาย",
+        "en": "Snow melts in spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "太陽で雪が溶けました。",
+        "kana": "たいようでゆきがとけました。",
+        "th": "ดวงอาทิตย์ทำให้หิมะละลาย",
+        "en": "The sun melted the snow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "溶"
+    ]
+  },
+  {
+    "id": "n5-shizumu",
+    "jlptLevel": "N5",
+    "kanji": "沈む",
+    "kana": "しずむ",
+    "romaji": "shizumu",
+    "meaningTh": "จม / ตก (ดวงอาทิตย์)",
+    "meaningEn": "sink / set (of the sun)",
+    "partOfSpeech": "verb",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "action",
+      "sky",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "沈む",
+        "kana": "しずむ",
+        "th": "จม / ตก (ดวงอาทิตย์)",
+        "en": "sink / set (of the sun)"
+      },
+      "phrase": {
+        "ja": "太陽が沈む",
+        "kana": "たいようがしずむ",
+        "th": "ดวงอาทิตย์ตก",
+        "en": "the sun sets"
+      },
+      "simpleSentence": {
+        "ja": "夕方、太陽が沈みます。",
+        "kana": "ゆうがた、たいようがしずみます。",
+        "th": "ตอนเย็นดวงอาทิตย์ตก",
+        "en": "The sun sets in the evening."
+      },
+      "contextSentence": {
+        "ja": "太陽がゆっくり沈みます。",
+        "kana": "たいようがゆっくりしずみます。",
+        "th": "ดวงอาทิตย์ค่อยๆ ตกลง",
+        "en": "The sun sets slowly."
+      }
+    },
+    "audioUrl": "しずむ",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "sink / set (of the sun)",
+    "japaneseEquivalent": "沈む",
+    "examples": [
+      {
+        "ja": "夕方、太陽が沈みます。",
+        "kana": "ゆうがた、たいようがしずみます。",
+        "th": "ตอนเย็นดวงอาทิตย์ตก",
+        "en": "The sun sets in the evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "太陽がゆっくり沈みます。",
+        "kana": "たいようがゆっくりしずみます。",
+        "th": "ดวงอาทิตย์ค่อยๆ ตกลง",
+        "en": "The sun sets slowly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "沈"
+    ]
+  },
+  {
+    "id": "n5-ukabu",
+    "jlptLevel": "N5",
+    "kanji": "浮かぶ",
+    "kana": "うかぶ",
+    "romaji": "ukabu",
+    "meaningTh": "ลอย",
+    "meaningEn": "float",
+    "partOfSpeech": "verb",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "action",
+      "water",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "浮かぶ",
+        "kana": "うかぶ",
+        "th": "ลอย",
+        "en": "float"
+      },
+      "phrase": {
+        "ja": "船が浮かぶ",
+        "kana": "ふねがうかぶ",
+        "th": "เรือลอยน้ำ",
+        "en": "a boat floats"
+      },
+      "simpleSentence": {
+        "ja": "木が水に浮かびます。",
+        "kana": "きがみずにうかびます。",
+        "th": "ไม้ลอยน้ำ",
+        "en": "Wood floats on water."
+      },
+      "contextSentence": {
+        "ja": "ボールが水に浮かびます。",
+        "kana": "ボールがみずにうかびます。",
+        "th": "ลูกบอลลอยน้ำ",
+        "en": "The ball floats on water."
+      }
+    },
+    "audioUrl": "うかぶ",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "float",
+    "japaneseEquivalent": "浮かぶ",
+    "examples": [
+      {
+        "ja": "木が水に浮かびます。",
+        "kana": "きがみずにうかびます。",
+        "th": "ไม้ลอยน้ำ",
+        "en": "Wood floats on water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ボールが水に浮かびます。",
+        "kana": "ボールがみずにうかびます。",
+        "th": "ลูกบอลลอยน้ำ",
+        "en": "The ball floats on water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "浮"
+    ]
+  },
+  {
+    "id": "n5-moeru",
+    "jlptLevel": "N5",
+    "kanji": "燃える",
+    "kana": "もえる",
+    "romaji": "moeru",
+    "meaningTh": "ไฟไหม้ / ติดไฟ",
+    "meaningEn": "burn",
+    "partOfSpeech": "verb",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "action",
+      "fire",
+      "heat"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "燃える",
+        "kana": "もえる",
+        "th": "ไฟไหม้ / ติดไฟ",
+        "en": "burn"
+      },
+      "phrase": {
+        "ja": "火が燃える",
+        "kana": "ひがもえる",
+        "th": "ไฟลุกไหม้",
+        "en": "fire burns"
+      },
+      "simpleSentence": {
+        "ja": "ストーブが燃えています。",
+        "kana": "ストーブがもえています。",
+        "th": "เตาไฟลุกไหม้อยู่",
+        "en": "The stove is burning."
+      },
+      "contextSentence": {
+        "ja": "暖かい火が燃えています。",
+        "kana": "あたたかいひがもえています。",
+        "th": "ไฟที่อบอุ่นลุกไหม้อยู่",
+        "en": "A warm fire is burning."
+      }
+    },
+    "audioUrl": "もえる",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "burn",
+    "japaneseEquivalent": "燃える",
+    "examples": [
+      {
+        "ja": "ストーブが燃えています。",
+        "kana": "ストーブがもえています。",
+        "th": "เตาไฟลุกไหม้อยู่",
+        "en": "The stove is burning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "暖かい火が燃えています。",
+        "kana": "あたたかいひがもえています。",
+        "th": "ไฟที่อบอุ่นลุกไหม้อยู่",
+        "en": "A warm fire is burning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "燃"
+    ]
+  },
+  {
+    "id": "n5-saku",
+    "jlptLevel": "N5",
+    "kanji": "咲く",
+    "kana": "さく",
+    "romaji": "saku",
+    "meaningTh": "บาน (ดอกไม้)",
+    "meaningEn": "bloom (flowers)",
+    "partOfSpeech": "verb",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "action",
+      "plant",
+      "spring"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "咲く",
+        "kana": "さく",
+        "th": "บาน (ดอกไม้)",
+        "en": "bloom (flowers)"
+      },
+      "phrase": {
+        "ja": "花が咲く",
+        "kana": "はながさく",
+        "th": "ดอกไม้บาน",
+        "en": "flowers bloom"
+      },
+      "simpleSentence": {
+        "ja": "春に花が咲きます。",
+        "kana": "はるにはながさきます。",
+        "th": "ฤดูใบไม้ผลิดอกไม้บาน",
+        "en": "Flowers bloom in spring."
+      },
+      "contextSentence": {
+        "ja": "庭にきれいな花が咲きました。",
+        "kana": "にわにきれいなはながさきました。",
+        "th": "ดอกไม้สวยงามบานในสวน",
+        "en": "Beautiful flowers bloomed in the garden."
+      }
+    },
+    "audioUrl": "さく",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "bloom (flowers)",
+    "japaneseEquivalent": "咲く",
+    "examples": [
+      {
+        "ja": "春に花が咲きます。",
+        "kana": "はるにはながさきます。",
+        "th": "ฤดูใบไม้ผลิดอกไม้บาน",
+        "en": "Flowers bloom in spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "庭にきれいな花が咲きました。",
+        "kana": "にわにきれいなはながさきました。",
+        "th": "ดอกไม้สวยงามบานในสวน",
+        "en": "Beautiful flowers bloomed in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "咲"
+    ]
+  }
+]

@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "n3-verbs4-tabemono",
+    "jlptLevel": "N3",
+    "kanji": "食べる",
+    "kana": "たべる",
+    "romaji": "taberu",
+    "meaningTh": "กิน",
+    "meaningEn": "eat",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "food",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "食べる",
+        "kana": "たべる",
+        "th": "กิน",
+        "en": "eat"
+      },
+      "phrase": {
+        "ja": "朝ご飯を食べる",
+        "kana": "あさごはんをたべる",
+        "th": "กินข้าวเช้า",
+        "en": "eat breakfast"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、パンを食べます。",
+        "kana": "まいあさ、ぱんをたべます。",
+        "th": "ทุกเช้าฉันกินขนมปัง",
+        "en": "I eat bread every morning."
+      },
+      "contextSentence": {
+        "ja": "健康のために、野菜たくさん食べるようにしています。",
+        "kana": "けんこうのために、やさいをたくさんたべるようにしています。",
+        "th": "เพื่อสุขภาพ ฉันพยายามกินผักให้มากๆ",
+        "en": "For my health, I try to eat a lot of vegetables."
+      }
+    },
+    "audioUrl": "たべる",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "eat",
+    "japaneseEquivalent": "食べる",
+    "examples": [
+      {
+        "ja": "昨日、新しいレストランで寿司を食べました。",
+        "kana": "きのう、あたらしいれすとらんですしをたべました。",
+        "th": "เมื่อวานฉันกินซูชิที่ร้านอาหารใหม่",
+        "en": "Yesterday I ate sushi at a new restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "好きな人と一緒に食べる料理は、とてもおいしいです。",
+        "kana": "すきなひとといっしょにたべるりょうりは、とてもおいしいです。",
+        "th": "อาหารที่กินกับคนที่ชอบนั้นอร่อยมาก",
+        "en": "Food you eat with someone you like tastes really good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "食",
+      "飯"
+    ]
+  },
+  {
+    "id": "n3-verbs4-nomu",
+    "jlptLevel": "N3",
+    "kanji": "飲む",
+    "kana": "のむ",
+    "romaji": "nomu",
+    "meaningTh": "ดื่ม",
+    "meaningEn": "drink",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "drink",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "飲む",
+        "kana": "のむ",
+        "th": "ดื่ม",
+        "en": "drink"
+      },
+      "phrase": {
+        "ja": "水を飲む",
+        "kana": "みずをのむ",
+        "th": "ดื่มน้ำ",
+        "en": "drink water"
+      },
+      "simpleSentence": {
+        "ja": "毎日、お茶を飲みます。",
+        "kana": "まいにち、おちゃをのみます。",
+        "th": "ทุกวันฉันดื่มชา",
+        "en": "I drink tea every day."
+      },
+      "contextSentence": {
+        "ja": "暑い日は、冷たい飲み物を飲みすぎないように気をつけています。",
+        "kana": "あついひは、つめたいのみものをのみすぎないようにきをつけています。",
+        "th": "วันที่ร้อนๆ ฉันระวังไม่ให้ดื่มเครื่องดื่มเย็นๆ มากเกินไป",
+        "en": "On hot days, I'm careful not to drink too many cold drinks."
+      }
+    },
+    "audioUrl": "のむ",
+    "emoji": "🥤",
+    "source": "generated",
+    "wordEn": "drink",
+    "japaneseEquivalent": "飲む",
+    "examples": [
+      {
+        "ja": "寝る前にホットミルクを飲むと、よく眠れます。",
+        "kana": "ねるまえにほっとみるくをのむと、よくねむれます。",
+        "th": "ถ้าดื่มนมอุ่นก่อนนอนจะนอนหลับง่าย",
+        "en": "Drinking hot milk before bed helps you sleep well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お酒を飲む人は、車を運転しないでください。",
+        "kana": "おけをのひとは、くるまをうんんしないでください。",
+        "th": "คนดื่มสุรา กรุณาขับรถยนต์",
+        "en": "People who drink alcohol should not drive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "飲"
+    ]
+  },
+  {
+    "id": "n3-verbs4-iku",
+    "jlptLevel": "N3",
+    "kanji": "行く",
+    "kana": "いく",
+    "romaji": "iku",
+    "meaningTh": "ไป",
+    "meaningEn": "go",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "movement",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "行く",
+        "kana": "いく",
+        "th": "ไป",
+        "en": "go"
+      },
+      "phrase": {
+        "ja": "学校に行く",
+        "kana": "がっこうにいく",
+        "th": "ไปโรงเรียน",
+        "en": "go to school"
+      },
+      "simpleSentence": {
+        "ja": "明日、東京へ行きます。",
+        "kana": "あした、とうきょうへいきます。",
+        "th": "พรุ่งนี้ฉันจะไปโตเกียว",
+        "en": "I will go to Tokyo tomorrow."
+      },
+      "contextSentence": {
+        "ja": "週末は家族と一緒に海に行って、リラックスします。",
+        "kana": "しゅうまつはかぞくといっしょにうみにいって，りらっくすします。",
+        "th": "สุดสัปดาห์ฉันไปทะเลกับครอบครัวและผ่อนคลาย",
+        "en": "On weekends, I go to the beach with my family and relax."
+      }
+    },
+    "audioUrl": "いく",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "go",
+    "japaneseEquivalent": "行く",
+    "examples": [
+      {
+        "ja": "毎朝、駅まで十分で行けます。",
+        "kana": "まいあさ、えきまでじゅっぷんでいけます。",
+        "th": "ทุกเช้าฉันไปสถานีได้ภายในสิบนาที",
+        "en": "Every morning, I can get to the station in ten minutes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本に行ったら、京都を訪れたいです。",
+        "kana": "ほっかにいったら、きおうとをおとずれたいです。",
+        "th": "ถ้าไปญี่ปุ่น ฉันอยากไปเยือนเกียวโต",
+        "en": "If I go to Japan, I want to visit Kyoto.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "行"
+    ]
+  },
+  {
+    "id": "n3-verbs4-kuru",
+    "jlptLevel": "N3",
+    "kanji": "来る",
+    "kana": "くる",
+    "romaji": "kuru",
+    "meaningTh": "มา",
+    "meaningEn": "come",
+    "partOfSpeech": "irregular-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "movement",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "来る",
+        "kana": "くる",
+        "th": "มา",
+        "en": "come"
+      },
+      "phrase": {
+        "ja": "家に来る",
+        "kana": "いえにくる",
+        "th": "มาบ้าน",
+        "en": "come home"
+      },
+      "simpleSentence": {
+        "ja": "友達が日本から来ます。",
+        "kana": "ともだちがにほんからきます。",
+        "th": "เพื่อนจากญี่ปุ่นจะมา",
+        "en": "My friend will come from Japan."
+      },
+      "contextSentence": {
+        "ja": "今度の休みに、家族がタイから来るので、空港まで迎えに行きます。",
+        "kana": "こどのやすみにかぞくがたいからくるので、くうくうまでむかえにいきます。",
+        "th": "ครั้งหน้าวันหยุดครอบครัวจะมาจากไทย ฉันจะไปรับที่สนามบิน",
+        "en": "My family is coming from Thailand next holiday, so I'll go to the airport to pick them up."
+      }
+    },
+    "audioUrl": "くる",
+    "emoji": "👋",
+    "source": "generated",
+    "wordEn": "come",
+    "japaneseEquivalent": "来る",
+    "examples": [
+      {
+        "ja": "明日の会議に来られる人は、教えてください。",
+        "kana": "あしたのかいぎにこられるひとは、おしえてください。",
+        "th": "ผู้ที่สามารถมาในการประชุมพรุ่งนี้ กรุณาแจ้งให้ทราบ",
+        "en": "Please let me know who can come to tomorrow's meeting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昔夢にしか来なかった場所に、やっと来ることができました。",
+        "kana": "むかしゆめにしかこなかったばしょに，やっとくることができました。",
+        "th": "หลังจากนานมาก ในที่สุดฉันก็มาถึงสถานที่ที่เคยแค่ฝันถึง",
+        "en": "After a long time, I was finally able to come to a place I had only dreamed of.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "来"
+    ]
+  },
+  {
+    "id": "n3-verbs4-kaeru",
+    "jlptLevel": "N3",
+    "kanji": "帰る",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "กลับ",
+    "meaningEn": "return / go back",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "movement",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "帰る",
+        "kana": "かえる",
+        "th": "กลับ",
+        "en": "return / go back"
+      },
+      "phrase": {
+        "ja": "家に帰る",
+        "kana": "いえにかえる",
+        "th": "กลับบ้าน",
+        "en": "go home"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、六時に帰ります。",
+        "kana": "まいばん，ろくじにかえります。",
+        "th": "ทุกเย็นฉันกลับบ้านสิ่งโมง",
+        "en": "I go home at six every evening."
+      },
+      "contextSentence": {
+        "ja": "仕事が終わってから、買い物をして帰ります。",
+        "kana": "しごとがおわってから，かいものをしてかえります。",
+        "th": "หลังจากทำงานเสร็จ ฉันจะไปซื้อของแล้วกลับบ้าน",
+        "en": "After finishing work, I shop and then go home."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "return / go back",
+    "japaneseEquivalent": "帰る",
+    "examples": [
+      {
+        "ja": "夏休みに、国へ帰るつもりです。",
+        "kana": "なつやすみに，くにへかえるつもりです。",
+        "th": "สิ้นสุดช่วงวันหยุดฤดูร้อน ฉันวางแผนจะกลับประเทศ",
+        "en": "I plan to go back to my country during summer vacation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "遅く帰ったときは、静かに入ってください。",
+        "kana": "おそくかえったときは，しずかにはいってください。",
+        "th": "เมื่อกลับบ้านดึง กรุณาเข้าบ้านอย่างเงียบ",
+        "en": "When you come home late, please enter quietly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "帰"
+    ]
+  },
+  {
+    "id": "n3-verbs4-aruku",
+    "jlptLevel": "N3",
+    "kanji": "歩く",
+    "kana": "あるく",
+    "romaji": "aruku",
+    "meaningTh": "เดิน",
+    "meaningEn": "walk",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "movement",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歩く",
+        "kana": "あるく",
+        "th": "เดิน",
+        "en": "walk"
+      },
+      "phrase": {
+        "ja": "公園を歩く",
+        "kana": "こうえんをあるく",
+        "th": "เดินในสวนสาธารณะ",
+        "en": "walk in the park"
+      },
+      "simpleSentence": {
+        "ja": "毎日、三十分歩きます。",
+        "kana": "まいにち，さんじゅっぷんあるきます。",
+        "th": "ทุกวันฉันเดินสามสิบนาที",
+        "en": "I walk for thirty minutes every day."
+      },
+      "contextSentence": {
+        "ja": "天気がいい日は、川沿いを歩きながら考え事をします。",
+        "kana": "てんきがいいひは，かわぞいをあるきながらがんがえごとをします。",
+        "th": "วันที่อากาศดี ฉันชอบเดินเลียบแม่น้ำและครุ่นคิด",
+        "en": "On nice days, I walk along the river while thinking."
+      }
+    },
+    "audioUrl": "あるく",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "walk",
+    "japaneseEquivalent": "歩く",
+    "examples": [
+      {
+        "ja": "駅から家まで歩いて十五分かかります。",
+        "kana": "えきからいえまであるいてじゅうごふんかかります。",
+        "th": "ใช้เวลาเดินจากสถานีถึงบ้านประมาณสิบห้านาที",
+        "en": "It takes about fifteen minutes to walk from the station to home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この道をまっすぐ行ってから、左に歩いてください。",
+        "kana": "このみすをまっすぐいってから，ひだりにあるいてください。",
+        "th": "เดินตรงไปตามถนนนี้ แล้วเดินไปทางซ้าย",
+        "en": "Go straight on this road, then walk to the left.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歩"
+    ]
+  },
+  {
+    "id": "n3-verbs4-hashiru",
+    "jlptLevel": "N3",
+    "kanji": "走る",
+    "kana": "はしる",
+    "romaji": "hashiru",
+    "meaningTh": "วิ่ง",
+    "meaningEn": "run",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "movement",
+      "sport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "走る",
+        "kana": "はしる",
+        "th": "วิ่ง",
+        "en": "run"
+      },
+      "phrase": {
+        "ja": "公園を走る",
+        "kana": "こうえんをはしる",
+        "th": "วิ่งในสวนสาธารณะ",
+        "en": "run in the park"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、公園を走っています。",
+        "kana": "まいあさ，こうえんをはしっています。",
+        "th": "ทุกเช้าฉันวิ่งในสวนสาธารณะ",
+        "en": "I run in the park every morning."
+      },
+      "contextSentence": {
+        "ja": "駅に遅れそうだったので、走って電車に間に合わせました。",
+        "kana": "えきにおれそうだったので，はしってでんせにまにあわせました。",
+        "th": "เพราะดูเหมือนจะมาถึงสถานีสาย ฉันเลยวิ่งและทันรถไฟ",
+        "en": "It looked like I'd be late for the station, so I ran and caught the train just in time."
+      }
+    },
+    "audioUrl": "はしる",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "run",
+    "japaneseEquivalent": "走る",
+    "examples": [
+      {
+        "ja": "子供たちが庭を走り回って遊んでいます。",
+        "kana": "こどもたちがにわをはしりまわってあそんでいます。",
+        "th": "เด็กๆ วิ่งเล่นในสวน",
+        "en": "The children are running around the yard playing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "マラソン大会で、四十二キロを走りました。",
+        "kana": "まらそんたいかいで，よんじゅうにきろをはしりました。",
+        "th": "ในการแข่งขันมาราธอน ฉันวิ่งไปสองสิบสี่กิโลเมตร",
+        "en": "In the marathon event, I ran forty-two kilometers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "走"
+    ]
+  },
+  {
+    "id": "n3-verbs4-miru",
+    "jlptLevel": "N3",
+    "kanji": "見る",
+    "kana": "みる",
+    "romaji": "miru",
+    "meaningTh": "ดู / มอง / เห็น",
+    "meaningEn": "see / watch / look",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "perception",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "見る",
+        "kana": "みる",
+        "th": "ดู / มอง / เห็น",
+        "en": "see / watch / look"
+      },
+      "phrase": {
+        "ja": "映画を見る",
+        "kana": "えいがをみる",
+        "th": "ดูหนัง",
+        "en": "watch a movie"
+      },
+      "simpleSentence": {
+        "ja": "週末は映画を見ます。",
+        "kana": "しゅうまつはえいがをみます。",
+        "th": "สุดสัปดาห์ฉันดูหนัง",
+        "en": "I watch movies on weekends."
+      },
+      "contextSentence": {
+        "ja": "毎晩寝る前にスマートフォンの画面を見る癖を直したいです。",
+        "kana": "まいばんねるまえにすまーとふぉんのがめんをみるくせをなおしたいです。",
+        "th": "ฉันอยากเลิกนิสัยดูหน้าจอสมาร์ทโฟนก่อนนอนทุกคืน",
+        "en": "I want to fix the habit of looking at my smartphone screen before sleeping every night."
+      }
+    },
+    "audioUrl": "みる",
+    "emoji": "👀",
+    "source": "generated",
+    "wordEn": "see / watch / look",
+    "japaneseEquivalent": "見る",
+    "examples": [
+      {
+        "ja": "窓から外を見ると、雪が降っていました。",
+        "kana": "まどからそとをみると，ゆきがふっていました。",
+        "th": "เมื่อมองออกไปนอกหน้าต่าง หิมะกำลังตกอยู่",
+        "en": "When I looked outside through the window, snow was falling.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "久しぶりに会った友達に、成長した姿を見て驚きました。",
+        "kana": "ひさしぶりにあったともだちに，せいちょうしたすがたをみておどろきました。",
+        "th": "เมื่อเห็นเพื่อนที่ไม่ได้พบนานแสดงให้เห็นว่าเขาเติบโตขึ้น ฉันรู้สึกประหลาดใจ",
+        "en": "Seeing a friend I hadn't met in a long time, I was surprised by how much they had grown.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "見"
+    ]
+  },
+  {
+    "id": "n3-verbs4-kiku",
+    "jlptLevel": "N3",
+    "kanji": "聞く",
+    "kana": "きく",
+    "romaji": "kiku",
+    "meaningTh": "ฟัง / ถาม",
+    "meaningEn": "listen / ask",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "perception",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "聞く",
+        "kana": "きく",
+        "th": "ฟัง / ถาม",
+        "en": "listen / ask"
+      },
+      "phrase": {
+        "ja": "音楽を聞く",
+        "kana": "おんくきをきく",
+        "th": "ฟังเพลง",
+        "en": "listen to music"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、ニュースを聞きます。",
+        "kana": "まいあさ，にゅーすをききます。",
+        "th": "ทุกเช้าฉันฟังข่าว",
+        "en": "I listen to the news every morning."
+      },
+      "contextSentence": {
+        "ja": "困ったことがあったら、信頼できる人に聞くのが一番です。",
+        "kana": "こまったことがあったら，しんらいできるひとにきくがいっぱんです。",
+        "th": "เมื่อมีปัญหา การถามคนที่ไว้วางใจได้เป็นสิ่งที่ดีที่สุด",
+        "en": "When you're in trouble, asking someone you trust is best."
+      }
+    },
+    "audioUrl": "きく",
+    "emoji": "👂",
+    "source": "generated",
+    "wordEn": "listen / ask",
+    "japaneseEquivalent": "聞く",
+    "examples": [
+      {
+        "ja": "道がわからないときは、近くの人に聞きましょう。",
+        "kana": "みちがわからないときは，ちかくのひとにききましょう。",
+        "th": "เมื่อไม่รู้ทาง ควรถามคนใกล้ๆ",
+        "en": "When you don't know the way, let's ask a nearby person.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ラジオから流れる音楽を聞きながら勉強しています。",
+        "kana": "らじおからながれるおんくきをききながらべんきょうしています。",
+        "th": "ฉันฟังเพลงจากวิทยุขณะเรียน",
+        "en": "I study while listening to music playing on the radio.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "聞"
+    ]
+  },
+  {
+    "id": "n3-verbs4-hanasu",
+    "jlptLevel": "N3",
+    "kanji": "話す",
+    "kana": "はなす",
+    "romaji": "hanasu",
+    "meaningTh": "พูด / เล่า",
+    "meaningEn": "speak / talk / tell",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "communication",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "話す",
+        "kana": "はなす",
+        "th": "พูด / เล่า",
+        "en": "speak / talk / tell"
+      },
+      "phrase": {
+        "ja": "日本語を話す",
+        "kana": "にゅうこくごをはなす",
+        "th": "พูดภาษาญี่ปุ่น",
+        "en": "speak Japanese"
+      },
+      "simpleSentence": {
+        "ja": "友達と楽しく話しました。",
+        "kana": "ともだちとのたしくはなしました。",
+        "th": "ฉันพูดคุยกับเพื่อนอย่างสนุกสนาน",
+        "en": "I talked happily with my friends."
+      },
+      "contextSentence": {
+        "ja": "スピーチの前に、話す内容をしっかり練習しておきました。",
+        "kana": "すぴーちのまえには，はなすないようをしったりれんしゅうしておきました。",
+        "th": "ก่อนปราศรัย ฉันฝึกเนื้อหาที่จะพูดอย่างละเอียด",
+        "en": "Before the speech, I practiced the content I would deliver thoroughly."
+      }
+    },
+    "audioUrl": "はなす",
+    "emoji": "🗣️",
+    "source": "generated",
+    "wordEn": "speak / talk / tell",
+    "japaneseEquivalent": "話す",
+    "examples": [
+      {
+        "ja": "先生が話すことを、よく聞いてメモを取ってください。",
+        "kana": "せんせいがはなすことを，よくきいてめもをとってください。",
+        "th": "กรุณาฟังสิ่งที่อาจารย์พูดและจดบันทึก",
+        "en": "Please listen well to what the teacher says and take notes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "海外の人と話すときは、身振り手伝りも使います。",
+        "kana": "かいがいのひととはなすときは，みすりてすたりもつかいます。",
+        "th": "เมื่อพูดกับคนต่างชาติ ฉันก็ใช้ท่าทางประอีกด้วย",
+        "en": "When talking with people from overseas, I also use gestures.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "話"
+    ]
+  },
+  {
+    "id": "n3-verbs4-yomu",
+    "jlptLevel": "N3",
+    "kanji": "読む",
+    "kana": "よむ",
+    "romaji": "yomu",
+    "meaningTh": "อ่าน",
+    "meaningEn": "read",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "study",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "読む",
+        "kana": "よむ",
+        "th": "อ่าน",
+        "en": "read"
+      },
+      "phrase": {
+        "ja": "本を読む",
+        "kana": "ほんをよむ",
+        "th": "อ่านหนังสือ",
+        "en": "read a book"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、本を読みます。",
+        "kana": "まいばん，ほんをよみます。",
+        "th": "ทุกเย็นฉันอ่านหนังสือ",
+        "en": "I read books every night."
+      },
+      "contextSentence": {
+        "ja": "日本語が上手くなるために、日本の新聞を毎日読むようにしています。",
+        "kana": "にゅうこくごがじょうずになるために，にほんのしんぶんをまいにちよむようにしています。",
+        "th": "เพื่อให้ภาษาญี่ปุ่นดีขึ้น ฉันพยายามอ่านหนังสือพิมพ์ญี่ปุ่นทุกวัน",
+        "en": "To improve my Japanese, I try to read Japanese newspapers every day."
+      }
+    },
+    "audioUrl": "よむ",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "read",
+    "japaneseEquivalent": "読む",
+    "examples": [
+      {
+        "ja": "このレポートは長すぎるので、一度で読むのが難しいです。",
+        "kana": "このれぽーとはなかすぎるので，いちどもよむのかずかしいです。",
+        "th": "รายงานนี้ยาวเกินไป จึงยากที่จะอ่านจบในครั้งเดียว",
+        "en": "This report is too long, so it's difficult to read in one sitting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "好きな作家の小説を読むと、時間がたつのを忘れてしまいます。",
+        "kana": "すきなさっかのしょうせつをよむと，じかんがたつのをわすれてしまいます。",
+        "th": "เมื่ออ่านนวนิยายของนักเขียนที่ชอบ ฉันลืมเวลาไปเลย",
+        "en": "When I read novels by my favorite authors, I lose track of time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "読"
+    ]
+  },
+  {
+    "id": "n3-verbs4-kaku",
+    "jlptLevel": "N3",
+    "kanji": "書く",
+    "kana": "かく",
+    "romaji": "kaku",
+    "meaningTh": "เขียน",
+    "meaningEn": "write",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "study",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "書く",
+        "kana": "かく",
+        "th": "เขียน",
+        "en": "write"
+      },
+      "phrase": {
+        "ja": "手紙を書く",
+        "kana": "てがみをかく",
+        "th": "เขียนจดหมาย",
+        "en": "write a letter"
+      },
+      "simpleSentence": {
+        "ja": "毎日、日記を書いています。",
+        "kana": "まいにち，につきをかいています。",
+        "th": "ทุกวันฉันเขียนบันทึก",
+        "en": "I write in my diary every day."
+      },
+      "contextSentence": {
+        "ja": "好きな言葉を紙に書いて、毎日見るようにしています。",
+        "kana": "すきなことばをかみにかいて，まいにちみるようにしています。",
+        "th": "ฉันเขียนคำคมที่ชอบลงบนกระดาษและพยายามมองมันทุกวัน",
+        "en": "I write my favorite words on paper and try to look at them every day."
+      }
+    },
+    "audioUrl": "かく",
+    "emoji": "✍️",
+    "source": "generated",
+    "wordEn": "write",
+    "japaneseEquivalent": "書く",
+    "examples": [
+      {
+        "ja": "住所を紙に書いて、彼に渡しました。",
+        "kana": "じゅうしょをかみにかいて，かれにわたしました。",
+        "th": "ฉันเขียนที่อยู่ลงบนกระดาษแล้วยื่นให้เขา",
+        "en": "I wrote the address on paper and handed it to him.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この作文は、自分の気持ちを素直に書くことが大切です。",
+        "kana": "このさくぶんは，じぶんのきもちをすなおにかくことがたいせつです。",
+        "th": "เรียงความชิ้นนี้ สิ่งสำคัญคือการเขียนความรู้สึกของตัวอย่างตรงไปตรงมา",
+        "en": "For this essay, it's important to write your feelings honestly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "書"
+    ]
+  },
+  {
+    "id": "n3-verbs4-kau",
+    "jlptLevel": "N3",
+    "kanji": "買う",
+    "kana": "かう",
+    "romaji": "kau",
+    "meaningTh": "ซื้อ",
+    "meaningEn": "buy",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "shopping",
+      "basic"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "買う",
+        "kana": "かう",
+        "th": "ซื้อ",
+        "en": "buy"
+      },
+      "phrase": {
+        "ja": "服を買う",
+        "kana": "ふくをかう",
+        "th": "ซื้อเสื้อผ้า",
+        "en": "buy clothes"
+      },
+      "simpleSentence": {
+        "ja": "毎日、コンビニでおにぎりを買います。",
+        "kana": "まいにち，こんびにおにぎりをかいます。",
+        "th": "ทุกวันฉันซื้อข้าวปั้นที่ร้านสะดวกซื้อ",
+        "en": "I buy rice balls at the convenience store every day."
+      },
+      "contextSentence": {
+        "ja": "給料が入ったら、欲しかったバッグを買う予定です。",
+        "kana": "きゅうりょうがはいたら，ほしったばっぐをかうよていです。",
+        "th": "เมื่อได้เงินเดือน ฉันวางแผนจะซื้อกระเป๋าที่อยากได้",
+        "en": "When my salary comes in, I plan to buy the bag I wanted."
+      }
+    },
+    "audioUrl": "かう",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "buy",
+    "japaneseEquivalent": "買う",
+    "examples": [
+      {
+        "ja": "安いけど質が悪いものを買うより、良いものを長く使いたいです。",
+        "kana": "やすけどしつがわるいものをかうより，よいものをながくつかいたいです。",
+        "th": "แทนที่จะซื้อของถูกแต่คุณภาพต่ำ ฉันอยากใช้ของที่ดีใช้ได้ยาวนาน",
+        "en": "Rather than buying cheap but low-quality things, I want to use good things for a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "オンラインで買った服が、届いてからサイズが合わなかったことがあります。",
+        "kana": "おんらいんでかったふくが，とどいてからさいずがうわなかったことがあります。",
+        "th": "เคยมีครั้งที่เสื้อผ้าที่สั่งซื้อออนไลน์ขนาดไม่พอดีเมื่อได้รับ",
+        "en": "There was a time when clothes I bought online didn't fit when they arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "買"
+    ]
+  },
+  {
+    "id": "n3-verbs4-suru",
+    "jlptLevel": "N3",
+    "kanji": "する",
+    "kana": "する",
+    "romaji": "suru",
+    "meaningTh": "ทำ",
+    "meaningEn": "do",
+    "partOfSpeech": "irregular-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "basic",
+      "multi-purpose"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "する",
+        "kana": "する",
+        "th": "ทำ",
+        "en": "do"
+      },
+      "phrase": {
+        "ja": "勉強する",
+        "kana": "べんきょうする",
+        "th": "เรียน / ทำการบ้าน",
+        "en": "study"
+      },
+      "simpleSentence": {
+        "ja": "毎日、運動をします。",
+        "kana": "まいにち，うんどうをします。",
+        "th": "ทุกวันฉันออกกำลังกาย",
+        "en": "I exercise every day."
+      },
+      "contextSentence": {
+        "ja": "疲れたときは、何もしないでゆっくり休むことにしています。",
+        "kana": "つかれたときは，なにもしないでゆっくりやすむことにしています。",
+        "th": "เมื่อเหนื่อยล้า ฉันเลือกที่จะพักผ่อนโดยไม่ทำอะไรเลย",
+        "en": "When I'm tired, I choose to rest without doing anything."
+      }
+    },
+    "audioUrl": "する",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "do",
+    "japaneseEquivalent": "する",
+    "examples": [
+      {
+        "ja": "週末は掃除をしたり、洗濯をしたりします。",
+        "kana": "しゅうまつはそうじをしたり，せんたくをしたりします。",
+        "th": "สุดสัปดาห์ฉันทำความสะอาดและซักผ้า",
+        "en": "On weekends, I do cleaning and laundry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今の仕事が嫌になったら、何か別のことをしてみてもいいかもしれません。",
+        "kana": "いまのしごとがいやになったら，なにかべつのことをしてみてもいいかもしれません。",
+        "th": "ถ้าเบื่องานปัจจุบัน ลองทำอย่างอื่นดูอาจจะดี",
+        "en": "If you come to dislike your current job, it might be good to try something different.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "為"
+    ]
+  },
+  {
+    "id": "n3-verbs4-matsu",
+    "jlptLevel": "N3",
+    "kanji": "待つ",
+    "kana": "まつ",
+    "romaji": "matsu",
+    "meaningTh": "รอ",
+    "meaningEn": "wait",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "action",
+      "basic",
+      "time"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "待つ",
+        "kana": "まつ",
+        "th": "รอ",
+        "en": "wait"
+      },
+      "phrase": {
+        "ja": "バスを待つ",
+        "kana": "ばすをまつ",
+        "th": "รอรถบัส",
+        "en": "wait for the bus"
+      },
+      "simpleSentence": {
+        "ja": "駅で友達を待っています。",
+        "kana": "えきでともだちをまっています。",
+        "th": "ฉันกำลังรอเพื่อนที่สถานี",
+        "en": "I'm waiting for my friend at the station."
+      },
+      "contextSentence": {
+        "ja": "電車が遅れているみたいなので、しばらくここで待つことにしましょう。",
+        "kana": "でんせがおそれているみたいなので，しばらくここでまつことにしましょう。",
+        "th": "ดูเหมือนรถไฟจะมาช้า รอสักครู่ที่นี่กันเถอะ",
+        "en": "It seems that the train is delayed, so let's wait here for a while."
+      }
+    },
+    "audioUrl": "まつ",
+    "emoji": "⏳",
+    "source": "generated",
+    "wordEn": "wait",
+    "japaneseEquivalent": "待つ",
+    "examples": [
+      {
+        "ja": "レストランで一時間も待たされました。",
+        "kana": "れすとらんでいちじかんもまたされました。",
+        "th": "ฉันต้องรออยู่ที่ร้านอาหารนานถึงหนึ่งชั่วโมง",
+        "en": "I was made to wait at the restaurant for as long as an hour.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "神様を待つより、自分で行動することが大切です。",
+        "kana": "かみさまをまっとり，じぶんでうこくすることがたいせつです。",
+        "th": "การลงมือทำด้วยตัวเองสำคัญกว่าการรอพระเจ้า",
+        "en": "Taking action yourself is more important than waiting for God.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "待"
+    ]
+  }
+]

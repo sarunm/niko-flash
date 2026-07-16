@@ -1,0 +1,843 @@
+[
+  {
+    "id": "n4-chikyu",
+    "jlptLevel": "N4",
+    "kanji": "地球",
+    "kana": "ちきゅう",
+    "romaji": "chikyu",
+    "meaningTh": "โลก",
+    "meaningEn": "earth / the globe",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "earth",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "地球",
+        "kana": "ちきゅう",
+        "th": "โลก",
+        "en": "earth"
+      },
+      "phrase": {
+        "ja": "地球を守る",
+        "kana": "ちきゅうをまもる",
+        "th": "ปกป้องโลก",
+        "en": "protect the earth"
+      },
+      "simpleSentence": {
+        "ja": "地球は青くて美しいです。",
+        "kana": "ちきゅうはあおくてうつくしいです。",
+        "th": "โลกสีน้ำเงินและสวยงาม",
+        "en": "The earth is blue and beautiful."
+      },
+      "contextSentence": {
+        "ja": "宇宙から見ると、地球は青く光っています。",
+        "kana": "うちゅうからみると、ちきゅうはあおくひかっています。",
+        "th": "เมื่อมองจากอวกาศ โลกจะเปล่งแสงสีน้ำเงิน",
+        "en": "When seen from space, the earth shines blue."
+      }
+    },
+    "audioUrl": "ちきゅう",
+    "emoji": "🌍",
+    "source": "generated",
+    "wordEn": "earth / the globe",
+    "japaneseEquivalent": "地球",
+    "examples": [
+      {
+        "ja": "地球は青くて美しいです。",
+        "kana": "ちきゅうはあおくてうつくしいです。",
+        "th": "โลกสีน้ำเงินและสวยงาม",
+        "en": "The earth is blue and beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "宇宙から見ると、地球は青く光っています。",
+        "kana": "うちゅうからみると、ちきゅうはあおくひかっています。",
+        "th": "เมื่อมองจากอวกาศ โลกจะเปล่งแสงสีน้ำเงิน",
+        "en": "When seen from space, the earth shines blue.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "地",
+      "球"
+    ]
+  },
+  {
+    "id": "n4-sekai",
+    "jlptLevel": "N4",
+    "kanji": "世界",
+    "kana": "せかい",
+    "romaji": "sekai",
+    "meaningTh": "โลก / ลูกโลก",
+    "meaningEn": "world",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "world",
+      "society"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "世界",
+        "kana": "せかい",
+        "th": "โลก",
+        "en": "world"
+      },
+      "phrase": {
+        "ja": "世界を旅する",
+        "kana": "せかいをたびする",
+        "th": "เดินทางรอบโลก",
+        "en": "travel the world"
+      },
+      "simpleSentence": {
+        "ja": "世界には色々な文化があります。",
+        "kana": "せかいにはいろいろなぶんかがあります。",
+        "th": "ในโลกนี้มีวัฒนธรรมที่หลากหลาย",
+        "en": "There are various cultures in the world."
+      },
+      "contextSentence": {
+        "ja": "インターネットで、世界中のニュースがすぐわかります。",
+        "kana": "インターネットで、せかいじゅうのニュースがすぐわかります。",
+        "th": "ด้วยอินเทอร์เน็ต เรารู้ข่าวสารจากทั่วโลกได้ทันที",
+        "en": "With the internet, you can immediately know news from around the world."
+      }
+    },
+    "audioUrl": "せかい",
+    "emoji": "🌏",
+    "source": "generated",
+    "wordEn": "world",
+    "japaneseEquivalent": "世界",
+    "examples": [
+      {
+        "ja": "世界には色々な文化があります。",
+        "kana": "せかいにはいろいろなぶんかがあります。",
+        "th": "ในโลกนี้มีวัฒนธรรมที่หลากหลาย",
+        "en": "There are various cultures in the world.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "インターネットで、世界中のニュースがすぐわかります。",
+        "kana": "インターネットで、せかいじゅうのニュースがすぐわかります。",
+        "th": "ด้วยอินเทอร์เน็ต เรารู้ข่าวสารจากทั่วโลกได้ทันที",
+        "en": "With the internet, you can immediately know news from around the world.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "世",
+      "界"
+    ]
+  },
+  {
+    "id": "n4-shizen",
+    "jlptLevel": "N4",
+    "kanji": "自然",
+    "kana": "しぜん",
+    "romaji": "shizen",
+    "meaningTh": "ธรรมชาติ",
+    "meaningEn": "nature",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "outdoor",
+      "life"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "自然",
+        "kana": "しぜん",
+        "th": "ธรรมชาติ",
+        "en": "nature"
+      },
+      "phrase": {
+        "ja": "自然を守る",
+        "kana": "しぜんをまもる",
+        "th": "ปกป้องธรรมชาติ",
+        "en": "protect nature"
+      },
+      "simpleSentence": {
+        "ja": "この辺りは自然が豊かです。",
+        "kana": "このあたりはしぜんがゆたかです。",
+        "th": "บริเวณนี้มีธรรมชาติที่อุดมสมบูรณ์",
+        "en": "This area has abundant nature."
+      },
+      "contextSentence": {
+        "ja": "週末は自然の中でリフレッシュします。",
+        "kana": "しゅうまつはしぜんのなかでリフレッシュします。",
+        "th": "สุดสัปดาห์ฉันผ่อนคลายกับธรรมชาติ",
+        "en": "On weekends, I refresh myself in nature."
+      }
+    },
+    "audioUrl": "しぜん",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "nature",
+    "japaneseEquivalent": "自然",
+    "examples": [
+      {
+        "ja": "この辺りは自然が豊かです。",
+        "kana": "このあたりはしぜんがゆたかです。",
+        "th": "บริเวณนี้มีธรรมชาติที่อุดมสมบูรณ์",
+        "en": "This area has abundant nature.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末は自然の中でリフレッシュします。",
+        "kana": "しゅうまつはしぜんのなかでリフレッシュします。",
+        "th": "สุดสัปดาห์ฉันผ่อนคลายกับธรรมชาติ",
+        "en": "On weekends, I refresh myself in nature.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "自",
+      "然"
+    ]
+  },
+  {
+    "id": "n4-kankyo",
+    "jlptLevel": "N4",
+    "kanji": "環境",
+    "kana": "かんきょう",
+    "romaji": "kankyo",
+    "meaningTh": "สภาพแวดล้อม",
+    "meaningEn": "environment",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "society",
+      "life"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "環境",
+        "kana": "かんきょう",
+        "th": "สภาพแวดล้อม",
+        "en": "environment"
+      },
+      "phrase": {
+        "ja": "環境を守る",
+        "kana": "かんきょうをまもる",
+        "th": "ปกป้องสภาพแวดล้อม",
+        "en": "protect the environment"
+      },
+      "simpleSentence": {
+        "ja": "この町は環境がいいです。",
+        "kana": "このまちはかんきょうがいいです。",
+        "th": "เมืองนี้มีสภาพแวดล้อมที่ดี",
+        "en": "This town has a good environment."
+      },
+      "contextSentence": {
+        "ja": "リサイクルは環境を守るために大切です。",
+        "kana": "リサイクルはかんきょうをまもるためにたいせつです。",
+        "th": "การรีไซเคิลเป็นสิ่งสำคัญเพื่อปกป้องสภาพแวดล้อม",
+        "en": "Recycling is important to protect the environment."
+      }
+    },
+    "audioUrl": "かんきょう",
+    "emoji": "♻️",
+    "source": "generated",
+    "wordEn": "environment",
+    "japaneseEquivalent": "環境",
+    "examples": [
+      {
+        "ja": "この町は環境がいいです。",
+        "kana": "このまちはかんきょうがいいです。",
+        "th": "เมืองนี้มีสภาพแวดล้อมที่ดี",
+        "en": "This town has a good environment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "リサイクルは環境を守るために大切です。",
+        "kana": "リサイクルはかんきょうをまもるためにたいせつです。",
+        "th": "การรีไซเคิลเป็นสิ่งสำคัญเพื่อปกป้องสภาพแวดล้อม",
+        "en": "Recycling is important to protect the environment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "環",
+      "境"
+    ]
+  },
+  {
+    "id": "n4-shigen",
+    "jlptLevel": "N4",
+    "kanji": "資源",
+    "kana": "しげん",
+    "romaji": "shigen",
+    "meaningTh": "ทรัพยากร",
+    "meaningEn": "resources / natural resources",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "resources",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "資源",
+        "kana": "しげん",
+        "th": "ทรัพยากร",
+        "en": "resources"
+      },
+      "phrase": {
+        "ja": "資源を守る",
+        "kana": "しげんをまもる",
+        "th": "ปกป้องทรัพยากร",
+        "en": "protect resources"
+      },
+      "simpleSentence": {
+        "ja": "地球の資源は限られています。",
+        "kana": "ちきゅうのしげんはかぎられています。",
+        "th": "ทรัพยากรของโลกมีจำกัด",
+        "en": "The earth's resources are limited."
+      },
+      "contextSentence": {
+        "ja": "資源を無駄にしないように、気をつけています。",
+        "kana": "しげんをむだにしないように、きをつけています。",
+        "th": "ฉันระวังไม่ให้ทรัพยากรสูญเปล่า",
+        "en": "I'm careful not to waste resources."
+      }
+    },
+    "audioUrl": "しげん",
+    "emoji": "⛏️",
+    "source": "generated",
+    "wordEn": "resources / natural resources",
+    "japaneseEquivalent": "資源",
+    "examples": [
+      {
+        "ja": "地球の資源は限られています。",
+        "kana": "ちきゅうのしげんはかぎられています。",
+        "th": "ทรัพยากรของโลกมีจำกัด",
+        "en": "The earth's resources are limited.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "資源を無駄にしないように、気をつけています。",
+        "kana": "しげんをむだにしないように、きをつけています。",
+        "th": "ฉันระวังไม่ให้ทรัพยากรสูญเปล่า",
+        "en": "I'm careful not to waste resources.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "資",
+      "源"
+    ]
+  },
+  {
+    "id": "n4-energy",
+    "jlptLevel": "N4",
+    "kanji": "エネルギー",
+    "kana": "エネルギー",
+    "romaji": "enerugii",
+    "meaningTh": "พลังงาน",
+    "meaningEn": "energy",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "energy",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "エネルギー",
+        "kana": "エネルギー",
+        "th": "พลังงาน",
+        "en": "energy"
+      },
+      "phrase": {
+        "ja": "エネルギーを節約する",
+        "kana": "エネルギーをせつやくする",
+        "th": "ประหยัดพลังงาน",
+        "en": "save energy"
+      },
+      "simpleSentence": {
+        "ja": "日本はエネルギー資源が少ないです。",
+        "kana": "にほんはエネルギーしげんがすくないです。",
+        "th": "ญี่ปุ่นมีทรัพยากรพลังงานน้อย",
+        "en": "Japan has few energy resources."
+      },
+      "contextSentence": {
+        "ja": "電気を消して、エネルギーを節約しましょう。",
+        "kana": "でんきをけして、エネルギーをせつやくしましょう。",
+        "th": "ปิดไฟแล้วประหยัดพลังงานกันเถอะ",
+        "en": "Turn off the lights and let's save energy."
+      }
+    },
+    "audioUrl": "エネルギー",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "energy",
+    "japaneseEquivalent": "エネルギー",
+    "examples": [
+      {
+        "ja": "日本はエネルギー資源が少ないです。",
+        "kana": "にほんはエネルギーしげんがすくないです。",
+        "th": "ญี่ปุ่นมีทรัพยากรพลังงานน้อย",
+        "en": "Japan has few energy resources.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電気を消して、エネルギーを節約しましょう。",
+        "kana": "でんきをけして、エネルギーをせつやくしましょう。",
+        "th": "ปิดไฟแล้วประหยัดพลังงานกันเถอะ",
+        "en": "Turn off the lights and let's save energy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-nisankatanso",
+    "jlptLevel": "N4",
+    "kanji": "二酸化炭素",
+    "kana": "にさんかたんそ",
+    "romaji": "nisankatanso",
+    "meaningTh": "คาร์บอนไดออกไซด์",
+    "meaningEn": "carbon dioxide / CO2",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "science",
+      "pollution"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "二酸化炭素",
+        "kana": "にさんかたんそ",
+        "th": "คาร์บอนไดออกไซด์",
+        "en": "carbon dioxide"
+      },
+      "phrase": {
+        "ja": "二酸化炭素を減らす",
+        "kana": "にさんかたんそをへらす",
+        "th": "ลดคาร์บอนไดออกไซด์",
+        "en": "reduce carbon dioxide"
+      },
+      "simpleSentence": {
+        "ja": "二酸化炭素は地球温暖化の原因です。",
+        "kana": "にさんかたんそはちきゅうおんだんかのげんいんです。",
+        "th": "คาร์บอนไดออกไซด์เป็นสาเหตุของภาวะโลกร้อน",
+        "en": "Carbon dioxide is a cause of global warming."
+      },
+      "contextSentence": {
+        "ja": "自動車の二酸化炭素を減らすために、電車を使います。",
+        "kana": "じどうしゃのにさんかたんそをへらすために、でんしゃをつかいます。",
+        "th": "เพื่อลดคาร์บอนไดออกไซด์จากรถยนต์ ฉันใช้รถไฟ",
+        "en": "To reduce carbon dioxide from cars, I use the train."
+      }
+    },
+    "audioUrl": "にさんかたんそ",
+    "emoji": "🏭",
+    "source": "generated",
+    "wordEn": "carbon dioxide / CO2",
+    "japaneseEquivalent": "二酸化炭素",
+    "examples": [
+      {
+        "ja": "二酸化炭素は地球温暖化の原因です。",
+        "kana": "にさんかたんそはちきゅうおんだんかのげんいんです。",
+        "th": "คาร์บอนไดออกไซด์เป็นสาเหตุของภาวะโลกร้อน",
+        "en": "Carbon dioxide is a cause of global warming.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "自動車の二酸化炭素を減らすために、電車を使います。",
+        "kana": "じどうしゃのにさんかたんそをへらすために、でんしゃをつかいます。",
+        "th": "เพื่อลดคาร์บอนไดออกไซด์จากรถยนต์ ฉันใช้รถไฟ",
+        "en": "To reduce carbon dioxide from cars, I use the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "二",
+      "酸",
+      "化",
+      "炭",
+      "素"
+    ]
+  },
+  {
+    "id": "n4-kiko",
+    "jlptLevel": "N4",
+    "kanji": "気候",
+    "kana": "きこう",
+    "romaji": "kikou",
+    "meaningTh": "ภูมิอากาศ",
+    "meaningEn": "climate",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "weather",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "気候",
+        "kana": "きこう",
+        "th": "ภูมิอากาศ",
+        "en": "climate"
+      },
+      "phrase": {
+        "ja": "気候が変わる",
+        "kana": "きこうがかわる",
+        "th": "ภูมิอากาศเปลี่ยนแปลง",
+        "en": "the climate changes"
+      },
+      "simpleSentence": {
+        "ja": "日本の気候は四季があります。",
+        "kana": "にほんのきこうはしきがあります。",
+        "th": "ภูมิอากาศของญี่ปุ่นมี 4 ฤดู",
+        "en": "Japan's climate has four seasons."
+      },
+      "contextSentence": {
+        "ja": "最近は気候が変わって、夏がとても暑くなりました。",
+        "kana": "さいきんはきこうがかわって、なつがとてもあつくなりました。",
+        "th": "ช่วงหลังภูมิอากาศเปลี่ยนแปลง ฤดูร้อนเลยร้อนมากขึ้น",
+        "en": "Recently the climate has changed, and summer has become very hot."
+      }
+    },
+    "audioUrl": "きこう",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "climate",
+    "japaneseEquivalent": "気候",
+    "examples": [
+      {
+        "ja": "日本の気候は四季があります。",
+        "kana": "にほんのきこうはしきがあります。",
+        "th": "ภูมิอากาศของญี่ปุ่นมี 4 ฤดู",
+        "en": "Japan's climate has four seasons.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近は気候が変わって、夏がとても暑くなりました。",
+        "kana": "さいきんはきこうがかわって、なつがとてもあつくなりました。",
+        "th": "ช่วงหลังภูมิอากาศเปลี่ยนแปลง ฤดูร้อนเลยร้อนมากขึ้น",
+        "en": "Recently the climate has changed, and summer has become very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "気",
+      "候"
+    ]
+  },
+  {
+    "id": "n4-ondanka",
+    "jlptLevel": "N4",
+    "kanji": "温暖化",
+    "kana": "おんだんか",
+    "romaji": "ondanka",
+    "meaningTh": "ภาวะโลกร้อน",
+    "meaningEn": "global warming",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "climate",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "温暖化",
+        "kana": "おんだんか",
+        "th": "ภาวะโลกร้อน",
+        "en": "global warming"
+      },
+      "phrase": {
+        "ja": "温暖化を防ぐ",
+        "kana": "おんだんかをふせぐ",
+        "th": "ป้องกันภาวะโลกร้อน",
+        "en": "prevent global warming"
+      },
+      "simpleSentence": {
+        "ja": "地球温暖化は大きな問題です。",
+        "kana": "ちきゅうおんだんかはおおきなもんだいです。",
+        "th": "ภาวะโลกร้อนเป็นปัญหาใหญ่",
+        "en": "Global warming is a big problem."
+      },
+      "contextSentence": {
+        "ja": "温暖化のために、北極の氷が減っています。",
+        "kana": "おんだんかのために、ほっきょくのこおりがへっています。",
+        "th": "เนื่องจากภาวะโลกร้อน น้ำแ็งของขั้วโลกเหนือจะลดลง",
+        "en": "Because of global warming, Arctic ice is decreasing."
+      }
+    },
+    "audioUrl": "おんだんか",
+    "emoji": "🔥",
+    "source": "generated",
+    "wordEn": "global warming",
+    "japaneseEquivalent": "温暖化",
+    "examples": [
+      {
+        "ja": "地球温暖化は大きな問題です。",
+        "kana": "ちきゅうおんだんかはおおきなもんだいです。",
+        "th": "ภาวะโลกร้อนเป็นปัญหาใหญ่",
+        "en": "Global warming is a big problem.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "温暖化のために、北極の氷が減っています。",
+        "kana": "おんだんかのために、ほっきょくのこおりがへっています。",
+        "th": "เนื่องจากภาวะโลกร้อน น้ำแ็งของขั้วโลกเหนือจะลดลง",
+        "en": "Because of global warming, Arctic ice is decreasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "温",
+      "暖",
+      "化"
+    ]
+  },
+  {
+    "id": "n4-osenso",
+    "jlptLevel": "N4",
+    "kanji": "汚染",
+    "kana": "おせん",
+    "romaji": "osen",
+    "meaningTh": "มลพิษ / การปนเปื้อน",
+    "meaningEn": "pollution / contamination",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "pollution",
+      "science"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "汚染",
+        "kana": "おせん",
+        "th": "มลพิษ / การปนเปื้อน",
+        "en": "pollution"
+      },
+      "phrase": {
+        "ja": "汚染を防ぐ",
+        "kana": "おせんをふせぐ",
+        "th": "ป้องกันมลพิษ",
+        "en": "prevent pollution"
+      },
+      "simpleSentence": {
+        "ja": "この川は汚染がひどいです。",
+        "kana": "このかわはおせんがひどいです。",
+        "th": "แม่น้ำนี้มีมลพิษรุนแรง",
+        "en": "This river is heavily polluted."
+      },
+      "contextSentence": {
+        "ja": "工場の汚染を減らすために、新しい技術を使っています。",
+        "kana": "こうじょうのおせんをへらすために、あたらしいぎじつをつかっています。",
+        "th": "เพื่อลดมลพิษจากโรงงาน ใช้เทคโนโลยีใหม่",
+        "en": "To reduce factory pollution, we are using new technology."
+      }
+    },
+    "audioUrl": "おせん",
+    "emoji": "☣️",
+    "source": "generated",
+    "wordEn": "pollution / contamination",
+    "japaneseEquivalent": "汚染",
+    "examples": [
+      {
+        "ja": "この川は汚染がひどいです。",
+        "kana": "このかわはおせんがひどいです。",
+        "th": "แม่น้ำนี้มีมลพิษรุนแรง",
+        "en": "This river is heavily polluted.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "工場の汚染を減らすために、新しい技術を使っています。",
+        "kana": "こうじょうのおせんをへらすために、あたらしいぎじつをつかっています。",
+        "th": "เพื่อลดมลพิษจากโรงงาน ใช้เทคโนโลยีใหม่",
+        "en": "To reduce factory pollution, we are using new technology.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "汚",
+      "染"
+    ]
+  },
+  {
+    "id": "n4-hakai",
+    "jlptLevel": "N4",
+    "kanji": "破壊",
+    "kana": "はかい",
+    "romaji": "hakai",
+    "meaningTh": "การทำลาย / ทำลายล้าง",
+    "meaningEn": "destruction / breakdown",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "destruction",
+      "society"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "破壊",
+        "kana": "はかい",
+        "th": "การทำลาย / ทำลายล้าง",
+        "en": "destruction"
+      },
+      "phrase": {
+        "ja": "環境を破壊する",
+        "kana": "かんきょうをはかいする",
+        "th": "ทำลายสภาพแวดล้อม",
+        "en": "destroy the environment"
+      },
+      "simpleSentence": {
+        "ja": "森林の破壊が進んでいます。",
+        "kana": "しんりんのはかいがすすんでいます。",
+        "th": "การทำลายป่าไปเรื่อยๆ",
+        "en": "Forest destruction is progressing."
+      },
+      "contextSentence": {
+        "ja": "自然を破壊しないように、みんなで考えましょう。",
+        "kana": "しぜんをはかいしないように、みんなでかんがえましょう。",
+        "th": "เพื่อไม่ให้ทำลายธรรมชาติ มาคิดด้วยกันเถอะ",
+        "en": "Let's all think about not destroying nature."
+      }
+    },
+    "audioUrl": "はかい",
+    "emoji": "💥",
+    "source": "generated",
+    "wordEn": "destruction / breakdown",
+    "japaneseEquivalent": "破壊",
+    "examples": [
+      {
+        "ja": "森林の破壊が進んでいます。",
+        "kana": "しんりんのはかいがすすんでいます。",
+        "th": "การทำลายป่าไปเรื่อยๆ",
+        "en": "Forest destruction is progressing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "自然を破壊しないように、みんなで考えましょう。",
+        "kana": "しぜんをはかいしないように、みんなでかんがえましょう。",
+        "th": "เพื่อไม่ให้ทำลายธรรมชาติ มาคิดด้วยกันเถอะ",
+        "en": "Let's all think about not destroying nature.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "破",
+      "壊"
+    ]
+  },
+  {
+    "id": "n4-hogo",
+    "jlptLevel": "N4",
+    "kanji": "保護",
+    "kana": "ほご",
+    "romaji": "hogo",
+    "meaningTh": "การปกป้อง / คุ้มครอง",
+    "meaningEn": "protection / conservation",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "environment",
+      "protection",
+      "society"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "保護",
+        "kana": "ほご",
+        "th": "การปกป้อง / คุ้มครอง",
+        "en": "protection"
+      },
+      "phrase": {
+        "ja": "自然を保護する",
+        "kana": "しぜんをほごする",
+        "th": "ปกป้องธรรมชาติ",
+        "en": "protect nature"
+      },
+      "simpleSentence": {
+        "ja": "この動物は保護されています。",
+        "kana": "このどうぶつはほごされています。",
+        "th": "สัตว์ชนิดนี้ได้รับการคุ้มครอง",
+        "en": "This animal is protected."
+      },
+      "contextSentence": {
+        "ja": "自然を保護するために、色々な活動をしています。",
+        "kana": "しぜんをほごするために、いろいろなかつどうをしています。",
+        "th": "เพื่อปกป้องธรรมชาติ มีกิจกรรมต่างๆ มากมาย",
+        "en": "We do various activities to protect nature."
+      }
+    },
+    "audioUrl": "ほご",
+    "emoji": "🛡️",
+    "source": "generated",
+    "wordEn": "protection / conservation",
+    "japaneseEquivalent": "保護",
+    "examples": [
+      {
+        "ja": "この動物は保護されています。",
+        "kana": "このどうぶつはほごされています。",
+        "th": "สัตว์ชนิดนี้ได้รับการคุ้มครอง",
+        "en": "This animal is protected.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "自然を保護するために、色々な活動をしています。",
+        "kana": "しぜんをほごするために、いろいろなかつどうをしています。",
+        "th": "เพื่อปกป้องธรรมชาติ มีกิจกรรมต่างๆ มากมาย",
+        "en": "We do various activities to protect nature.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "保",
+      "護"
+    ]
+  }
+]

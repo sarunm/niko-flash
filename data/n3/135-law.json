@@ -1,0 +1,977 @@
+[
+  {
+    "id": "n3-houritsu",
+    "jlptLevel": "N3",
+    "kanji": "法律",
+    "kana": "ほうりつ",
+    "romaji": "hōritsu",
+    "meaningTh": "กฎหมาย",
+    "meaningEn": "law",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "rule", "regulation"],
+    "hamburger": {
+      "word": {
+        "ja": "法律",
+        "kana": "ほうりつ",
+        "th": "กฎหมาย",
+        "en": "law"
+      },
+      "phrase": {
+        "ja": "法律を守る",
+        "kana": "ほうりつをまもる",
+        "th": "ปฏิบัติตามกฎหมาย",
+        "en": "obey the law"
+      },
+      "simpleSentence": {
+        "ja": "この法律は重要です。",
+        "kana": "このほうりつはじゅうようです。",
+        "th": "กฎหมายนี้สำคัญมาก",
+        "en": "This law is important."
+      },
+      "contextSentence": {
+        "ja": "新しい法律が来年施行されます。",
+        "kana": "あたらしいほうりつがらいねんしこうされます。",
+        "th": "กฎหมายใหม่จะมีผลบังคับใช้ปีหน้า",
+        "en": "The new law will be enforced next year."
+      }
+    },
+    "audioUrl": "ほうりつ",
+    "emoji": "📜",
+    "source": "generated",
+    "wordEn": "law",
+    "japaneseEquivalent": "法律",
+    "examples": [
+      {
+        "ja": "この法律は重要です。",
+        "kana": "このほうりつはじゅうようです。",
+        "th": "กฎหมายนี้สำคัญมาก",
+        "en": "This law is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい法律が来年施行されます。",
+        "kana": "あたらしいほうりつがらいねんしこうされます。",
+        "th": "กฎหมายใหม่จะมีผลบังคับใช้ปีหน้า",
+        "en": "The new law will be enforced next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "法",
+      "律"
+    ]
+  },
+  {
+    "id": "n3-saiban",
+    "jlptLevel": "N3",
+    "kanji": "裁判",
+    "kana": "さいばん",
+    "romaji": "saiban",
+    "meaningTh": "การพิจารณาคดี / การตัดสินคดี",
+    "meaningEn": "trial / judgment",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "court", "trial"],
+    "hamburger": {
+      "word": {
+        "ja": "裁判",
+        "kana": "さいばん",
+        "th": "การพิจารณาคดี / การตัดสินคดี",
+        "en": "trial / judgment"
+      },
+      "phrase": {
+        "ja": "裁判にかけられる",
+        "kana": "さいばんにかけられる",
+        "th": "ถูกนำตัวขึ้นศาล",
+        "en": "be put on trial"
+      },
+      "simpleSentence": {
+        "ja": "裁判は長くかかります。",
+        "kana": "さいばんはながくかかります。",
+        "th": "การพิจารณาคดีใช้เวลานาน",
+        "en": "The trial takes a long time."
+      },
+      "contextSentence": {
+        "ja": "その裁判は来月始まります。",
+        "kana": "そのさいばんはらいげつはじまります。",
+        "th": "การพิจารณาคดีนั้นจะเริ่มเดือนหน้า",
+        "en": "The trial will begin next month."
+      }
+    },
+    "audioUrl": "さいばん",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "trial / judgment",
+    "japaneseEquivalent": "裁判",
+    "examples": [
+      {
+        "ja": "裁判は長くかかります。",
+        "kana": "さいばんはながくかかります。",
+        "th": "การพิจารณาคดีใช้เวลานาน",
+        "en": "The trial takes a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "その裁判は来月始まります。",
+        "kana": "そのさいばんはらいげつはじまります。",
+        "th": "การพิจารณาคดีนั้นจะเริ่มเดือนหน้า",
+        "en": "The trial will begin next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "裁",
+      "判"
+    ]
+  },
+  {
+    "id": "n3-keiyaku",
+    "jlptLevel": "N3",
+    "kanji": "契約",
+    "kana": "けいやく",
+    "romaji": "keiyaku",
+    "meaningTh": "สัญญา",
+    "meaningEn": "contract",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "agreement", "contract"],
+    "hamburger": {
+      "word": {
+        "ja": "契約",
+        "kana": "けいやく",
+        "th": "สัญญา",
+        "en": "contract"
+      },
+      "phrase": {
+        "ja": "契約を結ぶ",
+        "kana": "けいやくをむすぶ",
+        "th": "ทำสัญญา",
+        "en": "sign a contract"
+      },
+      "simpleSentence": {
+        "ja": "契約は来週結びます。",
+        "kana": "けいやくはらいしゅうむすびます。",
+        "th": "จะทำสัญญาสัปดาห์หน้า",
+        "en": "I will sign the contract next week."
+      },
+      "contextSentence": {
+        "ja": "新しい契約について説明しました。",
+        "kana": "あたらしいけいやくについてせつめいしました。",
+        "th": "อธิบายเกี่ยวกับสัญญาใหม่แล้ว",
+        "en": "I explained about the new contract."
+      }
+    },
+    "audioUrl": "けいやく",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "contract",
+    "japaneseEquivalent": "契約",
+    "examples": [
+      {
+        "ja": "契約は来週結びます。",
+        "kana": "けいやくはらいしゅうむすびます。",
+        "th": "จะทำสัญญาสัปดาห์หน้า",
+        "en": "I will sign the contract next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい契約について説明しました。",
+        "kana": "あたらしいけいやくについてせつめいしました。",
+        "th": "อธิบายเกี่ยวกับสัญญาใหม่แล้ว",
+        "en": "I explained about the new contract.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "契",
+      "約"
+    ]
+  },
+  {
+    "id": "n3-kenri",
+    "jlptLevel": "N3",
+    "kanji": "権利",
+    "kana": "けんり",
+    "romaji": "kenri",
+    "meaningTh": "สิทธิ",
+    "meaningEn": "right",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "right", "entitlement"],
+    "hamburger": {
+      "word": {
+        "ja": "権利",
+        "kana": "けんり",
+        "th": "สิทธิ",
+        "en": "right"
+      },
+      "phrase": {
+        "ja": "権利を守る",
+        "kana": "けんりをまもる",
+        "th": "ปกป้องสิทธิ",
+        "en": "protect rights"
+      },
+      "simpleSentence": {
+        "ja": "権利は大切です。",
+        "kana": "けんりはたいせつです。",
+        "th": "สิทธิเป็นสิ่งสำคัญ",
+        "en": "Rights are important."
+      },
+      "contextSentence": {
+        "ja": "誰でも平等な権利があります。",
+        "kana": "だれでもびょうどうなけんりがあります。",
+        "th": "ทุกคนมีสิทธิเท่าเทียมกัน",
+        "en": "Everyone has equal rights."
+      }
+    },
+    "audioUrl": "けんり",
+    "emoji": "🗳️",
+    "source": "generated",
+    "wordEn": "right",
+    "japaneseEquivalent": "権利",
+    "examples": [
+      {
+        "ja": "権利は大切です。",
+        "kana": "けんりはたいせつです。",
+        "th": "สิทธิเป็นสิ่งสำคัญ",
+        "en": "Rights are important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "誰でも平等な権利があります。",
+        "kana": "だれでもびょうどうなけんりがあります。",
+        "th": "ทุกคนมีสิทธิเท่าเทียมกัน",
+        "en": "Everyone has equal rights.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "権",
+      "利"
+    ]
+  },
+  {
+    "id": "n3-gimu",
+    "jlptLevel": "N3",
+    "kanji": "義務",
+    "kana": "ぎむ",
+    "romaji": "gimu",
+    "meaningTh": "หน้าที่ / พันธะ",
+    "meaningEn": "duty / obligation",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "duty", "obligation"],
+    "hamburger": {
+      "word": {
+        "ja": "義務",
+        "kana": "ぎむ",
+        "th": "หน้าที่ / พันธะ",
+        "en": "duty / obligation"
+      },
+      "phrase": {
+        "ja": "義務を果たす",
+        "kana": "ぎむをはたす",
+        "th": "ปฏิบัติหน้าที่",
+        "en": "fulfill one's duty"
+      },
+      "simpleSentence": {
+        "ja": "これは国民の義務です。",
+        "kana": "これはこくみんのぎむです。",
+        "th": "นี่คือหน้าที่ของพลเมือง",
+        "en": "This is the duty of citizens."
+      },
+      "contextSentence": {
+        "ja": "教育は親の義務です。",
+        "kana": "きょういくはおやのぎむです。",
+        "th": "การศึกษาเป็นหน้าที่ของพ่อแม่",
+        "en": "Education is a parent's obligation."
+      }
+    },
+    "audioUrl": "ぎむ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "duty / obligation",
+    "japaneseEquivalent": "義務",
+    "examples": [
+      {
+        "ja": "これは国民の義務です。",
+        "kana": "これはこくみんのぎむです。",
+        "th": "นี่คือหน้าที่ของพลเมือง",
+        "en": "This is the duty of citizens.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "教育は親の義務です。",
+        "kana": "きょういくはおやのぎむです。",
+        "th": "การศึกษาเป็นหน้าที่ของพ่อแม่",
+        "en": "Education is a parent's obligation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "義",
+      "務"
+    ]
+  },
+  {
+    "id": "n3-hanzai",
+    "jlptLevel": "N3",
+    "kanji": "犯罪",
+    "kana": "はんざい",
+    "romaji": "hanzai",
+    "meaningTh": "อาชญากรรม",
+    "meaningEn": "crime",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "crime", "criminal"],
+    "hamburger": {
+      "word": {
+        "ja": "犯罪",
+        "kana": "はんざい",
+        "th": "อาชญากรรม",
+        "en": "crime"
+      },
+      "phrase": {
+        "ja": "犯罪を犯す",
+        "kana": "はんざいをおかす",
+        "th": "ก่ออาชญากรรม",
+        "en": "commit a crime"
+      },
+      "simpleSentence": {
+        "ja": "犯罪は増えています。",
+        "kana": "はんざいはふえています。",
+        "th": "อาชญากรรมเพิ่มขึ้น",
+        "en": "Crime is increasing."
+      },
+      "contextSentence": {
+        "ja": "この地域では犯罪が減りました。",
+        "kana": "このちいきでははんざいがへりました。",
+        "th": "ในพื้นที่นี้อาชญากรรมลดลงแล้ว",
+        "en": "Crime has decreased in this area."
+      }
+    },
+    "audioUrl": "はんざい",
+    "emoji": "🚨",
+    "source": "generated",
+    "wordEn": "crime",
+    "japaneseEquivalent": "犯罪",
+    "examples": [
+      {
+        "ja": "犯罪は増えています。",
+        "kana": "はんざいはふえています。",
+        "th": "อาชญากรรมเพิ่มขึ้น",
+        "en": "Crime is increasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この地域では犯罪が減りました。",
+        "kana": "このちいきでははんざいがへりました。",
+        "th": "ในพื้นที่นี้อาชญากรรมลดลงแล้ว",
+        "en": "Crime has decreased in this area.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "犯",
+      "罪"
+    ]
+  },
+  {
+    "id": "n3-keisatsu",
+    "jlptLevel": "N3",
+    "kanji": "警察",
+    "kana": "けいさつ",
+    "romaji": "keisatsu",
+    "meaningTh": "ตำรวจ",
+    "meaningEn": "police",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "police", "law enforcement"],
+    "hamburger": {
+      "word": {
+        "ja": "警察",
+        "kana": "けいさつ",
+        "th": "ตำรวจ",
+        "en": "police"
+      },
+      "phrase": {
+        "ja": "警察に連絡する",
+        "kana": "けいさつにれんらくする",
+        "th": "ติดต่อตำรวจ",
+        "en": "contact the police"
+      },
+      "simpleSentence": {
+        "ja": "警察が来ました。",
+        "kana": "けいさつがきました。",
+        "th": "ตำรวจมาถึงแล้ว",
+        "en": "The police arrived."
+      },
+      "contextSentence": {
+        "ja": "事故の後で警察に報告しました。",
+        "kana": "じこのあとでけいさつにほうこくしました。",
+        "th": "หลังเกิดอุบัติเหตุได้รายงานตำรวจแล้ว",
+        "en": "I reported to the police after the accident."
+      }
+    },
+    "audioUrl": "けいさつ",
+    "emoji": "👮",
+    "source": "generated",
+    "wordEn": "police",
+    "japaneseEquivalent": "警察",
+    "examples": [
+      {
+        "ja": "警察が来ました。",
+        "kana": "けいさつがきました。",
+        "th": "ตำรวจมาถึงแล้ว",
+        "en": "The police arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "事故の後で警察に報告しました。",
+        "kana": "じこのあとでけいさつにほうこくしました。",
+        "th": "หลังเกิดอุบัติเหตุได้รายงานตำรวจแล้ว",
+        "en": "I reported to the police after the accident.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "警",
+      "察"
+    ]
+  },
+  {
+    "id": "n3-kensatsu",
+    "jlptLevel": "N3",
+    "kanji": "検察",
+    "kana": "けんさつ",
+    "romaji": "kensatsu",
+    "meaningTh": "อัยการ / การฟ้องร้อง",
+    "meaningEn": "prosecution",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "prosecution", "court"],
+    "hamburger": {
+      "word": {
+        "ja": "検察",
+        "kana": "けんさつ",
+        "th": "อัยการ / การฟ้องร้อง",
+        "en": "prosecution"
+      },
+      "phrase": {
+        "ja": "検察が起訴する",
+        "kana": "けんさつがきそする",
+        "th": "อัยการฟ้องร้อง",
+        "en": "the prosecution indicts"
+      },
+      "simpleSentence": {
+        "ja": "検察は事件を調べました。",
+        "kana": "けんさつはじけんをしらべました。",
+        "th": "อัยการได้สืบสวนคดีแล้ว",
+        "en": "The prosecution investigated the case."
+      },
+      "contextSentence": {
+        "ja": "検察は被告に対して厳しい質問をしました。",
+        "kana": "けんさつはひこくにたいしてきびししつもんをしました。",
+        "th": "อัยการได้ถามคำถามที่เข้มงวดกับจำเลยแล้ว",
+        "en": "The prosecution asked the defendant strict questions."
+      }
+    },
+    "audioUrl": "けんさつ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "prosecution",
+    "japaneseEquivalent": "検察",
+    "examples": [
+      {
+        "ja": "検察は事件を調べました。",
+        "kana": "けんさつはじけんをしらべました。",
+        "th": "อัยการได้สืบสวนคดีแล้ว",
+        "en": "The prosecution investigated the case.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "検察は被告に対して厳しい質問をしました。",
+        "kana": "けんさつはひこくにたいしてきびししつもんをしました。",
+        "th": "อัยการได้ถามคำถามที่เข้มงวดกับจำเลยแล้ว",
+        "en": "The prosecution asked the defendant strict questions.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "検",
+      "察"
+    ]
+  },
+  {
+    "id": "n3-bengo",
+    "jlptLevel": "N3",
+    "kanji": "弁護",
+    "kana": "べんご",
+    "romaji": "bengo",
+    "meaningTh": "การปกป้อง / การแปรงคดี",
+    "meaningEn": "defense",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "defense", "lawyer"],
+    "hamburger": {
+      "word": {
+        "ja": "弁護",
+        "kana": "べんご",
+        "th": "การปกป้อง / การแปรงคดี",
+        "en": "defense"
+      },
+      "phrase": {
+        "ja": "弁護する",
+        "kana": "べんごする",
+        "th": "แปรงคดี / ปกป้อง",
+        "en": "defend"
+      },
+      "simpleSentence": {
+        "ja": "弁護士が彼を弁護しました。",
+        "kana": "べんごしがかれをべんごしました。",
+        "th": "ทนายความแปรงคดีให้เขาแล้ว",
+        "en": "The lawyer defended him."
+      },
+      "contextSentence": {
+        "ja": "彼は自分で弁護することにしました。",
+        "kana": "かれはじぶんでべんごすることにしました。",
+        "th": "เขาตัดสินใจที่จะแปรงคดีเอง",
+        "en": "He decided to defend himself."
+      }
+    },
+    "audioUrl": "べんご",
+    "emoji": "🛡️",
+    "source": "generated",
+    "wordEn": "defense",
+    "japaneseEquivalent": "弁護",
+    "examples": [
+      {
+        "ja": "弁護士が彼を弁護しました。",
+        "kana": "べんごしがかれをべんごしました。",
+        "th": "ทนายความแปรงคดีให้เขาแล้ว",
+        "en": "The lawyer defended him.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は自分で弁護することにしました。",
+        "kana": "かれはじぶんでべんごすることにしました。",
+        "th": "เขาตัดสินใจที่จะแปรงคดีเอง",
+        "en": "He decided to defend himself.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "弁",
+      "護"
+    ]
+  },
+  {
+    "id": "n3-shoumei",
+    "jlptLevel": "N3",
+    "kanji": "証明",
+    "kana": "しょうめい",
+    "romaji": "shōmei",
+    "meaningTh": "การพิสูจน์ / หลักฐาน",
+    "meaningEn": "proof",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "proof", "evidence"],
+    "hamburger": {
+      "word": {
+        "ja": "証明",
+        "kana": "しょうめい",
+        "th": "การพิสูจน์ / หลักฐาน",
+        "en": "proof"
+      },
+      "phrase": {
+        "ja": "証明する",
+        "kana": "しょうめいする",
+        "th": "พิสูจน์ / แสดงหลักฐาน",
+        "en": "prove"
+      },
+      "simpleSentence": {
+        "ja": "これを証明できますか。",
+        "kana": "これをしょうめいできますか。",
+        "th": "พิสูจน์เรื่องนี้ได้ไหม",
+        "en": "Can you prove this?"
+      },
+      "contextSentence": {
+        "ja": "彼の無実を証明する資料があります。",
+        "kana": "かれのむじつをしょうめいするしりょうがあります。",
+        "th": "มีเอกสารที่พิสูจน์ความบริสุทธิ์ของเขา",
+        "en": "There is evidence that proves his innocence."
+      }
+    },
+    "audioUrl": "しょうめい",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "proof",
+    "japaneseEquivalent": "証明",
+    "examples": [
+      {
+        "ja": "これを証明できますか。",
+        "kana": "これをしょうめいできますか。",
+        "th": "พิสูจน์เรื่องนี้ได้ไหม",
+        "en": "Can you prove this?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼の無実を証明する資料があります。",
+        "kana": "かれのむじつをしょうめいするしりょうがあります。",
+        "th": "มีเอกสารที่พิสูจน์ความบริสุทธิ์ของเขา",
+        "en": "There is evidence that proves his innocence.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "証",
+      "明"
+    ]
+  },
+  {
+    "id": "n3-hanketsu",
+    "jlptLevel": "N3",
+    "kanji": "判決",
+    "kana": "はんけつ",
+    "romaji": "hanketsu",
+    "meaningTh": "คำพิพากษา",
+    "meaningEn": "verdict",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "verdict", "court"],
+    "hamburger": {
+      "word": {
+        "ja": "判決",
+        "kana": "はんけつ",
+        "th": "คำพิพากษา",
+        "en": "verdict"
+      },
+      "phrase": {
+        "ja": "判決を言い渡す",
+        "kana": "はんけつをいうわたす",
+        "th": "อ่านคำพิพากษา",
+        "en": "pronounce a verdict"
+      },
+      "simpleSentence": {
+        "ja": "判決は来月出ます。",
+        "kana": "はんけつはらいげつでます。",
+        "th": "คำพิพากษาจะออกเดือนหน้า",
+        "en": "The verdict will be given next month."
+      },
+      "contextSentence": {
+        "ja": "裁判官は有罪の判決を下しました。",
+        "kana": "さいばんかんはいざいのはんけつをくだしました。",
+        "th": "ผู้พิพากษาได้อ่านคำพิพากษาลงโทษ",
+        "en": "The judge handed down a guilty verdict."
+      }
+    },
+    "audioUrl": "はんけつ",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "verdict",
+    "japaneseEquivalent": "判決",
+    "examples": [
+      {
+        "ja": "判決は来月出ます。",
+        "kana": "はんけつはらいげつでます。",
+        "th": "คำพิพากษาจะออกเดือนหน้า",
+        "en": "The verdict will be given next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "裁判官は有罪の判決を下しました。",
+        "kana": "さいばんかんはいざいのはんけつをくだしました。",
+        "th": "ผู้พิพากษาได้อ่านคำพิพากษาลงโทษ",
+        "en": "The judge handed down a guilty verdict.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "判",
+      "決"
+    ]
+  },
+  {
+    "id": "n3-bakkin",
+    "jlptLevel": "N3",
+    "kanji": "罰金",
+    "kana": "ばっきん",
+    "romaji": "bakkin",
+    "meaningTh": "ค่าปรับ",
+    "meaningEn": "fine",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "fine", "penalty"],
+    "hamburger": {
+      "word": {
+        "ja": "罰金",
+        "kana": "ばっきん",
+        "th": "ค่าปรับ",
+        "en": "fine"
+      },
+      "phrase": {
+        "ja": "罰金を払う",
+        "kana": "ばっきんをはらう",
+        "th": "จ่ายค่าปรับ",
+        "en": "pay a fine"
+      },
+      "simpleSentence": {
+        "ja": "罰金を払わなければなりません。",
+        "kana": "ばっきんをはらわなければなりません。",
+        "th": "ต้องจ่ายค่าปรับ",
+        "en": "I must pay a fine."
+      },
+      "contextSentence": {
+        "ja": "スピード違反で罰金を払いました。",
+        "kana": "スピードいはんでばっきんをはらいました。",
+        "th": "ถูกปรับเรื่องเร่งเร็วเกินกำหนด",
+        "en": "I paid a fine for speeding."
+      }
+    },
+    "audioUrl": "ばっきん",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "fine",
+    "japaneseEquivalent": "罰金",
+    "examples": [
+      {
+        "ja": "罰金を払わなければなりません。",
+        "kana": "ばっきんをはらわなければなりません。",
+        "th": "ต้องจ่ายค่าปรับ",
+        "en": "I must pay a fine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スピード違反で罰金を払いました。",
+        "kana": "スピードいはんでばっきんをはらいました。",
+        "th": "ถูกปรับเรื่องเร่งเร็วเกินกำหนด",
+        "en": "I paid a fine for speeding.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "罰",
+      "金"
+    ]
+  },
+  {
+    "id": "n3-taiho",
+    "jlptLevel": "N3",
+    "kanji": "逮捕",
+    "kana": "たいほ",
+    "romaji": "taiho",
+    "meaningTh": "การจับกุม",
+    "meaningEn": "arrest",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "arrest", "police"],
+    "hamburger": {
+      "word": {
+        "ja": "逮捕",
+        "kana": "たいほ",
+        "th": "การจับกุม",
+        "en": "arrest"
+      },
+      "phrase": {
+        "ja": "逮捕される",
+        "kana": "たいほされる",
+        "th": "ถูกจับกุม",
+        "en": "be arrested"
+      },
+      "simpleSentence": {
+        "ja": "犯人が逮捕されました。",
+        "kana": "はんにんがたいほされました。",
+        "th": "ผู้ก่อเหตุถูกจับกุมแล้ว",
+        "en": "The criminal was arrested."
+      },
+      "contextSentence": {
+        "ja": "警察は夜中に犯人を逮捕しました。",
+        "kana": "けいさつはよなかにはんにんをたいほしました。",
+        "th": "ตำรวจได้จับกุมผู้ก่อเหตุในเวลากลางคืน",
+        "en": "The police arrested the criminal at night."
+      }
+    },
+    "audioUrl": "たいほ",
+    "emoji": "🚔",
+    "source": "generated",
+    "wordEn": "arrest",
+    "japaneseEquivalent": "逮捕",
+    "examples": [
+      {
+        "ja": "犯人が逮捕されました。",
+        "kana": "はんにんがたいほされました。",
+        "th": "ผู้ก่อเหตุถูกจับกุมแล้ว",
+        "en": "The criminal was arrested.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "警察は夜中に犯人を逮捕しました。",
+        "kana": "けいさつはよなかにはんにんをたいほしました。",
+        "th": "ตำรวจได้จับกุมผู้ก่อเหตุในเวลากลางคืน",
+        "en": "The police arrested the criminal at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "逮",
+      "捕"
+    ]
+  },
+  {
+    "id": "n3-souran",
+    "jlptLevel": "N3",
+    "kanji": "騒乱",
+    "kana": "そうらん",
+    "romaji": "sōran",
+    "meaningTh": "ความวุ่นวาย / จลาจล",
+    "meaningEn": "disturbance",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "disturbance", "disorder"],
+    "hamburger": {
+      "word": {
+        "ja": "騒乱",
+        "kana": "そうらん",
+        "th": "ความวุ่นวาย / จลาจล",
+        "en": "disturbance"
+      },
+      "phrase": {
+        "ja": "騒乱が起きる",
+        "kana": "そうらんがおきる",
+        "th": "เกิดการจลาจล",
+        "en": "a disturbance occurs"
+      },
+      "simpleSentence": {
+        "ja": "街で騒乱がありました。",
+        "kana": "まちでそうらんがありました。",
+        "th": "เกิดความวุ่นวายในเมือง",
+        "en": "There was a disturbance in the city."
+      },
+      "contextSentence": {
+        "ja": "騒乱の後で警察が増員されました。",
+        "kana": "そうらんのあとでけいさつがぞういんされました。",
+        "th": "หลังเกิดการจลาจล ตำรวจได้เพิ่มกำลังแล้ว",
+        "en": "Police were reinforced after the disturbance."
+      }
+    },
+    "audioUrl": "そうらん",
+    "emoji": "⚠️",
+    "source": "generated",
+    "wordEn": "disturbance",
+    "japaneseEquivalent": "騒乱",
+    "examples": [
+      {
+        "ja": "街で騒乱がありました。",
+        "kana": "まちでそうらんがありました。",
+        "th": "เกิดความวุ่นวายในเมือง",
+        "en": "There was a disturbance in the city.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "騒乱の後で警察が増員されました。",
+        "kana": "そうらんのあとでけいさつがぞういんされました。",
+        "th": "หลังเกิดการจลาจล ตำรวจได้เพิ่มกำลังแล้ว",
+        "en": "Police were reinforced after the disturbance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "騒",
+      "乱"
+    ]
+  },
+  {
+    "id": "n3-ihan",
+    "jlptLevel": "N3",
+    "kanji": "違反",
+    "kana": "いはん",
+    "romaji": "ihan",
+    "meaningTh": "การฝ่าฝืน / การละเมิด",
+    "meaningEn": "violation",
+    "partOfSpeech": "noun",
+    "category": "law",
+    "tags": ["legal", "violation", "rule"],
+    "hamburger": {
+      "word": {
+        "ja": "違反",
+        "kana": "いはん",
+        "th": "การฝ่าฝืน / การละเมิด",
+        "en": "violation"
+      },
+      "phrase": {
+        "ja": "違反する",
+        "kana": "いはんする",
+        "th": "ฝ่าฝืน / ละเมิด",
+        "en": "violate"
+      },
+      "simpleSentence": {
+        "ja": "これは規則違反です。",
+        "kana": "これはきそくいはんです。",
+        "th": "นี่คือการฝ่าฝืนกฎ",
+        "en": "This is a rule violation."
+      },
+      "contextSentence": {
+        "ja": "交通違反の切符を切りました。",
+        "kana": "こうつういはんのきっぷをきりました。",
+        "th": "ถูกออกตัวเรื่องฝ่าฝืนกฎจราจร",
+        "en": "I got a traffic violation ticket."
+      }
+    },
+    "audioUrl": "いはん",
+    "emoji": "🚫",
+    "source": "generated",
+    "wordEn": "violation",
+    "japaneseEquivalent": "違反",
+    "examples": [
+      {
+        "ja": "これは規則違反です。",
+        "kana": "これはきそくいはんです。",
+        "th": "นี่คือการฝ่าฝืนกฎ",
+        "en": "This is a rule violation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "交通違反の切符を切りました。",
+        "kana": "こうつういはんのきっぷをきりました。",
+        "th": "ถูกออกตัวเรื่องฝ่าฝืนกฎจราจร",
+        "en": "I got a traffic violation ticket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "違",
+      "反"
+    ]
+  }
+]

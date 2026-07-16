@@ -1,0 +1,976 @@
+[
+  {
+    "id": "n3-isha",
+    "jlptLevel": "N3",
+    "kanji": "医者",
+    "kana": "いしゃ",
+    "romaji": "isha",
+    "meaningTh": "หมอ / แพทย์",
+    "meaningEn": "doctor / physician",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "medical", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "医者",
+        "kana": "いしゃ",
+        "th": "แพทย์ / หมอ",
+        "en": "doctor"
+      },
+      "phrase": {
+        "ja": "医者になる",
+        "kana": "いしゃになる",
+        "th": "เป็นหมอ",
+        "en": "become a doctor"
+      },
+      "simpleSentence": {
+        "ja": "父は医者です。",
+        "kana": "ちちはいしゃです。",
+        "th": "พ่อเป็นหมอ",
+        "en": "My father is a doctor."
+      },
+      "contextSentence": {
+        "ja": "熱が高い時は、早く医者に行った方がいいですよ。",
+        "kana": "ねつがたかいときは、はやくいしゃにいったほうがいいですよ。",
+        "th": "เวลามีไข้สูง ควรไปหาหมอเร็วๆ นะ",
+        "en": "When you have a high fever, you should see a doctor soon."
+      }
+    },
+    "audioUrl": "いしゃ",
+    "emoji": "🩺",
+    "source": "generated",
+    "wordEn": "doctor / physician",
+    "japaneseEquivalent": "医者",
+    "examples": [
+      {
+        "ja": "父は医者です。",
+        "kana": "ちちはいしゃです。",
+        "th": "พ่อเป็นหมอ",
+        "en": "My father is a doctor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "熱が高い時は、早く医者に行った方がいいですよ。",
+        "kana": "ねつがたかいときは、はやくいしゃにいったほうがいいですよ。",
+        "th": "เวลามีไข้สูง ควรไปหาหมอเร็วๆ นะ",
+        "en": "When you have a high fever, you should see a doctor soon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "医",
+      "者"
+    ]
+  },
+  {
+    "id": "n3-kangoshi",
+    "jlptLevel": "N3",
+    "kanji": "看護師",
+    "kana": "かんごし",
+    "romaji": "kangoshi",
+    "meaningTh": "พยาบาล",
+    "meaningEn": "nurse",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "medical", "care", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "看護師",
+        "kana": "かんごし",
+        "th": "พยาบาล",
+        "en": "nurse"
+      },
+      "phrase": {
+        "ja": "看護師として働く",
+        "kana": "かんごしとはたらく",
+        "th": "ทำงานเป็นพยาบาล",
+        "en": "work as a nurse"
+      },
+      "simpleSentence": {
+        "ja": "姉は看護師です。",
+        "kana": "あねはかんごしです。",
+        "th": "พี่สาวเป็นพยาบาล",
+        "en": "My older sister is a nurse."
+      },
+      "contextSentence": {
+        "ja": "病院で看護師が患者の世話をしていました。",
+        "kana": "びょういんでかんごしがかんじゃのせわをしていました。",
+        "th": "ที่โรงพยาบาลพยาบาลกำลังดูแลผู้ป่วยอยู่",
+        "en": "At the hospital, nurses were taking care of patients."
+      }
+    },
+    "audioUrl": "かんごし",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "nurse",
+    "japaneseEquivalent": "看護師",
+    "examples": [
+      {
+        "ja": "姉は看護師です。",
+        "kana": "あねはかんごしです。",
+        "th": "พี่สาวเป็นพยาบาล",
+        "en": "My older sister is a nurse.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "病院で看護師が患者の世話をしていました。",
+        "kana": "びょういんでかんごしがかんじゃのせわをしていました。",
+        "th": "ที่โรงพยาบาลพยาบาลกำลังดูแลผู้ป่วยอยู่",
+        "en": "At the hospital, nurses were taking care of patients.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "看",
+      "護",
+      "師"
+    ]
+  },
+  {
+    "id": "n3-kyoushi",
+    "jlptLevel": "N3",
+    "kanji": "教師",
+    "kana": "きょうし",
+    "romaji": "kyoushi",
+    "meaningTh": "ครู / อาจารย์",
+    "meaningEn": "teacher / instructor",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "education", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "教師",
+        "kana": "きょうし",
+        "th": "ครู / อาจารย์",
+        "en": "teacher"
+      },
+      "phrase": {
+        "ja": "教師になる",
+        "kana": "きょうしになる",
+        "th": "เป็นครู",
+        "en": "become a teacher"
+      },
+      "simpleSentence": {
+        "ja": "私は日本語の教師です。",
+        "kana": "わたしはにほんごのきょうしです。",
+        "th": "ฉันเป็นครูสอนภาษาญี่ปุ่น",
+        "en": "I am a Japanese language teacher."
+      },
+      "contextSentence": {
+        "ja": "この学校の教師はみんな親切です。",
+        "kana": "このがっこうのきょうしはみんなしんせつです。",
+        "th": "ครูที่โรงเรียนนี้ใจดีทุกคน",
+        "en": "The teachers at this school are all kind."
+      }
+    },
+    "audioUrl": "きょうし",
+    "emoji": "👩‍🏫",
+    "source": "generated",
+    "wordEn": "teacher / instructor",
+    "japaneseEquivalent": "教師",
+    "examples": [
+      {
+        "ja": "私は日本語の教師です。",
+        "kana": "わたしはにほんごのきょうしです。",
+        "th": "ฉันเป็นครูสอนภาษาญี่ปุ่น",
+        "en": "I am a Japanese language teacher.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この学校の教師はみんな親切です。",
+        "kana": "このがっこうのきょうしはみんなしんせつです。",
+        "th": "ครูที่โรงเรียนนี้ใจดีทุกคน",
+        "en": "The teachers at this school are all kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教",
+      "師"
+    ]
+  },
+  {
+    "id": "n3-keikan",
+    "jlptLevel": "N3",
+    "kanji": "警官",
+    "kana": "けいかん",
+    "romaji": "keikan",
+    "meaningTh": "ตำรวจ",
+    "meaningEn": "police officer",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "law", "public service", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "警官",
+        "kana": "けいかん",
+        "th": "ตำรวจ",
+        "en": "police officer"
+      },
+      "phrase": {
+        "ja": "警官に聞く",
+        "kana": "けいかんにきく",
+        "th": "ถามตำรวจ",
+        "en": "ask a police officer"
+      },
+      "simpleSentence": {
+        "ja": "道で警官が立っていました。",
+        "kana": "みちでけいかんがたっていました。",
+        "th": "มีตำรวจยืนอยู่บนถนน",
+        "en": "A police officer was standing on the street."
+      },
+      "contextSentence": {
+        "ja": "交番の警官に道を教えてもらいました。",
+        "kana": "こうばんのけいかんにみちをおそえてもらいました。",
+        "th": "ขอตำรวจที่ตู้ตำรวจบอกทางให้",
+        "en": "I got a police officer at the koban to tell me the way."
+      }
+    },
+    "audioUrl": "けいかん",
+    "emoji": "👮",
+    "source": "generated",
+    "wordEn": "police officer",
+    "japaneseEquivalent": "警官",
+    "examples": [
+      {
+        "ja": "道で警官が立っていました。",
+        "kana": "みちでけいかんがたっていました。",
+        "th": "มีตำรวจยืนอยู่บนถนน",
+        "en": "A police officer was standing on the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "交番の警官に道を教えてもらいました。",
+        "kana": "こうばんのけいかんにみちをおそえてもらいました。",
+        "th": "ขอตำรวจที่ตู้ตำรวจบอกทางให้",
+        "en": "I got a police officer at the koban to tell me the way.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "警",
+      "官"
+    ]
+  },
+  {
+    "id": "n3-chourishi",
+    "jlptLevel": "N3",
+    "kanji": "調理師",
+    "kana": "ちょうりし",
+    "romaji": "chourishi",
+    "meaningTh": "พ่อครัว / เชฟ",
+    "meaningEn": "chef / cook",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "food", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "調理師",
+        "kana": "ちょうりし",
+        "th": "พ่อครัว / เชฟ",
+        "en": "chef / cook"
+      },
+      "phrase": {
+        "ja": "調理師として働く",
+        "kana": "ちょうりしとしてはたらく",
+        "th": "ทำงานเป็นเชฟ",
+        "en": "work as a chef"
+      },
+      "simpleSentence": {
+        "ja": "彼はレストランの調理師です。",
+        "kana": "かれはれすとらのちょうりしです。",
+        "th": "เขาเป็นเชฟที่ร้านอาหาร",
+        "en": "He is a cook at a restaurant."
+      },
+      "contextSentence": {
+        "ja": "このレストランの調理師は、フランス料理が得意です。",
+        "kana": "このれすとらのちょうりしは、ふんこくりょうりがとくいです。",
+        "th": "เชฟที่ร้านนี้เก่งงานอาหารฝรั่งเศส",
+        "en": "The chef at this restaurant is skilled at French cuisine."
+      }
+    },
+    "audioUrl": "ちょうりし",
+    "emoji": "👨‍🍳",
+    "source": "generated",
+    "wordEn": "chef / cook",
+    "japaneseEquivalent": "調理師",
+    "examples": [
+      {
+        "ja": "彼はレストランの調理師です。",
+        "kana": "かれはれすとらのちょうりしです。",
+        "th": "เขาเป็นเชฟที่ร้านอาหาร",
+        "en": "He is a cook at a restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランの調理師は、フランス料理が得意です。",
+        "kana": "このれすとらのちょうりしは、ふんこくりょうりがとくいです。",
+        "th": "เชฟที่ร้านนี้เก่งงานอาหารฝรั่งเศส",
+        "en": "The chef at this restaurant is skilled at French cuisine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "調",
+      "理",
+      "師"
+    ]
+  },
+  {
+    "id": "n3-biyoushi",
+    "jlptLevel": "N3",
+    "kanji": "美容師",
+    "kana": "びようし",
+    "romaji": "biyoushi",
+    "meaningTh": "ช่างตัดผม / ช่างเสริมสวย",
+    "meaningEn": "hairdresser / beautician",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "beauty", "personal care", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "美容師",
+        "kana": "びようし",
+        "th": "ช่างตัดผม / ช่างเสริมสวย",
+        "en": "hairdresser / beautician"
+      },
+      "phrase": {
+        "ja": "美容師になる",
+        "kana": "びようしになる",
+        "th": "เป็นช่างตัดผม",
+        "en": "become a hairdresser"
+      },
+      "simpleSentence": {
+        "ja": "母は美容師です。",
+        "kana": "はははびようしです。",
+        "th": "แม่เป็นช่างตัดผม",
+        "en": "My mother is a hairdresser."
+      },
+      "contextSentence": {
+        "ja": "美容師に髪を切ってもらいました。",
+        "kana": "びようしにかみをきってもらいました。",
+        "th": "ให้ช่างตัดผมตัดผมให้",
+        "en": "I had a hairdresser cut my hair."
+      }
+    },
+    "audioUrl": "びようし",
+    "emoji": "✂️",
+    "source": "generated",
+    "wordEn": "hairdresser / beautician",
+    "japaneseEquivalent": "美容師",
+    "examples": [
+      {
+        "ja": "母は美容師です。",
+        "kana": "はははびようしです。",
+        "th": "แม่เป็นช่างตัดผม",
+        "en": "My mother is a hairdresser.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "美容師に髪を切ってもらいました。",
+        "kana": "びようしにかみをきってもらいました。",
+        "th": "ให้ช่างตัดผมตัดผมให้",
+        "en": "I had a hairdresser cut my hair.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "美",
+      "容",
+      "師"
+    ]
+  },
+  {
+    "id": "n3-kaishain",
+    "jlptLevel": "N3",
+    "kanji": "会社員",
+    "kana": "かいしゃいん",
+    "romaji": "kaishain",
+    "meaningTh": "พนักงานบริษัท",
+    "meaningEn": "company employee / office worker",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "office", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "会社員",
+        "kana": "かいしゃいん",
+        "th": "พนักงานบริษัท",
+        "en": "company employee"
+      },
+      "phrase": {
+        "ja": "会社員として働く",
+        "kana": "かいしゃいんとしてはたらく",
+        "th": "ทำงานเป็นพนักงานบริษัท",
+        "en": "work as a company employee"
+      },
+      "simpleSentence": {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee."
+      },
+      "contextSentence": {
+        "ja": "多くの会社員が毎日電車で通勤しています。",
+        "kana": "おおくのかいしゃいんがまいにちでんしゃでつうきんしています。",
+        "th": "พนักงานบริษัทหลายคนรถไฟไปทำงานทุกวัน",
+        "en": "Many office workers commute by train every day."
+      }
+    },
+    "audioUrl": "かいしゃいん",
+    "emoji": "💼",
+    "source": "generated",
+    "wordEn": "company employee / office worker",
+    "japaneseEquivalent": "会社員",
+    "examples": [
+      {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "多くの会社員が毎日電車で通勤しています。",
+        "kana": "おおくのかいしゃいんがまいにちでんしゃでつうきんしています。",
+        "th": "พนักงานบริษัทหลายคนรถไฟไปทำงานทุกวัน",
+        "en": "Many office workers commute by train every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "会",
+      "社",
+      "員"
+    ]
+  },
+  {
+    "id": "n3-jieigyou",
+    "jlptLevel": "N3",
+    "kanji": "自営業",
+    "kana": "じえいぎょう",
+    "romaji": "jieigyou",
+    "meaningTh": "ธุรกิจส่วนตัว / คนทำงานอิสระ",
+    "meaningEn": "self-employed / own business",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "business", "independent"],
+    "hamburger": {
+      "word": {
+        "ja": "自営業",
+        "kana": "じえいぎょう",
+        "th": "ธุรกิจส่วนตัว",
+        "en": "self-employed"
+      },
+      "phrase": {
+        "ja": "自営業をする",
+        "kana": "じえいぎょうをする",
+        "th": "ทำธุรกิจส่วนตัว",
+        "en": "run one's own business"
+      },
+      "simpleSentence": {
+        "ja": "兄は自営業です。",
+        "kana": "あにはじえいぎょうです。",
+        "th": "พี่ชายทำธุรกิจส่วนตัว",
+        "en": "My older brother is self-employed."
+      },
+      "contextSentence": {
+        "ja": "自営業の人は時間が自由ですが、不安定なこともあります。",
+        "kana": "じえいぎょうのひとはじじょうがじゆうですが、ふあんていなこともあります。",
+        "th": "คนทำธุรกิจส่วนตัวมีเวลาเสรี แบ่งเป็นไม่แน่นอนด้วย",
+        "en": "Self-employed people have free time, but it can also be unstable."
+      }
+    },
+    "audioUrl": "じえいぎょう",
+    "emoji": "🏪",
+    "source": "generated",
+    "wordEn": "self-employed / own business",
+    "japaneseEquivalent": "自営業",
+    "examples": [
+      {
+        "ja": "兄は自営業です。",
+        "kana": "あにはじえいぎょうです。",
+        "th": "พี่ชายทำธุรกิจส่วนตัว",
+        "en": "My older brother is self-employed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "自営業の人は時間が自由ですが、不安定なこともあります。",
+        "kana": "じえいぎょうのひとはじかんがじゆうですが、ふあんていなこともあります。",
+        "th": "คนทำธุรกิจส่วนตัวมีเวลาเสรี แต่ก็ไม่แน่นอนด้วย",
+        "en": "Self-employed people have free time, but it can also be unstable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "自",
+      "営",
+      "業"
+    ]
+  },
+  {
+    "id": "n3-bengoshi4",
+    "jlptLevel": "N3",
+    "kanji": "弁護士",
+    "kana": "べんごし",
+    "romaji": "bengoshi",
+    "meaningTh": "ทนายความ",
+    "meaningEn": "lawyer / attorney",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "law", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "弁護士",
+        "kana": "べんごし",
+        "th": "ทนายความ",
+        "en": "lawyer"
+      },
+      "phrase": {
+        "ja": "弁護士に相談する",
+        "kana": "べんごしにそうだんする",
+        "th": "ปรึกษาทนายความ",
+        "en": "consult a lawyer"
+      },
+      "simpleSentence": {
+        "ja": "友人の父は弁護士です。",
+        "kana": "ゆうじんのちちはべんごしです。",
+        "th": "พ่อของเพื่อนเป็นทนายความ",
+        "en": "My friend's father is a lawyer."
+      },
+      "contextSentence": {
+        "ja": "契約のことで困ったら、弁護士に相談した方がいいでしょう。",
+        "kana": "けいやくのことでこまったら、べんごしにそうだんしたほうがいいでしょう。",
+        "th": "ถ้ามีปัญหาเรื่องสัญญา ควรปรึกษาทนายความ",
+        "en": "If you have trouble with a contract, you should consult a lawyer."
+      }
+    },
+    "audioUrl": "べんごし",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "lawyer / attorney",
+    "japaneseEquivalent": "弁護士",
+    "examples": [
+      {
+        "ja": "友人の父は弁護士です。",
+        "kana": "ゆうじんのちちはべんごしです。",
+        "th": "พ่อของเพื่อนเป็นทนายความ",
+        "en": "My friend's father is a lawyer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "契約のことで困ったら、弁護士に相談した方がいいでしょう。",
+        "kana": "けいやくのことでこまったら、べんごしにそうだんしたほうがいいでしょう。",
+        "th": "ถ้ามีปัญหาเรื่องสัญญา ควรปรึกษาทนายความ",
+        "en": "If you have trouble with a contract, you should consult a lawyer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "弁",
+      "護",
+      "士"
+    ]
+  },
+  {
+    "id": "n3-kaikeishi4",
+    "jlptLevel": "N3",
+    "kanji": "会計士",
+    "kana": "かいけいし",
+    "romaji": "kaikeishi",
+    "meaningTh": "นักบัญชี",
+    "meaningEn": "accountant",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "finance", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "会計士",
+        "kana": "かいけいし",
+        "th": "นักบัญชี",
+        "en": "accountant"
+      },
+      "phrase": {
+        "ja": "会計士に頼む",
+        "kana": "かいけいしにたのむ",
+        "th": "จ้างนักบัญชี",
+        "en": "ask an accountant"
+      },
+      "simpleSentence": {
+        "ja": "叔母は会計士です。",
+        "kana": "おばはかいけいしです。",
+        "th": "น้าเป็นนักบัญชี",
+        "en": "My aunt is an accountant."
+      },
+      "contextSentence": {
+        "ja": "確定申告の時は、会計士に手伝ってもらいます。",
+        "kana": "かくていしんこのときは、かいけいしにたすてもらいます。",
+        "th": "ตอนยื่นภาษี ฉันให้นักบัญชีช่วย",
+        "en": "I get help from an accountant for my tax return."
+      }
+    },
+    "audioUrl": "かいけいし",
+    "emoji": "🧮",
+    "source": "generated",
+    "wordEn": "accountant",
+    "japaneseEquivalent": "会計士",
+    "examples": [
+      {
+        "ja": "叔母は会計士です。",
+        "kana": "おばはかいけいしです。",
+        "th": "น้าเป็นนักบัญชี",
+        "en": "My aunt is an accountant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "確定申告の時は、会計士に手伝ってもらいます。",
+        "kana": "かくていしんこのときは、かいけいしにたすてもらいます。",
+        "th": "ตอนยื่นภาษี ฉันให้นักบัญชีช่วย",
+        "en": "I get help from an accountant for my tax return.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "会",
+      "計",
+      "士"
+    ]
+  },
+  {
+    "id": "n3-enjinia",
+    "jlptLevel": "N3",
+    "kanji": "エンジニア",
+    "kana": "エンジニア",
+    "romaji": "enjinia",
+    "meaningTh": "วิศวกร",
+    "meaningEn": "engineer",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "technology", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "エンジニア",
+        "kana": "エンジニア",
+        "th": "วิศวกร",
+        "en": "engineer"
+      },
+      "phrase": {
+        "ja": "エンジニアとして働く",
+        "kana": "エンジニアとしてはたらく",
+        "th": "ทำงานเป็นวิศวกร",
+        "en": "work as an engineer"
+      },
+      "simpleSentence": {
+        "ja": "彼はソフトウェアのエンジニアです。",
+        "kana": "かれはそふとうえあのエンジニアです。",
+        "th": "เขาเป็นวิศวกรซอฟต์แวร์",
+        "en": "He is a software engineer."
+      },
+      "contextSentence": {
+        "ja": "車を作っている会社でエンジニアとして働いています。",
+        "kana": "くるまをつくっているかいしゃでエンジニアとしてはたらいています。",
+        "th": "ฉันทำงานเป็นวิศวกรที่บริษัทที่ผลิตรถยนต์",
+        "en": "I work as an engineer at a car manufacturing company."
+      }
+    },
+    "audioUrl": "エンジニア",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "engineer",
+    "japaneseEquivalent": "エンジニア",
+    "examples": [
+      {
+        "ja": "彼はソフトウェアのエンジニアです。",
+        "kana": "かれはそふとうえあのエンジニアです。",
+        "th": "เขาเป็นวิศวกรซอฟต์แวร์",
+        "en": "He is a software engineer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "車を作っている会社でエンジニアとして働いています。",
+        "kana": "くるまをつくっているかいしゃでエンジニアとしてはたらいています。",
+        "th": "ฉันทำงานเป็นวิศวกรที่บริษัทที่ผลิตรถยนต์",
+        "en": "I work as an engineer at a car manufacturing company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-dezaina",
+    "jlptLevel": "N3",
+    "kanji": "デザイナー",
+    "kana": "デザイナー",
+    "romaji": "dezainaa",
+    "meaningTh": "นักออกแบบ",
+    "meaningEn": "designer",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "creative", "art", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "デザイナー",
+        "kana": "デザイナー",
+        "th": "นักออกแบบ",
+        "en": "designer"
+      },
+      "phrase": {
+        "ja": "デザインをする",
+        "kana": "でざいんをする",
+        "th": "ทำงานออกแบบ",
+        "en": "do design"
+      },
+      "simpleSentence": {
+        "ja": "彼女はWebデザイナーです。",
+        "kana": "かのじょうはウェブデザイナーです。",
+        "th": "เธอเป็นนักออกแบบเว็บ",
+        "en": "She is a web designer."
+      },
+      "contextSentence": {
+        "ja": "兄はアパレル会社でデザイナーとして働いています。",
+        "kana": "あにはあぱれるかいしゃでデザイナーとしてはたらいています。",
+        "th": "พี่ชายทำงานเป็นนักออกแบบที่บริษัทเครื่องแต่งกาย",
+        "en": "My brother works as a designer at an apparel company."
+      }
+    },
+    "audioUrl": "デザイナー",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "designer",
+    "japaneseEquivalent": "デザイナー",
+    "examples": [
+      {
+        "ja": "彼女はWebデザイナーです。",
+        "kana": "かのじょうはウェブデザイナーです。",
+        "th": "เธอเป็นนักออกแบบเว็บ",
+        "en": "She is a web designer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "兄はアパレル会社でデザイナーとして働いています。",
+        "kana": "あにはあぱれるかいしゃでデザイナーとしてはたらいています。",
+        "th": "พี่ชายทำงานเป็นนักออกแบบที่บริษัทเครื่องแต่งกาย",
+        "en": "My brother works as a designer at an apparel company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-purogurama",
+    "jlptLevel": "N3",
+    "kanji": "プログラマー",
+    "kana": "プログラマー",
+    "romaji": "puroguramaa",
+    "meaningTh": "โปรแกรมเมอร์ / นักพัฒนาซอฟต์แวร์",
+    "meaningEn": "programmer / developer",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "technology", "IT", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "プログラマー",
+        "kana": "プログラマー",
+        "th": "โปรแกรมเมอร์",
+        "en": "programmer"
+      },
+      "phrase": {
+        "ja": "プログラマーになる",
+        "kana": "プログラマーになる",
+        "th": "เป็นโปรแกรมเมอร์",
+        "en": "become a programmer"
+      },
+      "simpleSentence": {
+        "ja": "弟はプログラマーです。",
+        "kana": "おとうとうはプログラマーです。",
+        "th": "น้องชายเป็นโปรแกรมเมอร์",
+        "en": "My younger brother is a programmer."
+      },
+      "contextSentence": {
+        "ja": "プログラマーは毎日コンピューターの前に座って、コードを書いています。",
+        "kana": "プログラマーはまいにちこんぴゅうたーのまえにすわって、こおどをかいています。",
+        "th": "โปรแกรมเมอร์นั่งหน้าคอมพิวเตอร์ทุกวันและเขียนโค้ด",
+        "en": "Programmers sit in front of computers every day and write code."
+      }
+    },
+    "audioUrl": "プログラマー",
+    "emoji": "👩‍💻",
+    "source": "generated",
+    "wordEn": "programmer / developer",
+    "japaneseEquivalent": "プログラマー",
+    "examples": [
+      {
+        "ja": "弟はプログラマーです。",
+        "kana": "おとうとうはプログラマーです。",
+        "th": "น้องชายเป็นโปรแกรมเมอร์",
+        "en": "My younger brother is a programmer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "プログラマーは毎日コンピューターの前に座って、コードを書いています。",
+        "kana": "プログラマーはまいにちこんぴゅうたーのまえにすわって、こおどをかいています。",
+        "th": "โปรแกรมเมอร์นั่งหน้าคอมพิวเตอร์ทุกวันและเขียนโค้ด",
+        "en": "Programmers sit in front of computers every day and write code.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-gakusha",
+    "jlptLevel": "N3",
+    "kanji": "学者",
+    "kana": "がくしゃ",
+    "romaji": "gakusha",
+    "meaningTh": "นักวิชาการ / ผู้เชี่ยวชาญ",
+    "meaningEn": "scholar / academic",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "research", "education", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "学者",
+        "kana": "がくしゃ",
+        "th": "นักวิชาการ",
+        "en": "scholar"
+      },
+      "phrase": {
+        "ja": "歴史の学者",
+        "kana": "れきしのがくしゃ",
+        "th": "นักวิชาการด้านประวัติศาสตร์",
+        "en": "history scholar"
+      },
+      "simpleSentence": {
+        "ja": "彼は経済の学者です。",
+        "kana": "かれはけいざいのがくしゃです。",
+        "th": "เขาเป็นนักวิชาการด้านเศรษฐศาสตร์",
+        "en": "He is an economics scholar."
+      },
+      "contextSentence": {
+        "ja": "その学者は日本の歴史について長く研究しています。",
+        "kana": "そのがくしゃはにほんのれきしについてながくけんきゅうしています。",
+        "th": "นักวิชาการคนนั้นศึกษาเรื่องประวัติศาสตร์ญี่ปุ่นมานาน",
+        "en": "That scholar has been researching Japanese history for a long time."
+      }
+    },
+    "audioUrl": "がくしゃ",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "scholar / academic",
+    "japaneseEquivalent": "学者",
+    "examples": [
+      {
+        "ja": "彼は経済の学者です。",
+        "kana": "かれはけいざいのがくしゃです。",
+        "th": "เขาเป็นนักวิชาการด้านเศรษฐศาสตร์",
+        "en": "He is an economics scholar.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "その学者は日本の歴史について長く研究しています。",
+        "kana": "そのがくしゃはにほんのれきしについてながくけんきゅうしています。",
+        "th": "นักวิชาการคนนั้นศึกษาเรื่องประวัติศาสตร์ญี่ปุ่นมานาน",
+        "en": "That scholar has been researching Japanese history for a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "学",
+      "者"
+    ]
+  },
+  {
+    "id": "n3-kenkyuusha",
+    "jlptLevel": "N3",
+    "kanji": "研究者",
+    "kana": "けんきゅうしゃ",
+    "romaji": "kenkyuusha",
+    "meaningTh": "นักวิจัย",
+    "meaningEn": "researcher / research worker",
+    "partOfSpeech": "noun",
+    "category": "professions",
+    "tags": ["work", "research", "science", "professional"],
+    "hamburger": {
+      "word": {
+        "ja": "研究者",
+        "kana": "けんきゅうしゃ",
+        "th": "นักวิจัย",
+        "en": "researcher"
+      },
+      "phrase": {
+        "ja": "研究者になる",
+        "kana": "けんきゅうしゃになる",
+        "th": "เป็นนักวิจัย",
+        "en": "become a researcher"
+      },
+      "simpleSentence": {
+        "ja": "父は大学の研究者です。",
+        "kana": "ちちはだいがくのけんきゅうしゃです。",
+        "th": "พ่อเป็นนักวิจัยที่มหาวิทยาลัย",
+        "en": "My father is a researcher at a university."
+      },
+      "contextSentence": {
+        "ja": "研究者たちは新しい薬のために毎日実験をしています。",
+        "kana": "けんきゅうしゃたちはあたらしいくすりのためにまいにちじっけんをしています。",
+        "th": "นักวิจัยทำการทดลองทุกวันเพื่อค้นหายาตัวใหม่",
+        "en": "Researchers are doing experiments every day to find a new medicine."
+      }
+    },
+    "audioUrl": "けんきゅうしゃ",
+    "emoji": "🔬",
+    "source": "generated",
+    "wordEn": "researcher / research worker",
+    "japaneseEquivalent": "研究者",
+    "examples": [
+      {
+        "ja": "父は大学の研究者です。",
+        "kana": "ちちはだいがくのけんきゅうしゃです。",
+        "th": "พ่อเป็นนักวิจัยที่มหาวิทยาลัย",
+        "en": "My father is a researcher at a university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "研究者たちは新しい薬のために毎日実験をしています。",
+        "kana": "けんきゅうしゃたちはあたらしいくすりのためにまいにちじっけんをしています。",
+        "th": "นักวิจัยทำการทดลองทุกวันเพื่อค้นหายาตัวใหม่",
+        "en": "Researchers are doing experiments every day to find a new medicine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "研",
+      "究",
+      "者"
+    ]
+  }
+]

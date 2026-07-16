@@ -1,0 +1,832 @@
+[
+  {
+    "id": "n4-shuukan",
+    "jlptLevel": "N4",
+    "kanji": "週間",
+    "kana": "しゅうかん",
+    "romaji": "shuukan",
+    "meaningTh": "สัปดาห์ / ระยะเวลาเป็นสัปดาห์",
+    "meaningEn": "week / weekly period",
+    "partOfSpeech": "noun / suffix",
+    "category": "time",
+    "tags": [
+      "time",
+      "duration",
+      "period"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "週間",
+        "kana": "しゅうかん",
+        "th": "สัปดาห์",
+        "en": "week"
+      },
+      "phrase": {
+        "ja": "2週間日本にいる",
+        "kana": "にしゅうかんにほんにいる",
+        "th": "อยู่ญี่ปุ่นสองสัปดาห์",
+        "en": "stay in Japan for two weeks"
+      },
+      "simpleSentence": {
+        "ja": "来月、2週間の休みを取ります。",
+        "kana": "らいげつ、にしゅうかんのやすみをとります。",
+        "th": "เดือนหน้าฉันจะขาดงานสองสัปดาห์",
+        "en": "Next month, I will take two weeks off."
+      },
+      "contextSentence": {
+        "ja": "2週間の休みが終わって、明日からまた仕事です。",
+        "kana": "にしゅうかんのやすみがおわって、あしたからまたしごとです。",
+        "th": "ลาหยุดสองสัปดาห์จะหมดลง พรุ่งนี้ต้องกลับไปทำงานอีกครั้ง",
+        "en": "My two-week vacation ends, and I go back to work tomorrow."
+      }
+    },
+    "audioUrl": "しゅうかん",
+    "emoji": "📅",
+    "source": "generated",
+    "wordEn": "week / weekly period",
+    "japaneseEquivalent": "週間",
+    "examples": [
+      {
+        "ja": "来月、2週間の休みを取ります。",
+        "kana": "らいげつ、にしゅうかんのやすみをとります。",
+        "th": "เดือนหน้าฉันจะขาดงานสองสัปดาห์",
+        "en": "Next month, I will take two weeks off.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "2週間の休みが終わって、明日からまた仕事です。",
+        "kana": "にしゅうかんのやすみがおわって、あしたからまたしごとです。",
+        "th": "ลาหยุดสองสัปดาห์จะหมดลง พรุ่งนี้ต้องกลับไปทำงานอีกครั้ง",
+        "en": "My two-week vacation ends, and I go back to work tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "週",
+      "間"
+    ]
+  },
+  {
+    "id": "n4-senshuu",
+    "jlptLevel": "N4",
+    "kanji": "先週",
+    "kana": "せんしゅう",
+    "romaji": "senshuu",
+    "meaningTh": "สัปดาห์ที่แล้ว",
+    "meaningEn": "last week",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "past",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "先週",
+        "kana": "せんしゅう",
+        "th": "สัปดาห์ที่แล้ว",
+        "en": "last week"
+      },
+      "phrase": {
+        "ja": "先週の日曜日",
+        "kana": "せんしゅうのにちようび",
+        "th": "วันอาทิตย์ที่แล้ว",
+        "en": "last Sunday"
+      },
+      "simpleSentence": {
+        "ja": "先週、映画を見ました。",
+        "kana": "せんしゅう、えいがをみました。",
+        "th": "สัปดาห์ที่แล้วฉันไปดูหนัง",
+        "en": "Last week, I watched a movie."
+      },
+      "contextSentence": {
+        "ja": "先週の日曜日は天気がよかったので、出かけました。",
+        "kana": "せんしゅうのにちようびはてんきがよかったので、でかけました。",
+        "th": "วันอาทิตย์ที่แล้วอากาศดี เลยออกไปเดินเล่น",
+        "en": "The weather was good last Sunday, so I went out."
+      }
+    },
+    "audioUrl": "せんしゅう",
+    "emoji": "⬅️",
+    "source": "generated",
+    "wordEn": "last week",
+    "japaneseEquivalent": "先週",
+    "examples": [
+      {
+        "ja": "先週、映画を見ました。",
+        "kana": "せんしゅう、えいがをみました。",
+        "th": "สัปดาห์ที่แล้วฉันไปดูหนัง",
+        "en": "Last week, I watched a movie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先週の日曜日は天気がよかったので、出かけました。",
+        "kana": "せんしゅうのにちようびはてんきがよかったので、でかけました。",
+        "th": "วันอาทิตย์ที่แล้วอากาศดี เลยออกไปเดินเล่น",
+        "en": "The weather was good last Sunday, so I went out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "先",
+      "週"
+    ]
+  },
+  {
+    "id": "n4-raishuu",
+    "jlptLevel": "N4",
+    "kanji": "来週",
+    "kana": "らいしゅう",
+    "romaji": "raishuu",
+    "meaningTh": "สัปดาห์หน้า",
+    "meaningEn": "next week",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "future",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "来週",
+        "kana": "らいしゅう",
+        "th": "สัปดาห์หน้า",
+        "en": "next week"
+      },
+      "phrase": {
+        "ja": "来週の月曜日",
+        "kana": "らいしゅうのげつようび",
+        "th": "วันจันทร์หน้า",
+        "en": "next Monday"
+      },
+      "simpleSentence": {
+        "ja": "来週、試験があります。",
+        "kana": "らいしゅう、しけんがあります。",
+        "th": "สัปดาห์หน้ามีสอบ",
+        "en": "I have an exam next week."
+      },
+      "contextSentence": {
+        "ja": "来週の月曜日に試験があるので、今週は忙しいです。",
+        "kana": "らいしゅうのげつようびにしけんがあるので、こんしゅうはいそがしいです。",
+        "th": "สัปดาห์หน้าวันจันทร์มีสอบ เลยสัปดาห์นี้ยุ่งมาก",
+        "en": "I have an exam next Monday, so I'm busy this week."
+      }
+    },
+    "audioUrl": "らいしゅう",
+    "emoji": "➡️",
+    "source": "generated",
+    "wordEn": "next week",
+    "japaneseEquivalent": "来週",
+    "examples": [
+      {
+        "ja": "来週、試験があります。",
+        "kana": "らいしゅう、しけんがあります。",
+        "th": "สัปดาห์หน้ามีสอบ",
+        "en": "I have an exam next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週の月曜日に試験があるので、今週は忙しいです。",
+        "kana": "らいしゅうのげつようびにしけんがあるので、こんしゅうはいそがしいです。",
+        "th": "สัปดาห์หน้าวันจันทร์มีสอบ เลยสัปดาห์นี้ยุ่งมาก",
+        "en": "I have an exam next Monday, so I'm busy this week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "来",
+      "週"
+    ]
+  },
+  {
+    "id": "n4-sengetsu",
+    "jlptLevel": "N4",
+    "kanji": "先月",
+    "kana": "せんげつ",
+    "romaji": "sengetsu",
+    "meaningTh": "เดือนที่แล้ว",
+    "meaningEn": "last month",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "past",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "先月",
+        "kana": "せんげつ",
+        "th": "เดือนที่แล้ว",
+        "en": "last month"
+      },
+      "phrase": {
+        "ja": "先月の終わり",
+        "kana": "せんげつのおわり",
+        "th": "ปลายเดือนที่แล้ว",
+        "en": "end of last month"
+      },
+      "simpleSentence": {
+        "ja": "先月、日本に行きました。",
+        "kana": "せんげつ、にほんにいきました。",
+        "th": "เดือนที่แล้วฉันไปญี่ปุ่น",
+        "en": "Last month, I went to Japan."
+      },
+      "contextSentence": {
+        "ja": "先月の終わりに、友達と食事をしました。",
+        "kana": "せんげつのおわりに、ともだちとしょくじをしました。",
+        "th": "ปลายเดือนที่แล้วฉันไปกินข้าวกับเพื่อน",
+        "en": "At the end of last month, I had dinner with friends."
+      }
+    },
+    "audioUrl": "せんげつ",
+    "emoji": "⬅️",
+    "source": "generated",
+    "wordEn": "last month",
+    "japaneseEquivalent": "先月",
+    "examples": [
+      {
+        "ja": "先月、日本に行きました。",
+        "kana": "せんげつ、にほんにいきました。",
+        "th": "เดือนที่แล้วฉันไปญี่ปุ่น",
+        "en": "Last month, I went to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先月の終わりに、友達と食事をしました。",
+        "kana": "せんげつのおわりに、ともだちとしょくじをしました。",
+        "th": "ปลายเดือนที่แล้วฉันไปกินข้าวกับเพื่อน",
+        "en": "At the end of last month, I had dinner with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "先",
+      "月"
+    ]
+  },
+  {
+    "id": "n4-raigetsu",
+    "jlptLevel": "N4",
+    "kanji": "来月",
+    "kana": "らいげつ",
+    "romaji": "raigetsu",
+    "meaningTh": "เดือนหน้า",
+    "meaningEn": "next month",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "future",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "来月",
+        "kana": "らいげつ",
+        "th": "เดือนหน้า",
+        "en": "next month"
+      },
+      "phrase": {
+        "ja": "来月の初め",
+        "kana": "らいげつのはじめ",
+        "th": "ต้นเดือนหน้า",
+        "en": "beginning of next month"
+      },
+      "simpleSentence": {
+        "ja": "来月、引っ越します。",
+        "kana": "らいげつ、ひっこします。",
+        "th": "เดือนหน้าฉันจะย้ายบ้าน",
+        "en": "Next month, I'm moving."
+      },
+      "contextSentence": {
+        "ja": "来月の初めに引っ越すので、今荷物をまとめています。",
+        "kana": "らいげつのはじめにひっこすので、いまにもつをまとめています。",
+        "th": "เดือนหน้าต้นเดือนจะย้ายบ้าน เลยกำลังจัดกระเป๋าอยู่",
+        "en": "I'm moving at the beginning of next month, so I'm packing now."
+      }
+    },
+    "audioUrl": "らいげつ",
+    "emoji": "➡️",
+    "source": "generated",
+    "wordEn": "next month",
+    "japaneseEquivalent": "来月",
+    "examples": [
+      {
+        "ja": "来月、引っ越します。",
+        "kana": "らいげつ、ひっこします。",
+        "th": "เดือนหน้าฉันจะย้ายบ้าน",
+        "en": "Next month, I'm moving.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月の初めに引っ越すので、今荷物をまとめています。",
+        "kana": "らいげつのはじめにひっこすので、いまにもつをまとめています。",
+        "th": "เดือนหน้าต้นเดือนจะย้ายบ้าน เลยกำลังจัดกระเป๋าอยู่",
+        "en": "I'm moving at the beginning of next month, so I'm packing now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "来",
+      "月"
+    ]
+  },
+  {
+    "id": "n4-kyonen",
+    "jlptLevel": "N4",
+    "kanji": "去年",
+    "kana": "きょねん",
+    "romaji": "kyonen",
+    "meaningTh": "ปีที่แล้ว",
+    "meaningEn": "last year",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "past",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "去年",
+        "kana": "きょねん",
+        "th": "ปีที่แล้ว",
+        "en": "last year"
+      },
+      "phrase": {
+        "ja": "去年の夏",
+        "kana": "きょねんのなつ",
+        "th": "ฤดูร้อนที่แล้ว",
+        "en": "last summer"
+      },
+      "simpleSentence": {
+        "ja": "去年、大学を卒業しました。",
+        "kana": "きょねん、だいがくをそつぎょうしました。",
+        "th": "ปีที่แล้วฉันจบมหาวิทยาลัย",
+        "en": "Last year, I graduated from university."
+      },
+      "contextSentence": {
+        "ja": "去年の夏はとても暑かったです。",
+        "kana": "きょねんのなつはとてもあつかったです。",
+        "th": "ฤดูร้อนที่แล้วร้อนมาก",
+        "en": "Last summer was very hot."
+      }
+    },
+    "audioUrl": "きょねん",
+    "emoji": "⬅️",
+    "source": "generated",
+    "wordEn": "last year",
+    "japaneseEquivalent": "去年",
+    "examples": [
+      {
+        "ja": "去年、大学を卒業しました。",
+        "kana": "きょねん、だいがくをそつぎょうしました。",
+        "th": "ปีที่แล้วฉันจบมหาวิทยาลัย",
+        "en": "Last year, I graduated from university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "去年の夏はとても暑かったです。",
+        "kana": "きょねんのなつはとてもあつかったです。",
+        "th": "ฤดูร้อนที่แล้วร้อนมาก",
+        "en": "Last summer was very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "去",
+      "年"
+    ]
+  },
+  {
+    "id": "n4-rainen",
+    "jlptLevel": "N4",
+    "kanji": "来年",
+    "kana": "らいねん",
+    "romaji": "rainen",
+    "meaningTh": "ปีหน้า",
+    "meaningEn": "next year",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "future",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "来年",
+        "kana": "らいねん",
+        "th": "ปีหน้า",
+        "en": "next year"
+      },
+      "phrase": {
+        "ja": "来年の春",
+        "kana": "らいねんのはる",
+        "th": "ฤดูใบไม้ผลิหน้า",
+        "en": "next spring"
+      },
+      "simpleSentence": {
+        "ja": "来年、日本に留学します。",
+        "kana": "らいねん、にほんにりゅうがくします。",
+        "th": "ปีหน้าฉันจะไปเรียนต่อที่ญี่ปุ่น",
+        "en": "Next year, I will study abroad in Japan."
+      },
+      "contextSentence": {
+        "ja": "来年の春に留学するので、今日本語を勉強しています。",
+        "kana": "らいねんのはるにりゅうがくするので、いまにほんごをべんきょうしています。",
+        "th": "ปีหน้าฤดูใบไม้ผลิจะไปเรียนต่อ เลยตอนนี้กำลังเรียนภาษาญี่ปุ่นอยู่",
+        "en": "I'm studying abroad next spring, so I'm studying Japanese now."
+      }
+    },
+    "audioUrl": "らいねん",
+    "emoji": "➡️",
+    "source": "generated",
+    "wordEn": "next year",
+    "japaneseEquivalent": "来年",
+    "examples": [
+      {
+        "ja": "来年、日本に留学します。",
+        "kana": "らいねん、にほんにりゅうがくします。",
+        "th": "ปีหน้าฉันจะไปเรียนต่อที่ญี่ปุ่น",
+        "en": "Next year, I will study abroad in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来年の春に留学するので、今日本語を勉強しています。",
+        "kana": "らいねんのはるにりゅうがくするので、いまにほんごをべんきょうしています。",
+        "th": "ปีหน้าฤดูใบไม้ผลิจะไปเรียนต่อ เลยตอนนี้กำลังเรียนภาษาญี่ปุ่นอยู่",
+        "en": "I'm studying abroad next spring, so I'm studying Japanese now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "来",
+      "年"
+    ]
+  },
+  {
+    "id": "n4-saraishuu",
+    "jlptLevel": "N4",
+    "kanji": "再来週",
+    "kana": "さらいしゅう",
+    "romaji": "saraishuu",
+    "meaningTh": "สัปดาห์หน้าสัปดาห์นี้",
+    "meaningEn": "the week after next",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "future",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "再来週",
+        "kana": "さらいしゅう",
+        "th": "สัปดาห์หน้าสัปดาห์นี้",
+        "en": "the week after next"
+      },
+      "phrase": {
+        "ja": "再来週の水曜日",
+        "kana": "さらいしゅうのすいようび",
+        "th": "วันพุธสัปดาห์หน้า",
+        "en": "Wednesday the week after next"
+      },
+      "simpleSentence": {
+        "ja": "再来週、友達が来ます。",
+        "kana": "さらいしゅう、ともだちがきます。",
+        "th": "สัปดาห์หน้าสัปดาห์นี้เพื่อนจะมา",
+        "en": "The week after next, my friend is coming."
+      },
+      "contextSentence": {
+        "ja": "再来週の土曜日にコンサートがあります。",
+        "kana": "さらいしゅうのどようびにこんさーとがあります。",
+        "th": "สัปดาห์หน้าสัปดาห์นี้วันเสาร์มีคอนเสิร์ต",
+        "en": "The week after next on Saturday there is a concert."
+      }
+    },
+    "audioUrl": "さらいしゅう",
+    "emoji": "📆",
+    "source": "generated",
+    "wordEn": "the week after next",
+    "japaneseEquivalent": "再来週",
+    "examples": [
+      {
+        "ja": "再来週、友達が来ます。",
+        "kana": "さらいしゅう、ともだちがきます。",
+        "th": "สัปดาห์หน้าสัปดาห์นี้เพื่อนจะมา",
+        "en": "The week after next, my friend is coming.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "再来週の土曜日にコンサートがあります。",
+        "kana": "さらいしゅうのどようびにこんさーとがあります。",
+        "th": "สัปดาห์หน้าสัปดาห์นี้วันเสาร์มีคอนเสิร์ต",
+        "en": "The week after next on Saturday there is a concert.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "再",
+      "来",
+      "週"
+    ]
+  },
+  {
+    "id": "n4-saraigetsu",
+    "jlptLevel": "N4",
+    "kanji": "再来月",
+    "kana": "さらいげつ",
+    "romaji": "saraigetsu",
+    "meaningTh": "เดือนหน้าเดือนนี้",
+    "meaningEn": "the month after next",
+    "partOfSpeech": "noun / adverb",
+    "category": "time",
+    "tags": [
+      "time",
+      "future",
+      "relative"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "再来月",
+        "kana": "さらいげつ",
+        "th": "เดือนหน้าเดือนนี้",
+        "en": "the month after next"
+      },
+      "phrase": {
+        "ja": "再来月の初め",
+        "kana": "さらいげつのはじめ",
+        "th": "ต้นเดือนหน้าเดือนนี้",
+        "en": "beginning of the month after next"
+      },
+      "simpleSentence": {
+        "ja": "再来月、引っ越します。",
+        "kana": "さらいげつ、ひっこします。",
+        "th": "เดือนหน้าเดือนนี้ฉันจะย้ายบ้าน",
+        "en": "The month after next, I'm moving."
+      },
+      "contextSentence": {
+        "ja": "再来月の初めに引っ越すので、今から準備をしています。",
+        "kana": "さらいげつのはじめにひっこすので、いまからじゅんびをしています。",
+        "th": "เดือนหน้าเดือนนี้ต้นเดือนจะย้ายบ้าน เลยเตรียมตัวตั้งแต่ตอนนี้",
+        "en": "I'm moving at the beginning of the month after next, so I'm preparing from now."
+      }
+    },
+    "audioUrl": "さらいげつ",
+    "emoji": "📆",
+    "source": "generated",
+    "wordEn": "the month after next",
+    "japaneseEquivalent": "再来月",
+    "examples": [
+      {
+        "ja": "再来月、引っ越します。",
+        "kana": "さらいげつ、ひっこします。",
+        "th": "เดือนหน้าเดือนนี้ฉันจะย้ายบ้าน",
+        "en": "The month after next, I'm moving.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "再来月の初めに引っ越すので、今から準備をしています。",
+        "kana": "さらいげつのはじめにひっこすので、いまからじゅんびをしています。",
+        "th": "เดือนหน้าเดือนนี้ต้นเดือนจะย้ายบ้าน เลยเตรียมตัวตั้งแต่ตอนนี้",
+        "en": "I'm moving at the beginning of the month after next, so I'm preparing from now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "再",
+      "来",
+      "月"
+    ]
+  },
+  {
+    "id": "n4-shinya",
+    "jlptLevel": "N4",
+    "kanji": "深夜",
+    "kana": "しんや",
+    "romaji": "shinya",
+    "meaningTh": "ดึก / กลางคืน",
+    "meaningEn": "late night / midnight",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "night",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "深夜",
+        "kana": "しんや",
+        "th": "ดึก",
+        "en": "late night"
+      },
+      "phrase": {
+        "ja": "深夜のコンビニ",
+        "kana": "しんやのコンビニ",
+        "th": "ร้านสะดวกซื้อดึกๆ",
+        "en": "late night convenience store"
+      },
+      "simpleSentence": {
+        "ja": "深夜、コンビニでアルバイトをしています。",
+        "kana": "しんや、コンビニでアルバイトをしています。",
+        "th": "ดึกๆ ฉันทำงานพาร์ทไทม์ที่ร้านสะดวกซื้อ",
+        "en": "Late at night, I work part-time at a convenience store."
+      },
+      "contextSentence": {
+        "ja": "深夜まで勉強して、朝がつらいです。",
+        "kana": "しんやまでべんきょうして、あさがつらいです。",
+        "th": "เรียนจนดึก เลยเช้าเหนื่อยมาก",
+        "en": "Studying until late at night makes mornings hard."
+      }
+    },
+    "audioUrl": "しんや",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "late night / midnight",
+    "japaneseEquivalent": "深夜",
+    "examples": [
+      {
+        "ja": "深夜、コンビニでアルバイトをしています。",
+        "kana": "しんや、コンビニでアルバイトをしています。",
+        "th": "ดึกๆ ฉันทำงานพาร์ทไทม์ที่ร้านสะดวกซื้อ",
+        "en": "Late at night, I work part-time at a convenience store.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "深夜まで勉強して、朝がつらいです。",
+        "kana": "しんやまでべんきょうして、あさがつらいです。",
+        "th": "เรียนจนดึก เลยเช้าเหนื่อยมาก",
+        "en": "Studying until late at night makes mornings hard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "深",
+      "夜"
+    ]
+  },
+  {
+    "id": "n4-yuugata",
+    "jlptLevel": "N4",
+    "kanji": "夕方",
+    "kana": "ゆうがた",
+    "romaji": "yuugata",
+    "meaningTh": "ตอนเย็น",
+    "meaningEn": "evening",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "daily",
+      "routine"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "夕方",
+        "kana": "ゆうがた",
+        "th": "ตอนเย็น",
+        "en": "evening"
+      },
+      "phrase": {
+        "ja": "夕方の散歩",
+        "kana": "ゆうがたのさんぽ",
+        "th": "เดินเล่นตอนเย็น",
+        "en": "evening walk"
+      },
+      "simpleSentence": {
+        "ja": "夕方、散歩をします。",
+        "kana": "ゆうがた、さんぽをします。",
+        "th": "ตอนเย็นฉันเดินเล่น",
+        "en": "In the evening, I take a walk."
+      },
+      "contextSentence": {
+        "ja": "夕方の散歩が日課です。",
+        "kana": "ゆうがたのさんぽがにっかです。",
+        "th": "การเดินเล่นตอนเย็นเป็นกิจวัตรประจำวันของฉัน",
+        "en": "Evening walks are my daily routine."
+      }
+    },
+    "audioUrl": "ゆうがた",
+    "emoji": "🌆",
+    "source": "generated",
+    "wordEn": "evening",
+    "japaneseEquivalent": "夕方",
+    "examples": [
+      {
+        "ja": "夕方、散歩をします。",
+        "kana": "ゆうがた、さんぽをします。",
+        "th": "ตอนเย็นฉันเดินเล่น",
+        "en": "In the evening, I take a walk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夕方の散歩が日課です。",
+        "kana": "ゆうがたのさんぽがにっかです。",
+        "th": "การเดินเล่นตอนเย็นเป็นกิจวัตรประจำวันของฉัน",
+        "en": "Evening walks are my daily routine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "夕",
+      "方"
+    ]
+  },
+  {
+    "id": "n4-hiruma",
+    "jlptLevel": "N4",
+    "kanji": "昼間",
+    "kana": "ひるま",
+    "romaji": "hiruma",
+    "meaningTh": "ตอนกลางวัน",
+    "meaningEn": "daytime",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "time",
+      "daily",
+      "routine"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "昼間",
+        "kana": "ひるま",
+        "th": "ตอนกลางวัน",
+        "en": "daytime"
+      },
+      "phrase": {
+        "ja": "昼間の気温",
+        "kana": "ひるまのおんど",
+        "th": "อุณหภูมิตอนกลางวัน",
+        "en": "daytime temperature"
+      },
+      "simpleSentence": {
+        "ja": "昼間は仕事をしています。",
+        "kana": "ひるまはしごとをしています。",
+        "th": "ตอนกลางวันฉันทำงาน",
+        "en": "During the daytime, I work."
+      },
+      "contextSentence": {
+        "ja": "昼間は仕事なので、趣味の時間は夜に取ります。",
+        "kana": "ひるまはしごとなので、しゅみのじかんはよるにとります。",
+        "th": "ตอนกลางวันต้องทำงาน เลยเก็บเวลาไปทำงานอดิเรกตอนกลางคืน",
+        "en": "I work during the day, so I take time for hobbies at night."
+      }
+    },
+    "audioUrl": "ひるま",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "daytime",
+    "japaneseEquivalent": "昼間",
+    "examples": [
+      {
+        "ja": "昼間は仕事をしています。",
+        "kana": "ひるまはしごとをしています。",
+        "th": "ตอนกลางวันฉันทำงาน",
+        "en": "During the daytime, I work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼間は仕事なので、趣味の時間は夜に取ります。",
+        "kana": "ひるまはしごとなので、しゅみのじかんはよるにとります。",
+        "th": "ตอนกลางวันต้องทำงาน เลยเก็บเวลาไปทำงานอดิเรกตอนกลางคืน",
+        "en": "I work during the day, so I take time for hobbies at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昼",
+      "間"
+    ]
+  }
+]

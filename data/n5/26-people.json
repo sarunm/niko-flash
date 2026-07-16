@@ -1,0 +1,680 @@
+[
+  {
+    "id": "n5-hito",
+    "jlptLevel": "N5",
+    "kanji": "人",
+    "kana": "ひと",
+    "romaji": "hito",
+    "meaningTh": "คน",
+    "meaningEn": "person",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "人",
+        "kana": "ひと",
+        "th": "คน",
+        "en": "person"
+      },
+      "phrase": {
+        "ja": "あの人",
+        "kana": "あのひと",
+        "th": "คนนั้น",
+        "en": "that person"
+      },
+      "simpleSentence": {
+        "ja": "あの人は親切です。",
+        "kana": "あのひとはしんせつです。",
+        "th": "คนนั้นใจดี",
+        "en": "That person is kind."
+      },
+      "contextSentence": {
+        "ja": "きのう、駅であの人に会いました。",
+        "kana": "きのう、えきであのひとにあいました。",
+        "th": "เมื่อวานฉันพบคนนั้นที่สถานี",
+        "en": "Yesterday, I met that person at the station."
+      }
+    },
+    "audioUrl": "ひと",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "person",
+    "japaneseEquivalent": "人",
+    "examples": [
+      {
+        "ja": "あの人は親切です。",
+        "kana": "あのひとはしんせつです。",
+        "th": "คนนั้นใจดี",
+        "en": "That person is kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きのう、駅であの人に会いました。",
+        "kana": "きのう、えきであのひとにあいました。",
+        "th": "เมื่อวานฉันพบคนนั้นที่สถานี",
+        "en": "Yesterday, I met that person at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "人"
+    ]
+  },
+  {
+    "id": "n5-kodomo",
+    "jlptLevel": "N5",
+    "kanji": "子供",
+    "kana": "こども",
+    "romaji": "kodomo",
+    "meaningTh": "เด็ก",
+    "meaningEn": "child",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "子供",
+        "kana": "こども",
+        "th": "เด็ก",
+        "en": "child"
+      },
+      "phrase": {
+        "ja": "子供が遊ぶ",
+        "kana": "こどもがあそぶ",
+        "th": "เด็กเล่น",
+        "en": "children play"
+      },
+      "simpleSentence": {
+        "ja": "あの子供は可愛いです。",
+        "kana": "あのこどもはかわいいです。",
+        "th": "เด็กคนนั้นน่ารัก",
+        "en": "That child is cute."
+      },
+      "contextSentence": {
+        "ja": "公園で子供たちが遊んでいます。",
+        "kana": "こうえんでこどもたちがあそんでいます。",
+        "th": "เด็กๆ กำลังเล่นอยู่ที่สวนสาธารณะ",
+        "en": "Children are playing at the park."
+      }
+    },
+    "audioUrl": "こども",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "child",
+    "japaneseEquivalent": "子供",
+    "examples": [
+      {
+        "ja": "あの子供は可愛いです。",
+        "kana": "あのこどもはかわいいです。",
+        "th": "เด็กคนนั้นน่ารัก",
+        "en": "That child is cute.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園で子供たちが遊んでいます。",
+        "kana": "こうえんでこどもたちがあそんでいます。",
+        "th": "เด็กๆ กำลังเล่นอยู่ที่สวนสาธารณะ",
+        "en": "Children are playing at the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "子",
+      "供"
+    ]
+  },
+  {
+    "id": "n5-otona",
+    "jlptLevel": "N5",
+    "kanji": "大人",
+    "kana": "おとな",
+    "romaji": "otona",
+    "meaningTh": "ผู้ใหญ่",
+    "meaningEn": "adult",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "大人",
+        "kana": "おとな",
+        "th": "ผู้ใหญ่",
+        "en": "adult"
+      },
+      "phrase": {
+        "ja": "大人になる",
+        "kana": "おとなになる",
+        "th": "เติบโตเป็นผู้ใหญ่",
+        "en": "become an adult"
+      },
+      "simpleSentence": {
+        "ja": "私も大人になりました。",
+        "kana": "わたしもおとなになりました。",
+        "th": "ฉันก็โตเป็นผู้ใหญ่แล้ว",
+        "en": "I have also become an adult."
+      },
+      "contextSentence": {
+        "ja": "大人は子供のことを考えなければなりません。",
+        "kana": "おとなはこどものことをかんがえなければなりません。",
+        "th": "ผู้ใหญ่ต้องคิดเรื่องของเด็ก",
+        "en": "Adults must think about children."
+      }
+    },
+    "audioUrl": "おとな",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "adult",
+    "japaneseEquivalent": "大人",
+    "examples": [
+      {
+        "ja": "私も大人になりました。",
+        "kana": "わたしもおとなになりました。",
+        "th": "ฉันก็โตเป็นผู้ใหญ่แล้ว",
+        "en": "I have also become an adult.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大人は子供のことを考えなければなりません。",
+        "kana": "おとなはこどものことをかんがえなければなりません。",
+        "th": "ผู้ใหญ่ต้องคิดเรื่องของเด็ก",
+        "en": "Adults must think about children.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "大",
+      "人"
+    ]
+  },
+  {
+    "id": "n5-onnanoko",
+    "jlptLevel": "N5",
+    "kanji": "女の子",
+    "kana": "おんなのこ",
+    "romaji": "onna no ko",
+    "meaningTh": "เด็กผู้หญิง",
+    "meaningEn": "girl",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "女の子",
+        "kana": "おんなのこ",
+        "th": "เด็กผู้หญิง",
+        "en": "girl"
+      },
+      "phrase": {
+        "ja": "女の子がいる",
+        "kana": "おんなのこがいる",
+        "th": "มีเด็กผู้หญิง",
+        "en": "there is a girl"
+      },
+      "simpleSentence": {
+        "ja": "あの女の子は歌が上手です。",
+        "kana": "あのおんなのこはうたがじょうずです。",
+        "th": "เด็กผู้หญิงคนนั้นร้องเพลงเก่ง",
+        "en": "That girl is good at singing."
+      },
+      "contextSentence": {
+        "ja": "むかしむかし、小さな女の子がいました。",
+        "kana": "むかしむかし、ちいさなおんなのこがいました。",
+        "th": "กาลครั้งหนึ่งนานมาแล้ว มีเด็กผู้หญิงคนหนึ่ง",
+        "en": "Once upon a time, there was a little girl."
+      }
+    },
+    "audioUrl": "おんなのこ",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "girl",
+    "japaneseEquivalent": "女の子",
+    "examples": [
+      {
+        "ja": "あの女の子は歌が上手です。",
+        "kana": "あのおんなのこはうたがじょうずです。",
+        "th": "เด็กผู้หญิงคนนั้นร้องเพลงเก่ง",
+        "en": "That girl is good at singing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "むかしむかし、小さな女の子がいました。",
+        "kana": "むかしむかし、ちいさなおんなのこがいました。",
+        "th": "กาลครั้งหนึ่งนานมาแล้ว มีเด็กผู้หญิงคนหนึ่ง",
+        "en": "Once upon a time, there was a little girl.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "女",
+      "子"
+    ]
+  },
+  {
+    "id": "n5-otokonoko",
+    "jlptLevel": "N5",
+    "kanji": "男の子",
+    "kana": "おとこのこ",
+    "romaji": "otoko no ko",
+    "meaningTh": "เด็กผู้ชาย",
+    "meaningEn": "boy",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "男の子",
+        "kana": "おとこのこ",
+        "th": "เด็กผู้ชาย",
+        "en": "boy"
+      },
+      "phrase": {
+        "ja": "男の子が走る",
+        "kana": "おとこのこがはしる",
+        "th": "เด็กผู้ชายวิ่ง",
+        "en": "a boy runs"
+      },
+      "simpleSentence": {
+        "ja": "あの男の子は元気です。",
+        "kana": "あのおとこのこはげんきです。",
+        "th": "เด็กผู้ชายคนนั้นร่าเริง",
+        "en": "That boy is energetic."
+      },
+      "contextSentence": {
+        "ja": "公園で男の子がボールを投げています。",
+        "kana": "こうえんでおとこのこがぼーるをなげています。",
+        "th": "เด็กผู้ชายกำลังขว้างบอลอยู่ที่สวนสาธารณะ",
+        "en": "A boy is throwing a ball at the park."
+      }
+    },
+    "audioUrl": "おとこのこ",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "boy",
+    "japaneseEquivalent": "男の子",
+    "examples": [
+      {
+        "ja": "あの男の子は元気です。",
+        "kana": "あのおとこのこはげんきです。",
+        "th": "เด็กผู้ชายคนนั้นร่าเริง",
+        "en": "That boy is energetic.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園で男の子がボールを投げています。",
+        "kana": "こうえんでおとこのこがぼーるをなげています。",
+        "th": "เด็กผู้ชายกำลังขว้างบอลอยู่ที่สวนสาธารณะ",
+        "en": "A boy is throwing a ball at the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "男",
+      "子"
+    ]
+  },
+  {
+    "id": "n5-onna",
+    "jlptLevel": "N5",
+    "kanji": "女",
+    "kana": "おんな",
+    "romaji": "onna",
+    "meaningTh": "ผู้หญิง",
+    "meaningEn": "woman",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "女",
+        "kana": "おんな",
+        "th": "ผู้หญิง",
+        "en": "woman"
+      },
+      "phrase": {
+        "ja": "女の人",
+        "kana": "おんなのひと",
+        "th": "ผู้หญิง",
+        "en": "woman"
+      },
+      "simpleSentence": {
+        "ja": "あの女の人は綺麗です。",
+        "kana": "あのおんなのひとはきれいです。",
+        "th": "ผู้หญิงคนนั้นสวย",
+        "en": "That woman is beautiful."
+      },
+      "contextSentence": {
+        "ja": "あの女の人は優しそうな人です。",
+        "kana": "あのおんなのひとはやさしそうなひとです。",
+        "th": "ผู้หญิงคนนั้นดูเป็นคนใจดี",
+        "en": "That woman seems kind."
+      }
+    },
+    "audioUrl": "おんな",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "woman",
+    "japaneseEquivalent": "女",
+    "examples": [
+      {
+        "ja": "あの女の人は綺麗です。",
+        "kana": "あのおんなのひとはきれいです。",
+        "th": "ผู้หญิงคนนั้นสวย",
+        "en": "That woman is beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの女の人は優しそうな人です。",
+        "kana": "あのおんなのひとはやさしそうなひとです。",
+        "th": "ผู้หญิงคนนั้นดูเป็นคนใจดี",
+        "en": "That woman seems kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "女"
+    ]
+  },
+  {
+    "id": "n5-otoko",
+    "jlptLevel": "N5",
+    "kanji": "男",
+    "kana": "おとこ",
+    "romaji": "otoko",
+    "meaningTh": "ผู้ชาย",
+    "meaningEn": "man",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "男",
+        "kana": "おとこ",
+        "th": "ผู้ชาย",
+        "en": "man"
+      },
+      "phrase": {
+        "ja": "男の人",
+        "kana": "おとこのひと",
+        "th": "ผู้ชาย",
+        "en": "man"
+      },
+      "simpleSentence": {
+        "ja": "あの男の人は背が高いです。",
+        "kana": "あのおとこのひとはせがたかいです。",
+        "th": "ผู้ชายคนนั้นสูง",
+        "en": "That man is tall."
+      },
+      "contextSentence": {
+        "ja": "あの男の人は毎日運動をしています。",
+        "kana": "あのおとこのひとはまいにちうんどうをしています。",
+        "th": "ผู้ชายคนนั้นออกกำลังกายทุกวัน",
+        "en": "That man exercises every day."
+      }
+    },
+    "audioUrl": "おとこ",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "man",
+    "japaneseEquivalent": "男",
+    "examples": [
+      {
+        "ja": "あの男の人は背が高いです。",
+        "kana": "あのおとこのひとはせがたかいです。",
+        "th": "ผู้ชายคนนั้นสูง",
+        "en": "That man is tall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの男の人は毎日運動をしています。",
+        "kana": "あのおとこのひとはまいにちうんどうをしています。",
+        "th": "ผู้ชายคนนั้นออกกำลังกายทุกวัน",
+        "en": "That man exercises every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "男"
+    ]
+  },
+  {
+    "id": "n5-tomodachi",
+    "jlptLevel": "N5",
+    "kanji": "友達",
+    "kana": "ともだち",
+    "romaji": "tomodachi",
+    "meaningTh": "เพื่อน",
+    "meaningEn": "friend",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "友達",
+        "kana": "ともだち",
+        "th": "เพื่อน",
+        "en": "friend"
+      },
+      "phrase": {
+        "ja": "友達と遊ぶ",
+        "kana": "ともだちとあそぶ",
+        "th": "เล่นกับเพื่อน",
+        "en": "play with a friend"
+      },
+      "simpleSentence": {
+        "ja": "彼は私の友達です。",
+        "kana": "かれはわたしのともだちです。",
+        "th": "เขาเป็นเพื่อนฉัน",
+        "en": "He is my friend."
+      },
+      "contextSentence": {
+        "ja": "友達と一緒に旅行に行きました。",
+        "kana": "ともだちといっしょにりょこうにいきました。",
+        "th": "ไปเที่ยวกับเพื่อน",
+        "en": "I went on a trip with my friends."
+      }
+    },
+    "audioUrl": "ともだち",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "friend",
+    "japaneseEquivalent": "友達",
+    "examples": [
+      {
+        "ja": "彼は私の友達です。",
+        "kana": "かれはわたしのともだちです。",
+        "th": "เขาเป็นเพื่อนฉัน",
+        "en": "He is my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と一緒に旅行に行きました。",
+        "kana": "ともだちといっしょにりょこうにいきました。",
+        "th": "ไปเที่ยวกับเพื่อน",
+        "en": "I went on a trip with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "友",
+      "達"
+    ]
+  },
+  {
+    "id": "n5-koibito",
+    "jlptLevel": "N5",
+    "kanji": "恋人",
+    "kana": "こいびと",
+    "romaji": "koibito",
+    "meaningTh": "คู่รัก",
+    "meaningEn": "lover / partner",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "恋人",
+        "kana": "こいびと",
+        "th": "คู่รัก",
+        "en": "lover / partner"
+      },
+      "phrase": {
+        "ja": "恋人がいる",
+        "kana": "こいびとがいる",
+        "th": "มีคู่รัก",
+        "en": "have a partner"
+      },
+      "simpleSentence": {
+        "ja": "彼は私の恋人です。",
+        "kana": "かれはわたしのこいびとです。",
+        "th": "เขาเป็นคู่รักฉัน",
+        "en": "He is my partner."
+      },
+      "contextSentence": {
+        "ja": "恋人の誕生日にプレゼントをあげました。",
+        "kana": "こいびとのたんじょうびにぷれぜんとをあげました。",
+        "th": "ใข้ของขวัญวันเกิดให้คู่รัก",
+        "en": "I gave a present on my partner's birthday."
+      }
+    },
+    "audioUrl": "こいびと",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "lover / partner",
+    "japaneseEquivalent": "恋人",
+    "examples": [
+      {
+        "ja": "彼は私の恋人です。",
+        "kana": "かれはわたしのこいびとです。",
+        "th": "เขาเป็นคู่รักฉัน",
+        "en": "He is my partner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "恋人の誕生日にプレゼントをあげました。",
+        "kana": "こいびとのたんじょうびにぷれぜんとをあげました。",
+        "th": "ใข้ของขวัญวันเกิดให้คู่รัก",
+        "en": "I gave a present on my partner's birthday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "恋",
+      "人"
+    ]
+  },
+  {
+    "id": "n5-okyakusama",
+    "jlptLevel": "N5",
+    "kanji": "お客様",
+    "kana": "おきゃくさま",
+    "romaji": "okyakusama",
+    "meaningTh": "ลูกค้า / แขก",
+    "meaningEn": "guest / customer",
+    "partOfSpeech": "noun",
+    "category": "people",
+    "tags": [
+      "people",
+      "social",
+      "polite"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "お客様",
+        "kana": "おきゃくさま",
+        "th": "ลูกค้า / แขก",
+        "en": "guest / customer"
+      },
+      "phrase": {
+        "ja": "お客様を案内する",
+        "kana": "おきゃくさまをあんないする",
+        "th": "พาลูกค้า / ต้อนรับแขก",
+        "en": "guide a customer / welcome a guest"
+      },
+      "simpleSentence": {
+        "ja": "お店にお客様が来ました。",
+        "kana": "おみせにおきゃくさまがきました。",
+        "th": "มีลูกค้ามาที่ร้าน",
+        "en": "A customer came to the shop."
+      },
+      "contextSentence": {
+        "ja": "レストランでお客様を待っています。",
+        "kana": "れすとらんでおきゃくさまをまっています。",
+        "th": "รอลูกค้าอยู่ที่ร้านอาหาร",
+        "en": "I am waiting for customers at the restaurant."
+      }
+    },
+    "audioUrl": "おきゃくさま",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "guest / customer",
+    "japaneseEquivalent": "お客様",
+    "examples": [
+      {
+        "ja": "お店にお客様が来ました。",
+        "kana": "おみせにおきゃくさまがきました。",
+        "th": "มีลูกค้ามาที่ร้าน",
+        "en": "A customer came to the shop.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランでお客様を待っています。",
+        "kana": "れすとらんでおきゃくさまをまっています。",
+        "th": "รอลูกค้าอยู่ที่ร้านอาหาร",
+        "en": "I am waiting for customers at the restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "客",
+      "様"
+    ]
+  }
+]

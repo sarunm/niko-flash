@@ -1,0 +1,808 @@
+[
+  {
+    "id": "n5-kinniku",
+    "jlptLevel": "N5",
+    "kanji": "筋肉",
+    "kana": "きんにく",
+    "romaji": "kinniku",
+    "meaningTh": "กล้ามเนื้อ",
+    "meaningEn": "muscle",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "筋肉",
+        "kana": "きんにく",
+        "th": "กล้ามเนื้อ",
+        "en": "muscle"
+      },
+      "phrase": {
+        "ja": "筋肉がつく",
+        "kana": "きんにくがつく",
+        "th": "มีกล้ามเนื้อ / กล้ามเนื้อขึ้น",
+        "en": "gain muscles"
+      },
+      "simpleSentence": {
+        "ja": "あの人は筋肉が大きいです。",
+        "kana": "あのひとはきんにくがおおきいです。",
+        "th": "คนนั้นกล้ามเนื้อโต",
+        "en": "That person has big muscles."
+      },
+      "contextSentence": {
+        "ja": "毎日運動して、筋肉がつきました。",
+        "kana": "まいにちうんどうして、きんにくがつきました。",
+        "th": "ออกกำลังกายทุกวัน กล้ามเนื้อก็ขึ้น",
+        "en": "I exercised every day and gained muscles."
+      }
+    },
+    "audioUrl": "きんにく",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "muscle",
+    "japaneseEquivalent": "筋肉",
+    "examples": [
+      {
+        "ja": "あの人は筋肉が大きいです。",
+        "kana": "あのひとはきんにくがおおきいです。",
+        "th": "คนนั้นกล้ามเนื้อโต",
+        "en": "That person has big muscles.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日運動して、筋肉がつきました。",
+        "kana": "まいにちうんどうして、きんにくがつきました。",
+        "th": "ออกกำลังกายทุกวัน กล้ามเนื้อก็ขึ้น",
+        "en": "I exercised every day and gained muscles.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "筋",
+      "肉"
+    ]
+  },
+  {
+    "id": "n5-hone",
+    "jlptLevel": "N5",
+    "kanji": "骨",
+    "kana": "ほね",
+    "romaji": "hone",
+    "meaningTh": "กระดูก",
+    "meaningEn": "bone",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "骨",
+        "kana": "ほね",
+        "th": "กระดูก",
+        "en": "bone"
+      },
+      "phrase": {
+        "ja": "骨が痛い",
+        "kana": "ほねがいたい",
+        "th": "ปวดกระดูก",
+        "en": "bone hurts"
+      },
+      "simpleSentence": {
+        "ja": "骨が痛いです。",
+        "kana": "ほねがいたいです。",
+        "th": "ปวดกระดูกค่ะ",
+        "en": "My bone hurts."
+      },
+      "contextSentence": {
+        "ja": "転んで、足の骨が痛くなりました。",
+        "kana": "ころんで、あしのほねがいたくなりました。",
+        "th": "ล้มเลยกระดูกขาเจ็บค่ะ",
+        "en": "I fell and my leg bone started to hurt."
+      }
+    },
+    "audioUrl": "ほね",
+    "emoji": "🦴",
+    "source": "generated",
+    "wordEn": "bone",
+    "japaneseEquivalent": "骨",
+    "examples": [
+      {
+        "ja": "骨が痛いです。",
+        "kana": "ほねがいたいです。",
+        "th": "ปวดกระดูกค่ะ",
+        "en": "My bone hurts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "転んで、足の骨が痛くなりました。",
+        "kana": "ころんで、あしのほねがいたくなりました。",
+        "th": "ล้มเลยกระดูกขาเจ็บค่ะ",
+        "en": "I fell and my leg bone started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "骨"
+    ]
+  },
+  {
+    "id": "n5-chi-blood",
+    "jlptLevel": "N5",
+    "kanji": "血",
+    "kana": "ち",
+    "romaji": "chi",
+    "meaningTh": "เลือด",
+    "meaningEn": "blood",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "血",
+        "kana": "ち",
+        "th": "เลือด",
+        "en": "blood"
+      },
+      "phrase": {
+        "ja": "血が出る",
+        "kana": "ちがでる",
+        "th": "เลือดออก",
+        "en": "blood comes out"
+      },
+      "simpleSentence": {
+        "ja": "今日、血が出ました。",
+        "kana": "きょう、ちがでました。",
+        "th": "วันนี้เลือดออกค่ะ",
+        "en": "I bled today."
+      },
+      "contextSentence": {
+        "ja": "指を切って、血が出ました。",
+        "kana": "ゆびをきって、ちがでました。",
+        "th": "นิ้วบาดเลยเลือดออก",
+        "en": "I cut my finger and it bled."
+      }
+    },
+    "audioUrl": "ち",
+    "emoji": "🩸",
+    "source": "generated",
+    "wordEn": "blood",
+    "japaneseEquivalent": "血",
+    "examples": [
+      {
+        "ja": "今日、血が出ました。",
+        "kana": "きょう、ちがでました。",
+        "th": "วันนี้เลือดออกค่ะ",
+        "en": "I bled today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "指を切って、血が出ました。",
+        "kana": "ゆびをきって、ちがでました。",
+        "th": "นิ้วบาดเลยเลือดออก",
+        "en": "I cut my finger and it bled.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "血"
+    ]
+  },
+  {
+    "id": "n5-hada",
+    "jlptLevel": "N5",
+    "kanji": "肌",
+    "kana": "はだ",
+    "romaji": "hada",
+    "meaningTh": "ผิวหนัง",
+    "meaningEn": "skin",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "appearance"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "肌",
+        "kana": "はだ",
+        "th": "ผิวหนัง",
+        "en": "skin"
+      },
+      "phrase": {
+        "ja": "肌がきれい",
+        "kana": "はだがきれい",
+        "th": "ผิวดี / ผิวสวย",
+        "en": "pretty skin"
+      },
+      "simpleSentence": {
+        "ja": "この人は肌がきれいです。",
+        "kana": "このひとははだがきれいです。",
+        "th": "คนนั้นผิวดีค่ะ",
+        "en": "This person has pretty skin."
+      },
+      "contextSentence": {
+        "ja": "外で遊んだ後、肌が赤くなりました。",
+        "kana": "そとであそんだあと、はだがあかくなりました。",
+        "th": "เล่นข้างนอกแล้วผิวก็แดงค่ะ",
+        "en": "After playing outside, my skin got red."
+      }
+    },
+    "audioUrl": "はだ",
+    "emoji": "🤚",
+    "source": "generated",
+    "wordEn": "skin",
+    "japaneseEquivalent": "肌",
+    "examples": [
+      {
+        "ja": "この人は肌がきれいです。",
+        "kana": "このひとははだがきれいです。",
+        "th": "คนนั้นผิวดีค่ะ",
+        "en": "This person has pretty skin.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "外で遊んだ後、肌が赤くなりました。",
+        "kana": "そとであそんだあと、はだがあかくなりました。",
+        "th": "เล่นข้างนอกแล้วผิวก็แดงค่ะ",
+        "en": "After playing outside, my skin got red.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "肌"
+    ]
+  },
+  {
+    "id": "n5-hige",
+    "jlptLevel": "N5",
+    "kanji": "ひげ",
+    "kana": "ひげ",
+    "romaji": "hige",
+    "meaningTh": "เครา",
+    "meaningEn": "beard",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "appearance"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ひげ",
+        "kana": "ひげ",
+        "th": "เครา",
+        "en": "beard"
+      },
+      "phrase": {
+        "ja": "ひげを剃る",
+        "kana": "ひげをそる",
+        "th": "โกนเครา",
+        "en": "shave one's beard"
+      },
+      "simpleSentence": {
+        "ja": "父はひげを剃ります。",
+        "kana": "ちちはひげをそります。",
+        "th": "พ่อโกนเครา",
+        "en": "My dad shaves his beard."
+      },
+      "contextSentence": {
+        "ja": "毎朝、ひげを剃ります。",
+        "kana": "まいあさ、ひげをそります。",
+        "th": "ทุกเช้าฉันโกนเคราค่ะ",
+        "en": "Every morning I shave my beard."
+      }
+    },
+    "audioUrl": "ひげ",
+    "emoji": "🧔",
+    "source": "generated",
+    "wordEn": "beard",
+    "japaneseEquivalent": "ひげ",
+    "examples": [
+      {
+        "ja": "父はひげを剃ります。",
+        "kana": "ちちはひげをそります。",
+        "th": "พ่อโกนเครา",
+        "en": "My dad shaves his beard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、ひげを剃ります。",
+        "kana": "まいあさ、ひげをそります。",
+        "th": "ทุกเช้าฉันโกนเคราค่ะ",
+        "en": "Every morning I shave my beard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-namida",
+    "jlptLevel": "N5",
+    "kanji": "涙",
+    "kana": "なみだ",
+    "romaji": "namida",
+    "meaningTh": "น้ำตา",
+    "meaningEn": "tear",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "涙",
+        "kana": "なみだ",
+        "th": "น้ำตา",
+        "en": "tear"
+      },
+      "phrase": {
+        "ja": "涙が出る",
+        "kana": "なみだがでる",
+        "th": "น้ำตาออก / ร้องไห้",
+        "en": "tears come out"
+      },
+      "simpleSentence": {
+        "ja": "映画を見て、涙が出ました。",
+        "kana": "えいがをみて、なみだがでました。",
+        "th": "ดูหนังเลยร้องไห้ค่ะ",
+        "en": "I watched a movie and cried."
+      },
+      "contextSentence": {
+        "ja": "悲しい映画を見て、涙が出ました。",
+        "kana": "かなしいえいがをみて、なみだがでました。",
+        "th": "ดูหนังเรื่องเศร้าเลยร้องไห้ค่ะ",
+        "en": "I watched a sad movie and cried."
+      }
+    },
+    "audioUrl": "なみだ",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "tear",
+    "japaneseEquivalent": "涙",
+    "examples": [
+      {
+        "ja": "映画を見て、涙が出ました。",
+        "kana": "えいがをみて、なみだがでました。",
+        "th": "ดูหนังเลยร้องไห้ค่ะ",
+        "en": "I watched a movie and cried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "悲しい映画を見て、涙が出ました。",
+        "kana": "かなしいえいがをみて、なみだがでました。",
+        "th": "ดูหนังเรื่องเศร้าเลยร้องไห้ค่ะ",
+        "en": "I watched a sad movie and cried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "涙"
+    ]
+  },
+  {
+    "id": "n5-tsuba",
+    "jlptLevel": "N5",
+    "kanji": "つば",
+    "kana": "つば",
+    "romaji": "tsuba",
+    "meaningTh": "น้ำลาย / น้ำคาว",
+    "meaningEn": "saliva / spit",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "つば",
+        "kana": "つば",
+        "th": "น้ำลาย",
+        "en": "saliva"
+      },
+      "phrase": {
+        "ja": "つばを飲む",
+        "kana": "つばをのむ",
+        "th": "กลืนน้ำลาย",
+        "en": "swallow saliva"
+      },
+      "simpleSentence": {
+        "ja": "ご飯の前に、つばを飲みます。",
+        "kana": "ごはんのまえに、つばをのみます。",
+        "th": "ก่อนกินข้าวฉันกลืนน้ำลาย",
+        "en": "Before eating, I swallow."
+      },
+      "contextSentence": {
+        "ja": "お腹が減って、つばを飲みました。",
+        "kana": "おなかがへって、つばをのみました。",
+        "th": "หิวเลยกลืนน้ำลายค่ะ",
+        "en": "I was hungry and swallowed."
+      }
+    },
+    "audioUrl": "つば",
+    "emoji": "🫀",
+    "source": "generated",
+    "wordEn": "saliva / spit",
+    "japaneseEquivalent": "つば",
+    "examples": [
+      {
+        "ja": "ご飯の前に、つばを飲みます。",
+        "kana": "ごはんのまえに、つばをのみます。",
+        "th": "ก่อนกินข้าวฉันกลืนน้ำลาย",
+        "en": "Before eating, I swallow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お腹が減って、つばを飲みました。",
+        "kana": "おなかがへって、つばをのみました。",
+        "th": "หิวเลยกลืนน้ำลายค่ะ",
+        "en": "I was hungry and swallowed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-hanamizu",
+    "jlptLevel": "N5",
+    "kanji": "鼻水",
+    "kana": "はなみず",
+    "romaji": "hanamizu",
+    "meaningTh": "น้ำมูก",
+    "meaningEn": "runny nose / nasal mucus",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鼻水",
+        "kana": "はなみず",
+        "th": "น้ำมูก",
+        "en": "runny nose"
+      },
+      "phrase": {
+        "ja": "鼻水が出る",
+        "kana": "はなみずがでる",
+        "th": "มีน้ำมูก / น้ำมูกไหล",
+        "en": "have a runny nose"
+      },
+      "simpleSentence": {
+        "ja": "今日、鼻水が出ます。",
+        "kana": "きょう、はなみずがでます。",
+        "th": "วันนี้มีน้ำมูกค่ะ",
+        "en": "I have a runny nose today."
+      },
+      "contextSentence": {
+        "ja": "風邪で、鼻水が出ます。",
+        "kana": "かぜではなみずがでます。",
+        "th": "เป็นหวัดเลยมีน้ำมูกค่ะ",
+        "en": "I have a cold and a runny nose."
+      }
+    },
+    "audioUrl": "はなみず",
+    "emoji": "🤧",
+    "source": "generated",
+    "wordEn": "runny nose / nasal mucus",
+    "japaneseEquivalent": "鼻水",
+    "examples": [
+      {
+        "ja": "今日、鼻水が出ます。",
+        "kana": "きょう、はなみずがでます。",
+        "th": "วันนี้มีน้ำมูกค่ะ",
+        "en": "I have a runny nose today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "風邪で、鼻水が出ます。",
+        "kana": "かぜではなみずがでます。",
+        "th": "เป็นหวัดเลยมีน้ำมูกค่ะ",
+        "en": "I have a cold and a runny nose.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼻",
+      "水"
+    ]
+  },
+  {
+    "id": "n5-hanaji",
+    "jlptLevel": "N5",
+    "kanji": "鼻血",
+    "kana": "はなじ",
+    "romaji": "hanaji",
+    "meaningTh": "เลือดกำเดา",
+    "meaningEn": "nosebleed",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鼻血",
+        "kana": "はなじ",
+        "th": "เลือดกำเดา",
+        "en": "nosebleed"
+      },
+      "phrase": {
+        "ja": "鼻血が出る",
+        "kana": "はなじがでる",
+        "th": "เลือดกำเดาออก",
+        "en": "have a nosebleed"
+      },
+      "simpleSentence": {
+        "ja": "今朝、鼻血が出ました。",
+        "kana": "けさ、はなじがでました。",
+        "th": "เมื่อเช้านี้เลือดกำเดาออกค่ะ",
+        "en": "I had a nosebleed this morning."
+      },
+      "contextSentence": {
+        "ja": "学校で、鼻血が出ました。",
+        "kana": "がっこうで、はなじがでました。",
+        "th": "ที่โรงเรียนเลือดกำเดาออกค่ะ",
+        "en": "I had a nosebleed at school."
+      }
+    },
+    "audioUrl": "はなじ",
+    "emoji": "🩸",
+    "source": "generated",
+    "wordEn": "nosebleed",
+    "japaneseEquivalent": "鼻血",
+    "examples": [
+      {
+        "ja": "今朝、鼻血が出ました。",
+        "kana": "けさ、はなじがでました。",
+        "th": "เมื่อเช้านี้เลือดกำเดาออกค่ะ",
+        "en": "I had a nosebleed this morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校で、鼻血が出ました。",
+        "kana": "がっこうで、はなじがでました。",
+        "th": "ที่โรงเรียนเลือดกำเดาออกค่ะ",
+        "en": "I had a nosebleed at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼻",
+      "血"
+    ]
+  },
+  {
+    "id": "n5-meyani",
+    "jlptLevel": "N5",
+    "kanji": "目やに",
+    "kana": "めやに",
+    "romaji": "meyani",
+    "meaningTh": "ขี้ตา",
+    "meaningEn": "eye mucus / eye booger",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "目やに",
+        "kana": "めやに",
+        "th": "ขี้ตา",
+        "en": "eye mucus"
+      },
+      "phrase": {
+        "ja": "目やにが出る",
+        "kana": "めやにがでる",
+        "th": "มีขี้ตา",
+        "en": "have eye mucus"
+      },
+      "simpleSentence": {
+        "ja": "朝、目やにが出ました。",
+        "kana": "あさ、めやにがでました。",
+        "th": "ตอนเช้ามีขี้ตาค่ะ",
+        "en": "I had eye mucus in the morning."
+      },
+      "contextSentence": {
+        "ja": "寝た後、目やにが出ました。",
+        "kana": "ねたあと、めやにがでました。",
+        "th": "นอนแล้วมีขี้ตาค่ะ",
+        "en": "After sleeping, I had eye mucus."
+      }
+    },
+    "audioUrl": "めやに",
+    "emoji": "😑",
+    "source": "generated",
+    "wordEn": "eye mucus / eye booger",
+    "japaneseEquivalent": "目やに",
+    "examples": [
+      {
+        "ja": "朝、目やにが出ました。",
+        "kana": "あさ、めやにがでました。",
+        "th": "ตอนเช้ามีขี้ตาค่ะ",
+        "en": "I had eye mucus in the morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寝た後、目やにが出ました。",
+        "kana": "ねたあと、めやにがでました。",
+        "th": "นอนแล้วมีขี้ตาค่ะ",
+        "en": "After sleeping, I had eye mucus.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "目"
+    ]
+  },
+  {
+    "id": "n5-nodo",
+    "jlptLevel": "N5",
+    "kanji": "喉",
+    "kana": "のど",
+    "romaji": "nodo",
+    "meaningTh": "คอ / ลำคอ",
+    "meaningEn": "throat",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "喉",
+        "kana": "のど",
+        "th": "คอ / ลำคอ",
+        "en": "throat"
+      },
+      "phrase": {
+        "ja": "喉が渇く",
+        "kana": "のどがかわく",
+        "th": "กระหายน้ำ / คอแห้ง",
+        "en": "get thirsty"
+      },
+      "simpleSentence": {
+        "ja": "喉が渇きました。",
+        "kana": "のどがかわきました。",
+        "th": "กระหายน้ำค่ะ",
+        "en": "I'm thirsty."
+      },
+      "contextSentence": {
+        "ja": "運動した後、喉が渇きました。",
+        "kana": "うんどうしたあと、のどがかわきました。",
+        "th": "ออกกำลังกายแล้วกระหายน้ำค่ะ",
+        "en": "After exercising, I got thirsty."
+      }
+    },
+    "audioUrl": "のど",
+    "emoji": "😮‍💨",
+    "source": "generated",
+    "wordEn": "throat",
+    "japaneseEquivalent": "喉",
+    "examples": [
+      {
+        "ja": "喉が渇きました。",
+        "kana": "のどがかわきました。",
+        "th": "กระหายน้ำค่ะ",
+        "en": "I'm thirsty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "運動した後、喉が渇きました。",
+        "kana": "うんどうしたあと、のどがかわきました。",
+        "th": "ออกกำลังกายแล้วกระหายน้ำค่ะ",
+        "en": "After exercising, I got thirsty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "喉"
+    ]
+  },
+  {
+    "id": "n5-itami",
+    "jlptLevel": "N5",
+    "kanji": "痛み",
+    "kana": "いたみ",
+    "romaji": "itami",
+    "meaningTh": "ความเจ็บปวด",
+    "meaningEn": "pain / ache",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "痛み",
+        "kana": "いたみ",
+        "th": "ความเจ็บปวด",
+        "en": "pain"
+      },
+      "phrase": {
+        "ja": "痛みがある",
+        "kana": "いたみがある",
+        "th": "มีอาการเจ็บ",
+        "en": "have pain"
+      },
+      "simpleSentence": {
+        "ja": "ここに痛みがあります。",
+        "kana": "ここにいたみがあります。",
+        "th": "ตรงนี้มีอาการเจ็บค่ะ",
+        "en": "I have pain here."
+      },
+      "contextSentence": {
+        "ja": "昨日から、お腹に痛みがあります。",
+        "kana": "きのうから、おなかにいたみがあります。",
+        "th": "ตั้งแต่เมื่อวานปวดท้องค่ะ",
+        "en": "Since yesterday I have had pain in my stomach."
+      }
+    },
+    "audioUrl": "いたみ",
+    "emoji": "🤕",
+    "source": "generated",
+    "wordEn": "pain / ache",
+    "japaneseEquivalent": "痛み",
+    "examples": [
+      {
+        "ja": "ここに痛みがあります。",
+        "kana": "ここにいたみがあります。",
+        "th": "ตรงนี้มีอาการเจ็บค่ะ",
+        "en": "I have pain here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日から、お腹に痛みがあります。",
+        "kana": "きのうから、おなかにいたみがあります。",
+        "th": "ตั้งแต่เมื่อวานปวดท้องค่ะ",
+        "en": "Since yesterday I have had pain in my stomach.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "痛"
+    ]
+  }
+]

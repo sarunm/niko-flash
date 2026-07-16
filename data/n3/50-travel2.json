@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-ryokou-2",
+    "jlptLevel": "N3",
+    "kanji": "旅行",
+    "kana": "りょこう",
+    "romaji": "ryokō",
+    "meaningTh": "การเดินทาง / การท่องเที่ยว",
+    "meaningEn": "travel / trip",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["trip", "vacation", "journey", "tourism"],
+    "hamburger": {
+      "word": {
+        "ja": "旅行",
+        "kana": "りょこう",
+        "th": "การเดินทาง / การท่องเที่ยว",
+        "en": "travel / trip"
+      },
+      "phrase": {
+        "ja": "旅行する",
+        "kana": "りょこうする",
+        "th": "ไปเที่ยว / เดินทาง",
+        "en": "to travel"
+      },
+      "simpleSentence": {
+        "ja": "旅行が好きです。",
+        "kana": "りょこうがすきです。",
+        "th": "ฉันชอบเดินทาง",
+        "en": "I like traveling."
+      },
+      "contextSentence": {
+        "ja": "来月、日本へ旅行します。",
+        "kana": "らいげつ、にほんへりょこうします。",
+        "th": "เดือนหน้าฉันจะไปเที่ยวญี่ปุ่น",
+        "en": "Next month, I will travel to Japan."
+      }
+    },
+    "audioUrl": "りょこう",
+    "emoji": "🧳",
+    "source": "generated",
+    "wordEn": "travel",
+    "japaneseEquivalent": "旅行",
+    "examples": [
+      {
+        "ja": "旅行が好きです。",
+        "kana": "りょこうがすきです。",
+        "th": "ฉันชอบเดินทาง",
+        "en": "I like traveling.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、日本へ旅行します。",
+        "kana": "らいげつ、にほんへりょこうします。",
+        "th": "เดือนหน้าฉันจะไปเที่ยวญี่ปุ่น",
+        "en": "Next month, I will travel to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["旅", "行"]
+  },
+  {
+    "id": "n3-kuukou-2",
+    "jlptLevel": "N3",
+    "kanji": "空港",
+    "kana": "くうこう",
+    "romaji": "kūkō",
+    "meaningTh": "สนามบิน",
+    "meaningEn": "airport",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["airport", "flight", "transport"],
+    "hamburger": {
+      "word": {
+        "ja": "空港",
+        "kana": "くうこう",
+        "th": "สนามบิน",
+        "en": "airport"
+      },
+      "phrase": {
+        "ja": "空港に行く",
+        "kana": "くうこうにいく",
+        "th": "ไปสนามบิน",
+        "en": "go to the airport"
+      },
+      "simpleSentence": {
+        "ja": "空港は大きいです。",
+        "kana": "くうこうはおおきいです。",
+        "th": "สนามบินใหญ่",
+        "en": "The airport is big."
+      },
+      "contextSentence": {
+        "ja": "空港で友達を待ちました。",
+        "kana": "くうこうでともだちをまちました。",
+        "th": "ฉันรอเพื่อนที่สนามบิน",
+        "en": "I waited for my friend at the airport."
+      }
+    },
+    "audioUrl": "くうこう",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "airport",
+    "japaneseEquivalent": "空港",
+    "examples": [
+      {
+        "ja": "空港は大きいです。",
+        "kana": "くうこうはおおきいです。",
+        "th": "สนามบินใหญ่",
+        "en": "The airport is big.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "空港で友達を待ちました。",
+        "kana": "くうこうでともだちをまちました。",
+        "th": "ฉันรอเพื่อนที่สนามบิน",
+        "en": "I waited for my friend at the airport.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["空", "港"]
+  },
+  {
+    "id": "n3-hoteru",
+    "jlptLevel": "N3",
+    "kanji": "ホテル",
+    "kana": "ホテル",
+    "romaji": "hoteru",
+    "meaningTh": "โรงแรม",
+    "meaningEn": "hotel",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["hotel", "accommodation", "stay"],
+    "hamburger": {
+      "word": {
+        "ja": "ホテル",
+        "kana": "ホテル",
+        "th": "โรงแรม",
+        "en": "hotel"
+      },
+      "phrase": {
+        "ja": "ホテルに泊まる",
+        "kana": "ホテルにとまる",
+        "th": "พักโรงแรม",
+        "en": "stay at a hotel"
+      },
+      "simpleSentence": {
+        "ja": "ホテルはきれいです。",
+        "kana": "ホテルはきれいです。",
+        "th": "โรงแรมสะอาด",
+        "en": "The hotel is clean."
+      },
+      "contextSentence": {
+        "ja": "このホテルは駅から近いです。",
+        "kana": "このホテルはえきからちかいです。",
+        "th": "โรงแรมนี้ใกล้สถานี",
+        "en": "This hotel is close to the station."
+      }
+    },
+    "audioUrl": "ホテル",
+    "emoji": "🏨",
+    "source": "generated",
+    "wordEn": "hotel",
+    "japaneseEquivalent": "ホテル",
+    "examples": [
+      {
+        "ja": "ホテルはきれいです。",
+        "kana": "ホテルはきれいです。",
+        "th": "โรงแรมสะอาด",
+        "en": "The hotel is clean.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このホテルは駅から近いです。",
+        "kana": "このホテルはえきからちかいです。",
+        "th": "โรงแรมนี้ใกล้สถานี",
+        "en": "This hotel is close to the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-ryokan",
+    "jlptLevel": "N3",
+    "kanji": "旅館",
+    "kana": "りょかん",
+    "romaji": "ryokan",
+    "meaningTh": "โรงแรมญี่ปุ่น / รีแคน",
+    "meaningEn": "Japanese inn / ryokan",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["ryokan", "inn", "traditional", "accommodation"],
+    "hamburger": {
+      "word": {
+        "ja": "旅館",
+        "kana": "りょかん",
+        "th": "โรงแรมญี่ปุ่น / รีแคน",
+        "en": "Japanese inn / ryokan"
+      },
+      "phrase": {
+        "ja": "旅館に泊まる",
+        "kana": "りょかんにとまる",
+        "th": "พักรีแคน",
+        "en": "stay at a Japanese inn"
+      },
+      "simpleSentence": {
+        "ja": "旅館は静かです。",
+        "kana": "りょかんはしずかです。",
+        "th": "รีแคนเงียบสงบ",
+        "en": "The Japanese inn is quiet."
+      },
+      "contextSentence": {
+        "ja": "温泉のある旅館に行きました。",
+        "kana": "おんせんのあるりょかんにいきました。",
+        "th": "ฉันไปรีแคนที่มีออนเซ็น",
+        "en": "I went to a Japanese inn with a hot spring."
+      }
+    },
+    "audioUrl": "りょかん",
+    "emoji": "🏯",
+    "source": "generated",
+    "wordEn": "ryokan",
+    "japaneseEquivalent": "旅館",
+    "examples": [
+      {
+        "ja": "旅館は静かです。",
+        "kana": "りょかんはしずかです。",
+        "th": "รีแคนเงียบสงบ",
+        "en": "The Japanese inn is quiet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "温泉のある旅館に行きました。",
+        "kana": "おんせんのあるりょかんにいきました。",
+        "th": "ฉันไปรีแคนที่มีออนเซ็น",
+        "en": "I went to a Japanese inn with a hot spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["旅", "館"]
+  },
+  {
+    "id": "n3-ryokousha",
+    "jlptLevel": "N3",
+    "kanji": "旅行者",
+    "kana": "りょこうしゃ",
+    "romaji": "ryokōsha",
+    "meaningTh": "นักเดินทาง",
+    "meaningEn": "traveler / tourist",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["traveler", "tourist", "visitor"],
+    "hamburger": {
+      "word": {
+        "ja": "旅行者",
+        "kana": "りょこうしゃ",
+        "th": "นักเดินทาง",
+        "en": "traveler / tourist"
+      },
+      "phrase": {
+        "ja": "旅行者が多い",
+        "kana": "りょこうしゃがおおい",
+        "th": "นักเดินทางเยอะ",
+        "en": "many travelers"
+      },
+      "simpleSentence": {
+        "ja": "旅行者が増えました。",
+        "kana": "りょこうしゃがふえました。",
+        "th": "นักเดินทางเพิ่มขึ้น",
+        "en": "Travelers increased."
+      },
+      "contextSentence": {
+        "ja": "夏は旅行者でにぎやかです。",
+        "kana": "なつはりょこうしゃでにぎやかです。",
+        "th": "ฤดูร้อนมีนักเดินทางเยอะ",
+        "en": "In summer, it's lively with travelers."
+      }
+    },
+    "audioUrl": "りょこうしゃ",
+    "emoji": "🧑‍✈️",
+    "source": "generated",
+    "wordEn": "traveler",
+    "japaneseEquivalent": "旅行者",
+    "examples": [
+      {
+        "ja": "旅行者が増えました。",
+        "kana": "りょこうしゃがふえました。",
+        "th": "นักเดินทางเพิ่มขึ้น",
+        "en": "Travelers increased.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は旅行者でにぎやかです。",
+        "kana": "なつはりょこうしゃでにぎやかです。",
+        "th": "ฤดูร้อนมีนักเดินทางเยอะ",
+        "en": "In summer, it's lively with travelers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["旅", "行", "者"]
+  },
+  {
+    "id": "n3-mokutekichi",
+    "jlptLevel": "N3",
+    "kanji": "目的地",
+    "kana": "もくてきち",
+    "romaji": "mokutekichi",
+    "meaningTh": "จุดหมายปลายทาง",
+    "meaningEn": "destination",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["destination", "goal", "arrival"],
+    "hamburger": {
+      "word": {
+        "ja": "目的地",
+        "kana": "もくてきち",
+        "th": "จุดหมายปลายทาง",
+        "en": "destination"
+      },
+      "phrase": {
+        "ja": "目的地に着く",
+        "kana": "もくてきちにつく",
+        "th": "ถึงจุดหมาย",
+        "en": "arrive at the destination"
+      },
+      "simpleSentence": {
+        "ja": "目的地は遠いです。",
+        "kana": "もくてきちはとおいです。",
+        "th": "จุดหมายไกล",
+        "en": "The destination is far."
+      },
+      "contextSentence": {
+        "ja": "やっと目的地に着きました。",
+        "kana": "やっともくてきちにつきました。",
+        "th": "ในที่สุดก็ถึงจุดหมาย",
+        "en": "Finally, I arrived at the destination."
+      }
+    },
+    "audioUrl": "もくてきち",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "destination",
+    "japaneseEquivalent": "目的地",
+    "examples": [
+      {
+        "ja": "目的地は遠いです。",
+        "kana": "もくてきちはとおいです。",
+        "th": "จุดหมายไกล",
+        "en": "The destination is far.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "やっと目的地に着きました。",
+        "kana": "やっともくてきちにつきました。",
+        "th": "ในที่สุดก็ถึงจุดหมาย",
+        "en": "Finally, I arrived at the destination.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["目", "的", "地"]
+  },
+  {
+    "id": "n3-michinimayou",
+    "jlptLevel": "N3",
+    "kanji": "道に迷う",
+    "kana": "みちにまよう",
+    "romaji": "michi ni mayou",
+    "meaningTh": "หลงทาง",
+    "meaningEn": "to lose one's way / to get lost",
+    "partOfSpeech": "verb (u-verb)",
+    "category": "travel",
+    "tags": ["lost", "direction", "problem"],
+    "hamburger": {
+      "word": {
+        "ja": "道に迷う",
+        "kana": "みちにまよう",
+        "th": "หลงทาง",
+        "en": "to lose one's way"
+      },
+      "phrase": {
+        "ja": "道に迷った",
+        "kana": "みちにまよった",
+        "th": "หลงทางแล้ว",
+        "en": "got lost"
+      },
+      "simpleSentence": {
+        "ja": "道に迷いました。",
+        "kana": "みちにまよいました。",
+        "th": "ฉันหลงทาง",
+        "en": "I got lost."
+      },
+      "contextSentence": {
+        "ja": "初めての街で道に迷いました。",
+        "kana": "はじめてのまちでみちにまよいました。",
+        "th": "ฉันหลงทางในเมืองที่ไม่คุ้นเคย",
+        "en": "I got lost in an unfamiliar city."
+      }
+    },
+    "audioUrl": "みちにまよう",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "to get lost",
+    "japaneseEquivalent": "道に迷う",
+    "examples": [
+      {
+        "ja": "道に迷いました。",
+        "kana": "みちにまよいました。",
+        "th": "ฉันหลงทาง",
+        "en": "I got lost.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "初めての街で道に迷いました。",
+        "kana": "はじめてのまちでみちにまよいました。",
+        "th": "ฉันหลงทางในเมืองที่ไม่คุ้นเคย",
+        "en": "I got lost in an unfamiliar city.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["道", "迷"]
+  },
+  {
+    "id": "n3-nabi",
+    "jlptLevel": "N3",
+    "kanji": "ナビ",
+    "kana": "ナビ",
+    "romaji": "nabi",
+    "meaningTh": "นำทาง / GPS",
+    "meaningEn": "navigation / GPS",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["navigation", "GPS", "map", "app"],
+    "hamburger": {
+      "word": {
+        "ja": "ナビ",
+        "kana": "ナビ",
+        "th": "นำทาง / GPS",
+        "en": "navigation / GPS"
+      },
+      "phrase": {
+        "ja": "ナビを使う",
+        "kana": "ナビをつかう",
+        "th": "ใช้ GPS",
+        "en": "use GPS"
+      },
+      "simpleSentence": {
+        "ja": "ナビが便利です。",
+        "kana": "ナビがべんりです。",
+        "th": "GPS สะดวก",
+        "en": "GPS is convenient."
+      },
+      "contextSentence": {
+        "ja": "ナビで道を聞きました。",
+        "kana": "ナビでみちをききました。",
+        "th": "ฉันถามทางจาก GPS",
+        "en": "I asked the way from GPS."
+      }
+    },
+    "audioUrl": "ナビ",
+    "emoji": "📱",
+    "source": "generated",
+    "wordEn": "navigation",
+    "japaneseEquivalent": "ナビ",
+    "examples": [
+      {
+        "ja": "ナビが便利です。",
+        "kana": "ナビがべんりです。",
+        "th": "GPS สะดวก",
+        "en": "GPS is convenient.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ナビで道を聞きました。",
+        "kana": "ナビでみちをききました。",
+        "th": "ฉันถามทางจาก GPS",
+        "en": "I asked the way from GPS.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-gaido",
+    "jlptLevel": "N3",
+    "kanji": "ガイド",
+    "kana": "ガイド",
+    "romaji": "gaido",
+    "meaningTh": "ไกด์ / ผู้นำเที่ยว",
+    "meaningEn": "guide / tour guide",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["guide", "tour", "information"],
+    "hamburger": {
+      "word": {
+        "ja": "ガイド",
+        "kana": "ガイド",
+        "th": "ไกด์ / ผู้นำเที่ยว",
+        "en": "guide / tour guide"
+      },
+      "phrase": {
+        "ja": "ガイドに聞く",
+        "kana": "ガイドにきく",
+        "th": "ถามไกด์",
+        "en": "ask the guide"
+      },
+      "simpleSentence": {
+        "ja": "ガイドは親切です。",
+        "kana": "ガイドはしんせつです。",
+        "th": "ไกด์ใจดี",
+        "en": "The guide is kind."
+      },
+      "contextSentence": {
+        "ja": "ガイドが案内してくれました。",
+        "kana": "ガイドがあんないしてくれました。",
+        "th": "ไกด์พาไปชม",
+        "en": "The guide showed me around."
+      }
+    },
+    "audioUrl": "ガイド",
+    "emoji": "🧭",
+    "source": "generated",
+    "wordEn": "guide",
+    "japaneseEquivalent": "ガイド",
+    "examples": [
+      {
+        "ja": "ガイドは親切です。",
+        "kana": "ガイドはしんせつです。",
+        "th": "ไกด์ใจดี",
+        "en": "The guide is kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ガイドが案内してくれました。",
+        "kana": "ガイドがあんないしてくれました。",
+        "th": "ไกด์พาไปชม",
+        "en": "The guide showed me around.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-kankou",
+    "jlptLevel": "N3",
+    "kanji": "観光",
+    "kana": "かんこう",
+    "romaji": "kankō",
+    "meaningTh": "การท่องเที่ยว / ชมวิว",
+    "meaningEn": "sightseeing / tourism",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["sightseeing", "tourism", "sightsee"],
+    "hamburger": {
+      "word": {
+        "ja": "観光",
+        "kana": "かんこう",
+        "th": "การท่องเที่ยว / ชมวิว",
+        "en": "sightseeing / tourism"
+      },
+      "phrase": {
+        "ja": "観光する",
+        "kana": "かんこうする",
+        "th": "ท่องเที่ยว",
+        "en": "to sightsee"
+      },
+      "simpleSentence": {
+        "ja": "観光が楽しいです。",
+        "kana": "かんこうがたのしいです。",
+        "th": "ท่องเที่ยวสนุก",
+        "en": "Sightseeing is fun."
+      },
+      "contextSentence": {
+        "ja": "京都で観光しました。",
+        "kana": "きょうとでかんこうしました。",
+        "th": "ฉันท่องเที่ยวเกียวโต",
+        "en": "I did sightseeing in Kyoto."
+      }
+    },
+    "audioUrl": "かんこう",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "sightseeing",
+    "japaneseEquivalent": "観光",
+    "examples": [
+      {
+        "ja": "観光が楽しいです。",
+        "kana": "かんこうがたのしいです。",
+        "th": "ท่องเที่ยวสนุก",
+        "en": "Sightseeing is fun.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "京都で観光しました。",
+        "kana": "きょうとでかんこうしました。",
+        "th": "ฉันท่องเที่ยวเกียวโต",
+        "en": "I did sightseeing in Kyoto.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["観", "光"]
+  },
+  {
+    "id": "n3-kippu",
+    "jlptLevel": "N3",
+    "kanji": "切符",
+    "kana": "きっぷ",
+    "romaji": "kippu",
+    "meaningTh": "ตั๋ว",
+    "meaningEn": "ticket",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["ticket", "train", "transport"],
+    "hamburger": {
+      "word": {
+        "ja": "切符",
+        "kana": "きっぷ",
+        "th": "ตั๋ว",
+        "en": "ticket"
+      },
+      "phrase": {
+        "ja": "切符を買う",
+        "kana": "きっぷをかう",
+        "th": "ซื้อตั๋ว",
+        "en": "buy a ticket"
+      },
+      "simpleSentence": {
+        "ja": "切符をなくしました。",
+        "kana": "きっぷをなくしました。",
+        "th": "ฉันทำตั๋วหาย",
+        "en": "I lost my ticket."
+      },
+      "contextSentence": {
+        "ja": "電車の切符を買いました。",
+        "kana": "でんしゃのきっぷをかいました。",
+        "th": "ฉันซื้อตั๋วรถไฟ",
+        "en": "I bought a train ticket."
+      }
+    },
+    "audioUrl": "きっぷ",
+    "emoji": "🎫",
+    "source": "generated",
+    "wordEn": "ticket",
+    "japaneseEquivalent": "切符",
+    "examples": [
+      {
+        "ja": "切符をなくしました。",
+        "kana": "きっぷをなくしました。",
+        "th": "ฉันทำตั๋วหาย",
+        "en": "I lost my ticket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車の切符を買いました。",
+        "kana": "でんしゃのきっぷをかいました。",
+        "th": "ฉันซื้อตั๋วรถไฟ",
+        "en": "I bought a train ticket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["切", "符"]
+  },
+  {
+    "id": "n3-yoyaku",
+    "jlptLevel": "N3",
+    "kanji": "予約",
+    "kana": "よやく",
+    "romaji": "yoyaku",
+    "meaningTh": "การจอง",
+    "meaningEn": "reservation / booking",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["reservation", "booking", "advance"],
+    "hamburger": {
+      "word": {
+        "ja": "予約",
+        "kana": "よやく",
+        "th": "การจอง",
+        "en": "reservation / booking"
+      },
+      "phrase": {
+        "ja": "予約する",
+        "kana": "よやくする",
+        "th": "จอง",
+        "en": "make a reservation"
+      },
+      "simpleSentence": {
+        "ja": "予約をしました。",
+        "kana": "よやくをしました。",
+        "th": "ฉันจองแล้ว",
+        "en": "I made a reservation."
+      },
+      "contextSentence": {
+        "ja": "レストランを予約しました。",
+        "kana": "レストランをよやくしました。",
+        "th": "ฉันจองร้านอาหาร",
+        "en": "I reserved a restaurant."
+      }
+    },
+    "audioUrl": "よやく",
+    "emoji": "📅",
+    "source": "generated",
+    "wordEn": "reservation",
+    "japaneseEquivalent": "予約",
+    "examples": [
+      {
+        "ja": "予約をしました。",
+        "kana": "よやくをしました。",
+        "th": "ฉันจองแล้ว",
+        "en": "I made a reservation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランを予約しました。",
+        "kana": "レストランをよやくしました。",
+        "th": "ฉันจองร้านอาหาร",
+        "en": "I reserved a restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["予", "約"]
+  },
+  {
+    "id": "n3-shuppatsu",
+    "jlptLevel": "N3",
+    "kanji": "出発",
+    "kana": "しゅっぱつ",
+    "romaji": "shuppatsu",
+    "meaningTh": "การออกเดินทาง",
+    "meaningEn": "departure / leaving",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["departure", "leave", "start"],
+    "hamburger": {
+      "word": {
+        "ja": "出発",
+        "kana": "しゅっぱつ",
+        "th": "การออกเดินทาง",
+        "en": "departure / leaving"
+      },
+      "phrase": {
+        "ja": "出発する",
+        "kana": "しゅっぱつする",
+        "th": "ออกเดินทาง",
+        "en": "to depart"
+      },
+      "simpleSentence": {
+        "ja": "出発の時間です。",
+        "kana": "しゅっぱつのじかんです。",
+        "th": "ถึงเวลาออกเดินทาง",
+        "en": "It's time to depart."
+      },
+      "contextSentence": {
+        "ja": "明日、東京を出発します。",
+        "kana": "あした、とうきょうをしゅっぱつします。",
+        "th": "พรุ่งนี้ฉันจะออกเดินทางจากโตเกียว",
+        "en": "Tomorrow, I depart from Tokyo."
+      }
+    },
+    "audioUrl": "しゅっぱつ",
+    "emoji": "🚆",
+    "source": "generated",
+    "wordEn": "departure",
+    "japaneseEquivalent": "出発",
+    "examples": [
+      {
+        "ja": "出発の時間です。",
+        "kana": "しゅっぱつのじかんです。",
+        "th": "ถึงเวลาออกเดินทาง",
+        "en": "It's time to depart.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日、東京を出発します。",
+        "kana": "あした、とうきょうをしゅっぱつします。",
+        "th": "พรุ่งนี้ฉันจะออกเดินทางจากโตเกียว",
+        "en": "Tomorrow, I depart from Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["出", "発"]
+  },
+  {
+    "id": "n3-touchaku",
+    "jlptLevel": "N3",
+    "kanji": "到着",
+    "kana": "とうちゃく",
+    "romaji": "tōchaku",
+    "meaningTh": "การมาถึง",
+    "meaningEn": "arrival",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["arrival", "arrive", "reach"],
+    "hamburger": {
+      "word": {
+        "ja": "到着",
+        "kana": "とうちゃく",
+        "th": "การมาถึง",
+        "en": "arrival"
+      },
+      "phrase": {
+        "ja": "到着する",
+        "kana": "とうちゃくする",
+        "th": "มาถึง",
+        "en": "to arrive"
+      },
+      "simpleSentence": {
+        "ja": "到着は何時ですか。",
+        "kana": "とうちゃくはなんじですか。",
+        "th": "มาถึงกี่โมง",
+        "en": "What time is the arrival?"
+      },
+      "contextSentence": {
+        "ja": "飛行機が到着しました。",
+        "kana": "ひこうきがとうちゃくしました。",
+        "th": "เครื่องบินมาถึงแล้ว",
+        "en": "The airplane arrived."
+      }
+    },
+    "audioUrl": "とうちゃく",
+    "emoji": "🛬",
+    "source": "generated",
+    "wordEn": "arrival",
+    "japaneseEquivalent": "到着",
+    "examples": [
+      {
+        "ja": "到着は何時ですか。",
+        "kana": "とうちゃくはなんじですか。",
+        "th": "มาถึงกี่โมง",
+        "en": "What time is the arrival?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "飛行機が到着しました。",
+        "kana": "ひこうきがとうちゃくしました。",
+        "th": "เครื่องบินมาถึงแล้ว",
+        "en": "The airplane arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["到", "着"]
+  },
+  {
+    "id": "n3-norikae",
+    "jlptLevel": "N3",
+    "kanji": "乗り換え",
+    "kana": "のりかえ",
+    "romaji": "norikae",
+    "meaningTh": "การเปลี่ยนรถ",
+    "meaningEn": "transfer / change (trains)",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": ["transfer", "change", "train", "connection"],
+    "hamburger": {
+      "word": {
+        "ja": "乗り換え",
+        "kana": "のりかえ",
+        "th": "การเปลี่ยนรถ",
+        "en": "transfer / change (trains)"
+      },
+      "phrase": {
+        "ja": "乗り換える",
+        "kana": "のりかえる",
+        "th": "เปลี่ยนรถ",
+        "en": "to change trains"
+      },
+      "simpleSentence": {
+        "ja": "乗り換えが大変です。",
+        "kana": "のりかえがたいへんです。",
+        "th": "เปลี่ยนรถลำบาก",
+        "en": "Transferring is tough."
+      },
+      "contextSentence": {
+        "ja": "次の駅で乗り換えます。",
+        "kana": "つぎのえきでのりかえます。",
+        "th": "ฉันจะเปลี่ยนรถที่สถานีต่อไป",
+        "en": "I will transfer at the next station."
+      }
+    },
+    "audioUrl": "のりかえ",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "transfer",
+    "japaneseEquivalent": "乗り換え",
+    "examples": [
+      {
+        "ja": "乗り換えが大変です。",
+        "kana": "のりかえがたいへんです。",
+        "th": "เปลี่ยนรถลำบาก",
+        "en": "Transferring is tough.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "次の駅で乗り換えます。",
+        "kana": "つぎのえきでのりかえます。",
+        "th": "ฉันจะเปลี่ยนรถที่สถานีต่อไป",
+        "en": "I will transfer at the next station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["乗", "換"]
+  }
+]

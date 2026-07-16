@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "n4-chuumon",
+    "jlptLevel": "N4",
+    "kanji": "注文する",
+    "kana": "ちゅうもんする",
+    "romaji": "chuumon suru",
+    "meaningTh": "สั่ง (อาหาร / สินค้า)",
+    "meaningEn": "order",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "shopping",
+      "restaurant"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "注文する",
+        "kana": "ちゅうもんする",
+        "th": "สั่ง",
+        "en": "order"
+      },
+      "phrase": {
+        "ja": "コーヒーを注文する",
+        "kana": "コーヒーをちゅうもんする",
+        "th": "สั่งกาแฟ",
+        "en": "order coffee"
+      },
+      "simpleSentence": {
+        "ja": "カフェでコーヒーを注文しました。",
+        "kana": "カフェでコーヒーをちゅうもんしました。",
+        "th": "สั่งกาแฟที่คาเฟ่",
+        "en": "I ordered coffee at the café."
+      },
+      "contextSentence": {
+        "ja": "レストランでパスタを注文しました。",
+        "kana": "レストランでパスタをちゅうもんしました。",
+        "th": "สั่งพาสต้าที่ร้านอาหาร",
+        "en": "I ordered pasta at the restaurant."
+      }
+    },
+    "audioUrl": "ちゅうもんする",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "order",
+    "japaneseEquivalent": "注文する",
+    "examples": [
+      {
+        "ja": "カフェでコーヒーを注文しました。",
+        "kana": "カフェでコーヒーをちゅうもんしました。",
+        "th": "สั่งกาแฟที่คาเฟ่",
+        "en": "I ordered coffee at the café.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランでパスタを注文しました。",
+        "kana": "レストランでパスタをちゅうもんしました。",
+        "th": "สั่งพาสต้าที่ร้านอาหาร",
+        "en": "I ordered pasta at the restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "注",
+      "文"
+    ]
+  },
+  {
+    "id": "n4-junbi",
+    "jlptLevel": "N4",
+    "kanji": "準備する",
+    "kana": "じゅんびする",
+    "romaji": "junbi suru",
+    "meaningTh": "เตรียม",
+    "meaningEn": "prepare",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "準備する",
+        "kana": "じゅんびする",
+        "th": "เตรียม",
+        "en": "prepare"
+      },
+      "phrase": {
+        "ja": "仕事の準備をする",
+        "kana": "しごとのじゅんびをする",
+        "th": "เตรียมงาน",
+        "en": "prepare for work"
+      },
+      "simpleSentence": {
+        "ja": "明日の仕事の準備をしました。",
+        "kana": "あしたのしごとのじゅんびをしました。",
+        "th": "เตรียมงานสำหรับพรุ่งนี้แล้ว",
+        "en": "I prepared for tomorrow's work."
+      },
+      "contextSentence": {
+        "ja": "旅行の準備を家族と一りにしました。",
+        "kana": "りょこうのじゅんびをかぞくといっしょにしました。",
+        "th": "เตรียมตัวเดินทางกับครอบครัว",
+        "en": "I prepared for the trip with my family."
+      }
+    },
+    "audioUrl": "じゅんびする",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "prepare",
+    "japaneseEquivalent": "準備する",
+    "examples": [
+      {
+        "ja": "明日の仕事の準備をしました。",
+        "kana": "あしたのしごとのじゅんびをしました。",
+        "th": "เตรียมงานสำหรับพรุ่งนี้แล้ว",
+        "en": "I prepared for tomorrow's work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅行の準備を家族と一りにしました。",
+        "kana": "りょこうのじゅんびをかぞくといっしょにしました。",
+        "th": "เตรียมตัวเดินทางกับครอบครัว",
+        "en": "I prepared for the trip with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "準",
+      "備"
+    ]
+  },
+  {
+    "id": "n4-kakunin",
+    "jlptLevel": "N4",
+    "kanji": "確認する",
+    "kana": "かくにんする",
+    "romaji": "kakunin suru",
+    "meaningTh": "ยืนยัน / ตรวจสอบ",
+    "meaningEn": "confirm / check",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "business",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "確認する",
+        "kana": "かくにんする",
+        "th": "ตรวจสอบ",
+        "en": "confirm"
+      },
+      "phrase": {
+        "ja": "予約を確認する",
+        "kana": "よやくをかくにんする",
+        "th": "ยืนยันการจอง",
+        "en": "confirm a reservation"
+      },
+      "simpleSentence": {
+        "ja": "ホテルの予約を確認しました。",
+        "kana": "ホテルのよやくをかくにんしました。",
+        "th": "ยืนยันการจองโรงแรมแล้ว",
+        "en": "I confirmed the hotel reservation."
+      },
+      "contextSentence": {
+        "ja": "友達にメールで予定を確認しました。",
+        "kana": "たもどちにメールでよていをかくにんしました。",
+        "th": "ยืนยันกำหนดการกับเพื่อนทางอีเมล",
+        "en": "I confirmed the schedule with my friend by email."
+      }
+    },
+    "audioUrl": "かくにんする",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "confirm / check",
+    "japaneseEquivalent": "確認する",
+    "examples": [
+      {
+        "ja": "ホテルの予約を確認しました。",
+        "kana": "ホテルのよやくをかくにんしました。",
+        "th": "ยืนยันการจองโรงแรมแล้ว",
+        "en": "I confirmed the hotel reservation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達にメールで予定を確認しました。",
+        "kana": "たもどちにメールでよていをかくにんしました。",
+        "th": "ยืนยันกำหนดการกับเพื่อนทางอีเมล",
+        "en": "I confirmed the schedule with my friend by email.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "確",
+      "認"
+    ]
+  },
+  {
+    "id": "n4-undou",
+    "jlptLevel": "N4",
+    "kanji": "運動する",
+    "kana": "うんどうする",
+    "romaji": "undou suru",
+    "meaningTh": "ออกกำลังกาย",
+    "meaningEn": "exercise",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "health",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運動する",
+        "kana": "うんどうする",
+        "th": "ออกกำลังกาย",
+        "en": "exercise"
+      },
+      "phrase": {
+        "ja": "公園で運動する",
+        "kana": "こうえんでうんどうする",
+        "th": "ออกกำลังกายที่สวนสาธารณะ",
+        "en": "exercise in the park"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、公園で運動します。",
+        "kana": "まいあさ、こうえんでうんどうします。",
+        "th": "ทุกเช้าออกกำลังกายที่สวนสาธารณะ",
+        "en": "I exercise in the park every morning."
+      },
+      "contextSentence": {
+        "ja": "健康のために毎朝運動しています。",
+        "kana": "けんこうのためにまいあさうんどうしています。",
+        "th": "ออกกำลังกายทุกเช้าเพื่อสุขภาพ",
+        "en": "I exercise every morning for my health."
+      }
+    },
+    "audioUrl": "うんどうする",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "exercise",
+    "japaneseEquivalent": "運動する",
+    "examples": [
+      {
+        "ja": "毎朝、公園で運動します。",
+        "kana": "まいあさ、こうえんでうんどうします。",
+        "th": "ทุกเช้าออกกำลังกายที่สวนสาธารณะ",
+        "en": "I exercise in the park every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のために毎朝運動しています。",
+        "kana": "けんこうのためにまいあさうんどうしています。",
+        "th": "ออกกำลังกายทุกเช้าเพื่อสุขภาพ",
+        "en": "I exercise every morning for my health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運",
+      "動"
+    ]
+  },
+  {
+    "id": "n4-sotsugyou",
+    "jlptLevel": "N4",
+    "kanji": "卒業する",
+    "kana": "そつぎょうする",
+    "romaji": "sotsugyou suru",
+    "meaningTh": "เรียนจบ / สำเร็จการศึกษา",
+    "meaningEn": "graduate",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "school",
+      "life"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "卒業する",
+        "kana": "そつぎょうする",
+        "th": "เรียนจบ",
+        "en": "graduate"
+      },
+      "phrase": {
+        "ja": "大学を卒業する",
+        "kana": "だいがくをそつぎょうする",
+        "th": "เรียนจบมหาวิทยาลัย",
+        "en": "graduate from university"
+      },
+      "simpleSentence": {
+        "ja": "来年、大学を卒業します。",
+        "kana": "らいねん、だいがくをそつぎょうします。",
+        "th": "ปีหน้าจะเรียนจบมหาวิทยาลัย",
+        "en": "I will graduate from university next year."
+      },
+      "contextSentence": {
+        "ja": "兄は去年東京の大学を卒業しました。",
+        "kana": "あにはきょねんとうきょうのだいがくをそつぎょうしました。",
+        "th": "พี่ชายเรียนจบจากมหาวิทยาลัยในโตเกียวเมื่อปีที่แล้ว",
+        "en": "My older brother graduated from a university in Tokyo last year."
+      }
+    },
+    "audioUrl": "そつぎょうする",
+    "emoji": "🎓",
+    "source": "generated",
+    "wordEn": "graduate",
+    "japaneseEquivalent": "卒業する",
+    "examples": [
+      {
+        "ja": "来年、大学を卒業します。",
+        "kana": "らいねん、だいがくをそつぎょうします。",
+        "th": "ปีหน้าจะเรียนจบมหาวิทยาลัย",
+        "en": "I will graduate from university next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "兄は去年東京の大学を卒業しました。",
+        "kana": "あにはきょねんとうきょうのだいがくをそつぎょうしました。",
+        "th": "พี่ชายเรียนจบจากมหาวิทยาลัยในโตเกียวเมื่อปีที่แล้ว",
+        "en": "My older brother graduated from a university in Tokyo last year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "卒",
+      "業"
+    ]
+  },
+  {
+    "id": "n4-kenka",
+    "jlptLevel": "N4",
+    "kanji": "けんかする",
+    "kana": "けんかする",
+    "romaji": "kenka suru",
+    "meaningTh": "ทะเลาะกัน",
+    "meaningEn": "fight / quarrel",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "emotion",
+      "relationship"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "けんかする",
+        "kana": "けんかする",
+        "th": "ทะเลาะกัน",
+        "en": "fight / quarrel"
+      },
+      "phrase": {
+        "ja": "友達とけんかする",
+        "kana": "たもどちとけんかする",
+        "th": "ทะเลาะกับเพื่อน",
+        "en": "fight with a friend"
+      },
+      "simpleSentence": {
+        "ja": "弟は友達とけんかしました。",
+        "kana": "おとうとはたもどちとけんかしました。",
+        "th": "น้องชายทะเลาะกับเพื่อน",
+        "en": "My younger brother fought with his friend."
+      },
+      "contextSentence": {
+        "ja": "子供の頃、よく妹とけんかしました。",
+        "kana": "こどものころ、よくいもうととけんかしました。",
+        "th": "ตอนเด็กมักจะทะเลาะกับน้องสาวบ่อยๆ",
+        "en": "When I was a child, I often fought with my younger sister."
+      }
+    },
+    "audioUrl": "けんかする",
+    "emoji": "😤",
+    "source": "generated",
+    "wordEn": "fight / quarrel",
+    "japaneseEquivalent": "けんかする",
+    "examples": [
+      {
+        "ja": "弟は友達とけんかしました。",
+        "kana": "おとうとはたもどちとけんかしました。",
+        "th": "น้องชายทะเลาะกับเพื่อน",
+        "en": "My younger brother fought with his friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の頃、よく妹とけんかしました。",
+        "kana": "こどものころ、よくいもうととけんかしました。",
+        "th": "ตอนเด็กมักจะทะเลาะกับน้องสาวบ่อยๆ",
+        "en": "When I was a child, I often fought with my younger sister.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-soudan",
+    "jlptLevel": "N4",
+    "kanji": "相談する",
+    "kana": "そうだんする",
+    "romaji": "soudan suru",
+    "meaningTh": "ปรึกษา / ขอคำปรึกษา",
+    "meaningEn": "consult / discuss",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "communication",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "相談する",
+        "kana": "そうだんする",
+        "th": "ปรึกษา",
+        "en": "consult"
+      },
+      "phrase": {
+        "ja": "先生に相談する",
+        "kana": "せんせいにそうだんする",
+        "th": "ปรึกษาครู",
+        "en": "consult the teacher"
+      },
+      "simpleSentence": {
+        "ja": "進路を先生に相談しました。",
+        "kana": "しんろをせんせいにそうだんしました。",
+        "th": "ปรึกษาครูเรื่องเส้นทางอนาคต",
+        "en": "I consulted my teacher about my future path."
+      },
+      "contextSentence": {
+        "ja": "将来のことを家族と相談しています。",
+        "kana": "しょうらいのことをかぞくとそうだんしています。",
+        "th": "กำลังปรึกษาครอบครัวเรื่องอนาคต",
+        "en": "I am consulting with my family about my future."
+      }
+    },
+    "audioUrl": "そうだんする",
+    "emoji": "💬",
+    "source": "generated",
+    "wordEn": "consult / discuss",
+    "japaneseEquivalent": "相談する",
+    "examples": [
+      {
+        "ja": "進路を先生に相談しました。",
+        "kana": "しんろをせんせいにそうだんしました。",
+        "th": "ปรึกษาครูเรื่องเส้นทางอนาคต",
+        "en": "I consulted my teacher about my future path.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "将来のことを家族と相談しています。",
+        "kana": "しょうらいのことをかぞくとそうだんしています。",
+        "th": "กำลังปรึกษาครอบครัวเรื่องอนาคต",
+        "en": "I am consulting with my family about my future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "相",
+      "談"
+    ]
+  },
+  {
+    "id": "n4-ganbaru",
+    "jlptLevel": "N4",
+    "kanji": "頑張る",
+    "kana": "がんばる",
+    "romaji": "ganbaru",
+    "meaningTh": "พยายาม / ทำดีที่สุด",
+    "meaningEn": "do one's best / persevere",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "effort",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "頑張る",
+        "kana": "がんばる",
+        "th": "พยายาม",
+        "en": "do one's best"
+      },
+      "phrase": {
+        "ja": "日本語の勉強を頑張る",
+        "kana": "にほんごのべんきょうをがんばる",
+        "th": "ตั้งใจเรียนภาษาญี่ปุ่น",
+        "en": "work hard at studying Japanese"
+      },
+      "simpleSentence": {
+        "ja": "テストで頑張ります。",
+        "kana": "テストでがんばります。",
+        "th": "จะทำดีที่สุดในการสอบ",
+        "en": "I will do my best on the test."
+      },
+      "contextSentence": {
+        "ja": "将来のために、今は日本語を頑張っています。",
+        "kana": "しょうらいのために、いまはにほんごをがんばっています。",
+        "th": "เพื่ออนาคต ตอนนี้จึงตั้งใจเรียนภาษาญี่ปุ่น",
+        "en": "For my future, I am working hard at Japanese now."
+      }
+    },
+    "audioUrl": "がんばる",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "do one's best / persevere",
+    "japaneseEquivalent": "頑張る",
+    "examples": [
+      {
+        "ja": "テストで頑張ります。",
+        "kana": "テストでがんばります。",
+        "th": "จะทำดีที่สุดในการสอบ",
+        "en": "I will do my best on the test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "将来のために、今は日本語を頑張っています。",
+        "kana": "しょうらいのために、いまはにほんごをがんばっています。",
+        "th": "เพื่ออนาคต ตอนนี้จึงตั้งใจเรียนภาษาญี่ปุ่น",
+        "en": "For my future, I am working hard at Japanese now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "頑",
+      "張"
+    ]
+  },
+  {
+    "id": "n4-ayamaru",
+    "jlptLevel": "N4",
+    "kanji": "謝る",
+    "kana": "あやまる",
+    "romaji": "ayamaru",
+    "meaningTh": "ขอโทษ",
+    "meaningEn": "apologize",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "communication",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "謝る",
+        "kana": "あやまる",
+        "th": "ขอโทษ",
+        "en": "apologize"
+      },
+      "phrase": {
+        "ja": "先生に謝る",
+        "kana": "せんせいにあやまる",
+        "th": "ขอโทษครู",
+        "en": "apologize to the teacher"
+      },
+      "simpleSentence": {
+        "ja": "友達に謝りました。",
+        "kana": "たもどちにあやまりました。",
+        "th": "ขอโทษเพื่อนแล้ว",
+        "en": "I apologized to my friend."
+      },
+      "contextSentence": {
+        "ja": "約束に遅れて、謝りました。",
+        "kana": "やくそくにおくれて、あやまりました。",
+        "th": "สายกว่านัดเลยต้องขอโทษ",
+        "en": "I was late for the appointment, so I apologized."
+      }
+    },
+    "audioUrl": "あやまる",
+    "emoji": "🙏",
+    "source": "generated",
+    "wordEn": "apologize",
+    "japaneseEquivalent": "謝る",
+    "examples": [
+      {
+        "ja": "友達に謝りました。",
+        "kana": "たもどちにあやまりました。",
+        "th": "ขอโทษเพื่อนแล้ว",
+        "en": "I apologized to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "約束に遅れて、謝りました。",
+        "kana": "やくそくにおくれて、あやまりました。",
+        "th": "สายกว่านัดเลยต้องขอโทษ",
+        "en": "I was late for the appointment, so I apologized.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "謝"
+    ]
+  },
+  {
+    "id": "n4-sasou",
+    "jlptLevel": "N4",
+    "kanji": "誘う",
+    "kana": "さそう",
+    "romaji": "sasou",
+    "meaningTh": "ชวน",
+    "meaningEn": "invite",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "social",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "誘う",
+        "kana": "さそう",
+        "th": "ชวน",
+        "en": "invite"
+      },
+      "phrase": {
+        "ja": "友達を誘う",
+        "kana": "たもどちをさそう",
+        "th": "ชวนเพื่อน",
+        "en": "invite a friend"
+      },
+      "simpleSentence": {
+        "ja": "友達を映画に誘いました。",
+        "kana": "たもどちをえいがにそいました。",
+        "th": "ชวนเพื่อนไปดูหนัง",
+        "en": "I invited my friend to the movies."
+      },
+      "contextSentence": {
+        "ja": "友達を誕生日パーティーに誘いました。",
+        "kana": "たもどちをたんじょうびパーティーにそいました。",
+        "th": "ชวนเพื่อนมางานวันเกิด",
+        "en": "I invited my friend to the birthday party."
+      }
+    },
+    "audioUrl": "さそう",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "invite",
+    "japaneseEquivalent": "誘う",
+    "examples": [
+      {
+        "ja": "友達を映画に誘いました。",
+        "kana": "たもどちをえいがにそいました。",
+        "th": "ชวนเพื่อนไปดูหนัง",
+        "en": "I invited my friend to the movies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達を誕生日パーティーに誘いました。",
+        "kana": "たもどちをたんじょうびパーティーにそいました。",
+        "th": "ชวนเพื่อนมางานวันเกิด",
+        "en": "I invited my friend to the birthday party.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "誘"
+    ]
+  },
+  {
+    "id": "n4-tetsudau",
+    "jlptLevel": "N4",
+    "kanji": "手伝う",
+    "kana": "てつだう",
+    "romaji": "tetsudau",
+    "meaningTh": "ช่วย",
+    "meaningEn": "help / assist",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "family"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "手伝う",
+        "kana": "てつだう",
+        "th": "ช่วย",
+        "en": "help"
+      },
+      "phrase": {
+        "ja": "母を手伝う",
+        "kana": "ははをてつだう",
+        "th": "ช่วยแม่",
+        "en": "help my mother"
+      },
+      "simpleSentence": {
+        "ja": "母を手伝いました。",
+        "kana": "ははをてつだいました。",
+        "th": "ช่วยแม่แล้ว",
+        "en": "I helped my mother."
+      },
+      "contextSentence": {
+        "ja": "友達の引っ越しを手伝いました。",
+        "kana": "たもどちのひっこしをてつだいました。",
+        "th": "ช่วยเพื่อนย้ายบ้าน",
+        "en": "I helped my friend move."
+      }
+    },
+    "audioUrl": "てつだう",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "help / assist",
+    "japaneseEquivalent": "手伝う",
+    "examples": [
+      {
+        "ja": "母を手伝いました。",
+        "kana": "ははをてつだいました。",
+        "th": "ช่วยแม่แล้ว",
+        "en": "I helped my mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達の引っ越しを手伝いました。",
+        "kana": "たもどちのひっこしをてつだいました。",
+        "th": "ช่วยเพื่อนย้ายบ้าน",
+        "en": "I helped my friend move.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手",
+      "伝"
+    ]
+  },
+  {
+    "id": "n4-hakobu",
+    "jlptLevel": "N4",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "romaji": "hakobu",
+    "meaningTh": "ขนย้าย / ถือ",
+    "meaningEn": "carry / transport",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "physical",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運ぶ",
+        "kana": "はこぶ",
+        "th": "ขนย้าย",
+        "en": "carry"
+      },
+      "phrase": {
+        "ja": "荷物を運ぶ",
+        "kana": "にもつをはこぶ",
+        "th": "ขนกระเป๋า",
+        "en": "carry luggage"
+      },
+      "simpleSentence": {
+        "ja": "重い荷物を運びました。",
+        "kana": "おもいにもつをはこびました。",
+        "th": "ขนกระเป๋าที่หนักแล้ว",
+        "en": "I carried heavy luggage."
+      },
+      "contextSentence": {
+        "ja": "友達と一緒に荷物を運びました。",
+        "kana": "たもどちといっしょにもつをはこびました。",
+        "th": "ขนกระเป๋าไปกับเพื่อน",
+        "en": "I carried the luggage with my friend."
+      }
+    },
+    "audioUrl": "はこぶ",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "carry / transport",
+    "japaneseEquivalent": "運ぶ",
+    "examples": [
+      {
+        "ja": "重い荷物を運びました。",
+        "kana": "おもいにもつをはこびました。",
+        "th": "ขนกระเป๋าที่หนักแล้ว",
+        "en": "I carried heavy luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と一緒に荷物を運びました。",
+        "kana": "たもどちといっしょにもつをはこびました。",
+        "th": "ขนกระเป๋าไปกับเพื่อน",
+        "en": "I carried the luggage with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運"
+    ]
+  },
+  {
+    "id": "n4-narabu",
+    "jlptLevel": "N4",
+    "kanji": "並ぶ",
+    "kana": "ならぶ",
+    "romaji": "narabu",
+    "meaningTh": "ต่อแถว / เรียง",
+    "meaningEn": "line up / stand in line",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "public"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "並ぶ",
+        "kana": "ならぶ",
+        "th": "ต่อแถว",
+        "en": "line up"
+      },
+      "phrase": {
+        "ja": "レストランに並ぶ",
+        "kana": "レストランにならぶ",
+        "th": "ต่อแถวที่ร้านอาหาร",
+        "en": "line up at a restaurant"
+      },
+      "simpleSentence": {
+        "ja": "友達とレストランに並びました。",
+        "kana": "たもどちとレストランにならびました。",
+        "th": "ต่อแถวที่ร้านอาหารกับเพื่อน",
+        "en": "I lined up at the restaurant with my friend."
+      },
+      "contextSentence": {
+        "ja": "人気の店に長く並びました。",
+        "kana": "にんきのみせにならくならびました。",
+        "th": "ต่อแถวที่ร้านดังเป็นเวลานาน",
+        "en": "I lined up for a long time at the popular shop."
+      }
+    },
+    "audioUrl": "ならぶ",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "line up / stand in line",
+    "japaneseEquivalent": "並ぶ",
+    "examples": [
+      {
+        "ja": "友達とレストランに並びました。",
+        "kana": "たもどちとレストランにならびました。",
+        "th": "ต่อแถวที่ร้านอาหารกับเพื่อน",
+        "en": "I lined up at the restaurant with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "人気の店に長く並びました。",
+        "kana": "にんきのみせにならくならびました。",
+        "th": "ต่อแถวที่ร้านดังเป็นเวลานาน",
+        "en": "I lined up for a long time at the popular shop.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "並"
+    ]
+  },
+  {
+    "id": "n4-tanomu",
+    "jlptLevel": "N4",
+    "kanji": "頼む",
+    "kana": "たのむ",
+    "romaji": "tanomu",
+    "meaningTh": "ขอ / สั่ง",
+    "meaningEn": "request / ask",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "communication",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "頼む",
+        "kana": "たのむ",
+        "th": "ขอ",
+        "en": "request"
+      },
+      "phrase": {
+        "ja": "先生に頼む",
+        "kana": "せんせいにたのむ",
+        "th": "ขอร้องครู",
+        "en": "ask the teacher"
+      },
+      "simpleSentence": {
+        "ja": "友達に本を貸してと頼みました。",
+        "kana": "たもどちにほんをかしてとたのみました。",
+        "th": "ขอร้องเพื่อนให้ยืมหนังสือ",
+        "en": "I asked my friend to lend me a book."
+      },
+      "contextSentence": {
+        "ja": "先生に手紙を書いてと頼みました。",
+        "kana": "せんせいにてがみをかいてとたのみました。",
+        "th": "ขอร้องครูให้เขียนจดหมาย",
+        "en": "I asked the teacher to write a letter."
+      }
+    },
+    "audioUrl": "たのむ",
+    "emoji": "🙋",
+    "source": "generated",
+    "wordEn": "request / ask",
+    "japaneseEquivalent": "頼む",
+    "examples": [
+      {
+        "ja": "友達に本を貸してと頼みました。",
+        "kana": "たもどちにほんをかしてとたのみました。",
+        "th": "ขอร้องเพื่อนให้ยืมหนังสือ",
+        "en": "I asked my friend to lend me a book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生に手紙を書いてと頼みました。",
+        "kana": "せんせいにてがみをかいてとたのみました。",
+        "th": "ขอร้องครูให้เขียนจดหมาย",
+        "en": "I asked the teacher to write a letter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "頼"
+    ]
+  },
+  {
+    "id": "n4-kaesu",
+    "jlptLevel": "N4",
+    "kanji": "返す",
+    "kana": "かえす",
+    "romaji": "kaesu",
+    "meaningTh": "คืน",
+    "meaningEn": "return (something)",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "objects"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "返す",
+        "kana": "かえす",
+        "th": "คืน",
+        "en": "return"
+      },
+      "phrase": {
+        "ja": "本を返す",
+        "kana": "ほんをかえす",
+        "th": "คืนหนังสือ",
+        "en": "return a book"
+      },
+      "simpleSentence": {
+        "ja": "友達に本を返しました。",
+        "kana": "たもどちにほんをかえしました。",
+        "th": "คืนหนังสือให้เพื่อนแล้ว",
+        "en": "I returned the book to my friend."
+      },
+      "contextSentence": {
+        "ja": "図書館に本を返しに行きました。",
+        "kana": "としょかんにほんをかえしいにいきました。",
+        "th": "ไปคืนหนังสือที่ห้องสมุด",
+        "en": "I went to return the book to the library."
+      }
+    },
+    "audioUrl": "かえす",
+    "emoji": "↩️",
+    "source": "generated",
+    "wordEn": "return (something)",
+    "japaneseEquivalent": "返す",
+    "examples": [
+      {
+        "ja": "友達に本を返しました。",
+        "kana": "たもどちにほんをかえしました。",
+        "th": "คืนหนังสือให้เพื่อนแล้ว",
+        "en": "I returned the book to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "図書館に本を返しに行きました。",
+        "kana": "としょかんにほんをかえしいにいきました。",
+        "th": "ไปคืนหนังสือที่ห้องสมุด",
+        "en": "I went to return the book to the library.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "返"
+    ]
+  },
+  {
+    "id": "n4-todokeru",
+    "jlptLevel": "N4",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "meaningTh": "ส่ง / จัดส่ง",
+    "meaningEn": "deliver",
+    "partOfSpeech": "ichidan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "work",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届ける",
+        "kana": "とどける",
+        "th": "ส่ง",
+        "en": "deliver"
+      },
+      "phrase": {
+        "ja": "荷物を届ける",
+        "kana": "にもつをとどける",
+        "th": "ส่งพัสดุ",
+        "en": "deliver luggage"
+      },
+      "simpleSentence": {
+        "ja": "友達にプレゼントを届けました。",
+        "kana": "たもどちにぷれぜんとをとどけました。",
+        "th": "ส่งของขวัญให้เพื่อนแล้ว",
+        "en": "I delivered a present to my friend."
+      },
+      "contextSentence": {
+        "ja": "郵便局から荷物を届けました。",
+        "kana": "ゆうびんきょくからにもつをとどけました。",
+        "th": "ส่งพัสดุจากไปรษณีย์",
+        "en": "I delivered the package from the post office."
+      }
+    },
+    "audioUrl": "とどける",
+    "emoji": "📬",
+    "source": "generated",
+    "wordEn": "deliver",
+    "japaneseEquivalent": "届ける",
+    "examples": [
+      {
+        "ja": "友達にプレゼントを届けました。",
+        "kana": "たもどちにぷれぜんとをとどけました。",
+        "th": "ส่งของขวัญให้เพื่อนแล้ว",
+        "en": "I delivered a present to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "郵便局から荷物を届けました。",
+        "kana": "ゆうびんきょくからにもつをとどけました。",
+        "th": "ส่งพัสดุจากไปรษณีย์",
+        "en": "I delivered the package from the post office.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n4-tsukuru",
+    "jlptLevel": "N4",
+    "kanji": "作る",
+    "kana": "つくる",
+    "romaji": "tsukuru",
+    "meaningTh": "ทำ / ปรุง",
+    "meaningEn": "make / create",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "cooking"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "作る",
+        "kana": "つくる",
+        "th": "ทำ",
+        "en": "make"
+      },
+      "phrase": {
+        "ja": "料理を作る",
+        "kana": "りょうりをつくる",
+        "th": "ทำอาหาร",
+        "en": "make a meal"
+      },
+      "simpleSentence": {
+        "ja": "母が料理を作りました。",
+        "kana": "ははがりょうりをつくりました。",
+        "th": "แม่ทำอาหารแล้ว",
+        "en": "My mother made a meal."
+      },
+      "contextSentence": {
+        "ja": "友達の誕生日にケーキを作りました。",
+        "kana": "たもどちのたんじょうびにけーきをつくりました。",
+        "th": "ทำเค้กวันเกิดให้เพื่อน",
+        "en": "I made a cake for my friend's birthday."
+      }
+    },
+    "audioUrl": "つくる",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "make / create",
+    "japaneseEquivalent": "作る",
+    "examples": [
+      {
+        "ja": "母が料理を作りました。",
+        "kana": "ははがりょうりをつくりました。",
+        "th": "แม่ทำอาหารแล้ว",
+        "en": "My mother made a meal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達の誕生日にケーキを作りました。",
+        "kana": "たもどちのたんじょうびにけーきをつくりました。",
+        "th": "ทำเค้กวันเกิดให้เพื่อน",
+        "en": "I made a cake for my friend's birthday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "作"
+    ]
+  },
+  {
+    "id": "n4-ukeru",
+    "jlptLevel": "N4",
+    "kanji": "受ける",
+    "kana": "うける",
+    "romaji": "ukeru",
+    "meaningTh": "รับ / สอบ",
+    "meaningEn": "receive / undergo / take (a test)",
+    "partOfSpeech": "ichidan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "school",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "受ける",
+        "kana": "うける",
+        "th": "รับ",
+        "en": "receive"
+      },
+      "phrase": {
+        "ja": "試験を受ける",
+        "kana": "しけんをうける",
+        "th": "สอบ",
+        "en": "take a test"
+      },
+      "simpleSentence": {
+        "ja": "日本語の試験を受けました。",
+        "kana": "にほんごのしけんをうけました。",
+        "th": "สอบภาษาญี่ปุ่นแล้ว",
+        "en": "I took a Japanese test."
+      },
+      "contextSentence": {
+        "ja": "日本語の授業を毎日受けています。",
+        "kana": "にほんごのじゅぎょうをまいにちうけています。",
+        "th": "เรียนภาษาญี่ปุ่นทุกวัน",
+        "en": "I take Japanese classes every day."
+      }
+    },
+    "audioUrl": "うける",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "receive / undergo / take (a test)",
+    "japaneseEquivalent": "受ける",
+    "examples": [
+      {
+        "ja": "日本語の試験を受けました。",
+        "kana": "にほんごのしけんをうけました。",
+        "th": "สอบภาษาญี่ปุ่นแล้ว",
+        "en": "I took a Japanese test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の授業を毎日受けています。",
+        "kana": "にほんごのじゅぎょうをまいにちうけています。",
+        "th": "เรียนภาษาญี่ปุ่นทุกวัน",
+        "en": "I take Japanese classes every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "受"
+    ]
+  },
+  {
+    "id": "n4-kotaeru",
+    "jlptLevel": "N4",
+    "kanji": "答える",
+    "kana": "こたえる",
+    "romaji": "kotaeru",
+    "meaningTh": "ตอบ",
+    "meaningEn": "answer",
+    "partOfSpeech": "ichidan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "communication",
+      "school"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "答える",
+        "kana": "こたえる",
+        "th": "ตอบ",
+        "en": "answer"
+      },
+      "phrase": {
+        "ja": "質問に答える",
+        "kana": "しつもんにこたえる",
+        "th": "ตอบคำถาม",
+        "en": "answer a question"
+      },
+      "simpleSentence": {
+        "ja": "先生の質問に答えました。",
+        "kana": "せんせいのしつもんにこたえました。",
+        "th": "ตอบคำถามของครูแล้ว",
+        "en": "I answered the teacher's question."
+      },
+      "contextSentence": {
+        "ja": "授業中に質問に答えました。",
+        "kana": "じゅぎょうちゅうにつつもんにこたえました。",
+        "th": "ตอบคำถามระหว่างคลาส",
+        "en": "I answered a question during class."
+      }
+    },
+    "audioUrl": "こたえる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "answer",
+    "japaneseEquivalent": "答える",
+    "examples": [
+      {
+        "ja": "先生の質問に答えました。",
+        "kana": "せんせいのしつもんにこたえました。",
+        "th": "ตอบคำถามของครูแล้ว",
+        "en": "I answered the teacher's question.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業中に質問に答えました。",
+        "kana": "じゅぎょうちゅうにつつもんにこたえました。",
+        "th": "ตอบคำถามระหว่างคลาส",
+        "en": "I answered a question during class.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "答"
+    ]
+  },
+  {
+    "id": "n4-sugosu",
+    "jlptLevel": "N4",
+    "kanji": "過ごす",
+    "kana": "すごす",
+    "romaji": "sugosu",
+    "meaningTh": "ใช้เวลา",
+    "meaningEn": "spend time",
+    "partOfSpeech": "godan verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "daily",
+      "time"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "過ごす",
+        "kana": "すごす",
+        "th": "ใช้เวลา",
+        "en": "spend time"
+      },
+      "phrase": {
+        "ja": "休日を過ごす",
+        "kana": "きゅうじつをすごす",
+        "th": "ใช้วันหยุด",
+        "en": "spend a day off"
+      },
+      "simpleSentence": {
+        "ja": "友達と休日を過ごしました。",
+        "kana": "たもどちときゅうじつをすごしました。",
+        "th": "ใช้วันหยุดกับเพื่อน",
+        "en": "I spent the day off with my friend."
+      },
+      "contextSentence": {
+        "ja": "天気のいい日に公園で過ごしました。",
+        "kana": "てんきのいいひにこうえんですごしました。",
+        "th": "ใช้เวลาที่สวนสาธารณะในวันที่อากาศดี",
+        "en": "I spent time in the park on a nice day."
+      }
+    },
+    "audioUrl": "すごす",
+    "emoji": "⏳",
+    "source": "generated",
+    "wordEn": "spend time",
+    "japaneseEquivalent": "過ごす",
+    "examples": [
+      {
+        "ja": "友達と休日を過ごしました。",
+        "kana": "たもどちときゅうじつをすごしました。",
+        "th": "ใช้วันหยุดกับเพื่อน",
+        "en": "I spent the day off with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "天気のいい日に公園で過ごしました。",
+        "kana": "てんきのいいひにこうえんですごしました。",
+        "th": "ใช้เวลาที่สวนสาธารณะในวันที่อากาศดี",
+        "en": "I spent time in the park on a nice day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "過"
+    ]
+  }
+]

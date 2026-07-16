@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-food2-ryouri",
+    "jlptLevel": "N3",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryōri",
+    "meaningTh": "อาหาร / การทำอาหาร / จานอาหาร",
+    "meaningEn": "cooking / cuisine / dish",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "food",
+    "tags": ["cooking", "everyday", "culture", "practice"],
+    "hamburger": {
+      "word": {
+        "ja": "料理",
+        "kana": "りょうり",
+        "th": "อาหาร / การทำอาหาร / จานอาหาร",
+        "en": "cooking / cuisine / dish"
+      },
+      "phrase": {
+        "ja": "得意な料理がある",
+        "kana": "とくいなりょうりがある",
+        "th": "มีจานอาหารที่ถนัด",
+        "en": "to have a dish you are good at making"
+      },
+      "simpleSentence": {
+        "ja": "私の得意な料理はカレーです。",
+        "kana": "わたしのとくいなりょうりはカレーです。",
+        "th": "จานที่ฉันถนัดคือแกงกะหรี่",
+        "en": "The dish I am good at making is curry."
+      },
+      "contextSentence": {
+        "ja": "このレストランの料理はとてもおいしいです。",
+        "kana": "このレストランのりょうりはとてもおいしいです。",
+        "th": "อาหารของร้านนี้อร่อยมาก",
+        "en": "The dishes at this restaurant are very delicious."
+      }
+    },
+    "audioUrl": "りょうり",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "cooking / cuisine / dish",
+    "japaneseEquivalent": "料理",
+    "examples": [
+      {
+        "ja": "私の得意な料理はカレーです。",
+        "kana": "わたしのとくいなりょうりはカレーです。",
+        "th": "จานที่ฉันถนัดคือแกงกะหรี่",
+        "en": "The dish I am good at making is curry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランの料理はとてもおいしいです。",
+        "kana": "このレストランのりょうりはとてもおいしいです。",
+        "th": "อาหารของร้านนี้อร่อยมาก",
+        "en": "The dishes at this restaurant are very delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["料", "理"]
+  },
+  {
+    "id": "n3-food2-shokuji",
+    "jlptLevel": "N3",
+    "kanji": "食事",
+    "kana": "しょくじ",
+    "romaji": "shokuji",
+    "meaningTh": "มื้ออาหาร / การรับประทานอาหาร",
+    "meaningEn": "meal",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "food",
+    "tags": ["everyday", "routine", "health", "practice"],
+    "hamburger": {
+      "word": {
+        "ja": "食事",
+        "kana": "しょくじ",
+        "th": "มื้ออาหาร",
+        "en": "meal"
+      },
+      "phrase": {
+        "ja": "規則正しい食事をとる",
+        "kana": "きそくただしいしょくじをとる",
+        "th": "รับประทานอาหารอย่างเป็นเวลา",
+        "en": "to eat meals regularly"
+      },
+      "simpleSentence": {
+        "ja": "毎日規則正しい食事をしています。",
+        "kana": "まいにちきそくただしいしょくじをしています。",
+        "th": "ฉันรับประทานอาหารแบบเป็นเวลาทุกวัน",
+        "en": "I eat regular meals every day."
+      },
+      "contextSentence": {
+        "ja": "きのう友達と食事をしました。",
+        "kana": "きのうともだちとしょくじをしました。",
+        "th": "เมื่อวานฉันกินข้าวกับเพื่อน",
+        "en": "I had a meal with a friend yesterday."
+      }
+    },
+    "audioUrl": "しょくじ",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "meal",
+    "japaneseEquivalent": "食事",
+    "examples": [
+      {
+        "ja": "毎日規則正しい食事をしています。",
+        "kana": "まいにちきそくただしいしょくじをしています。",
+        "th": "ฉันรับประทานอาหารแบบเป็นเวลาทุกวัน",
+        "en": "I eat regular meals every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きのう友達と食事をしました。",
+        "kana": "きのうともだちとしょくじをしました。",
+        "th": "เมื่อวานฉันกินข้าวกับเพื่อน",
+        "en": "I had a meal with a friend yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["食", "事"]
+  },
+  {
+    "id": "n3-food2-aji",
+    "jlptLevel": "N3",
+    "kanji": "味",
+    "kana": "あじ",
+    "romaji": "aji",
+    "meaningTh": "รสชาติ / รส",
+    "meaningEn": "taste / flavor",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["taste", "description", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "味",
+        "kana": "あじ",
+        "th": "รสชาติ / รส",
+        "en": "taste / flavor"
+      },
+      "phrase": {
+        "ja": "味が濃い",
+        "kana": "あじがこい",
+        "th": "รสจัด",
+        "en": "the flavor is strong"
+      },
+      "simpleSentence": {
+        "ja": "この料理は味が濃いです。",
+        "kana": "このりょうりはあじがこいです。",
+        "th": "จานนี้รสจัด",
+        "en": "This dish has a strong flavor."
+      },
+      "contextSentence": {
+        "ja": "このスープは味がうまいです。",
+        "kana": "このスープはあじがうまいです。",
+        "th": "ซุปนี้อร่อยมาก",
+        "en": "This soup tastes delicious."
+      }
+    },
+    "audioUrl": "あじ",
+    "emoji": "👅",
+    "source": "generated",
+    "wordEn": "taste / flavor",
+    "japaneseEquivalent": "味",
+    "examples": [
+      {
+        "ja": "この料理は味が濃いです。",
+        "kana": "このりょうりはあじがこいです。",
+        "th": "จานนี้รสจัด",
+        "en": "This dish has a strong flavor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このスープは味がうまいです。",
+        "kana": "このスープはあじがうまいです。",
+        "th": "ซุปนี้อร่อยมาก",
+        "en": "This soup tastes delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["味"]
+  },
+  {
+    "id": "n3-food2-kaori",
+    "jlptLevel": "N3",
+    "kanji": "香り",
+    "kana": "かおり",
+    "romaji": "kaori",
+    "meaningTh": "กลิ่นหอม / กลิ่น",
+    "meaningEn": "scent / aroma / fragrance",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["senses", "description", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "香り",
+        "kana": "かおり",
+        "th": "กลิ่นหอม",
+        "en": "scent / aroma"
+      },
+      "phrase": {
+        "ja": "香りがいい",
+        "kana": "かおりがいい",
+        "th": "กลิ่นหอมดี",
+        "en": "has a nice fragrance"
+      },
+      "simpleSentence": {
+        "ja": "このコーヒーは香りがいいです。",
+        "kana": "このコーヒーはかおりがいいです。",
+        "th": "กาแฟนี้กลิ่นหอมดี",
+        "en": "This coffee has a nice aroma."
+      },
+      "contextSentence": {
+        "ja": "朝ごはんの香りがとてもいいです。",
+        "kana": "あさごはんのかおりがとてもいいです。",
+        "th": "กลิ่นอาหารเช้าอร่อยมาก",
+        "en": "The smell of breakfast is really nice."
+      }
+    },
+    "audioUrl": "かおり",
+    "emoji": "👃",
+    "source": "generated",
+    "wordEn": "scent / aroma",
+    "japaneseEquivalent": "香り",
+    "examples": [
+      {
+        "ja": "このコーヒーは香りがいいです。",
+        "kana": "このコーヒーはかおりがいいです。",
+        "th": "กาแฟนี้กลิ่นหอมดี",
+        "en": "This coffee has a nice aroma.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝ごはんの香りがとてもいいです。",
+        "kana": "あさごはんのかおりがとてもいいです。",
+        "th": "กลิ่นอาหารเช้าอร่อยมาก",
+        "en": "The smell of breakfast is really nice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["香"]
+  },
+  {
+    "id": "n3-food2-shinsen",
+    "jlptLevel": "N3",
+    "kanji": "新鮮",
+    "kana": "しんせん",
+    "romaji": "shinsen",
+    "meaningTh": "สด / ใหม่ / สดใหม่",
+    "meaningEn": "fresh",
+    "partOfSpeech": "na-adjective",
+    "category": "food",
+    "tags": ["quality", "description", "health"],
+    "hamburger": {
+      "word": {
+        "ja": "新鮮",
+        "kana": "しんせん",
+        "th": "สด / สดใหม่",
+        "en": "fresh"
+      },
+      "phrase": {
+        "ja": "新鮮な魚",
+        "kana": "しんせんなさかな",
+        "th": "ปลาสด",
+        "en": "fresh fish"
+      },
+      "simpleSentence": {
+        "ja": "この魚はとても新鮮です。",
+        "kana": "このさかなはとてもしんせんです。",
+        "th": "ปลานี้สดมาก",
+        "en": "This fish is very fresh."
+      },
+      "contextSentence": {
+        "ja": "あの店の魚はいつも新鮮です。",
+        "kana": "あのみせのさかなはいつもしんせんです。",
+        "th": "ปลาของร้านนั้นสดตลอดเวลา",
+        "en": "The fish at that shop is always fresh."
+      }
+    },
+    "audioUrl": "しんせん",
+    "emoji": "🥬",
+    "source": "generated",
+    "wordEn": "fresh",
+    "japaneseEquivalent": "新鮮",
+    "examples": [
+      {
+        "ja": "この魚はとても新鮮です。",
+        "kana": "このさかなはとてもしんせんです。",
+        "th": "ปลานี้สดมาก",
+        "en": "This fish is very fresh.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの店の魚はいつも新鮮です。",
+        "kana": "あのみせのさかなはいつもしんせんです。",
+        "th": "ปลาของร้านนั้นสดตลอดเวลา",
+        "en": "The fish at that shop is always fresh.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["新", "鮮"]
+  },
+  {
+    "id": "n3-food2-eiyou",
+    "jlptLevel": "N3",
+    "kanji": "栄養",
+    "kana": "えいよう",
+    "romaji": "eiyou",
+    "meaningTh": "สารอาหาร / โภชนาการ",
+    "meaningEn": "nutrition / nourishment",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["health", "science", "body"],
+    "hamburger": {
+      "word": {
+        "ja": "栄養",
+        "kana": "えいよう",
+        "th": "สารอาหาร",
+        "en": "nutrition"
+      },
+      "phrase": {
+        "ja": "栄養がある",
+        "kana": "えいようがある",
+        "th": "มีสารอาหาร",
+        "en": "is nutritious"
+      },
+      "simpleSentence": {
+        "ja": "この野菜は栄養があります。",
+        "kana": "このやさいはえいようがあります。",
+        "th": "ผักนี้มีสารอาหาร",
+        "en": "This vegetable is nutritious."
+      },
+      "contextSentence": {
+        "ja": "毎日、栄養バランスのいい食事をします。",
+        "kana": "まいにち、えいようバランスのいいしょくじをします。",
+        "th": "วัน ๆ หนึ่ง ฉันรับประทานอาหารที่มีสารอาหารสมดุล",
+        "en": "Every day, I eat a nutritionally balanced meal."
+      }
+    },
+    "audioUrl": "えいよう",
+    "emoji": "🥗",
+    "source": "generated",
+    "wordEn": "nutrition",
+    "japaneseEquivalent": "栄養",
+    "examples": [
+      {
+        "ja": "この野菜は栄養があります。",
+        "kana": "このやさいはえいようがあります。",
+        "th": "ผักนี้มีสารอาหาร",
+        "en": "This vegetable is nutritious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、栄養バランスのいい食事をします。",
+        "kana": "まいにち、えいようバランスのいいしょくじをします。",
+        "th": "วัน ๆ หนึ่ง ฉันรับประทานอาหารที่มีสารอาหารสมดุล",
+        "en": "Every day, I eat a nutritionally balanced meal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["栄", "養"]
+  },
+  {
+    "id": "n3-food2-shokuyoku",
+    "jlptLevel": "N3",
+    "kanji": "食欲",
+    "kana": "しょくよく",
+    "romaji": "shokuyoku",
+    "meaningTh": "ความอยากอาหาร / แรงอึก",
+    "meaningEn": "appetite",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["health", "body", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "食欲",
+        "kana": "しょくよく",
+        "th": "ความอยากอาหาร",
+        "en": "appetite"
+      },
+      "phrase": {
+        "ja": "食欲がない",
+        "kana": "しょくよくがない",
+        "th": "ไม่อยากอาหาร",
+        "en": "have no appetite"
+      },
+      "simpleSentence": {
+        "ja": "きょうは食欲がありません。",
+        "kana": "きょうはしょくよくがありません。",
+        "th": "วันนี้ฉันไม่อยากอาหาร",
+        "en": "I have no appetite today."
+      },
+      "contextSentence": {
+        "ja": "おなかがすいて、食欲が出てきました。",
+        "kana": "おなかがすいて、しょくよくがでてきました。",
+        "th": "หิวแล้ว กลับมาอยากอาหาร",
+        "en": "I got hungry and my appetite came back."
+      }
+    },
+    "audioUrl": "しょくよく",
+    "emoji": "😋",
+    "source": "generated",
+    "wordEn": "appetite",
+    "japaneseEquivalent": "食欲",
+    "examples": [
+      {
+        "ja": "きょうは食欲がありません。",
+        "kana": "きょうはしょくよくがありません。",
+        "th": "วันนี้ฉันไม่อยากอาหาร",
+        "en": "I have no appetite today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おなかがすいて、食欲が出てきました。",
+        "kana": "おなかがすいて、しょくよくがでてきました。",
+        "th": "หิวแล้ว กลับมาอยากอาหาร",
+        "en": "I got hungry and my appetite came back.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["食", "欲"]
+  },
+  {
+    "id": "n3-food2-resutoran",
+    "jlptLevel": "N3",
+    "kanji": null,
+    "kana": "レストラン",
+    "romaji": "resutoran",
+    "meaningTh": "ร้านอาหาร / ภัตตาคาร",
+    "meaningEn": "restaurant",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["place", "everyday", "social"],
+    "hamburger": {
+      "word": {
+        "ja": "レストラン",
+        "kana": "レストラン",
+        "th": "ร้านอาหาร",
+        "en": "restaurant"
+      },
+      "phrase": {
+        "ja": "レストランへ行く",
+        "kana": "レストランへいく",
+        "th": "ไปร้านอาหาร",
+        "en": "go to a restaurant"
+      },
+      "simpleSentence": {
+        "ja": "友達とレストランへ行きました。",
+        "kana": "ともだちとレストランへいきました。",
+        "th": "ฉันไปร้านอาหารกับเพื่อน",
+        "en": "I went to a restaurant with a friend."
+      },
+      "contextSentence": {
+        "ja": "このレストランはおいしいので人気があります。",
+        "kana": "このレストランはおいしいのでにんきがあります。",
+        "th": "ร้านนี้อร่อยจึงได้รับความนิยม",
+        "en": "This restaurant is popular because the food is delicious."
+      }
+    },
+    "audioUrl": "レストラン",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "restaurant",
+    "japaneseEquivalent": "レストラン",
+    "examples": [
+      {
+        "ja": "友達とレストランへ行きました。",
+        "kana": "ともだちとレストランへいきました。",
+        "th": "ฉันไปร้านอาหารกับเพื่อน",
+        "en": "I went to a restaurant with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランはおいしいので人気があります。",
+        "kana": "このレストランはおいしいのでにんきがあります。",
+        "th": "ร้านนี้อร่อยจึงได้รับความนิยม",
+        "en": "This restaurant is popular because the food is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-food2-zairyou",
+    "jlptLevel": "N3",
+    "kanji": "材料",
+    "kana": "ざいりょう",
+    "romaji": "zairyō",
+    "meaningTh": "วัตถุดิบ / ส่วนผสม",
+    "meaningEn": "ingredient / material",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["cooking", "shopping", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "材料",
+        "kana": "ざいりょう",
+        "th": "วัตถุดิบ / ส่วนผสม",
+        "en": "ingredient / material"
+      },
+      "phrase": {
+        "ja": "材料を買う",
+        "kana": "ざいりょうをかう",
+        "th": "ซื้อวัตถุดิบ",
+        "en": "buy ingredients"
+      },
+      "simpleSentence": {
+        "ja": "スーパーで材料を買いました。",
+        "kana": "スーパーでざいりょうをかいました。",
+        "th": "ฉันซื้อวัตถุดิบที่ซูเปอร์มาร์เก็ต",
+        "en": "I bought ingredients at the supermarket."
+      },
+      "contextSentence": {
+        "ja": "料理のために材料を用意しました。",
+        "kana": "りょうりのためにざいりょうをよういしました。",
+        "th": "ฉันเตรียมวัตถุดิบสำหรับทำอาหาร",
+        "en": "I prepared ingredients for cooking."
+      }
+    },
+    "audioUrl": "ざいりょう",
+    "emoji": "🥕",
+    "source": "generated",
+    "wordEn": "ingredient / material",
+    "japaneseEquivalent": "材料",
+    "examples": [
+      {
+        "ja": "スーパーで材料を買いました。",
+        "kana": "スーパーでざいりょうをかいました。",
+        "th": "ฉันซื้อวัตถุดิบที่ซูเปอร์มาร์เก็ต",
+        "en": "I bought ingredients at the supermarket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "料理のために材料を用意しました。",
+        "kana": "りょうりのためにざいりょうをよういしました。",
+        "th": "ฉันเตรียมวัตถุดิบสำหรับทำอาหาร",
+        "en": "I prepared ingredients for cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["材", "料"]
+  },
+  {
+    "id": "n3-food2-choumiryou",
+    "jlptLevel": "N3",
+    "kanji": "調味料",
+    "kana": "ちょうみりょう",
+    "romaji": "chōmiryō",
+    "meaningTh": "เครื่องปรุง / เครื่องเทศ",
+    "meaningEn": "seasoning / condiment",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["cooking", "ingredients", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "調味料",
+        "kana": "ちょうみりょう",
+        "th": "เครื่องปรุง",
+        "en": "seasoning"
+      },
+      "phrase": {
+        "ja": "調味料を使う",
+        "kana": "ちょうみりょうをつかう",
+        "th": "ใช้เครื่องปรุง",
+        "en": "use seasoning"
+      },
+      "simpleSentence": {
+        "ja": "料理に調味料を入れます。",
+        "kana": "りょうりにちょうみりょうをいれます。",
+        "th": "ใส่เครื่องปรุงลงในอาหาร",
+        "en": "I add seasoning to the dish."
+      },
+      "contextSentence": {
+        "ja": "この味噌はいい調味料です。",
+        "kana": "このみそはちょうみりょうです。",
+        "th": "มะสสชนิดนี้เป็นเครื่องปรุงที่ดี",
+        "en": "This miso is a good seasoning."
+      }
+    },
+    "audioUrl": "ちょうみりょう",
+    "emoji": "🧂",
+    "source": "generated",
+    "wordEn": "seasoning",
+    "japaneseEquivalent": "調味料",
+    "examples": [
+      {
+        "ja": "料理に調味料を入れます。",
+        "kana": "りょうりにちょうみりょうをいれます。",
+        "th": "ใส่เครื่องปรุงลงในอาหาร",
+        "en": "I add seasoning to the dish.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この味噌はいい調味料です。",
+        "kana": "このみそはちょうみりょうです。",
+        "th": "มะสสชนิดนี้เป็นเครื่องปรุงที่ดี",
+        "en": "This miso is a good seasoning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["調", "味", "料"]
+  },
+  {
+    "id": "n3-food2-shokuryouhin",
+    "jlptLevel": "N3",
+    "kanji": "食料品",
+    "kana": "しょくりょうひん",
+    "romaji": "shokuryōhin",
+    "meaningTh": "สินค้าอาหาร / ของใช้ในครัวเรือน",
+    "meaningEn": "food products / groceries",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["shopping", "everyday", "home"],
+    "hamburger": {
+      "word": {
+        "ja": "食料品",
+        "kana": "しょくりょうひん",
+        "th": "สินค้าอาหาร / ของชำ",
+        "en": "food products / groceries"
+      },
+      "phrase": {
+        "ja": "食料品を買いに行く",
+        "kana": "しょくりょうひんをかいにいく",
+        "th": "ไปซื้อของชำ",
+        "en": "go buy groceries"
+      },
+      "simpleSentence": {
+        "ja": "スーパーで食料品を買いました。",
+        "kana": "スーパーでしょくりょうひんをかいました。",
+        "th": "ฉันซื้อของชำที่ซูเปอร์มาร์เก็ต",
+        "en": "I bought groceries at the supermarket."
+      },
+      "contextSentence": {
+        "ja": "日曜日に週の食料品をまとめて買います。",
+        "kana": "にちようびにしゅうのしょくりょうひんをまとめてかいます。",
+        "th": "วันอาทิตย์ ฉันซื้อของชำสำหรับสัปดาห์หมดทีเดียว",
+        "en": "On Sundays, I buy all the groceries for the week at once."
+      }
+    },
+    "audioUrl": "しょくりょうひん",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "food products / groceries",
+    "japaneseEquivalent": "食料品",
+    "examples": [
+      {
+        "ja": "スーパーで食料品を買いました。",
+        "kana": "スーパーでしょくりょうひんをかいました。",
+        "th": "ฉันซื้อของชำที่ซูเปอร์มาร์เก็ต",
+        "en": "I bought groceries at the supermarket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日に週の食料品をまとめて買います。",
+        "kana": "にちようびにしゅうのしょくりょうひんをまとめてかいます。",
+        "th": "วันอาทิตย์ ฉันซื้อของชำสำหรับสัปดาห์หมดทีเดียว",
+        "en": "On Sundays, I buy all the groceries for the week at once.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["食", "料", "品"]
+  },
+  {
+    "id": "n3-food2-nomimono",
+    "jlptLevel": "N3",
+    "kanji": null,
+    "kana": "のみもの",
+    "romaji": "nomimono",
+    "meaningTh": "เครื่องดื่ม",
+    "meaningEn": "drink / beverage",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["drink", "everyday", "social"],
+    "hamburger": {
+      "word": {
+        "ja": "飲み物",
+        "kana": "のみもの",
+        "th": "เครื่องดื่ม",
+        "en": "drink / beverage"
+      },
+      "phrase": {
+        "ja": "飲み物を注文する",
+        "kana": "のみものをちゅうもんする",
+        "th": "สั่งเครื่องดื่ม",
+        "en": "order a drink"
+      },
+      "simpleSentence": {
+        "ja": "食事の後で飲み物を飲みました。",
+        "kana": "しょくじのあとでのみものをのみました。",
+        "th": "ฉันดื่มเครื่องดื่มหลังอาหาร",
+        "en": "I drank a beverage after the meal."
+      },
+      "contextSentence": {
+        "ja": "暑い日は冷たい飲み物がいちばんです。",
+        "kana": "あついひはつめたいのみものがいちばんです。",
+        "th": "วันที่ร้อน ๆ เครื่องดื่มเย็น ๆ ดีที่สุด",
+        "en": "On hot days, a cold drink is the best."
+      }
+    },
+    "audioUrl": "のみもの",
+    "emoji": "🥤",
+    "source": "generated",
+    "wordEn": "drink / beverage",
+    "japaneseEquivalent": "飲み物",
+    "examples": [
+      {
+        "ja": "食事の後で飲み物を飲みました。",
+        "kana": "しょくじのあとでのみものをのみました。",
+        "th": "ฉันดื่มเครื่องดื่มหลังอาหาร",
+        "en": "I drank a beverage after the meal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "暑い日は冷たい飲み物がいちばんです。",
+        "kana": "あついひはつめたいのみものがいちばんです。",
+        "th": "วันที่ร้อน ๆ เครื่องดื่มเย็น ๆ ดีที่สุด",
+        "en": "On hot days, a cold drink is the best.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["飲"]
+  },
+  {
+    "id": "n3-food2-kissaten",
+    "jlptLevel": "N3",
+    "kanji": "喫茶店",
+    "kana": "きっさてん",
+    "romaji": "kissaten",
+    "meaningTh": "ร้านกาแฟ / ร้านชา",
+    "meaningEn": "café / coffee shop",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["place", "social", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "喫茶店",
+        "kana": "きっさてん",
+        "th": "ร้านกาแฟ",
+        "en": "café / coffee shop"
+      },
+      "phrase": {
+        "ja": "喫茶店で休む",
+        "kana": "きっさてんでやすむ",
+        "th": "นั่งพักที่ร้านกาแฟ",
+        "en": "rest at a café"
+      },
+      "simpleSentence": {
+        "ja": "友達と喫茶店で話しました。",
+        "kana": "ともだちときっさてではなしをしました。",
+        "th": "ฉันคุยกับเพื่อนที่ร้านกาแฟ",
+        "en": "I talked with a friend at a café."
+      },
+      "contextSentence": {
+        "ja": "駅の近くにいい喫茶店があります。",
+        "kana": "えきのちきるにいいきっさてんがあります。",
+        "th": "มีร้านกาแฟดี ๆ อยู่ใกล้สถานีรถไฟ",
+        "en": "There is a nice café near the station."
+      }
+    },
+    "audioUrl": "きっさてん",
+    "emoji": "☕",
+    "source": "generated",
+    "wordEn": "café / coffee shop",
+    "japaneseEquivalent": "喫茶店",
+    "examples": [
+      {
+        "ja": "友達と喫茶店で話しました。",
+        "kana": "ともだちときっさてではなしをしました。",
+        "th": "ฉันคุยกับเพื่อนที่ร้านกาแฟ",
+        "en": "I talked with a friend at a café.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅の近くにいい喫茶店があります。",
+        "kana": "えきのちきるにいいきっさてんがあります。",
+        "th": "มีร้านกาแฟดี ๆ อยู่ใกล้สถานีรถไฟ",
+        "en": "There is a nice café near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["喫", "茶", "店"]
+  },
+  {
+    "id": "n3-food2-washoku",
+    "jlptLevel": "N3",
+    "kanji": "和食",
+    "kana": "わしょく",
+    "romaji": "washoku",
+    "meaningTh": "อาหารญี่ปุ่น",
+    "meaningEn": "Japanese cuisine",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["culture", "favorite", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "和食",
+        "kana": "わしょく",
+        "th": "อาหารญี่ปุ่น",
+        "en": "Japanese cuisine"
+      },
+      "phrase": {
+        "ja": "和食が好きだ",
+        "kana": "わしょくがすきだ",
+        "th": "ชอบอาหารญี่ปุ่น",
+        "en": "like Japanese food"
+      },
+      "simpleSentence": {
+        "ja": "私は和食が好きです。",
+        "kana": "わたしはわしょくがすきです。",
+        "th": "ฉันชอบอาหารญี่ปุ่น",
+        "en": "I like Japanese cuisine."
+      },
+      "contextSentence": {
+        "ja": "日本の和食はおいしいです。",
+        "kana": "にほんのわしょくはおいしいです。",
+        "th": "อาหารญี่ปุ่นของญี่ปุ่นอร่อย",
+        "en": "Japanese cuisine in Japan is delicious."
+      }
+    },
+    "audioUrl": "わしょく",
+    "emoji": "🍱",
+    "source": "generated",
+    "wordEn": "Japanese cuisine",
+    "japaneseEquivalent": "和食",
+    "examples": [
+      {
+        "ja": "私は和食が好きです。",
+        "kana": "わたしはわしょくがすきです。",
+        "th": "ฉันชอบอาหารญี่ปุ่น",
+        "en": "I like Japanese cuisine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本の和食はおいしいです。",
+        "kana": "にほんのわしょくはおいしいです。",
+        "th": "อาหารญี่ปุ่นของญี่ปุ่นอร่อย",
+        "en": "Japanese cuisine in Japan is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["和", "食"]
+  },
+  {
+    "id": "n3-food2-youwshoku",
+    "jlptLevel": "N3",
+    "kanji": "洋食",
+    "kana": "ようしょく",
+    "romaji": "yōshoku",
+    "meaningTh": "อาหารตะวันตก",
+    "meaningEn": "Western cuisine",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["culture", "favorite", "everyday"],
+    "hamburger": {
+      "word": {
+        "ja": "洋食",
+        "kana": "ようしょく",
+        "th": "อาหารตะวันตก",
+        "en": "Western cuisine"
+      },
+      "phrase": {
+        "ja": "洋食を食べる",
+        "kana": "ようしょくをたべる",
+        "th": "กินอาหารตะวันตก",
+        "en": "eat Western food"
+      },
+      "simpleSentence": {
+        "ja": "きょう晩、洋食を食べます。",
+        "kana": "きょうばん、ようしょくをたべます。",
+        "th": "เย็นนี้จะกินอาหารตะวันตก",
+        "en": "Tonight I will eat Western food."
+      },
+      "contextSentence": {
+        "ja": "この町は洋食のレストランが多いです。",
+        "kana": "このまちはようしょくのレストランがおおいです。",
+        "th": "เมืองนี้มีร้านอาหารตะวันตกเยอะ",
+        "en": "This town has many Western restaurants."
+      }
+    },
+    "audioUrl": "ようしょく",
+    "emoji": "🍝",
+    "source": "generated",
+    "wordEn": "Western cuisine",
+    "japaneseEquivalent": "洋食",
+    "examples": [
+      {
+        "ja": "きょう晩、洋食を食べます。",
+        "kana": "きょうばん、ようしょくをたべます。",
+        "th": "เย็นนี้จะกินอาหารตะวันตก",
+        "en": "Tonight I will eat Western food.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この町は洋食のレストランが多いです。",
+        "kana": "このまちはようしょくのレストランがおおいです。",
+        "th": "เมืองนี้มีร้านอาหารตะวันตกเยอะ",
+        "en": "This town has many Western restaurants.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["洋", "食"]
+  }
+]

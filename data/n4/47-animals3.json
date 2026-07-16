@@ -1,0 +1,821 @@
+[
+  {
+    "id": "n4-saru",
+    "jlptLevel": "N4",
+    "kanji": "猿",
+    "kana": "さる",
+    "romaji": "saru",
+    "meaningTh": "ลิง",
+    "meaningEn": "monkey",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "猿",
+        "kana": "さる",
+        "th": "ลิง",
+        "en": "monkey"
+      },
+      "phrase": {
+        "ja": "猿が木に登る",
+        "kana": "さるがきにのぼる",
+        "th": "ลิงปีนต้นไม้",
+        "en": "a monkey climbs a tree"
+      },
+      "simpleSentence": {
+        "ja": "動物園で猿を見ました。",
+        "kana": "どうぶつえんでさるをみました。",
+        "th": "ฉันเห็นลิงที่สวนสัตว์",
+        "en": "I saw a monkey at the zoo."
+      },
+      "contextSentence": {
+        "ja": "猿が木から木へと飛んでいて、とてもかわいかったです。",
+        "kana": "さるがきからきへととんでいて、とてもかわいかったです。",
+        "th": "ลิงกระโดดจากต้นไม้นึงไปอีกต้น น่ารักมาก",
+        "en": "The monkey was jumping from tree to tree, and it was very cute."
+      }
+    },
+    "audioUrl": "さる",
+    "emoji": "🐵",
+    "source": "generated",
+    "wordEn": "monkey",
+    "japaneseEquivalent": "猿",
+    "examples": [
+      {
+        "ja": "動物園で猿を見ました。",
+        "kana": "どうぶつえんでさるをみました。",
+        "th": "ฉันเห็นลิงที่สวนสัตว์",
+        "en": "I saw a monkey at the zoo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "猿が木から木へと飛んでいて、とてもかわいかったです。",
+        "kana": "さるがきからきへととんでいて、とてもかわいかったです。",
+        "th": "ลิงกระโดดจากต้นไม้นึงไปอีกต้น น่ารักมาก",
+        "en": "The monkey was jumping from tree to tree, and it was very cute.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "猿"
+    ]
+  },
+  {
+    "id": "n4-kuma",
+    "jlptLevel": "N4",
+    "kanji": "熊",
+    "kana": "くま",
+    "romaji": "kuma",
+    "meaningTh": "หมี",
+    "meaningEn": "bear",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "熊",
+        "kana": "くま",
+        "th": "หมี",
+        "en": "bear"
+      },
+      "phrase": {
+        "ja": "熊が森にいる",
+        "kana": "くまがもりにいる",
+        "th": "หมีอยู่ในป่า",
+        "en": "a bear is in the forest"
+      },
+      "simpleSentence": {
+        "ja": "北海道に熊がいるそうです。",
+        "kana": "ほっかいどうにくまがいるそうです。",
+        "th": "ได้ยินมาว่าในฮอกไกโดมีหมี",
+        "en": "I heard there are bears in Hokkaido."
+      },
+      "contextSentence": {
+        "ja": "山で熊に出会ったら、静かに離れてください。",
+        "kana": "やまでくまにあったら、しずかにはなれてください。",
+        "th": "ถ้าเจอหมีในภูเขา ให้เดินออกไปอย่างเงียบๆ",
+        "en": "If you encounter a bear in the mountains, quietly walk away."
+      }
+    },
+    "audioUrl": "くま",
+    "emoji": "🐻",
+    "source": "generated",
+    "wordEn": "bear",
+    "japaneseEquivalent": "熊",
+    "examples": [
+      {
+        "ja": "北海道に熊がいるそうです。",
+        "kana": "ほっかいどうにくまがいるそうです。",
+        "th": "ได้ยินมาว่าในฮอกไกโดมีหมี",
+        "en": "I heard there are bears in Hokkaido.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "山で熊に出会ったら、静かに離れてください。",
+        "kana": "やまでくまにあったら、しずかにはなれてください。",
+        "th": "ถ้าเจอหมีในภูเขา ให้เดินออกไปอย่างเงียบๆ",
+        "en": "If you encounter a bear in the mountains, quietly walk away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "熊"
+    ]
+  },
+  {
+    "id": "n4-tora",
+    "jlptLevel": "N4",
+    "kanji": "虎",
+    "kana": "とら",
+    "romaji": "tora",
+    "meaningTh": "เสือ",
+    "meaningEn": "tiger",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "虎",
+        "kana": "とら",
+        "th": "เสือ",
+        "en": "tiger"
+      },
+      "phrase": {
+        "ja": "虎が吼える",
+        "kana": "とらがほえる",
+        "th": "เสือคำราม",
+        "en": "a tiger roars"
+      },
+      "simpleSentence": {
+        "ja": "虎は強くてかっこいい動物です。",
+        "kana": "とらはつよくてかっこいいどうぶつです。",
+        "th": "เสือเป็นสัตว์ที่แข็งแรงและเท่",
+        "en": "Tigers are strong and cool animals."
+      },
+      "contextSentence": {
+        "ja": "虎は黄色と黒のしま模様が特徴です。",
+        "kana": "とらはきいろとくろのしまもようがとくちょうです。",
+        "th": "เสือมีลายสีเหลืองและดำเป็นเอกลักษณ์",
+        "en": "Tigers are characterized by their yellow and black stripes."
+      }
+    },
+    "audioUrl": "とら",
+    "emoji": "🐯",
+    "source": "generated",
+    "wordEn": "tiger",
+    "japaneseEquivalent": "虎",
+    "examples": [
+      {
+        "ja": "虎は強くてかっこいい動物です。",
+        "kana": "とらはつよくてかっこいいどうぶつです。",
+        "th": "เสือเป็นสัตว์ที่แข็งแรงและเท่",
+        "en": "Tigers are strong and cool animals.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "虎は黄色と黒のしま模様が特徴です。",
+        "kana": "とらはきいろとくろのしまもようがとくちょうです。",
+        "th": "เสือมีลายสีเหลืองและดำเป็นเอกลักษณ์",
+        "en": "Tigers are characterized by their yellow and black stripes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "虎"
+    ]
+  },
+  {
+    "id": "n4-zou",
+    "jlptLevel": "N4",
+    "kanji": "象",
+    "kana": "ぞう",
+    "romaji": "zou",
+    "meaningTh": "ช้าง",
+    "meaningEn": "elephant",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "象",
+        "kana": "ぞう",
+        "th": "ช้าง",
+        "en": "elephant"
+      },
+      "phrase": {
+        "ja": "象が鼻を振る",
+        "kana": "ぞうがはなをふる",
+        "th": "ช้างส่ายงู",
+        "en": "an elephant swings its trunk"
+      },
+      "simpleSentence": {
+        "ja": "象は鼻が長いです。",
+        "kana": "ぞうははながながいです。",
+        "th": "ช้างมีจงูยาว",
+        "en": "Elephants have long trunks."
+      },
+      "contextSentence": {
+        "ja": "象は陸上で一番大きい動物です。",
+        "kana": "ぞうはりくじょうでいちばんおおきいどうぶつです。",
+        "th": "ช้างเป็นสัตว์ที่ใหญ่ที่สุดบนบก",
+        "en": "Elephants are the largest animals on land."
+      }
+    },
+    "audioUrl": "ぞう",
+    "emoji": "🐘",
+    "source": "generated",
+    "wordEn": "elephant",
+    "japaneseEquivalent": "象",
+    "examples": [
+      {
+        "ja": "象は鼻が長いです。",
+        "kana": "ぞうははながながいです。",
+        "th": "ช้างมีจงูยาว",
+        "en": "Elephants have long trunks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "象は陸上で一番大きい動物です。",
+        "kana": "ぞうはりくじょうでいちばんおおきいどうぶつです。",
+        "th": "ช้างเป็นสัตว์ที่ใหญ่ที่สุดบนบก",
+        "en": "Elephants are the largest animals on land.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "象"
+    ]
+  },
+  {
+    "id": "n4-kirin",
+    "jlptLevel": "N4",
+    "kanji": "麒麟",
+    "kana": "きりん",
+    "romaji": "kirin",
+    "meaningTh": "ยีราฟ",
+    "meaningEn": "giraffe",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "麒麟",
+        "kana": "きりん",
+        "th": "ยีราฟ",
+        "en": "giraffe"
+      },
+      "phrase": {
+        "ja": "麒麟が高い木の葉を食べる",
+        "kana": "きりんがたかいきのはをたべる",
+        "th": "ยีราฟกินใบไม้บนต้นไม้สูง",
+        "en": "a giraffe eats leaves from tall trees"
+      },
+      "simpleSentence": {
+        "ja": "麒麟は首がとても長いです。",
+        "kana": "きりんはくびがとてもながいです。",
+        "th": "ยีราฟมีคอที่ยาวมาก",
+        "en": "Giraffes have very long necks."
+      },
+      "contextSentence": {
+        "ja": "麒麟は首が長いので、高いところの葉を食べられます。",
+        "kana": "きりんはくびがながいので、たかいところのはをたべられます。",
+        "th": "เพราะคอยาว ยีราฟจึงกินใบไม้บนต้นไม้สูงได้",
+        "en": "Because of their long necks, giraffes can eat leaves from high places."
+      }
+    },
+    "audioUrl": "きりん",
+    "emoji": "🦒",
+    "source": "generated",
+    "wordEn": "giraffe",
+    "japaneseEquivalent": "麒麟",
+    "examples": [
+      {
+        "ja": "麒麟は首がとても長いです。",
+        "kana": "きりんはくびがとてもながいです。",
+        "th": "ยีราฟมีคอที่ยาวมาก",
+        "en": "Giraffes have very long necks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "麒麟は首が長いので、高いところの葉を食べられます。",
+        "kana": "きりんはくびがながいので、たかいところのはをたべられます。",
+        "th": "เพราะคอยาว ยีราฟจึงกินใบไม้บนต้นไม้สูงได้",
+        "en": "Because of their long necks, giraffes can eat leaves from high places.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "麒",
+      "麟"
+    ]
+  },
+  {
+    "id": "n4-kaba",
+    "jlptLevel": "N4",
+    "kanji": "河馬",
+    "kana": "かば",
+    "romaji": "kaba",
+    "meaningTh": "ฮิปโป",
+    "meaningEn": "hippo",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "河馬",
+        "kana": "かば",
+        "th": "ฮิปโป",
+        "en": "hippo"
+      },
+      "phrase": {
+        "ja": "河馬が水に浸かる",
+        "kana": "かばがみずにつかる",
+        "th": "ฮิปโปจุ่มน้ำ",
+        "en": "a hippo soaks in water"
+      },
+      "simpleSentence": {
+        "ja": "河馬は水の中で過ごすことが好きです。",
+        "kana": "かばはみずのなかですごすことがすきです。",
+        "th": "ฮิปโปชอบใช้เวลาอยู่ในน้ำ",
+        "en": "Hippos like to spend time in the water."
+      },
+      "contextSentence": {
+        "ja": "河馬は体が大きくて、水の中で歩くことができます。",
+        "kana": "かばはからだがおおきくて、みずのなかをあるくことができます。",
+        "th": "ฮิปโปมีตัวใหญ่และสามารถเดินใต้น้ำได้",
+        "en": "Hippos are large and can walk underwater."
+      }
+    },
+    "audioUrl": "かば",
+    "emoji": "🦛",
+    "source": "generated",
+    "wordEn": "hippo",
+    "japaneseEquivalent": "河馬",
+    "examples": [
+      {
+        "ja": "河馬は水の中で過ごすことが好きです。",
+        "kana": "かばはみずのなかですごすことがすきです。",
+        "th": "ฮิปโปชอบใช้เวลาอยู่ในน้ำ",
+        "en": "Hippos like to spend time in the water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "河馬は体が大きくて、水の中で歩くことができます。",
+        "kana": "かばはからだがおおきくて、みずのなかをあるくことができます。",
+        "th": "ฮิปโปมีตัวใหญ่และสามารถเดินใต้น้ำได้",
+        "en": "Hippos are large and can walk underwater.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "河",
+      "馬"
+    ]
+  },
+  {
+    "id": "n4-shika",
+    "jlptLevel": "N4",
+    "kanji": "鹿",
+    "kana": "しか",
+    "romaji": "shika",
+    "meaningTh": "กวาง",
+    "meaningEn": "deer",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鹿",
+        "kana": "しか",
+        "th": "กวาง",
+        "en": "deer"
+      },
+      "phrase": {
+        "ja": "鹿が森を走る",
+        "kana": "しかがもりをはしる",
+        "th": "กวางวิ่งในป่า",
+        "en": "a deer runs in the forest"
+      },
+      "simpleSentence": {
+        "ja": "奈良には鹿がたくさんいます。",
+        "kana": "ならにはしかがたくさんいます。",
+        "th": "ที่นาร่ามีกวางเยอะ",
+        "en": "There are many deer in Nara."
+      },
+      "contextSentence": {
+        "ja": "奈良の鹿は人に慣れています。",
+        "kana": "ならのしかはひとになれています。",
+        "th": "กวางที่นาร่าคุ้นเคยกับคน",
+        "en": "The deer in Nara are used to people."
+      }
+    },
+    "audioUrl": "しか",
+    "emoji": "🦌",
+    "source": "generated",
+    "wordEn": "deer",
+    "japaneseEquivalent": "鹿",
+    "examples": [
+      {
+        "ja": "奈良には鹿がたくさんいます。",
+        "kana": "ならにはしかがたくさんいます。",
+        "th": "ที่นาร่ามีกวางเยอะ",
+        "en": "There are many deer in Nara.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "奈良の鹿は人に慣れています。",
+        "kana": "ならのしかはひとになれています。",
+        "th": "กวางที่นาร่าคุ้นเคยกับคน",
+        "en": "The deer in Nara are used to people.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鹿"
+    ]
+  },
+  {
+    "id": "n4-ookami",
+    "jlptLevel": "N4",
+    "kanji": "狼",
+    "kana": "おおかみ",
+    "romaji": "ookami",
+    "meaningTh": "หมาป่า",
+    "meaningEn": "wolf",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "狼",
+        "kana": "おおかみ",
+        "th": "หมาป่า",
+        "en": "wolf"
+      },
+      "phrase": {
+        "ja": "狼が遠くで吠える",
+        "kana": "おおかみがとおくでほえる",
+        "th": "หมาป่าเห่าอยู่ไกลๆ",
+        "en": "a wolf howls in the distance"
+      },
+      "simpleSentence": {
+        "ja": "狼は群れで暮らします。",
+        "kana": "おおかみはむれでくらします。",
+        "th": "หมาป่าอาศัยเป็นฝูง",
+        "en": "Wolves live in packs."
+      },
+      "contextSentence": {
+        "ja": "狼は遠くで月に向かって吠えていました。",
+        "kana": "おおかみはとおくでつきにむかってほえていました。",
+        "th": "หมาป่าเห่าไปทางดวงจันทร์อยู่ไกลๆ",
+        "en": "The wolf was howling at the moon in the distance."
+      }
+    },
+    "audioUrl": "おおかみ",
+    "emoji": "🐺",
+    "source": "generated",
+    "wordEn": "wolf",
+    "japaneseEquivalent": "狼",
+    "examples": [
+      {
+        "ja": "狼は群れで暮らします。",
+        "kana": "おおかみはむれでくらします。",
+        "th": "หมาป่าอาศัยเป็นฝูง",
+        "en": "Wolves live in packs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "狼は遠くで月に向かって吠えていました。",
+        "kana": "おおかみはとおくでつきにむかってほえていました。",
+        "th": "หมาป่าเห่าไปทางดวงจันทร์อยู่ไกลๆ",
+        "en": "The wolf was howling at the moon in the distance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "狼"
+    ]
+  },
+  {
+    "id": "n4-kitsune",
+    "jlptLevel": "N4",
+    "kanji": "狐",
+    "kana": "きつね",
+    "romaji": "kitsune",
+    "meaningTh": "จิ้งจอก",
+    "meaningEn": "fox",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "狐",
+        "kana": "きつね",
+        "th": "จิ้งจอก",
+        "en": "fox"
+      },
+      "phrase": {
+        "ja": "狐が畑に現れる",
+        "kana": "きつねがはたけにあらわれる",
+        "th": "จิ้งจอกปรากฏตัวในไร่",
+        "en": "a fox appears in the field"
+      },
+      "simpleSentence": {
+        "ja": "狐はきれいな動物です。",
+        "kana": "きつねはきれいなどうぶつです。",
+        "th": "จิ้งจอกเป็นสัตว์ที่สวยงาม",
+        "en": "Foxes are beautiful animals."
+      },
+      "contextSentence": {
+        "ja": "狐は夜に現れることがあります。",
+        "kana": "きつねはよるにあらわれることがあります。",
+        "th": "บางครั้งจิ้งจอกจะปรากฏตัวในเวลากลางคืน",
+        "en": "Foxes sometimes appear at night."
+      }
+    },
+    "audioUrl": "きつね",
+    "emoji": "🦊",
+    "source": "generated",
+    "wordEn": "fox",
+    "japaneseEquivalent": "狐",
+    "examples": [
+      {
+        "ja": "狐はきれいな動物です。",
+        "kana": "きつねはきれいなどうぶつです。",
+        "th": "จิ้งจอกเป็นสัตว์ที่สวยงาม",
+        "en": "Foxes are beautiful animals.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "狐は夜に現れることがあります。",
+        "kana": "きつねはよるにあらわれることがあります。",
+        "th": "บางครั้งจิ้งจอกจะปรากฏตัวในเวลากลางคืน",
+        "en": "Foxes sometimes appear at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "狐"
+    ]
+  },
+  {
+    "id": "n4-risu",
+    "jlptLevel": "N4",
+    "kanji": "鼯鼠",
+    "kana": "りす",
+    "romaji": "risu",
+    "meaningTh": "กระรอก",
+    "meaningEn": "squirrel",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鼯鼠",
+        "kana": "りす",
+        "th": "กระรอก",
+        "en": "squirrel"
+      },
+      "phrase": {
+        "ja": "鼯鼠が木の実を集める",
+        "kana": "りすがきのみをあつめる",
+        "th": "กระรอกเก็บเมล็ดไม้",
+        "en": "a squirrel collects nuts"
+      },
+      "simpleSentence": {
+        "ja": "鼯鼠は小さい動物です。",
+        "kana": "りすはちいさいどうぶつです。",
+        "th": "กระรอกเป็นสัตว์ตัวเล็ก",
+        "en": "Squirrels are small animals."
+      },
+      "contextSentence": {
+        "ja": "鼯鼠は木の実をほおばって逃げました。",
+        "kana": "りすはきのみをほおばってにげました。",
+        "th": "กระรอกอุ้มเมล็ดไม้ไว้ในแก้มแล้วหนีไป",
+        "en": "The squirrel stuffed nuts in its cheeks and ran away."
+      }
+    },
+    "audioUrl": "りす",
+    "emoji": "🐿️",
+    "source": "generated",
+    "wordEn": "squirrel",
+    "japaneseEquivalent": "鼯鼠",
+    "examples": [
+      {
+        "ja": "鼯鼠は小さい動物です。",
+        "kana": "りすはちいさいどうぶつです。",
+        "th": "กระรอกเป็นสัตว์ตัวเล็ก",
+        "en": "Squirrels are small animals.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "鼯鼠は木の実をほおばって逃げました。",
+        "kana": "りすはきのみをほおばってにげました。",
+        "th": "กระรอกอุ้มเมล็ดไม้ไว้ในแก้มแล้วหนีไป",
+        "en": "The squirrel stuffed nuts in its cheeks and ran away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼯",
+      "鼠"
+    ]
+  },
+  {
+    "id": "n4-kaeru",
+    "jlptLevel": "N4",
+    "kanji": "蛙",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "กบ",
+    "meaningEn": "frog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蛙",
+        "kana": "かえる",
+        "th": "กบ",
+        "en": "frog"
+      },
+      "phrase": {
+        "ja": "蛙が池で鳴く",
+        "kana": "かえるがいけでなく",
+        "th": "กบร้องในสระ",
+        "en": "a frog croaks in the pond"
+      },
+      "simpleSentence": {
+        "ja": "蛙は水辺に住んでいます。",
+        "kana": "かえるはみずべにすんでいます。",
+        "th": "กบอาศัยอยู่ริมน้ำ",
+        "en": "Frogs live near water."
+      },
+      "contextSentence": {
+        "ja": "雨の日は蛙がたくさん鳴きます。",
+        "kana": "あめのひはかえるがたくさんなきます。",
+        "th": "วันที่ฝนตก กบจะร้องเยอะ",
+        "en": "On rainy days, frogs croak a lot."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🐸",
+    "source": "generated",
+    "wordEn": "frog",
+    "japaneseEquivalent": "蛙",
+    "examples": [
+      {
+        "ja": "蛙は水辺に住んでいます。",
+        "kana": "かえるはみずべにすんでいます。",
+        "th": "กบอาศัยอยู่ริมน้ำ",
+        "en": "Frogs live near water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日は蛙がたくさん鳴きます。",
+        "kana": "あめのひはかえるがたくさんなきます。",
+        "th": "วันที่ฝนตก กบจะร้องเยอะ",
+        "en": "On rainy days, frogs croak a lot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蛙"
+    ]
+  },
+  {
+    "id": "n4-hebi",
+    "jlptLevel": "N4",
+    "kanji": "蛇",
+    "kana": "へび",
+    "romaji": "hebi",
+    "meaningTh": "งู",
+    "meaningEn": "snake",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "wildlife",
+      "n4"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蛇",
+        "kana": "へび",
+        "th": "งู",
+        "en": "snake"
+      },
+      "phrase": {
+        "ja": "蛇が草の上を這う",
+        "kana": "へびがくさのうえをはう",
+        "th": "งูคลานบนหญ้า",
+        "en": "a snake crawls on the grass"
+      },
+      "simpleSentence": {
+        "ja": "蛇は長い体をしています。",
+        "kana": "へびはながいからだをしています。",
+        "th": "งูมีตัวยาว",
+        "en": "Snakes have long bodies."
+      },
+      "contextSentence": {
+        "ja": "蛇は脱皮して成長します。",
+        "kana": "へびはだひしてせいちょうします。",
+        "th": "งูลอกคราบเพื่อเติบโต",
+        "en": "Snakes shed their skin to grow."
+      }
+    },
+    "audioUrl": "へび",
+    "emoji": "🐍",
+    "source": "generated",
+    "wordEn": "snake",
+    "japaneseEquivalent": "蛇",
+    "examples": [
+      {
+        "ja": "蛇は長い体をしています。",
+        "kana": "へびはながいからだをしています。",
+        "th": "งูมีตัวยาว",
+        "en": "Snakes have long bodies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "蛇は脱皮して成長します。",
+        "kana": "へびはだひしてせいちょうします。",
+        "th": "งูลอกคราบเพื่อเติบโต",
+        "en": "Snakes shed their skin to grow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蛇"
+    ]
+  }
+]

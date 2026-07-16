@@ -1,0 +1,572 @@
+[
+  {
+    "id": "n3-weather2-01-tenki",
+    "jlptLevel": "N3",
+    "kanji": "天気",
+    "kana": "てんき",
+    "romaji": "tenki",
+    "meaningTh": "อากาศ",
+    "meaningEn": "weather",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "everyday", "forecast"],
+    "hamburger": {
+      "word": {
+        "ja": "天気",
+        "kana": "てんき",
+        "th": "อากาศ",
+        "en": "weather"
+      },
+      "phrase": {
+        "ja": "天気がいい",
+        "kana": "てんきがいい",
+        "th": "อากาศดี",
+        "en": "the weather is nice"
+      },
+      "simpleSentence": {
+        "ja": "今日は天気がいいです。",
+        "kana": "きょうはてんきがいいです。",
+        "th": "วันนี้อากาศดี",
+        "en": "The weather is nice today."
+      },
+      "contextSentence": {
+        "ja": "明日の天気は雨だそうです。",
+        "kana": "あしたのてんきはあめだそうです。",
+        "th": "ดูเหมือนพรุ่งนี้อากาศจะฝนตก",
+        "en": "I heard the weather will be rainy tomorrow."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-02-kikou",
+    "jlptLevel": "N3",
+    "kanji": "気候",
+    "kana": "きこう",
+    "romaji": "kikou",
+    "meaningTh": "ภูมิอากาศ",
+    "meaningEn": "climate",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "climate", "geography"],
+    "hamburger": {
+      "word": {
+        "ja": "気候",
+        "kana": "きこう",
+        "th": "ภูมิอากาศ",
+        "en": "climate"
+      },
+      "phrase": {
+        "ja": "温暖な気候",
+        "kana": "おんだんなきこう",
+        "th": "ภูมิอากาศอบอุ่น",
+        "en": "warm climate"
+      },
+      "simpleSentence": {
+        "ja": "日本は温暖な気候です。",
+        "kana": "にほんはおんだんなきこうです。",
+        "th": "ญี่ปุ่นมีภูมิอากาศอบอุ่น",
+        "en": "Japan has a warm climate."
+      },
+      "contextSentence": {
+        "ja": "この地域は気候が穏やかで住みやすいです。",
+        "kana": "このちいきはきこうがおだやかですみやすいです。",
+        "th": "ภูมิภาคนี้มีภูมิอากาศสงบและอยู่สบาย",
+        "en": "This region has a mild climate and is easy to live in."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-03-ondo",
+    "jlptLevel": "N3",
+    "kanji": "温度",
+    "kana": "おんど",
+    "romaji": "ondo",
+    "meaningTh": "อุณหภูมิ",
+    "meaningEn": "temperature",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "science", "measurement"],
+    "hamburger": {
+      "word": {
+        "ja": "温度",
+        "kana": "おんど",
+        "th": "อุณหภูมิ",
+        "en": "temperature"
+      },
+      "phrase": {
+        "ja": "温度が上がる",
+        "kana": "おんどがあがる",
+        "th": "อุณหภูมิสูงขึ้น",
+        "en": "temperature rises"
+      },
+      "simpleSentence": {
+        "ja": "今日の温度は三十度です。",
+        "kana": "きょうのおんどはさんじゅうどです。",
+        "th": "วันนี้อุณหภูมิสามสิบองศา",
+        "en": "Today's temperature is 30 degrees."
+      },
+      "contextSentence": {
+        "ja": "エアコンの温度を下げました。",
+        "kana": "えあこのおんどをさげました。",
+        "th": "ฉันลดอุณหภูมิแอร์ลง",
+        "en": "I lowered the air conditioner temperature."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-04-shitsudo",
+    "jlptLevel": "N3",
+    "kanji": "湿度",
+    "kana": "しつど",
+    "romaji": "shitsudo",
+    "meaningTh": "ความชื้น",
+    "meaningEn": "humidity",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "measurement", "summer"],
+    "hamburger": {
+      "word": {
+        "ja": "湿度",
+        "kana": "しつど",
+        "th": "ความชื้น",
+        "en": "humidity"
+      },
+      "phrase": {
+        "ja": "湿度が高い",
+        "kana": "しつどがたかい",
+        "th": "ความชื้นสูง",
+        "en": "humidity is high"
+      },
+      "simpleSentence": {
+        "ja": "夏は湿度が高いです。",
+        "kana": "なつはしつどがたかいです。",
+        "th": "ฤดูร้อนความชื้นสูง",
+        "en": "Humidity is high in summer."
+      },
+      "contextSentence": {
+        "ja": "日本の夏は温度も湿度も高いです。",
+        "kana": "にほんのなつはおんどもしつどもたかいです。",
+        "th": "ฤดูร้อนของญี่ปุ่นทั้งอุณหภูมิและความชื้นสูง",
+        "en": "In Japanese summer, both temperature and humidity are high."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-05-fuusoku",
+    "jlptLevel": "N3",
+    "kanji": "風速",
+    "kana": "ふうそく",
+    "romaji": "fuusoku",
+    "meaningTh": "ความเร็วลม",
+    "meaningEn": "wind speed",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "measurement", "wind"],
+    "hamburger": {
+      "word": {
+        "ja": "風速",
+        "kana": "ふうそく",
+        "th": "ความเร็วลม",
+        "en": "wind speed"
+      },
+      "phrase": {
+        "ja": "風速を測る",
+        "kana": "ふうそくをはかる",
+        "th": "วัดความเร็วลม",
+        "en": "measure wind speed"
+      },
+      "simpleSentence": {
+        "ja": "風速は毎秒十メートルです。",
+        "kana": "ふうそくはまいびょうじゅうめーとるです。",
+        "th": "ความเร็วลมเป็นสิบเมตรต่อวินาที",
+        "en": "The wind speed is 10 meters per second."
+      },
+      "contextSentence": {
+        "ja": "台風の風速はとても速いです。",
+        "kana": "たいふうのふうそくはとてもはやいです。",
+        "th": "ความเร็วลมของไต้ฟู่เร็วมาก",
+        "en": "The wind speed of a typhoon is very fast."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-06-kousuiryou",
+    "jlptLevel": "N3",
+    "kanji": "降水量",
+    "kana": "こうすいりょう",
+    "romaji": "kousuiryou",
+    "meaningTh": "ปริมาณน้ำฝน",
+    "meaningEn": "precipitation",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "measurement", "rain"],
+    "hamburger": {
+      "word": {
+        "ja": "降水量",
+        "kana": "こうすいりょう",
+        "th": "ปริมาณน้ำฝน",
+        "en": "precipitation"
+      },
+      "phrase": {
+        "ja": "降水量が多い",
+        "kana": "こうすいりょうがおおい",
+        "th": "ปริมาณน้ำฝนมาก",
+        "en": "precipitation is high"
+      },
+      "simpleSentence": {
+        "ja": "今年は降水量が多いです。",
+        "kana": "ことしはこうすいりょうがおおいです。",
+        "th": "ปีนี้ปริมาณน้ำฝนมาก",
+        "en": "There is a lot of precipitation this year."
+      },
+      "contextSentence": {
+        "ja": "六月は降水量が増えます。",
+        "kana": "ろくがつはこうすいりょうがふえます。",
+        "th": "เดือนหกปริมาณน้ำฝนเพิ่มขึ้น",
+        "en": "Precipitation increases in June."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-07-kiatsu",
+    "jlptLevel": "N3",
+    "kanji": "気圧",
+    "kana": "きあつ",
+    "romaji": "kiatsu",
+    "meaningTh": "ความดันอากาศ",
+    "meaningEn": "atmospheric pressure",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "science", "forecast"],
+    "hamburger": {
+      "word": {
+        "ja": "気圧",
+        "kana": "きあつ",
+        "th": "ความดันอากาศ",
+        "en": "atmospheric pressure"
+      },
+      "phrase": {
+        "ja": "気圧が下がる",
+        "kana": "きあつがさがる",
+        "th": "ความดันอากาศลดลง",
+        "en": "atmospheric pressure drops"
+      },
+      "simpleSentence": {
+        "ja": "気圧が低いです。",
+        "kana": "きあつがひくいです。",
+        "th": "ความดันอากาศต่ำ",
+        "en": "The atmospheric pressure is low."
+      },
+      "contextSentence": {
+        "ja": "気圧が下がると頭が痛くなります。",
+        "kana": "きあつがさがるとあたまがいたくなります。",
+        "th": "เมื่อความดันอากาศลดลง ฉันปวดหัว",
+        "en": "When atmospheric pressure drops, I get a headache."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-08-tsuyu",
+    "jlptLevel": "N3",
+    "kanji": "梅雨",
+    "kana": "つゆ",
+    "romaji": "tsuyu",
+    "meaningTh": "ฤดูฝน",
+    "meaningEn": "rainy season",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "season", "japan"],
+    "hamburger": {
+      "word": {
+        "ja": "梅雨",
+        "kana": "つゆ",
+        "th": "ฤดูฝน",
+        "en": "rainy season"
+      },
+      "phrase": {
+        "ja": "梅雨に入る",
+        "kana": "つゆにはいる",
+        "th": "เข้าฤดูฝน",
+        "en": "enter the rainy season"
+      },
+      "simpleSentence": {
+        "ja": "六月は梅雨の季節です。",
+        "kana": "ろくがつはつゆのきせつです。",
+        "th": "เดือนหกเป็นฤดูฝน",
+        "en": "June is the rainy season."
+      },
+      "contextSentence": {
+        "ja": "梅雨は雨が多くて嫌です。",
+        "kana": "つゆはあめが多くていやです。",
+        "th": "ฤดูฝนฝนเยอะและน่าเบื่อ",
+        "en": "The rainy season has a lot of rain and is unpleasant."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-09-taifuu",
+    "jlptLevel": "N3",
+    "kanji": "台風",
+    "kana": "たいふう",
+    "romaji": "taifuu",
+    "meaningTh": "พายุไต้ฟู่",
+    "meaningEn": "typhoon",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "storm"],
+    "hamburger": {
+      "word": {
+        "ja": "台風",
+        "kana": "たいふう",
+        "th": "พายุไต้ฟู่",
+        "en": "typhoon"
+      },
+      "phrase": {
+        "ja": "台風が来る",
+        "kana": "たいふうがくる",
+        "th": "ไต้ฟู่จะมา",
+        "en": "a typhoon is coming"
+      },
+      "simpleSentence": {
+        "ja": "台風が近づいています。",
+        "kana": "たいふうがちづいています。",
+        "th": "ไต้ฟู่กำลังเข้ามาใกล้",
+        "en": "A typhoon is approaching."
+      },
+      "contextSentence": {
+        "ja": "台風の影響で電車が止まりました。",
+        "kana": "たいふうのえいきょうででんしゃがとまりました。",
+        "th": "รถไฟหยุดวิ่งเพราะอิทธิพลของไต้ฟู่",
+        "en": "Trains stopped due to the typhoon."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-10-jishin",
+    "jlptLevel": "N3",
+    "kanji": "地震",
+    "kana": "じしん",
+    "romaji": "jishin",
+    "meaningTh": "แผ่นดินไหว",
+    "meaningEn": "earthquake",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "japan"],
+    "hamburger": {
+      "word": {
+        "ja": "地震",
+        "kana": "じしん",
+        "th": "แผ่นดินไหว",
+        "en": "earthquake"
+      },
+      "phrase": {
+        "ja": "地震が起きる",
+        "kana": "じしんがおきる",
+        "th": "เกิดแผ่นดินไหว",
+        "en": "an earthquake occurs"
+      },
+      "simpleSentence": {
+        "ja": "日本は地震が多いです。",
+        "kana": "にほんはじしんがおおいです。",
+        "th": "ญี่ปุ่นมีแผ่นดินไหวบ่อย",
+        "en": "Japan has many earthquakes."
+      },
+      "contextSentence": {
+        "ja": "地震の時は机の下に隠れてください。",
+        "kana": "じしんのときはつくえのかくにかくれてください。",
+        "th": "เวลาเกิดแผ่นดินไหวกรุณาซ่อนใต้โต๊ะ",
+        "en": "During an earthquake, please hide under a desk."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-11-kouzui",
+    "jlptLevel": "N3",
+    "kanji": "洪水",
+    "kana": "こうずい",
+    "romaji": "kouzui",
+    "meaningTh": "น้ำท่วม",
+    "meaningEn": "flood",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "water"],
+    "hamburger": {
+      "word": {
+        "ja": "洪水",
+        "kana": "こうずい",
+        "th": "น้ำท่วม",
+        "en": "flood"
+      },
+      "phrase": {
+        "ja": "洪水が起こる",
+        "kana": "こうずいがおこる",
+        "th": "เกิดน้ำท่วม",
+        "en": "a flood occurs"
+      },
+      "simpleSentence": {
+        "ja": "大雨で洪水が起きました。",
+        "kana": "おおあめでこうずいがおきました。",
+        "th": "ฝนตกหนักจนเกิดน้ำท่วม",
+        "en": "Heavy rain caused a flood."
+      },
+      "contextSentence": {
+        "ja": "川の水が増えて洪水になりました。",
+        "kana": "かわのみずがふえてこうずいになりました。",
+        "th": "น้ำในแม่น้ำเพิ่มขึ้นจนเกิดน้ำท่วม",
+        "en": "The river water increased and caused a flood."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-12-kanbatsu",
+    "jlptLevel": "N3",
+    "kanji": "干ばつ",
+    "kana": "かんばつ",
+    "romaji": "kanbatsu",
+    "meaningTh": "ภัยแล้ง",
+    "meaningEn": "drought",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "dry"],
+    "hamburger": {
+      "word": {
+        "ja": "干ばつ",
+        "kana": "かんばつ",
+        "th": "ภัยแล้ง",
+        "en": "drought"
+      },
+      "phrase": {
+        "ja": "干ばつが続く",
+        "kana": "かんばつがつづく",
+        "th": "ภัยแล้งต่อเนื่อง",
+        "en": "drought continues"
+      },
+      "simpleSentence": {
+        "ja": "今年は干ばつです。",
+        "kana": "ことしはかんばつです。",
+        "th": "ปีนี้เป็นภัยแล้ง",
+        "en": "This year is a drought."
+      },
+      "contextSentence": {
+        "ja": "干ばつで作物が育ちません。",
+        "kana": "かんばつでさくもつがそだちません。",
+        "th": "ภัยแล้งทำให้พืชผลเจริญเติบโตไม่ได้",
+        "en": "Crops don't grow due to the drought."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-13-mousho",
+    "jlptLevel": "N3",
+    "kanji": "猛暑",
+    "kana": "もうしょ",
+    "romaji": "mousho",
+    "meaningTh": "ความร้อนรุนแรง",
+    "meaningEn": "heat wave / extreme heat",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "summer", "heat"],
+    "hamburger": {
+      "word": {
+        "ja": "猛暑",
+        "kana": "もうしょ",
+        "th": "ความร้อนรุนแรง",
+        "en": "heat wave"
+      },
+      "phrase": {
+        "ja": "猛暑が続く",
+        "kana": "もうしょがつづく",
+        "th": "ความร้อนรุนแรงต่อเนื่อง",
+        "en": "heat wave continues"
+      },
+      "simpleSentence": {
+        "ja": "今年は猛暑です。",
+        "kana": "ことしはもうしょです。",
+        "th": "ปีนี้ร้อนรุนแรง",
+        "en": "This year is extremely hot."
+      },
+      "contextSentence": {
+        "ja": "猛暑の日は外に出ないでください。",
+        "kana": "もうしょのひはそとをないでください。",
+        "th": "วันที่ร้อนรุนแรงกรุณาอย่าออกไปข้างนอก",
+        "en": "On extremely hot days, please don't go outside."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-14-gokkan",
+    "jlptLevel": "N3",
+    "kanji": "極寒",
+    "kana": "ごっかん",
+    "romaji": "gokkan",
+    "meaningTh": "ความหนาวเหน็บรุนแรง",
+    "meaningEn": "extreme cold",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "winter", "cold"],
+    "hamburger": {
+      "word": {
+        "ja": "極寒",
+        "kana": "ごっかん",
+        "th": "ความหนาวเหน็บรุนแรง",
+        "en": "extreme cold"
+      },
+      "phrase": {
+        "ja": "極寒の地",
+        "kana": "ごっかんのち",
+        "th": "ดินแดนที่หนาวเหน็บรุนแรง",
+        "en": "land of extreme cold"
+      },
+      "simpleSentence": {
+        "ja": "北海道は極寒です。",
+        "kana": "ほっかいどうはごっかんです。",
+        "th": "ฮอกไกโดหนาวเหน็บรุนแรง",
+        "en": "Hokkaido is extremely cold."
+      },
+      "contextSentence": {
+        "ja": "極寒の地域では暖房が必要です。",
+        "kana": "ごっかんのちいきだんぼうがひつようです。",
+        "th": "ในภูมิภาคที่หนาวเหน็บรุนแรงต้องใช้เครื่องทำความร้อน",
+        "en": "In extremely cold regions, heating is necessary."
+      }
+    }
+  },
+  {
+    "id": "n3-weather2-15-ondanka",
+    "jlptLevel": "N3",
+    "kanji": "温暖化",
+    "kana": "おんだんか",
+    "romaji": "ondanka",
+    "meaningTh": "ภาวะโลกร้อน",
+    "meaningEn": "global warming",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "climate", "environment"],
+    "hamburger": {
+      "word": {
+        "ja": "温暖化",
+        "kana": "おんだんか",
+        "th": "ภาวะโลกร้อน",
+        "en": "global warming"
+      },
+      "phrase": {
+        "ja": "温暖化が進む",
+        "kana": "おんだんかがすすむ",
+        "th": "ภาวะโลกร้อนทวีความรุนแรงขึ้น",
+        "en": "global warming progresses"
+      },
+      "simpleSentence": {
+        "ja": "地球の温暖化が進んでいます。",
+        "kana": "ちきゅうのおんだんかがすすんでいます。",
+        "th": "ภาวะโลกร้อนของโลกทวีความรุนแรงขึ้น",
+        "en": "Global warming is progressing."
+      },
+      "contextSentence": {
+        "ja": "温暖化の影響で夏が暑くなっています。",
+        "kana": "おんだんかのえいきょうでなつがあつくなっています。",
+        "th": "เนื่องจากผลกระทบของภาวะโลกร้อน ฤดูร้อนจึงร้อนขึ้น",
+        "en": "Due to the effects of global warming, summers are getting hotter."
+      }
+    }
+  }
+]

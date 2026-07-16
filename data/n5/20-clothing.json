@@ -1,0 +1,671 @@
+[
+  {
+    "id": "n5-shirt",
+    "jlptLevel": "N5",
+    "kanji": "シャツ",
+    "kana": "しゃつ",
+    "romaji": "shatsu",
+    "meaningTh": "เสื้อเชิ้ต",
+    "meaningEn": "shirt",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "tops"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "シャツ",
+        "kana": "しゃつ",
+        "th": "เสื้อเชิ้ต",
+        "en": "shirt"
+      },
+      "phrase": {
+        "ja": "シャツを着る",
+        "kana": "しゃつをきる",
+        "th": "สวมเสื้อเชิ้ต",
+        "en": "wear a shirt"
+      },
+      "simpleSentence": {
+        "ja": "白いシャツを着ます。",
+        "kana": "ろいしゃつをきます。",
+        "th": "ฉันใส่เสื้อเชิ้ตสีขาว",
+        "en": "I wear a white shirt."
+      },
+      "contextSentence": {
+        "ja": "新しいシャツを買いました。",
+        "kana": "あたらしいしゃつをかいました。",
+        "th": "ฉันซื้อเสื้อเชิ้ตตัวใหม่",
+        "en": "I bought a new shirt."
+      }
+    },
+    "audioUrl": "しゃつ",
+    "emoji": "👕",
+    "source": "generated",
+    "wordEn": "shirt",
+    "japaneseEquivalent": "シャツ",
+    "examples": [
+      {
+        "ja": "白いシャツを着ます。",
+        "kana": "ろいしゃつをきます。",
+        "th": "ฉันใส่เสื้อเชิ้ตสีขาว",
+        "en": "I wear a white shirt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しいシャツを買いました。",
+        "kana": "あたらしいしゃつをかいました。",
+        "th": "ฉันซื้อเสื้อเชิ้ตตัวใหม่",
+        "en": "I bought a new shirt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-pants",
+    "jlptLevel": "N5",
+    "kanji": "ズボン",
+    "kana": "ずぼん",
+    "romaji": "zubon",
+    "meaningTh": "กางเกง",
+    "meaningEn": "pants / trousers",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "bottoms"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ズボン",
+        "kana": "ずぼん",
+        "th": "กางเกง",
+        "en": "pants / trousers"
+      },
+      "phrase": {
+        "ja": "ズボンを穿く",
+        "kana": "ずぼんをはく",
+        "th": "สวมกางเกง",
+        "en": "wear pants"
+      },
+      "simpleSentence": {
+        "ja": "長いズボンを穿きます。",
+        "kana": "ながいずぼんをはきます。",
+        "th": "ฉันใส่กางเกงขายาว",
+        "en": "I wear long pants."
+      },
+      "contextSentence": {
+        "ja": "ズボンのポケットにお金を入れました。",
+        "kana": "ずぼんのぽけっとにおいれをいれました。",
+        "th": "ฉันใส่เงินไว้ในกระเป๋ากางเกง",
+        "en": "I put money in my pants pocket."
+      }
+    },
+    "audioUrl": "ずぼん",
+    "emoji": "👖",
+    "source": "generated",
+    "wordEn": "pants / trousers",
+    "japaneseEquivalent": "ズボン",
+    "examples": [
+      {
+        "ja": "長いズボンを穿きます。",
+        "kana": "ながいずぼんをはきます。",
+        "th": "ฉันใส่กางเกงขายาว",
+        "en": "I wear long pants.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ズボンのポケットにお金を入れました。",
+        "kana": "ずぼんのぽけっとにおいれをいれました。",
+        "th": "ฉันใส่เงินไว้ในกระเป๋ากางเกง",
+        "en": "I put money in my pants pocket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-skirt",
+    "jlptLevel": "N5",
+    "kanji": "スカート",
+    "kana": "すかーと",
+    "romaji": "sukaato",
+    "meaningTh": "กระโปรง",
+    "meaningEn": "skirt",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "bottoms"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "スカート",
+        "kana": "すかーと",
+        "th": "กระโปรง",
+        "en": "skirt"
+      },
+      "phrase": {
+        "ja": "スカートを穿く",
+        "kana": "すかーとをはく",
+        "th": "สวมกระโปรง",
+        "en": "wear a skirt"
+      },
+      "simpleSentence": {
+        "ja": "赤いスカートを穿いています。",
+        "kana": "あかいすかーとはいています。",
+        "th": "ฉันใส่กระโปรงสีแดงอยู่",
+        "en": "I am wearing a red skirt."
+      },
+      "contextSentence": {
+        "ja": "彼女はスカートが好きです。",
+        "kana": "かのじょはすかーとがすきです。",
+        "th": "เธอชอบกระโปรง",
+        "en": "She likes skirts."
+      }
+    },
+    "audioUrl": "すかーと",
+    "emoji": "👗",
+    "source": "generated",
+    "wordEn": "skirt",
+    "japaneseEquivalent": "スカート",
+    "examples": [
+      {
+        "ja": "赤いスカートを穿いています。",
+        "kana": "あかいすかーとはいています。",
+        "th": "ฉันใส่กระโปรงสีแดงอยู่",
+        "en": "I am wearing a red skirt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼女はスカートが好きです。",
+        "kana": "かのじょはすかーとがすきです。",
+        "th": "เธอชอบกระโปรง",
+        "en": "She likes skirts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shoes",
+    "jlptLevel": "N5",
+    "kanji": "靴",
+    "kana": "くつ",
+    "romaji": "kutsu",
+    "meaningTh": "รองเท้า",
+    "meaningEn": "shoes",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "accessories"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "靴",
+        "kana": "くつ",
+        "th": "รองเท้า",
+        "en": "shoes"
+      },
+      "phrase": {
+        "ja": "靴を穿く",
+        "kana": "くつをはく",
+        "th": "สวมรองเท้า",
+        "en": "wear shoes"
+      },
+      "simpleSentence": {
+        "ja": "靴を脱いでください。",
+        "kana": "くつをぬいでください。",
+        "th": "กรุณาถอดรองเท้า",
+        "en": "Please take off your shoes."
+      },
+      "contextSentence": {
+        "ja": "靴が小さくて、歩くと痛いです。",
+        "kana": "くつがちいさくて、あるくといたいです。",
+        "th": "รองเท้าเล็กเกินไป เดินแล้วเจ็บ",
+        "en": "My shoes are too small and hurt when I walk."
+      }
+    },
+    "audioUrl": "くつ",
+    "emoji": "👟",
+    "source": "generated",
+    "wordEn": "shoes",
+    "japaneseEquivalent": "靴",
+    "examples": [
+      {
+        "ja": "靴を脱いでください。",
+        "kana": "くつをぬいでください。",
+        "th": "กรุณาถอดรองเท้า",
+        "en": "Please take off your shoes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "靴が小さくて、歩くと痛いです。",
+        "kana": "くつがちいさくて、あるくといたいです。",
+        "th": "รองเท้าเล็กเกินไป เดินแล้วเจ็บ",
+        "en": "My shoes are too small and hurt when I walk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "靴"
+    ]
+  },
+  {
+    "id": "n5-socks",
+    "jlptLevel": "N5",
+    "kanji": "靴下",
+    "kana": "くつした",
+    "romaji": "kutsushita",
+    "meaningTh": "ถุงเท้า",
+    "meaningEn": "socks",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "accessories"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "靴下",
+        "kana": "くつした",
+        "th": "ถุงเท้า",
+        "en": "socks"
+      },
+      "phrase": {
+        "ja": "靴下を穿く",
+        "kana": "くつしたをはく",
+        "th": "สวมถุงเท้า",
+        "en": "wear socks"
+      },
+      "simpleSentence": {
+        "ja": "靴下を穿きます。",
+        "kana": "くつしたをはきます。",
+        "th": "ฉันสวมถุงเท้า",
+        "en": "I wear socks."
+      },
+      "contextSentence": {
+        "ja": "靴下に穴が開きました。",
+        "kana": "くつしたがあながあきました。",
+        "th": "ถุงเท้ามีรูรั่ว",
+        "en": "There is a hole in my sock."
+      }
+    },
+    "audioUrl": "くつした",
+    "emoji": "🧦",
+    "source": "generated",
+    "wordEn": "socks",
+    "japaneseEquivalent": "靴下",
+    "examples": [
+      {
+        "ja": "靴下を穿きます。",
+        "kana": "くつしたをはきます。",
+        "th": "ฉันสวมถุงเท้า",
+        "en": "I wear socks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "靴下に穴が開きました。",
+        "kana": "くつしたがあながあきました。",
+        "th": "ถุงเท้ามีรูรั่ว",
+        "en": "There is a hole in my sock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "靴",
+      "下"
+    ]
+  },
+  {
+    "id": "n5-hat",
+    "jlptLevel": "N5",
+    "kanji": "帽子",
+    "kana": "ぼうし",
+    "romaji": "boushi",
+    "meaningTh": "หมวก",
+    "meaningEn": "hat / cap",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "everyday",
+      "accessories"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "帽子",
+        "kana": "ぼうし",
+        "th": "หมวก",
+        "en": "hat / cap"
+      },
+      "phrase": {
+        "ja": "帽子を被る",
+        "kana": "ぼうしをかぶる",
+        "th": "สวมหมวก",
+        "en": "wear a hat"
+      },
+      "simpleSentence": {
+        "ja": "帽子を被っています。",
+        "kana": "ぼうしをかぶっています。",
+        "th": "ฉันสวมหมวกอยู่",
+        "en": "I am wearing a hat."
+      },
+      "contextSentence": {
+        "ja": "日差しが強いので、帽子を被りました。",
+        "kana": "ひざしがつよいので、ぼうしをかぶりました。",
+        "th": "แดดแรงมาก เลยสวมหมวกไว้",
+        "en": "The sun was strong, so I wore a hat."
+      }
+    },
+    "audioUrl": "ぼうし",
+    "emoji": "🧢",
+    "source": "generated",
+    "wordEn": "hat / cap",
+    "japaneseEquivalent": "帽子",
+    "examples": [
+      {
+        "ja": "帽子を被っています。",
+        "kana": "ぼうしをかぶっています。",
+        "th": "ฉันสวมหมวกอยู่",
+        "en": "I am wearing a hat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日差しが強いので、帽子を被りました。",
+        "kana": "ひざしがつよいので、ぼうしをかぶりました。",
+        "th": "แดดแรงมาก เลยสวมหมวกไว้",
+        "en": "The sun was strong, so I wore a hat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "帽",
+      "子"
+    ]
+  },
+  {
+    "id": "n5-coat",
+    "jlptLevel": "N5",
+    "kanji": "コート",
+    "kana": "こーと",
+    "romaji": "kooto",
+    "meaningTh": "เสื้อโค้ท",
+    "meaningEn": "coat",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "outerwear"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "コート",
+        "kana": "こーと",
+        "th": "เสื้อโค้ท",
+        "en": "coat"
+      },
+      "phrase": {
+        "ja": "コートを着る",
+        "kana": "こーとをきる",
+        "th": "สวมเสื้อโค้ท",
+        "en": "wear a coat"
+      },
+      "simpleSentence": {
+        "ja": "コートを着ます。",
+        "kana": "こーとをきます。",
+        "th": "ฉันสวมเสื้อโค้ท",
+        "en": "I wear a coat."
+      },
+      "contextSentence": {
+        "ja": "冬なので、コートを着ました。",
+        "kana": "ふゆなので、こーとをきました。",
+        "th": "เพราะเป็นฤดูหนาว เลยสวมเสื้อโค้ท",
+        "en": "It is winter, so I wore a coat."
+      }
+    },
+    "audioUrl": "こーと",
+    "emoji": "🧥",
+    "source": "generated",
+    "wordEn": "coat",
+    "japaneseEquivalent": "コート",
+    "examples": [
+      {
+        "ja": "コートを着ます。",
+        "kana": "こーとをきます。",
+        "th": "ฉันสวมเสื้อโค้ท",
+        "en": "I wear a coat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冬なので、コートを着ました。",
+        "kana": "ふゆなので、こーとをきました。",
+        "th": "เพราะเป็นฤดูหนาว เลยสวมเสื้อโค้ท",
+        "en": "It is winter, so I wore a coat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-sweater",
+    "jlptLevel": "N5",
+    "kanji": "セーター",
+    "kana": "せーたー",
+    "romaji": "seetaa",
+    "meaningTh": "เสื้อกั๊ก",
+    "meaningEn": "sweater / jumper",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "outerwear"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "セーター",
+        "kana": "せーたー",
+        "th": "เสื้อกั๊ก",
+        "en": "sweater / jumper"
+      },
+      "phrase": {
+        "ja": "セーターを着る",
+        "kana": "せーたーをきる",
+        "th": "สวมเสื้อกั๊ก",
+        "en": "wear a sweater"
+      },
+      "simpleSentence": {
+        "ja": "暖かいセーターを着ます。",
+        "kana": "あたたかいせーたーをきます。",
+        "th": "ฉันสวมเสื้อกั๊กที่อบอุ่น",
+        "en": "I wear a warm sweater."
+      },
+      "contextSentence": {
+        "ja": "部屋が寒いので、セーターを着ました。",
+        "kana": "へやがさむいので、せーたーをきました。",
+        "th": "ห้องเย็นมาก เลยสวมเสื้อกั๊ก",
+        "en": "The room was cold, so I wore a sweater."
+      }
+    },
+    "audioUrl": "せーたー",
+    "emoji": "🧥",
+    "source": "generated",
+    "wordEn": "sweater / jumper",
+    "japaneseEquivalent": "セーター",
+    "examples": [
+      {
+        "ja": "暖かいセーターを着ます。",
+        "kana": "あたたかいせーたーをきます。",
+        "th": "ฉันสวมเสื้อกั๊กที่อบอุ่น",
+        "en": "I wear a warm sweater.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋が寒いので、セーターを着ました。",
+        "kana": "へやがさむいので、せーたーをきました。",
+        "th": "ห้องเย็นมาก เลยสวมเสื้อกั๊ก",
+        "en": "The room was cold, so I wore a sweater.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-gloves",
+    "jlptLevel": "N5",
+    "kanji": "手袋",
+    "kana": "てぶくろ",
+    "romaji": "tebukuro",
+    "meaningTh": "ถุงมือ",
+    "meaningEn": "gloves",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "accessories",
+      "winter"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "手袋",
+        "kana": "てぶくろ",
+        "th": "ถุงมือ",
+        "en": "gloves"
+      },
+      "phrase": {
+        "ja": "手袋をはめる",
+        "kana": "てぶくろをはめる",
+        "th": "สวมถุงมือ",
+        "en": "put on gloves"
+      },
+      "simpleSentence": {
+        "ja": "手袋をはめます。",
+        "kana": "てぶくろをはめます。",
+        "th": "ฉันสวมถุงมือ",
+        "en": "I put on gloves."
+      },
+      "contextSentence": {
+        "ja": "手袋がないと、手が冷たいです。",
+        "kana": "てぶくろがないと、てがつめたいです。",
+        "th": "ถ้าไม่มีถุงมือ มือจะเย็น",
+        "en": "Without gloves, my hands are cold."
+      }
+    },
+    "audioUrl": "てぶくろ",
+    "emoji": "🧤",
+    "source": "generated",
+    "wordEn": "gloves",
+    "japaneseEquivalent": "手袋",
+    "examples": [
+      {
+        "ja": "手袋をはめます。",
+        "kana": "てぶくろをはめます。",
+        "th": "ฉันสวมถุงมือ",
+        "en": "I put on gloves.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手袋がないと、手が冷たいです。",
+        "kana": "てぶくろがないと、てがつめたいです。",
+        "th": "ถ้าไม่มีถุงมือ มือจะเย็น",
+        "en": "Without gloves, my hands are cold.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手",
+      "袋"
+    ]
+  },
+  {
+    "id": "n5-tie",
+    "jlptLevel": "N5",
+    "kanji": "ネクタイ",
+    "kana": "ねくたい",
+    "romaji": "nekutai",
+    "meaningTh": "ไท / เนคไท",
+    "meaningEn": "tie / necktie",
+    "partOfSpeech": "noun",
+    "category": "clothing",
+    "tags": [
+      "clothing",
+      "accessories",
+      "formal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ネクタイ",
+        "kana": "ねくたい",
+        "th": "ไท / เนคไท",
+        "en": "tie / necktie"
+      },
+      "phrase": {
+        "ja": "ネクタイをする",
+        "kana": "ねくたいをする",
+        "th": "ผูกไท",
+        "en": "wear a tie"
+      },
+      "simpleSentence": {
+        "ja": "ネクタイをします。",
+        "kana": "ねくたいをします。",
+        "th": "ฉันใส่ไท",
+        "en": "I wear a tie."
+      },
+      "contextSentence": {
+        "ja": "スーツにネクタイをしました。",
+        "kana": "すーつにねくたいをしました。",
+        "th": "ฉันผูกไทกับชุดสูท",
+        "en": "I wore a tie with a suit."
+      }
+    },
+    "audioUrl": "ねくたい",
+    "emoji": "👔",
+    "source": "generated",
+    "wordEn": "tie / necktie",
+    "japaneseEquivalent": "ネクタイ",
+    "examples": [
+      {
+        "ja": "ネクタイをします。",
+        "kana": "ねくたいをします。",
+        "th": "ฉันใส่ไท",
+        "en": "I wear a tie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スーツにネクタイをしました。",
+        "kana": "すーつにねくたいをしました。",
+        "th": "ฉันผูกไทกับชุดสูท",
+        "en": "I wore a tie with a suit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

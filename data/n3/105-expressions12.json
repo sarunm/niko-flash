@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-omedetou",
+    "jlptLevel": "N3",
+    "kanji": "おめでとう",
+    "kana": "おめでとう",
+    "romaji": "omedetou",
+    "meaningTh": "ยินดีด้วย / แสดงความยินดี",
+    "meaningEn": "congratulations",
+    "partOfSpeech": "interjection",
+    "category": "expressions",
+    "tags": ["greeting", "celebration", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "おめでとう",
+        "kana": "おめでとう",
+        "th": "ยินดีด้วย",
+        "en": "congratulations"
+      },
+      "phrase": {
+        "ja": "おめでとうございます。",
+        "kana": "おめでとうございます。",
+        "th": "ยินดีด้วยครับ/ค่ะ (สุภาพ)",
+        "en": "Congratulations. (polite)"
+      },
+      "simpleSentence": {
+        "ja": "昇進おめでとうございます。",
+        "kana": "しょうしんおめでとうございます。",
+        "th": "ยินดีด้วยที่ได้เลื่อนตำแหน่ง",
+        "en": "Congratulations on your promotion."
+      },
+      "contextSentence": {
+        "ja": "先輩が新しい会社に転職したと聞いて、おめでとうと言いました。",
+        "kana": "せんぱいがあたらしいかいしゃにてんしょくしたときいて、おめでとうといいました。",
+        "th": "ได้ยินว่าพี่รุ่นเปลี่ยนไปทำงานบริษัทใหม่ ก็ได้บอกว่ายินดีด้วย",
+        "en": "I heard that my senior changed to a new company, so I congratulated them."
+      }
+    },
+    "audioUrl": "おめでとう",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "congratulations",
+    "japaneseEquivalent": "おめでとう（ございます）",
+    "examples": [
+      {
+        "ja": "ご卒業おめでとうございます。",
+        "kana": "ごそつぎょうおめでとうございます。",
+        "th": "ยินดีด้วยที่เรียนจบ",
+        "en": "Congratulations on your graduation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "結婚記念日おめでとうございます。",
+        "kana": "けっきんきねんびおめでとうございます。",
+        "th": "ขอสมพรวันครบรอบแต่งงาน",
+        "en": "Congratulations on your wedding anniversary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-sumimasen",
+    "jlptLevel": "N3",
+    "kanji": "すみません",
+    "kana": "すみません",
+    "romaji": "sumimasen",
+    "meaningTh": "ขอโทษ / ขอเรียก / ขอบคุณ",
+    "meaningEn": "excuse me / I'm sorry / thank you for the trouble",
+    "partOfSpeech": "interjection",
+    "category": "expressions",
+    "tags": ["apology", "attention", "gratitude"],
+    "hamburger": {
+      "word": {
+        "ja": "すみません",
+        "kana": "すみません",
+        "th": "ขอโทษ / ขอเรียก",
+        "en": "excuse me / sorry"
+      },
+      "phrase": {
+        "ja": "すみません、道を教えてください。",
+        "kana": "すみません、みちをおしえてください。",
+        "th": "ขอโทษ ช่วยบอกทางให้หน่อย",
+        "en": "Excuse me, please tell me the way."
+      },
+      "simpleSentence": {
+        "ja": "すみません、少し待ってもらえますか。",
+        "kana": "すみません、すこしまってもらえますか。",
+        "th": "ขอโทษ รอแป๊บได้ไหม",
+        "en": "Excuse me, could you wait a moment?"
+      },
+      "contextSentence": {
+        "ja": "電車を降りようとしたときに忘れ物に気づいて、近くの人にすみませんと声をかけました。",
+        "kana": "でんしゃをおりようとしたときにわすれものにきづいて、ちかのひとにすみませんとこえをかけました。",
+        "th": "ตอนกำลังจะลงรถไฟสังเกตเห็นของลืม ก็เรียกคนข้างๆ ว่าขอโทษ",
+        "en": "When I was about to get off the train, I noticed something I had forgotten and said excuse me to the person nearby."
+      }
+    },
+    "audioUrl": "すみません",
+    "emoji": "🙏",
+    "source": "generated",
+    "wordEn": "excuse me / sorry",
+    "japaneseEquivalent": "すみません",
+    "examples": [
+      {
+        "ja": "遅れてすみませんでした。",
+        "kana": "おくれてすみませんでした。",
+        "th": "โทษทีที่มาสาย",
+        "en": "I'm sorry for being late.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "すみません、写真を撮ってもらえませんか。",
+        "kana": "すみません、しゃしんをとってもらえませんか。",
+        "th": "ขอโทษ ช่วยถ่ายรูปให้ได้ไหม",
+        "en": "Excuse me, could you take a photo for me?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-gomennasai",
+    "jlptLevel": "N3",
+    "kanji": "ごめんなさい",
+    "kana": "ごめんなさい",
+    "romaji": "gomen nasai",
+    "meaningTh": "ขอโทษ / เสียใจด้วย",
+    "meaningEn": "I'm sorry / forgive me",
+    "partOfSpeech": "interjection",
+    "category": "expressions",
+    "tags": ["apology", "regret", "sincere"],
+    "hamburger": {
+      "word": {
+        "ja": "ごめんなさい",
+        "kana": "ごめんなさい",
+        "th": "ขอโทษ",
+        "en": "I'm sorry"
+      },
+      "phrase": {
+        "ja": "ごめんなさい、忘れていました。",
+        "kana": "ごめんなさい、わすれていました。",
+        "th": "ขอโทษ ลืมไปแล้ว",
+        "en": "I'm sorry, I forgot about it."
+      },
+      "simpleSentence": {
+        "ja": "友達を長い間待たせてごめんなさい。",
+        "kana": "ともだちをながいあいだまたせてごめんなさい。",
+        "th": "ขอโทษที่ทำเพื่อนรอนาน",
+        "en": "I'm sorry for making my friend wait for a long time."
+      },
+      "contextSentence": {
+        "ja": "大事な約束を忘れて友達を怒らせてしまったので、心からごめんなさいと謝りました。",
+        "kana": "だいじなやくすくをわすれてともだちをおこらせてしまったので、こころからごめんなさいとあやまりました。",
+        "th": "ลืมนัดสำคัญจนเพื่อนโกรธ เลยขอโทษจากใจจริง",
+        "en": "I forgot an important appointment and made my friend angry, so I apologized from my heart."
+      }
+    },
+    "audioUrl": "ごめんなさい",
+    "emoji": "🙇",
+    "source": "generated",
+    "wordEn": "I'm sorry",
+    "japaneseEquivalent": "ごめんなさい",
+    "examples": [
+      {
+        "ja": "ごめんなさい、間違いがありました。",
+        "kana": "ごめんなさい、まちがいがありました。",
+        "th": "ขอโทษ มีข้อผิดพลาด",
+        "en": "I'm sorry, there was a mistake.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "傷つけてごめんなさい。",
+        "kana": "きずつけてごめんなさい。",
+        "th": "ขอโทษที่ทำร้ายจิตใจ",
+        "en": "I'm sorry for hurting your feelings.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-arigatou",
+    "jlptLevel": "N3",
+    "kanji": "ありがとう",
+    "kana": "ありがとう",
+    "romaji": "arigatou",
+    "meaningTh": "ขอบคุณ / ขอบคุณจริงๆ",
+    "meaningEn": "thank you / thanks",
+    "partOfSpeech": "interjection",
+    "category": "expressions",
+    "tags": ["gratitude", "polite", "thanks"],
+    "hamburger": {
+      "word": {
+        "ja": "ありがとう",
+        "kana": "ありがとう",
+        "th": "ขอบคุณ",
+        "en": "thank you"
+      },
+      "phrase": {
+        "ja": "ありがとうございます。",
+        "kana": "ありがとうございます。",
+        "th": "ขอบคุณครับ/ค่ะ (สุภาพ)",
+        "en": "Thank you very much. (polite)"
+      },
+      "simpleSentence": {
+        "ja": "手伝ってくれてありがとうございます。",
+        "kana": "つたえてくれてありがとうございます。",
+        "th": "ขอบคุณที่ช่วย",
+        "en": "Thank you for helping me out."
+      },
+      "contextSentence": {
+        "ja": "先日は本を貸してくださってありがとうございました。とても勉強になりました。",
+        "kana": "せんじつはほんをかしてくださってありがとうございました。とてもべんきょうになりました。",
+        "th": "ขอบคุณที่ให้ยืมหนังสือมาก่อนหน้านี้ เป็นประโยชน์มากในการเรียน",
+        "en": "Thank you very much for lending me the book the other day. It was very helpful for my studies."
+      }
+    },
+    "audioUrl": "ありがとう",
+    "emoji": "🥰",
+    "source": "generated",
+    "wordEn": "thank you",
+    "japaneseEquivalent": "ありがとう（ございます）",
+    "examples": [
+      {
+        "ja": "いつもありがとう。",
+        "kana": "いつもありがとう。",
+        "th": "ขอบคุณเสมอๆ",
+        "en": "Thank you always.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "親切にしてくださってありがとうございます。",
+        "kana": "しんせつにしてくださってありがとうございます。",
+        "th": "ขอบคุณที่เมตตา",
+        "en": "Thank you for being kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-onegaishimasu",
+    "jlptLevel": "N3",
+    "kanji": "お願いします",
+    "kana": "おねがいします",
+    "romaji": "onegaishimasu",
+    "meaningTh": "ขอร้อง / กรุณา / ขอความกรุณา",
+    "meaningEn": "please / I humbly request",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["request", "polite", "favor"],
+    "hamburger": {
+      "word": {
+        "ja": "お願いします",
+        "kana": "おねがいします",
+        "th": "ขอร้อง / กรุณา",
+        "en": "please / I humbly request"
+      },
+      "phrase": {
+        "ja": "これをお願いします。",
+        "kana": "これをおねがいします。",
+        "th": "ขอนี่ครับ/ค่ะ",
+        "en": "I'll have this one, please."
+      },
+      "simpleSentence": {
+        "ja": "窓を開けていただけませんか。お願いします。",
+        "kana": "まどをあけていただけませんか。おねがいします。",
+        "th": "ช่วยเปิดหน้าต่างให้ได้ไหม ขอร้องครับ",
+        "en": "Could you open the window? Please."
+      },
+      "contextSentence": {
+        "ja": "先輩に明日の会議の資料を作成していただけないかとお願いしました。",
+        "kana": "せんぱいにあしたのかいぎのしりょうをせいせいしていただけないかとおねがいしました。",
+        "th": "ขอร้องพี่รุ่นให้ทำเอกสารสำหรับการประชุมพรุ่งนี้",
+        "en": "I asked my senior if they could prepare the documents for tomorrow's meeting."
+      }
+    },
+    "audioUrl": "お願いします",
+    "emoji": "🙏",
+    "source": "generated",
+    "wordEn": "please / humbly request",
+    "japaneseEquivalent": "お願いします / お願い致します",
+    "examples": [
+      {
+        "ja": "よろしくお願いします。",
+        "kana": "よろしくおねがいします。",
+        "th": "ขอความกรุณาด้วยนะครับ",
+        "en": "Please treat me kindly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ご確認お願いいたします。",
+        "kana": "ごかくにんおねがいいたします。",
+        "th": "กรุณาตรวจสอบด้วย",
+        "en": "Please confirm.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-itadakimasu",
+    "jlptLevel": "N3",
+    "kanji": "頂きます",
+    "kana": "いただきます",
+    "romaji": "itadakimasu",
+    "meaningTh": "ขอรับประทาน / ขอรับ (สุภาพ)",
+    "meaningEn": "let's eat / humbly receive",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["meal", "gratitude", "humble"],
+    "hamburger": {
+      "word": {
+        "ja": "頂きます",
+        "kana": "いただきます",
+        "th": "ขอรับประทาน",
+        "en": "I humbly receive / let's eat"
+      },
+      "phrase": {
+        "ja": "それでは、いただきます。",
+        "kana": "それでは、いただきます。",
+        "th": "งั้น ขอรับประทานนะครับ",
+        "en": "Well then, let's eat."
+      },
+      "simpleSentence": {
+        "ja": "母が作った料理をいただきます。",
+        "kana": "ははがつくったりょうりをいただきます。",
+        "th": "รับประทานอาหารที่แม่ทำ",
+        "en": "Enjoying the food my mother made."
+      },
+      "contextSentence": {
+        "ja": "友達の家でごちそうになったので、「ごちそうさま、いただきます」と言いながら食事を始めました。",
+        "kana": "ともだちのうちでごちそうになったので、「ごちそうさま、いただいます」としょくじをはじめました。",
+        "th": "ได้กินข้าวบ้านเพื่อน ก็กินพร้อมกับพูดว่า ขอบคุณสำหรับอาหาร ขอรับประทาน",
+        "en": "I was treated to a meal at my friend's house, so I started eating while saying 'thank you for the food, let me eat.'"
+      }
+    },
+    "audioUrl": "頂きます",
+    "emoji": "🍚",
+    "source": "generated",
+    "wordEn": "let's eat / humbly receive",
+    "japaneseEquivalent": "いただきます（頂きます）",
+    "examples": [
+      {
+        "ja": "お土産をいただきました。",
+        "kana": "おみやげをいただきました。",
+        "th": "ได้รับของที่ระลึกมา",
+        "en": "I received a souvenir.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生からアドバイスをいただきました。",
+        "kana": "せんせいからアドバイスをいただきました。",
+        "th": "ได้รับคำแนะนำจากครู",
+        "en": "I received advice from the teacher.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-gochisousama",
+    "jlptLevel": "N3",
+    "kanji": "ごちそうさま",
+    "kana": "ごちそうさま",
+    "romaji": "gochisou sama",
+    "meaningTh": "ขอบคุณสำหรับอาหาร / อร่อยมาก",
+    "meaningEn": "thanks for the meal / that was delicious",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["meal", "gratitude", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "ごちそうさま",
+        "kana": "ごちそうさま",
+        "th": "ขอบคุณสำหรับอาหาร",
+        "en": "thanks for the meal"
+      },
+      "phrase": {
+        "ja": "ごちそうさまでした。",
+        "kana": "ごちそうさまでした。",
+        "th": "ขอบคุณสำหรับอาหารเมื่อกี้",
+        "en": "Thank you for the meal."
+      },
+      "simpleSentence": {
+        "ja": "レストランを出る前にごちそうさまでしたと言いました。",
+        "kana": "レストランをまえにごちそうさまでしたといいました。",
+        "th": "ขอบคุณสำหรับอาหารก่อนออกจากร้านอาหาร",
+        "en": "I thanked for the meal before leaving the restaurant."
+      },
+      "contextSentence": {
+        "ja": "友達の家で夕食をごちそうになり、帰るときにお皿を洗ってからごちそうさまでしたと伝えました。",
+        "kana": "ともだちのうちでゆうごはんをごちそうになり、かえるときにおさらをあらってからごちそうさまでしたをつたえました。",
+        "th": "กินข้าวเย็นที่บ้านเพื่อน ตอนกลับได้ล้างจานก่อนแล้วบอกว่าขอบคุณสำหรับอาหาร",
+        "en": "I had dinner at a friend's house, and when I left, I washed the dishes before thanking them for the meal."
+      }
+    },
+    "audioUrl": "ごちそうさま",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "thanks for the meal",
+    "japaneseEquivalent": "ごちそうさま（ご馳走様）",
+    "examples": [
+      {
+        "ja": "ごちそうさまでした。とてもおいしかったです。",
+        "kana": "ごちそうさまでした。とてもおいしかったです。",
+        "th": "ขอบคุณสำหรับอาหาร อร่อยมากเลย",
+        "en": "Thank you for the meal. It was delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "素敵な夕食でした。ごちそうさまでした。",
+        "kana": "すてきなゆうごはんでした。ごちそうさまでした。",
+        "th": "ข้าวเย็นอร่อยมาก ขอบคุณสำหรับอาหาร",
+        "en": "It was a wonderful dinner. Thank you for the meal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-otsukaresama",
+    "jlptLevel": "N3",
+    "kanji": "お疲れ様",
+    "kana": "おつかれさま",
+    "romaji": "otsukare sama",
+    "meaningTh": "ขอบคุณที่ทำงานหนัก / เหนื่อยมั้ย",
+    "meaningEn": "thanks for your hard work / you must be tired",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["workplace", "encouragement", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "お疲れ様",
+        "kana": "おつかれさま",
+        "th": "ขอบคุณที่ทำงานหนัก",
+        "en": "thanks for your hard work"
+      },
+      "phrase": {
+        "ja": "お疲れ様です。",
+        "kana": "おつかれさまです。",
+        "th": "ขอบคุณที่ทำงานหนักครับ/ค่ะ",
+        "en": "Thank you for your hard work."
+      },
+      "simpleSentence": {
+        "ja": "仕事が終わった後に同僚にお疲れ様と言いました。",
+        "kana": "しごとがおわったどうほうにおつかれさまといいました。",
+        "th": "พูดกับเพื่อนร่วมงานหลังเลิกงานว่าขอบคุณที่ทำงานหนัก",
+        "en": "I told my colleagues thank you for your hard work after finishing."
+      },
+      "contextSentence": {
+        "ja": "残業をしている先輩に、お疲れ様ですと声をかけて、お茶をいれてあげました。",
+        "kana": "ざんぎょうをしているせんぱいに、おつかれさまですとこえをかけて、おちゃをいれてあげました。",
+        "th": "เรียกพี่รุ่นที่กำลังล่วงเวลาอยู่ว่าขอบคุณที่ทำงานหนัก แล้วชงชาให้",
+        "en": "I called out to my senior who was working overtime saying thank you for the hard work, and made them some tea."
+      }
+    },
+    "audioUrl": "お疲れ様",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "thanks for your hard work",
+    "japaneseEquivalent": "お疲れ様（です）",
+    "examples": [
+      {
+        "ja": "お疲れ様でした。また明日。",
+        "kana": "おつかれさまでした。またあした。",
+        "th": "ขอบคุณที่ทำงานหนักครับ พรุ่งนี้เจอกันใหม่",
+        "en": "Thanks for the hard work. See you tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日はお疲れ様でした。ゆっくり休んでください。",
+        "kana": "きょうはおつかれさまでした。ゆっくりやすんでください。",
+        "th": "วันนี้ขอบคุณที่ทำงานหนักครับ ไพเถิดพักผ่อนให้เต็มที่",
+        "en": "Thank you for your hard work today. Please rest well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-osakinishitsureishimasu",
+    "jlptLevel": "N3",
+    "kanji": "お先に失礼します",
+    "kana": "おさきにしつれいします",
+    "romaji": "osaki ni shitsurei shimasu",
+    "meaningTh": "ขออนุญาตไปก่อนนะครับ /ขอโทษที่ไปก่อน",
+    "meaningEn": "excuse me for leaving first / I'm leaving now",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["workplace", "departure", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "お先に失礼します",
+        "kana": "おさきにしつれいします",
+        "th": "ขอไปก่อนนะครับ",
+        "en": "excuse me for leaving first"
+      },
+      "phrase": {
+        "ja": "今日はお先に失礼します。",
+        "kana": "きょうはおさきにしつれいします。",
+        "th": "วันนี้ขอไปก่อนนะครับ",
+        "en": "I'll be leaving first today."
+      },
+      "simpleSentence": {
+        "ja": "仕事が終わったので、お先に失礼しました。",
+        "kana": "しごとがおわったので、おさきにしつれいしました。",
+        "th": "งานจบแล้ว ขอไปก่อนนะครับ",
+        "en": "My work finished, so I excused myself for leaving first."
+      },
+      "contextSentence": {
+        "ja": "定時で帰るとき、まだ残業している同僚にお先に失礼しますと声をかけて帰りました。",
+        "kana": "ていじでかえるとき、まだざんぎょうしているどうほうにおさきにしつれいしますとこえをかえりました。",
+        "th": "ตอนกลับตามเวลา มีเพื่อนร่วมงานที่ยังทำงานล่วงเวลาอยู่ ก็บอกว่าขอไปก่อนนะครับแล้วกลับ",
+        "en": "When I went home on time, I still had colleagues working overtime, so I told them excuse me for leaving first and went home."
+      }
+    },
+    "audioUrl": "お先に失礼します",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "excuse me for leaving first",
+    "japaneseEquivalent": "お先に失礼します（お先に失礼致します）",
+    "examples": [
+      {
+        "ja": "今日は早めにお先に失礼します。",
+        "kana": "きょうははやめにおさきにしつれいします。",
+        "th": "วันนี้ขออนุญาตไปก่อนนะครับ",
+        "en": "I'll be leaving a bit early today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "それでは、お先に失礼いたします。",
+        "kana": "それでは、おさきにしつれいいたします。",
+        "th": "งั้นขอไปก่อนนะครับ (สุภาพ)",
+        "en": "Well then, I'll excuse myself for leaving first. (polite)",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-ogenkidesuka",
+    "jlptLevel": "N3",
+    "kanji": "お元気ですか",
+    "kana": "おげんきですか",
+    "romaji": "ogenki desu ka",
+    "meaningTh": "สบายดีไหม / เป็นอย่างไรบ้าง",
+    "meaningEn": "How are you? / Are you doing well?",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["greeting", "health", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "お元気ですか",
+        "kana": "おげんきですか",
+        "th": "สบายดีไหม",
+        "en": "How are you?"
+      },
+      "phrase": {
+        "ja": "お元気ですか？元気です。",
+        "kana": "おげんきですか？げんきです。",
+        "th": "สบายดีไหม? สบายดี",
+        "en": "How are you? I'm fine."
+      },
+      "simpleSentence": {
+        "ja": "久しぶりに会った友達にお元気ですかと聞きました。",
+        "kana": "ひさしぶりにあったともだちにおげんきですかとききました。",
+        "th": "ถามเพื่อนที่ได้เจอกันนานว่าสบายดีไหม",
+        "en": "I asked a friend I met for the first time in a while how they were."
+      },
+      "contextSentence": {
+        "ja": "元気がない人を見かけると、お元気ですかと声をかけて、相手の気持ちを気遣います。",
+        "kana": "げんきがないひとをみかけると、おげんきですかとこえをかけて、あいてのきもちをきかいます。",
+        "th": "เห็นคนที่ดูไม่สบายใจ ก็จะเรียกถามว่าสบายดีไหม เพื่อแสดงความเป็นห่วง",
+        "en": "When I see someone who seems down, I ask them how they are, showing concern for their feelings."
+      }
+    },
+    "audioUrl": "お元気ですか",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "How are you?",
+    "japaneseEquivalent": "お元気ですか（おげんきですか）",
+    "examples": [
+      {
+        "ja": "お元気ですか？大変だった時期を乗り越えて。",
+        "kana": "おげんきですか？たいへんだったじきをのりこえて。",
+        "th": "สบายดีไหม? ผ่านช่วงเวลาที่ยากลำบากมาแล้ว",
+        "en": "How are you? You've gotten through the tough times.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お子さんはお元気ですか。",
+        "kana": "おこさんはおげんきですか。",
+        "th": "ลูกสะดวกสบายดีไหมครับ",
+        "en": "Is your child doing well?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-hajimemashite",
+    "jlptLevel": "N3",
+    "kanji": "初めまして",
+    "kana": "はじめまして",
+    "romaji": "hajimemashite",
+    "meaningTh": "ยินดีที่ได้รู้จักครั้งแรก / เป็นอย่างไรบ้างครับ",
+    "meaningEn": "Nice to meet you (for the first time)",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["greeting", "introduction", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "初めまして",
+        "kana": "はじめまして",
+        "th": "ยินดีที่ได้รู้จักครั้งแรก",
+        "en": "Nice to meet you"
+      },
+      "phrase": {
+        "ja": "初めまして、〇〇です。",
+        "kana": "はじめまして、〇〇です。",
+        "th": "ยินดีที่ได้รู้จักครับ/ค่ะ ฉันชื่อ...",
+        "en": "Nice to meet you, I'm..."
+      },
+      "simpleSentence": {
+        "ja": "初めまして。タイから来ました。",
+        "kana": "はじめまして。タイからきました。",
+        "th": "ยินดีที่ได้รู้จักครับ ฉันมาจากไทย",
+        "en": "Nice to meet you. I came from Thailand."
+      },
+      "contextSentence": {
+        "ja": "新しい仕事場で初めましての挨拶をして、その後自己紹介をしました。",
+        "kana": "あたらしいしょくばではじめましてのあいさつをして、そのじこしょうかいをしました。",
+        "th": "ทักทายด้วยการบอกว่ายินดีที่ได้รู้จักในที่ทำงานใหม่ แล้วแนะนำตัวต่อ",
+        "en": "At my new workplace, I greeted people saying 'nice to meet you', then introduced myself."
+      }
+    },
+    "audioUrl": "初めまして",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "Nice to meet you",
+    "japaneseEquivalent": "初めまして（始めまして）",
+    "examples": [
+      {
+        "ja": "初めまして。どうぞよろしくお願いいたします。",
+        "kana": "はじめまして。どうぞよろしくおねがいいたします。",
+        "th": "ยินดีที่ได้รู้จักครับ ขอฝากเนื้อฝากตัวด้วยนะครับ",
+        "en": "Nice to meet you. Please treat me kindly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "初めまして。お伺いできて光栄です。",
+        "kana": "はじめまして。おうかがいできてこうえいです。",
+        "th": "ยินดีที่ได้รู้จักครับ เป็นเกียรติที่ได้มาพบ",
+        "en": "Nice to meet you. It is an honor to be here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-yoroshikuonegaishimasu",
+    "jlptLevel": "N3",
+    "kanji": "よろしくお願いします",
+    "kana": "よろしくおねがいします",
+    "romaji": "yoroshiku onegaishimasu",
+    "meaningTh": "ขอฝากเนื้อฝากตัวด้วย / ขอความกรุณาด้วย",
+    "meaningEn": "Please treat me well / I look forward to working with you",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["greeting", "request", "cooperation"],
+    "hamburger": {
+      "word": {
+        "ja": "よろしくお願いします",
+        "kana": "よろしくおねがいします",
+        "th": "ขอฝากเนื้อฝากตัวด้วย",
+        "en": "Please treat me well"
+      },
+      "phrase": {
+        "ja": "これからよろしくお願いします。",
+        "kana": "これからよろしくおねがいします。",
+        "th": "ขอฝากเนื้อฝากตัวต่อจากนี้นะครับ",
+        "en": "I look forward to working with you from here on."
+      },
+      "simpleSentence": {
+        "ja": "新しいメンバーとして、よろしくお願いしますと挨拶をしました。",
+        "kana": "あたらしいメンバーとして、よろしくおねがいしますとあいさつをしました。",
+        "th": "ทักทายในฐานะสมาชิกใหม่ว่าขอฝากเนื้อฝากตัวด้วย",
+        "en": "I greeted them as a new member, saying I look forward to working together."
+      },
+      "contextSentence": {
+        "ja": "転職した新しい職場での挨拶で、皆さんよろしくお願いしますと元気よく伝えました。",
+        "kana": "てんしょくしたあたらしいしょくばであいさつで、みなさんよろしくおねがいしますとげんきよくつたえました。",
+        "th": "ในการทักทายที่ที่ทำงานใหม่หลังจากเปลี่ยนงาน ได้กล่าวอย่างร่าเริงว่าขอความกรุณาด้วยนะครับทุกคน",
+        "en": "In my greeting at my new workplace after changing jobs, I cheerfully told everyone I looked forward to working with them."
+      }
+    },
+    "audioUrl": "よろしくお願いします",
+    "emoji": "🙇",
+    "source": "generated",
+    "wordEn": "Please treat me well / I look forward to working with you",
+    "japaneseEquivalent": "よろしくお願いします（よろしくお願い致します）",
+    "examples": [
+      {
+        "ja": "引続きよろしくお願いいたします。",
+        "kana": "ひきつづきよろしくおねがいいたします。",
+        "th": "ขอความกรุณาต่อไปด้วยนะครับ",
+        "en": "I look forward to your continued cooperation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家族の方もよろしくお伝えください。",
+        "kana": "かぞくのほうもよろしくおつたえください。",
+        "th": "ขอส่งคำถามถึงครอบครัวด้วยนะครับ",
+        "en": "Please give my regards to your family too.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-ohisashiburidesu",
+    "jlptLevel": "N3",
+    "kanji": "お久しぶりです",
+    "kana": "おひさしぶりです",
+    "romaji": "ohisashiburi desu",
+    "meaningTh": "ไม่ได้เจอกันนาน / หายตัวไปนาน",
+    "meaningEn": "Long time no see",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["greeting", "reunion", "polite"],
+    "hamburger": {
+      "word": {
+        "ja": "お久しぶりです",
+        "kana": "おひさしぶりです",
+        "th": "ไม่ได้เจอกันนาน",
+        "en": "Long time no see"
+      },
+      "phrase": {
+        "ja": "お久しぶりです！元気でしたか？",
+        "kana": "おひさしぶりです！げんきでしたか？",
+        "th": "ไม่ได้เจอกันนาน! สบายดีมั้ย?",
+        "en": "Long time no see! How have you been?"
+      },
+      "simpleSentence": {
+        "ja": "学生時代の友達にお久しぶりですと声をかけました。",
+        "kana": "がくせいじだいのともだちにおひさしぶりですとこえをかけました。",
+        "th": "เรียกเพื่อนสมัยเรียนว่าไม่ได้เจอกันนาน",
+        "en": "I called out to a friend from my student days, saying long time no see."
+      },
+      "contextSentence": {
+        "ja": "五年ぶりに再会した高校時代の恩師にお久しぶりですと挨拶をして、感動の涙を流しました。",
+        "kana": "ごねんぶりにかいさいしたこうこうじだいのおんしにおひさしぶりですとあいさつをして、かんどうのなみだをながしました。",
+        "th": "ทักครู่ในสมัยมัธยมที่ได้เจอกันอีกครั้งหลังจาก 5 ปี ด้วยความซาบซึ้งจนน้ำตาไหล",
+        "en": "I greeted my high school teacher, whom I met again after five years, with 'long time no see', and tears of emotion flowed."
+      }
+    },
+    "audioUrl": "お久しぶりです",
+    "emoji": "👋",
+    "source": "generated",
+    "wordEn": "Long time no see",
+    "japaneseEquivalent": "お久しぶりです（お久し振りです）",
+    "examples": [
+      {
+        "ja": "お久しぶりです。お元気そうで何よりです。",
+        "kana": "おひさしぶりです。おげんきそうでなによりです。",
+        "th": "ไม่ได้เจอกันนานครับ ดูสบายดีดี",
+        "en": "Long time no see. It's good to see you well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お久しぶりです。相変わらずですね。",
+        "kana": "おひさしぶりです。あいかわらずですね。",
+        "th": "ไม่ได้เจอกันนานครับ ยังเหมือนเดิมเลย",
+        "en": "Long time no see. You haven't changed at all.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-okiwotsukete",
+    "jlptLevel": "N3",
+    "kanji": "お気をつけて",
+    "kana": "おきをつけて",
+    "romaji": "oki o tsukete",
+    "meaningTh": "ระวังตัวด้วย / ระวังนะ / ขับรถด้วยความระวัง",
+    "meaningEn": "Take care / be careful",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["farewell", "safety", "concern"],
+    "hamburger": {
+      "word": {
+        "ja": "お気をつけて",
+        "kana": "おきをつけて",
+        "th": "ระวังตัวด้วย",
+        "en": "Take care / be careful"
+      },
+      "phrase": {
+        "ja": "お気をつけて、行ってらっしゃい。",
+        "kana": "おきをつけて、いってらっしゃい。",
+        "th": "ระวังตัวด้วยนะ ไปแล้วเจอกันใหม่",
+        "en": "Take care, have a safe trip."
+      },
+      "simpleSentence": {
+        "ja": "夜遅く出かける友達にお気をつけてと言いました。",
+        "kana": "よるおそでかけるともだちにおきをつけてといいました。",
+        "th": "บอกเพื่อนที่ออกไปดึกๆ ว่าระวังตัวด้วย",
+        "en": "I told my friend who was going out late at night to take care."
+      },
+      "contextSentence": {
+        "ja": "雨の日に遠出する同僚にお気をつけてと声をかけて、安全を気遣いました。",
+        "kana": "あめのとおでるどうほうにおきをつけてとこえをかけて、あんぜんをきかいました。",
+        "th": "เรียกเพื่อนร่วมงานที่จะออกไปไกลในวันที่ฝนตกว่าระวังตัวด้วย เพื่อแสดงความกังวลเรื่องความปลอดภัย",
+        "en": "On a rainy day, I called out to a colleague who was going on a long trip to take care, showing concern for their safety."
+      }
+    },
+    "audioUrl": "お気をつけて",
+    "emoji": "🚗",
+    "source": "generated",
+    "wordEn": "Take care / be careful",
+    "japaneseEquivalent": "お気をつけて（お気を付けて）",
+    "examples": [
+      {
+        "ja": "雪道をお気をつけて。",
+        "kana": "ゆきみちをおきをつけて。",
+        "th": "ระวังตัวบนทางที่มีหิมะด้วย",
+        "en": "Be careful on the snowy roads.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お気をつけてお帰りください。",
+        "kana": "おきをつえておかえりください。",
+        "th": "กลับบ้านด้วยความระวังนะครับ",
+        "en": "Please go home safely.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-odaijini",
+    "jlptLevel": "N3",
+    "kanji": "お大事に",
+    "kana": "おだいじに",
+    "romaji": "odaiji ni",
+    "meaningTh": "ดูแลสุขภาพด้วย / หายดีๆ นะ",
+    "meaningEn": "Take care (of your health) / Get well soon",
+    "partOfSpeech": "expression",
+    "category": "expressions",
+    "tags": ["health", "concern", "recovery"],
+    "hamburger": {
+      "word": {
+        "ja": "お大事に",
+        "kana": "おだいじに",
+        "th": "ดูแลสุขภาพด้วย",
+        "en": "Take care of your health"
+      },
+      "phrase": {
+        "ja": "お大事にしてください。",
+        "kana": "おだいじにしてください。",
+        "th": "กรุณาดูแลสุขภาพด้วย",
+        "en": "Please take care of yourself."
+      },
+      "simpleSentence": {
+        "ja": "風邪をひいた友達にお大事にと言って別れました。",
+        "kana": "かぜをひいたともだちにおだいじにといってわかれました。",
+        "th": "บอกเพื่อนที่เป็นหวัดว่าดูแลสุขภาพด้วยแล้วลาจากกัน",
+        "en": "I said take care to my friend with a cold and parted ways."
+      },
+      "contextSentence": {
+        "ja": "会社を長期間休んでいる先輩を見舞いに行ったとき、お大事にと伝えて、早い回復を願いました。",
+        "kana": "かいしゃをちょうききゅうけいしているせんぱいをままいにいったとき、おだいじにつたえて、はやいかいふくをねがいました。",
+        "th": "ไปเยี่ยมพี่รุ่นที่ลางานเป็นเวลานาน แล้วบอกว่าดูแลสุขภาพด้วย และอวยพรให้หายเร็วๆ",
+        "en": "When I visited my senior who had been on leave from work for a long time, I said take care and wished them a speedy recovery."
+      }
+    },
+    "audioUrl": "お大事に",
+    "emoji": "🤒",
+    "source": "generated",
+    "wordEn": "Take care (of your health) / Get well soon",
+    "japaneseEquivalent": "お大事に（お大事にしてください）",
+    "examples": [
+      {
+        "ja": "風邪ですね。お大事にしてください。",
+        "kana": "かぜですね。おだいじにしてください。",
+        "th": "เป็นหวัดนะครับ กรุณาดูแลสุขภาพด้วย",
+        "en": "You have a cold. Please take care of yourself.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "手術のあと、みんなでお大事にと言いました。",
+        "kana": "しゅじゅつのあと、みんなでおだいじにといいました。",
+        "th": "หลังผ่าตัดทุกคนบอกว่าดูแลสุขภาพด้วย",
+        "en": "After the surgery, everyone said take care.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

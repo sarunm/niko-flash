@@ -1,0 +1,693 @@
+[
+  {
+    "id": "n4-fin-daikin",
+    "jlptLevel": "N4",
+    "kanji": "代金",
+    "kana": "だいきん",
+    "romaji": "daikin",
+    "meaningTh": "จำนวนเงิน / ค่าใช้จ่าย",
+    "meaningEn": "price / amount (to pay)",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "payment",
+      "shopping"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "代金",
+        "kana": "だいきん",
+        "th": "จำนวนเงิน",
+        "en": "price / amount to pay"
+      },
+      "phrase": {
+        "ja": "代金を払う",
+        "kana": "だいきんをはらう",
+        "th": "จ่ายเงิน",
+        "en": "to pay the price"
+      },
+      "simpleSentence": {
+        "ja": "代金は一万円です。",
+        "kana": "だいきんはいちまんえんです。",
+        "th": "ราคาหนึ่งหมื่นเยน",
+        "en": "The price is ten thousand yen."
+      },
+      "contextSentence": {
+        "ja": "レジで代金を払ってから荷物を持ち帰りました。",
+        "kana": "れじでだいきんをはらってからにもつをもちかえりました。",
+        "th": "หลังจากจ่ายเงินที่เคาน์เตอร์แล้วก็กลับบ้านพร้อมกระเป๋า",
+        "en": "After paying at the cash register, I took my luggage home."
+      }
+    },
+    "audioUrl": "だいきん",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "price / amount (to pay)",
+    "japaneseEquivalent": "代金",
+    "examples": [
+      {
+        "ja": "代金は一万円です。",
+        "kana": "だいきんはいちまんえんです。",
+        "th": "ราคาหนึ่งหมื่นเยน",
+        "en": "The price is ten thousand yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レジで代金を払ってから荷物を持ち帰りました。",
+        "kana": "れじでだいきんをはらってからにもつをもちかえりました。",
+        "th": "หลังจากจ่ายเงินที่เคาน์เตอร์แล้วก็กลับบ้านพร้อมกระเป๋า",
+        "en": "After paying at the cash register, I took my luggage home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "代",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-fin-kyuryo",
+    "jlptLevel": "N4",
+    "kanji": "給料",
+    "kana": "きゅうりょう",
+    "romaji": "kyūryō",
+    "meaningTh": "เงินเดือน",
+    "meaningEn": "salary / wages",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "work",
+      "salary"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "給料",
+        "kana": "きゅうりょう",
+        "th": "เงินเดือน",
+        "en": "salary"
+      },
+      "phrase": {
+        "ja": "給料をもらう",
+        "kana": "きゅうりょうをもらう",
+        "th": "รับเงินเดือน",
+        "en": "to receive a salary"
+      },
+      "simpleSentence": {
+        "ja": "給料が上がりました。",
+        "kana": "きゅうりょうがあがりました。",
+        "th": "เงินเดือนเพิ่มขึ้น",
+        "en": "My salary went up."
+      },
+      "contextSentence": {
+        "ja": "給料の一部を貯金しています。",
+        "kana": "きゅうりょうのいちぶをちょきんしています。",
+        "th": "ฉันออมเงินส่วนหนึ่งจากเงินเดือน",
+        "en": "I am saving part of my salary."
+      }
+    },
+    "audioUrl": "きゅうりょう",
+    "emoji": "💵",
+    "source": "generated",
+    "wordEn": "salary / wages",
+    "japaneseEquivalent": "給料",
+    "examples": [
+      {
+        "ja": "給料が上がりました。",
+        "kana": "きゅうりょうがあがりました。",
+        "th": "เงินเดือนเพิ่มขึ้น",
+        "en": "My salary went up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "給料の一部を貯金しています。",
+        "kana": "きゅうりょうのいちぶをちょきんしています。",
+        "th": "ฉันออมเงินส่วนหนึ่งจากเงินเดือน",
+        "en": "I am saving part of my salary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "給",
+      "料"
+    ]
+  },
+  {
+    "id": "n4-fin-chokin",
+    "jlptLevel": "N4",
+    "kanji": "貯金",
+    "kana": "ちょきん",
+    "romaji": "chokin",
+    "meaningTh": "เงินออม / การออมเงิน",
+    "meaningEn": "savings / saving money",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "savings",
+      "banking"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "貯金",
+        "kana": "ちょきん",
+        "th": "เงินออม",
+        "en": "savings"
+      },
+      "phrase": {
+        "ja": "貯金をする",
+        "kana": "ちょきんをする",
+        "th": "ออมเงิน",
+        "en": "to save money"
+      },
+      "simpleSentence": {
+        "ja": "毎月、貯金しています。",
+        "kana": "まいつき、ちょきんしています。",
+        "th": "ทุกเดือนฉันออมเงิน",
+        "en": "I save money every month."
+      },
+      "contextSentence": {
+        "ja": "将来のために、銀行で貯金を始めました。",
+        "kana": "しょうらのために、ぎんこうでちょきんをはじめました。",
+        "th": "เพื่ออนาคต ฉันเริ่มออมเงินที่ธนาคาร",
+        "en": "For the future, I started saving at the bank."
+      }
+    },
+    "audioUrl": "ちょきん",
+    "emoji": "🏦",
+    "source": "generated",
+    "wordEn": "savings / saving money",
+    "japaneseEquivalent": "貯金",
+    "examples": [
+      {
+        "ja": "毎月、貯金しています。",
+        "kana": "まいつき、ちょきんしています。",
+        "th": "ทุกเดือนฉันออมเงิน",
+        "en": "I save money every month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "将来のために、銀行で貯金を始めました。",
+        "kana": "しょうらのために、ぎんこうでちょきんをはじめました。",
+        "th": "เพื่ออนาคต ฉันเริ่มออมเงินที่ธนาคาร",
+        "en": "For the future, I started saving at the bank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "貯",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-fin-toshi",
+    "jlptLevel": "N4",
+    "kanji": "投資",
+    "kana": "とうし",
+    "romaji": "tōshi",
+    "meaningTh": "การลงทุน",
+    "meaningEn": "investment / investing",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "investment",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "投資",
+        "kana": "とうし",
+        "th": "การลงทุน",
+        "en": "investment"
+      },
+      "phrase": {
+        "ja": "会社に投資する",
+        "kana": "かいしゃにとうしする",
+        "th": "ลงทุนในบริษัท",
+        "en": "to invest in a company"
+      },
+      "simpleSentence": {
+        "ja": "彼は株に投資しました。",
+        "kana": "かれはかぶにとうししました。",
+        "th": "เขาลงทุนในหุ้น",
+        "en": "He invested in stocks."
+      },
+      "contextSentence": {
+        "ja": "少しずつ投資を始めて、将来に備えています。",
+        "kana": "すこしずつとうしをはじめて、しょうらのためにそなえています。",
+        "th": "ฉันเริ่มลงทุนทีละนิดเพื่อเตรียมพร้อมสำหรับอนาคต",
+        "en": "I am investing little by little to prepare for the future."
+      }
+    },
+    "audioUrl": "とうし",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "investment / investing",
+    "japaneseEquivalent": "投資",
+    "examples": [
+      {
+        "ja": "彼は株に投資しました。",
+        "kana": "かれはかぶにとうししました。",
+        "th": "เขาลงทุนในหุ้น",
+        "en": "He invested in stocks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "少しずつ投資を始めて、将来に備えています。",
+        "kana": "すこしずつとうしをはじめて、しょうらのためにそなえています。",
+        "th": "ฉันเริ่มลงทุนทีละนิดเพื่อเตรียมพร้อมสำหรับอนาคต",
+        "en": "I am investing little by little to prepare for the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "投",
+      "資"
+    ]
+  },
+  {
+    "id": "n4-fin-zeikin",
+    "jlptLevel": "N4",
+    "kanji": "税金",
+    "kana": "ぜいきん",
+    "romaji": "zeikin",
+    "meaningTh": "ภาษี",
+    "meaningEn": "tax",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "tax",
+      "government"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "税金",
+        "kana": "ぜいきん",
+        "th": "ภาษี",
+        "en": "tax"
+      },
+      "phrase": {
+        "ja": "税金を払う",
+        "kana": "ぜいきんをはらう",
+        "th": "จ่ายภาษี",
+        "en": "to pay taxes"
+      },
+      "simpleSentence": {
+        "ja": "税金が高いですね。",
+        "kana": "ぜいきんがたかいですね。",
+        "th": "ภาษีสูงเนอะ",
+        "en": "Taxes are high, aren't they."
+      },
+      "contextSentence": {
+        "ja": "給料から税金が引かれます。",
+        "kana": "きゅうりょうからぜいきんがひかれます。",
+        "th": "ภาษีถูกหักจากเงินเดือน",
+        "en": "Tax is deducted from the salary."
+      }
+    },
+    "audioUrl": "ぜいきん",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "tax",
+    "japaneseEquivalent": "税金",
+    "examples": [
+      {
+        "ja": "税金が高いですね。",
+        "kana": "ぜいきんがたかいですね。",
+        "th": "ภาษีสูงเนอะ",
+        "en": "Taxes are high, aren't they.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "給料から税金が引かれます。",
+        "kana": "きゅうりょうからぜいきんがひかれます。",
+        "th": "ภาษีถูกหักจากเงินเดือน",
+        "en": "Tax is deducted from the salary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "税",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-fin-rieki",
+    "jlptLevel": "N4",
+    "kanji": "利益",
+    "kana": "りえき",
+    "romaji": "rieki",
+    "meaningTh": "กำไร / ประโยชน์",
+    "meaningEn": "profit / benefit",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "business",
+      "profit"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "利益",
+        "kana": "りえき",
+        "th": "กำไร",
+        "en": "profit"
+      },
+      "phrase": {
+        "ja": "利益が出る",
+        "kana": "りえきがでる",
+        "th": "มีกำไร",
+        "en": "to make a profit"
+      },
+      "simpleSentence": {
+        "ja": "この会社は利益を出しました。",
+        "kana": "このかいしゃはりえきをだしました。",
+        "th": "บริษัทนี้ทำกำไร",
+        "en": "This company made a profit."
+      },
+      "contextSentence": {
+        "ja": "新しい商品で大きな利益を得ました。",
+        "kana": "あたらしいしょうひんでおおきなりえきをえました。",
+        "th": "ฉันได้กำไรมากจากสินค้าใหม่",
+        "en": "We earned a large profit from the new product."
+      }
+    },
+    "audioUrl": "りえき",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "profit / benefit",
+    "japaneseEquivalent": "利益",
+    "examples": [
+      {
+        "ja": "この会社は利益を出しました。",
+        "kana": "このかいしゃはりえきをだしました。",
+        "th": "บริษัทนี้ทำกำไร",
+        "en": "This company made a profit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい商品で大きな利益を得ました。",
+        "kana": "あたらしいしょうひんでおおきなりえきをえました。",
+        "th": "ฉันได้กำไรมากจากสินค้าใหม่",
+        "en": "We earned a large profit from the new product.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "利",
+      "益"
+    ]
+  },
+  {
+    "id": "n4-fin-sonshitsu",
+    "jlptLevel": "N4",
+    "kanji": "損失",
+    "kana": "そんしつ",
+    "romaji": "sonshitsu",
+    "meaningTh": "ความเสียหาย / ขาดทุน",
+    "meaningEn": "loss / damage",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "business",
+      "loss"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "損失",
+        "kana": "そんしつ",
+        "th": "ความเสียหาย / ขาดทุน",
+        "en": "loss / damage"
+      },
+      "phrase": {
+        "ja": "損失が出る",
+        "kana": "そんしつがでる",
+        "th": "ขาดทุน",
+        "en": "to incur a loss"
+      },
+      "simpleSentence": {
+        "ja": "台風で大きな損失がありました。",
+        "kana": "たいふうでおおきなそんしつがありました。",
+        "th": "เกิดความเสียหายมากจากพายุไต้ฝุ่น",
+        "en": "There was great damage from the typhoon."
+      },
+      "contextSentence": {
+        "ja": "事故で会社に大きな損失を与えました。",
+        "kana": "じこでかいしゃにおおきなそんしつをあたえました。",
+        "th": "อุบัติเหตุทำให้บริษัทเสียหายหนัก",
+        "en": "The accident caused a large loss to the company."
+      }
+    },
+    "audioUrl": "そんしつ",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "loss / damage",
+    "japaneseEquivalent": "損失",
+    "examples": [
+      {
+        "ja": "台風で大きな損失がありました。",
+        "kana": "たいふうでおおきなそんしつがありました。",
+        "th": "เกิดความเสียหายมากจากพายุไต้ฝุ่น",
+        "en": "There was great damage from the typhoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "事故で会社に大きな損失を与えました。",
+        "kana": "じこでかいしゃにおおきなそんしつをあたえました。",
+        "th": "อุบัติเหตุทำให้บริษัทเสียหายหนัก",
+        "en": "The accident caused a large loss to the company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "損",
+      "失"
+    ]
+  },
+  {
+    "id": "n4-fin-yosan",
+    "jlptLevel": "N4",
+    "kanji": "予算",
+    "kana": "よさん",
+    "romaji": "yosan",
+    "meaningTh": "งบประมาณ",
+    "meaningEn": "budget",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "budget",
+      "planning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "予算",
+        "kana": "よさん",
+        "th": "งบประมาณ",
+        "en": "budget"
+      },
+      "phrase": {
+        "ja": "予算を決める",
+        "kana": "よさんをきめる",
+        "th": "กำหนดงบประมาณ",
+        "en": "to set a budget"
+      },
+      "simpleSentence": {
+        "ja": "旅行の予算を立てました。",
+        "kana": "りょこうのよさんをたてました。",
+        "th": "ฉันวางงบประมาณสำหรับการเดินทาง",
+        "en": "I made a travel budget."
+      },
+      "contextSentence": {
+        "ja": "予算を超えないように買い物をしました。",
+        "kana": "よさんをこえないようにかいものをしました。",
+        "th": "ฉันซื้อของโดยไม่ให้เกินงบประมาณ",
+        "en": "I shopped so as not to exceed the budget."
+      }
+    },
+    "audioUrl": "よさん",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "budget",
+    "japaneseEquivalent": "予算",
+    "examples": [
+      {
+        "ja": "旅行の予算を立てました。",
+        "kana": "りょこうのよさんをたてました。",
+        "th": "ฉันวางงบประมาณสำหรับการเดินทาง",
+        "en": "I made a travel budget.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "予算を超えないように買い物をしました。",
+        "kana": "よさんをこえないようにかいものをしました。",
+        "th": "ฉันซื้อของโดยไม่ให้เกินงบประมาณ",
+        "en": "I shopped so as not to exceed the budget.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "予",
+      "算"
+    ]
+  },
+  {
+    "id": "n4-fin-waribiki",
+    "jlptLevel": "N4",
+    "kanji": "割引",
+    "kana": "わりびき",
+    "romaji": "waribiki",
+    "meaningTh": "ส่วนลด",
+    "meaningEn": "discount",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "shopping",
+      "discount"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "割引",
+        "kana": "わりびき",
+        "th": "ส่วนลด",
+        "en": "discount"
+      },
+      "phrase": {
+        "ja": "割引をする",
+        "kana": "わりびきをする",
+        "th": "ลดราคา",
+        "en": "to give a discount"
+      },
+      "simpleSentence": {
+        "ja": "この商品は割引されています。",
+        "kana": "このしょうひんはわりびきされています。",
+        "th": "สินค้านี้ลดราคาอยู่",
+        "en": "This product is discounted."
+      },
+      "contextSentence": {
+        "ja": "セールで三割引の靴を買いました。",
+        "kana": "せーるでさんわりびきのくつをかいました。",
+        "th": "ฉันซื้อรองเท้าลด 30% ในช่วงเซลล์",
+        "en": "I bought shoes at a 30% discount during the sale."
+      }
+    },
+    "audioUrl": "わりびき",
+    "emoji": "🏷️",
+    "source": "generated",
+    "wordEn": "discount",
+    "japaneseEquivalent": "割引",
+    "examples": [
+      {
+        "ja": "この商品は割引されています。",
+        "kana": "このしょうひんはわりびきされています。",
+        "th": "สินค้านี้ลดราคาอยู่",
+        "en": "This product is discounted.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "セールで三割引の靴を買いました。",
+        "kana": "せーるでさんわりびきのくつをかいました。",
+        "th": "ฉันซื้อรองเท้าลด 30% ในช่วงเซลล์",
+        "en": "I bought shoes at a 30% discount during the sale.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "割",
+      "引"
+    ]
+  },
+  {
+    "id": "n4-fin-ryoshusho",
+    "jlptLevel": "N4",
+    "kanji": "領収書",
+    "kana": "りょうしゅうしょ",
+    "romaji": "ryōshūsho",
+    "meaningTh": "ใบเสร็จรับเงิน",
+    "meaningEn": "receipt",
+    "partOfSpeech": "noun",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "shopping",
+      "document"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "領収書",
+        "kana": "りょうしゅうしょ",
+        "th": "ใบเสร็จรับเงิน",
+        "en": "receipt"
+      },
+      "phrase": {
+        "ja": "領収書をもらう",
+        "kana": "りょうしゅうしょをもらう",
+        "th": "รับใบเสร็จรับเงิน",
+        "en": "to receive a receipt"
+      },
+      "simpleSentence": {
+        "ja": "領収書をください。",
+        "kana": "りょうしゅうしょをください。",
+        "th": "ขอใบเสร็จรับเงินหน่อย",
+        "en": "Please give me a receipt."
+      },
+      "contextSentence": {
+        "ja": "会計のとき、領収書を発行してもらいました。",
+        "kana": "かいけいのとき、りょうしゅうしょをはっきょうしてもらいました。",
+        "th": "ตอนชำระเงิน ฉันขอใบเสร็จรับเงิน",
+        "en": "When paying, I had them issue a receipt."
+      }
+    },
+    "audioUrl": "りょうしゅうしょ",
+    "emoji": "🧾",
+    "source": "generated",
+    "wordEn": "receipt",
+    "japaneseEquivalent": "領収書",
+    "examples": [
+      {
+        "ja": "領収書をください。",
+        "kana": "りょうしゅうしょをください。",
+        "th": "ขอใบเสร็จรับเงินหน่อย",
+        "en": "Please give me a receipt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会計のとき、領収書を発行してもらいました。",
+        "kana": "かいけいのとき、りょうしゅうしょをはっきょうしてもらいました。",
+        "th": "ตอนชำระเงิน ฉันขอใบเสร็จรับเงิน",
+        "en": "When paying, I had them issue a receipt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "領",
+      "収",
+      "書"
+    ]
+  }
+]

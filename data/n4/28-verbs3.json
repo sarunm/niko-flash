@@ -1,0 +1,814 @@
+[
+  {
+    "id": "n4-warau",
+    "jlptLevel": "N4",
+    "kanji": "笑う",
+    "kana": "わらう",
+    "romaji": "warau",
+    "meaningTh": "หัวเราะ",
+    "meaningEn": "laugh",
+    "partOfSpeech": "u-verb",
+    "category": "emotion",
+    "tags": [
+      "emotion",
+      "action",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "笑う",
+        "kana": "わらう",
+        "th": "หัวเราะ",
+        "en": "laugh"
+      },
+      "phrase": {
+        "ja": "みんなで笑う",
+        "kana": "みんなでわらう",
+        "th": "หัวเราะด้วยกัน",
+        "en": "laugh together"
+      },
+      "simpleSentence": {
+        "ja": "私はよく友達と笑います。",
+        "kana": "わたしはよくともだちとわらいます。",
+        "th": "ฉันมักจะหัวเราะกับเพื่อน",
+        "en": "I often laugh with friends."
+      },
+      "contextSentence": {
+        "ja": "楽しい時は、よく笑います。",
+        "kana": "たのしいときは、よくわらいます。",
+        "th": "ตอนที่มีความสุข ฉันมักจะหัวเราะ",
+        "en": "When I'm having fun, I often laugh."
+      }
+    },
+    "audioUrl": "わらう",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "laugh",
+    "japaneseEquivalent": "笑う",
+    "examples": [
+      {
+        "ja": "私はよく友達と笑います。",
+        "kana": "わたしはよくともだちとわらいます。",
+        "th": "ฉันมักจะหัวเราะกับเพื่อน",
+        "en": "I often laugh with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "楽しい時は、よく笑います。",
+        "kana": "たのしいときは、よくわらいます。",
+        "th": "ตอนที่มีความสุข ฉันมักจะหัวเราะ",
+        "en": "When I'm having fun, I often laugh.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "笑"
+    ]
+  },
+  {
+    "id": "n4-naku",
+    "jlptLevel": "N4",
+    "kanji": "泣く",
+    "kana": "なく",
+    "romaji": "naku",
+    "meaningTh": "ร้องไห้",
+    "meaningEn": "cry",
+    "partOfSpeech": "u-verb",
+    "category": "emotion",
+    "tags": [
+      "emotion",
+      "action",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "泣く",
+        "kana": "なく",
+        "th": "ร้องไห้",
+        "en": "cry"
+      },
+      "phrase": {
+        "ja": "大声で泣く",
+        "kana": "おおごえでなく",
+        "th": "ร้องไห้เสียงดัง",
+        "en": "cry loudly"
+      },
+      "simpleSentence": {
+        "ja": "妹はよく泣きます。",
+        "kana": "いもうとはよくなきます。",
+        "th": "น้องสาวมักจะร้องไห้",
+        "en": "My younger sister often cries."
+      },
+      "contextSentence": {
+        "ja": "妹は映画を見て、泣きました。",
+        "kana": "いもうとはえいがをみて、なきました。",
+        "th": "น้องสาวดูหนังแล้วร้องไห้",
+        "en": "My younger sister watched the movie and cried."
+      }
+    },
+    "audioUrl": "なく",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "cry",
+    "japaneseEquivalent": "泣く",
+    "examples": [
+      {
+        "ja": "妹はよく泣きます。",
+        "kana": "いもうとはよくなきます。",
+        "th": "น้องสาวมักจะร้องไห้",
+        "en": "My younger sister often cries.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "妹は映画を見て、泣きました。",
+        "kana": "いもうとはえいがをみて、なきました。",
+        "th": "น้องสาวดูหนังแล้วร้องไห้",
+        "en": "My younger sister watched the movie and cried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "泣"
+    ]
+  },
+  {
+    "id": "n4-narau",
+    "jlptLevel": "N4",
+    "kanji": "習う",
+    "kana": "ならう",
+    "romaji": "narau",
+    "meaningTh": "เรียน / ฝึกฝน",
+    "meaningEn": "learn",
+    "partOfSpeech": "u-verb",
+    "category": "study",
+    "tags": [
+      "study",
+      "action",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "習う",
+        "kana": "ならう",
+        "th": "เรียน / ฝึกฝน",
+        "en": "learn"
+      },
+      "phrase": {
+        "ja": "日本語を習う",
+        "kana": "にほんごをならう",
+        "th": "เรียนภาษาญี่ปุ่น",
+        "en": "learn Japanese"
+      },
+      "simpleSentence": {
+        "ja": "私は学校で日本語を習います。",
+        "kana": "わたしはがっこうでにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I learn Japanese at school."
+      },
+      "contextSentence": {
+        "ja": "大田さんに料理を習っています。",
+        "kana": "おおたさんにりょうりをならっています。",
+        "th": "ฉันกำลังเรียนทำอาหารกับคุณโอตะ",
+        "en": "I'm learning to cook from Mr. Ota."
+      }
+    },
+    "audioUrl": "ならう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "learn",
+    "japaneseEquivalent": "習う",
+    "examples": [
+      {
+        "ja": "私は学校で日本語を習います。",
+        "kana": "わたしはがっこうでにほんごをならいます。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I learn Japanese at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大田さんに料理を習っています。",
+        "kana": "おおたさんにりょうりをならっています。",
+        "th": "ฉันกำลังเรียนทำอาหารกับคุณโอตะ",
+        "en": "I'm learning to cook from Mr. Ota.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "習"
+    ]
+  },
+  {
+    "id": "n4-sagasu",
+    "jlptLevel": "N4",
+    "kanji": "探す",
+    "kana": "さがす",
+    "romaji": "sagasu",
+    "meaningTh": "ค้นหา / หา",
+    "meaningEn": "search for / look for",
+    "partOfSpeech": "u-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "daily",
+      "purpose"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "探す",
+        "kana": "さがす",
+        "th": "ค้นหา / หา",
+        "en": "search for"
+      },
+      "phrase": {
+        "ja": "仕事を探す",
+        "kana": "しごとをさがす",
+        "th": "หางาน",
+        "en": "look for a job"
+      },
+      "simpleSentence": {
+        "ja": "私は新しい仕事を探しています。",
+        "kana": "わたしはあたらしいしごとをさがしています。",
+        "th": "ฉันกำลังหางานใหม่",
+        "en": "I'm looking for a new job."
+      },
+      "contextSentence": {
+        "ja": "大田さんは部屋を探しているそうです。",
+        "kana": "おおたさんはへやをさがしているそうです。",
+        "th": "ได้ยินมาว่าคุณโอตะกำลังหาห้องอยู่",
+        "en": "I heard that Mr. Ota is looking for a room."
+      }
+    },
+    "audioUrl": "さがす",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "search for / look for",
+    "japaneseEquivalent": "探す",
+    "examples": [
+      {
+        "ja": "私は新しい仕事を探しています。",
+        "kana": "わたしはあたらしいしごとをさがしています。",
+        "th": "ฉันกำลังหางานใหม่",
+        "en": "I'm looking for a new job.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大田さんは部屋を探しているそうです。",
+        "kana": "おおたさんはへやをさがしているそうです。",
+        "th": "ได้ยินมาว่าคุณโอตะกำลังหาห้องอยู่",
+        "en": "I heard that Mr. Ota is looking for a room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "探"
+    ]
+  },
+  {
+    "id": "n4-yaru",
+    "jlptLevel": "N4",
+    "kanji": "やる",
+    "kana": "やる",
+    "romaji": "yaru",
+    "meaningTh": "ทำ / ให้",
+    "meaningEn": "do / give",
+    "partOfSpeech": "u-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "daily",
+      "giving"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "やる",
+        "kana": "やる",
+        "th": "ทำ",
+        "en": "do"
+      },
+      "phrase": {
+        "ja": "宿題をやる",
+        "kana": "しゅくだいをやる",
+        "th": "ทำการบ้าน",
+        "en": "do homework"
+      },
+      "simpleSentence": {
+        "ja": "私は毎日宿題をやります。",
+        "kana": "わたしはまいにちしゅくだいをやります。",
+        "th": "ฉันทำการบ้านทุกวัน",
+        "en": "I do homework every day."
+      },
+      "contextSentence": {
+        "ja": "休みの前に、宿題をやりました。",
+        "kana": "やすみのまえに、しゅくだいをやりました。",
+        "th": "ก่อนหยุด ฉันทำการบ้านเรียบร้อยแล้ว",
+        "en": "Before the holiday, I did my homework."
+      }
+    },
+    "audioUrl": "やる",
+    "emoji": "🎯",
+    "source": "generated",
+    "wordEn": "do / give",
+    "japaneseEquivalent": "やる",
+    "examples": [
+      {
+        "ja": "私は毎日宿題をやります。",
+        "kana": "わたしはまいにちしゅくだいをやります。",
+        "th": "ฉันทำการบ้านทุกวัน",
+        "en": "I do homework every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "休みの前に、宿題をやりました。",
+        "kana": "やすみのまえに、しゅくだいをやりました。",
+        "th": "ก่อนหยุด ฉันทำการบ้านเรียบร้อยแล้ว",
+        "en": "Before the holiday, I did my homework.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-ageru",
+    "jlptLevel": "N4",
+    "kanji": "あげる",
+    "kana": "あげる",
+    "romaji": "ageru",
+    "meaningTh": "ให้ (ของ)",
+    "meaningEn": "give",
+    "partOfSpeech": "ru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "giving",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "あげる",
+        "kana": "あげる",
+        "th": "ให้",
+        "en": "give"
+      },
+      "phrase": {
+        "ja": "プレゼントをあげる",
+        "kana": "ぷれぜんとをあげる",
+        "th": "ให้ของขวัญ",
+        "en": "give a present"
+      },
+      "simpleSentence": {
+        "ja": "友達にプレゼントをあげました。",
+        "kana": "ともだちにぷれぜんとをあげました。",
+        "th": "ฉันให้ของขวัญเพื่อน",
+        "en": "I gave a present to my friend."
+      },
+      "contextSentence": {
+        "ja": "大田さんに本をあげました。",
+        "kana": "おおたさんにほんをあげました。",
+        "th": "ฉันให้หนังสือคุณโอตะ",
+        "en": "I gave a book to Mr. Ota."
+      }
+    },
+    "audioUrl": "あげる",
+    "emoji": "🎁",
+    "source": "generated",
+    "wordEn": "give",
+    "japaneseEquivalent": "あげる",
+    "examples": [
+      {
+        "ja": "友達にプレゼントをあげました。",
+        "kana": "ともだちにぷれぜんとをあげました。",
+        "th": "ฉันให้ของขวัญเพื่อน",
+        "en": "I gave a present to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大田さんに本をあげました。",
+        "kana": "おおたさんにほんをあげました。",
+        "th": "ฉันให้หนังสือคุณโอตะ",
+        "en": "I gave a book to Mr. Ota.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-morau",
+    "jlptLevel": "N4",
+    "kanji": "もらう",
+    "kana": "もらう",
+    "romaji": "morau",
+    "meaningTh": "ได้รับ / รับ",
+    "meaningEn": "receive / get",
+    "partOfSpeech": "u-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "receiving",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "もらう",
+        "kana": "もらう",
+        "th": "ได้รับ",
+        "en": "receive"
+      },
+      "phrase": {
+        "ja": "プレゼントをもらう",
+        "kana": "ぷれぜんとをもらう",
+        "th": "ได้รับของขวัญ",
+        "en": "receive a present"
+      },
+      "simpleSentence": {
+        "ja": "友達にプレゼントをもらいました。",
+        "kana": "ともだちにぷれぜんとをもらいました。",
+        "th": "ฉันได้รับของขวัญจากเพื่อน",
+        "en": "I received a present from my friend."
+      },
+      "contextSentence": {
+        "ja": "誕生日に、家族からプレゼントをもらいました。",
+        "kana": "たんじょうびに、かぞくからぷれぜんとをもらいました。",
+        "th": "วันเกิด ฉันได้รับของขวัญจากครอบครัว",
+        "en": "On my birthday, I received a present from my family."
+      }
+    },
+    "audioUrl": "もらう",
+    "emoji": "🤲",
+    "source": "generated",
+    "wordEn": "receive / get",
+    "japaneseEquivalent": "もらう",
+    "examples": [
+      {
+        "ja": "友達にプレゼントをもらいました。",
+        "kana": "ともだちにぷれぜんとをもらいました。",
+        "th": "ฉันได้รับของขวัญจากเพื่อน",
+        "en": "I received a present from my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "誕生日に、家族からプレゼントをもらいました。",
+        "kana": "たんじょうびに、かぞくからぷれぜんとをもらいました。",
+        "th": "วันเกิด ฉันได้รับของขวัญจากครอบครัว",
+        "en": "On my birthday, I received a present from my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-tasukeru",
+    "jlptLevel": "N4",
+    "kanji": "助ける",
+    "kana": "たすける",
+    "romaji": "tasukeru",
+    "meaningTh": "ช่วยเหลือ / ช่วยชีวิต",
+    "meaningEn": "help / rescue / save",
+    "partOfSpeech": "ru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "helping",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "助ける",
+        "kana": "たすける",
+        "th": "ช่วยเหลือ",
+        "en": "help / rescue"
+      },
+      "phrase": {
+        "ja": "友達を助ける",
+        "kana": "ともだちをたすける",
+        "th": "ช่วยเหลือเพื่อน",
+        "en": "help a friend"
+      },
+      "simpleSentence": {
+        "ja": "私は困っている友達を助けました。",
+        "kana": "わたしはこまっているともだちをたすけました。",
+        "th": "ฉันช่วยเหลือเพื่อนที่กำลังลำบาก",
+        "en": "I helped a friend in trouble."
+      },
+      "contextSentence": {
+        "ja": "道で迷っている人を助けました。",
+        "kana": "みちでまよっているひとをたすけました。",
+        "th": "ฉันช่วยคนที่หลงทางอยู่บนถนน",
+        "en": "I helped a person who was lost on the street."
+      }
+    },
+    "audioUrl": "たすける",
+    "emoji": "🆘",
+    "source": "generated",
+    "wordEn": "help / rescue / save",
+    "japaneseEquivalent": "助ける",
+    "examples": [
+      {
+        "ja": "私は困っている友達を助けました。",
+        "kana": "わたしはこまっているともだちをたすけました。",
+        "th": "ฉันช่วยเหลือเพื่อนที่กำลังลำบาก",
+        "en": "I helped a friend in trouble.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "道で迷っている人を助けました。",
+        "kana": "みちでまよっているひとをたすけました。",
+        "th": "ฉันช่วยคนที่หลงทางอยู่บนถนน",
+        "en": "I helped a person who was lost on the street.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "助"
+    ]
+  },
+  {
+    "id": "n4-annai-suru",
+    "jlptLevel": "N4",
+    "kanji": "案内する",
+    "kana": "あんないする",
+    "romaji": "annai suru",
+    "meaningTh": "พาชม / แนะนำ / บอกทาง",
+    "meaningEn": "guide / show around",
+    "partOfSpeech": "suru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "guiding",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "案内する",
+        "kana": "あんないする",
+        "th": "พาชม / แนะนำ",
+        "en": "guide / show around"
+      },
+      "phrase": {
+        "ja": "町を案内する",
+        "kana": "まちをあんないする",
+        "th": "พาชมเมือง",
+        "en": "show someone around town"
+      },
+      "simpleSentence": {
+        "ja": "大田さんは東京を案内しました。",
+        "kana": "おおたさんはとうきょうをあんないしました。",
+        "th": "คุณโอตะพาชมโตเกียว",
+        "en": "Mr. Ota showed me around Tokyo."
+      },
+      "contextSentence": {
+        "ja": "友達が日本に来た時、東京を案内しました。",
+        "kana": "ともだちがにほんにきたとき、とうきょうをあんないしました。",
+        "th": "ตอนที่เพื่อนมาญี่ปุ่น ฉันพาชมโตเกียวให้",
+        "en": "When my friend came to Japan, I showed them around Tokyo."
+      }
+    },
+    "audioUrl": "あんないする",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "guide / show around",
+    "japaneseEquivalent": "案内する",
+    "examples": [
+      {
+        "ja": "大田さんは東京を案内しました。",
+        "kana": "おおたさんはとうきょうをあんないしました。",
+        "th": "คุณโอตะพาชมโตเกียว",
+        "en": "Mr. Ota showed me around Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が日本に来た時、東京を案内しました。",
+        "kana": "ともだちがにほんにきたとき、とうきょうをあんないしました。",
+        "th": "ตอนที่เพื่อนมาญี่ปุ่น ฉันพาชมโตเกียวให้",
+        "en": "When my friend came to Japan, I showed them around Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "案",
+      "内"
+    ]
+  },
+  {
+    "id": "n4-homeru",
+    "jlptLevel": "N4",
+    "kanji": "褒める",
+    "kana": "ほめる",
+    "romaji": "homeru",
+    "meaningTh": "ชม / ชมเชย",
+    "meaningEn": "praise / compliment",
+    "partOfSpeech": "ru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "praising",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "褒める",
+        "kana": "ほめる",
+        "th": "ชมเชย",
+        "en": "praise"
+      },
+      "phrase": {
+        "ja": "子供を褒める",
+        "kana": "こどもをほめる",
+        "th": "ชมเด็ก",
+        "en": "praise a child"
+      },
+      "simpleSentence": {
+        "ja": "母は私の料理を褒めました。",
+        "kana": "はははわたしのりょうりをほめました。",
+        "th": "แม่ชมอาหารที่ฉันทำ",
+        "en": "My mother praised my cooking."
+      },
+      "contextSentence": {
+        "ja": "先生は私の字を褒めました。",
+        "kana": "せんせいはわたしのじをほめました。",
+        "th": "ครูชมตัวหนังสือของฉัน",
+        "en": "The teacher praised my handwriting."
+      }
+    },
+    "audioUrl": "ほめる",
+    "emoji": "👍",
+    "source": "generated",
+    "wordEn": "praise / compliment",
+    "japaneseEquivalent": "褒める",
+    "examples": [
+      {
+        "ja": "母は私の料理を褒めました。",
+        "kana": "はははわたしのりょうりをほめました。",
+        "th": "แม่ชมอาหารที่ฉันทำ",
+        "en": "My mother praised my cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生は私の字を褒めました。",
+        "kana": "せんせいはわたしのじをほめました。",
+        "th": "ครูชมตัวหนังสือของฉัน",
+        "en": "The teacher praised my handwriting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "褒"
+    ]
+  },
+  {
+    "id": "n4-machigaeru",
+    "jlptLevel": "N4",
+    "kanji": "間違える",
+    "kana": "まちがえる",
+    "romaji": "machigaeru",
+    "meaningTh": "ทำผิด / พลาด",
+    "meaningEn": "make a mistake / get wrong",
+    "partOfSpeech": "ru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "mistake",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "間違える",
+        "kana": "まちがえる",
+        "th": "ทำผิด / พลาด",
+        "en": "make a mistake"
+      },
+      "phrase": {
+        "ja": "答えを間違える",
+        "kana": "こたえをまちがえる",
+        "th": "ตอบผิด",
+        "en": "get the answer wrong"
+      },
+      "simpleSentence": {
+        "ja": "私はテストで答えを間違えました。",
+        "kana": "わたしはてすとでこたえをまちがえました。",
+        "th": "ฉันตอบผิดในสอบ",
+        "en": "I got the answer wrong on the test."
+      },
+      "contextSentence": {
+        "ja": "新宿で電車を間違えて、遅刻しました。",
+        "kana": "しんじゅくででんしゃをまちがえて、ちこくしました。",
+        "th": "ฉันขึ้นรถไฟผิดที่ชินจึก เลยมาสาย",
+        "en": "I took the wrong train in Shinjuku and was late."
+      }
+    },
+    "audioUrl": "まちがえる",
+    "emoji": "❌",
+    "source": "generated",
+    "wordEn": "make a mistake / get wrong",
+    "japaneseEquivalent": "間違える",
+    "examples": [
+      {
+        "ja": "私はテストで答えを間違えました。",
+        "kana": "わたしはてすとでこたえをまちがえました。",
+        "th": "ฉันตอบผิดในสอบ",
+        "en": "I got the answer wrong on the test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新宿で電車を間違えて、遅刻しました。",
+        "kana": "しんじゅくででんしゃをまちがえて、ちこくしました。",
+        "th": "ฉันขึ้นรถไฟผิดที่ชินจึก เลยมาสาย",
+        "en": "I took the wrong train in Shinjuku and was late.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "間",
+      "違"
+    ]
+  },
+  {
+    "id": "n4-tsuzukeru",
+    "jlptLevel": "N4",
+    "kanji": "続ける",
+    "kana": "つづける",
+    "romaji": "tsuzukeru",
+    "meaningTh": "ทำต่อ / ดำเนินต่อ",
+    "meaningEn": "continue / keep doing",
+    "partOfSpeech": "ru-verb",
+    "category": "action",
+    "tags": [
+      "action",
+      "continuation",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "続ける",
+        "kana": "つづける",
+        "th": "ทำต่อ",
+        "en": "continue"
+      },
+      "phrase": {
+        "ja": "勉強を続ける",
+        "kana": "べんきょうをつづける",
+        "th": "เรียนต่อ",
+        "en": "continue studying"
+      },
+      "simpleSentence": {
+        "ja": "私は日本語の勉強を続けています。",
+        "kana": "わたしはにほんごのべんきょうをつづけています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นต่อเนื่องอยู่",
+        "en": "I continue studying Japanese."
+      },
+      "contextSentence": {
+        "ja": "日本語の勉強を続けて、日本に行きたいです。",
+        "kana": "にほんごのべんきょうをつづけて、にほんにいきたいです。",
+        "th": "ฉันอยากเรียนภาษาญี่ปุ่นต่อแล้วไปญี่ปุ่น",
+        "en": "I want to continue studying Japanese and go to Japan."
+      }
+    },
+    "audioUrl": "つづける",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "continue / keep doing",
+    "japaneseEquivalent": "続ける",
+    "examples": [
+      {
+        "ja": "私は日本語の勉強を続けています。",
+        "kana": "わたしはにほんごのべんきょうをつづけています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นต่อเนื่องอยู่",
+        "en": "I continue studying Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の勉強を続けて、日本に行きたいです。",
+        "kana": "にほんごのべんきょうをつづけて、にほんにいきたいです。",
+        "th": "ฉันอยากเรียนภาษาญี่ปุ่นต่อแล้วไปญี่ปุ่น",
+        "en": "I want to continue studying Japanese and go to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "続"
+    ]
+  }
+]

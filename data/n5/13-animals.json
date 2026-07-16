@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "n5-inu",
+    "jlptLevel": "N5",
+    "kanji": "犬",
+    "kana": "いぬ",
+    "romaji": "inu",
+    "meaningTh": "สุนัข",
+    "meaningEn": "dog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "pet"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "犬",
+        "kana": "いぬ",
+        "th": "สุนัข",
+        "en": "dog"
+      },
+      "phrase": {
+        "ja": "犬を飼う",
+        "kana": "いぬをかう",
+        "th": "เลี้ยงสุนัข",
+        "en": "own a dog"
+      },
+      "simpleSentence": {
+        "ja": "私は犬が好きです。",
+        "kana": "わたしはいぬがすきです。",
+        "th": "ฉันชอบสุนัข",
+        "en": "I like dogs."
+      },
+      "contextSentence": {
+        "ja": "隣の家は大きな犬を飼っています。",
+        "kana": "となりのいえはおおきないぬをかっています。",
+        "th": "บ้านข้างๆ เลี้ยงสุนัขตัวใหญ่",
+        "en": "My neighbor's house owns a big dog."
+      }
+    },
+    "audioUrl": "いぬ",
+    "emoji": "🐶",
+    "source": "generated",
+    "wordEn": "dog",
+    "japaneseEquivalent": "犬",
+    "examples": [
+      {
+        "ja": "私は犬が好きです。",
+        "kana": "わたしはいぬがすきです。",
+        "th": "ฉันชอบสุนัข",
+        "en": "I like dogs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "隣の家は大きな犬を飼っています。",
+        "kana": "となりのいえはおおきないぬをかっています。",
+        "th": "บ้านข้างๆ เลี้ยงสุนัขตัวใหญ่",
+        "en": "My neighbor's house owns a big dog.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "犬"
+    ]
+  },
+  {
+    "id": "n5-neko",
+    "jlptLevel": "N5",
+    "kanji": "猫",
+    "kana": "ねこ",
+    "romaji": "neko",
+    "meaningTh": "แมว",
+    "meaningEn": "cat",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "pet"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "猫",
+        "kana": "ねこ",
+        "th": "แมว",
+        "en": "cat"
+      },
+      "phrase": {
+        "ja": "猫がいる",
+        "kana": "ねこがいる",
+        "th": "มีแมว",
+        "en": "there is a cat"
+      },
+      "simpleSentence": {
+        "ja": "私は猫が好きです。",
+        "kana": "わたしはねこがすきです。",
+        "th": "ฉันชอบแมว",
+        "en": "I like cats."
+      },
+      "contextSentence": {
+        "ja": "私の家に白い猫がいます。",
+        "kana": "わたしのいえにしろいねこがいます。",
+        "th": "บ้านฉันมีแมวสีขาว",
+        "en": "There is a white cat at my house."
+      }
+    },
+    "audioUrl": "ねこ",
+    "emoji": "🐱",
+    "source": "generated",
+    "wordEn": "cat",
+    "japaneseEquivalent": "猫",
+    "examples": [
+      {
+        "ja": "私は猫が好きです。",
+        "kana": "わたしはねこがすきです。",
+        "th": "ฉันชอบแมว",
+        "en": "I like cats.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私の家に白い猫がいます。",
+        "kana": "わたしのいえにしろいねこがいます。",
+        "th": "บ้านฉันมีแมวสีขาว",
+        "en": "There is a white cat at my house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "猫"
+    ]
+  },
+  {
+    "id": "n5-tori",
+    "jlptLevel": "N5",
+    "kanji": "鳥",
+    "kana": "とり",
+    "romaji": "tori",
+    "meaningTh": "นก",
+    "meaningEn": "bird",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鳥",
+        "kana": "とり",
+        "th": "นก",
+        "en": "bird"
+      },
+      "phrase": {
+        "ja": "鳥が飛ぶ",
+        "kana": "とりがとぶ",
+        "th": "นกบิน",
+        "en": "a bird flies"
+      },
+      "simpleSentence": {
+        "ja": "鳥が空を飛んでいます。",
+        "kana": "とりがそらをとんでいます。",
+        "th": "นกกำลังบินบนท้องฟ้า",
+        "en": "A bird is flying in the sky."
+      },
+      "contextSentence": {
+        "ja": "毎朝、鳥の声が聞こえます。",
+        "kana": "まいあさ、とりのこえがきこえます。",
+        "th": "ทุกเช้าได้ยินเสียงนก",
+        "en": "Every morning, I can hear birds singing."
+      }
+    },
+    "audioUrl": "とり",
+    "emoji": "🐦",
+    "source": "generated",
+    "wordEn": "bird",
+    "japaneseEquivalent": "鳥",
+    "examples": [
+      {
+        "ja": "鳥が空を飛んでいます。",
+        "kana": "とりがそらをとんでいます。",
+        "th": "นกกำลังบินบนท้องฟ้า",
+        "en": "A bird is flying in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、鳥の声が聞こえます。",
+        "kana": "まいあさ、とりのこえがきこえます。",
+        "th": "ทุกเช้าได้ยินเสียงนก",
+        "en": "Every morning, I can hear birds singing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鳥"
+    ]
+  },
+  {
+    "id": "n5-uma",
+    "jlptLevel": "N5",
+    "kanji": "馬",
+    "kana": "うま",
+    "romaji": "uma",
+    "meaningTh": "ม้า",
+    "meaningEn": "horse",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "馬",
+        "kana": "うま",
+        "th": "ม้า",
+        "en": "horse"
+      },
+      "phrase": {
+        "ja": "馬に乗る",
+        "kana": "うまにのる",
+        "th": "ขี่ม้า",
+        "en": "ride a horse"
+      },
+      "simpleSentence": {
+        "ja": "私は馬が好きです。",
+        "kana": "わたしはうまがすきです。",
+        "th": "ฉันชอบม้า",
+        "en": "I like horses."
+      },
+      "contextSentence": {
+        "ja": "友達と馬に乗りました。",
+        "kana": "ともだちとうまにのりました。",
+        "th": "ฉันขี่ม้ากับเพื่อน",
+        "en": "I rode a horse with my friend."
+      }
+    },
+    "audioUrl": "うま",
+    "emoji": "🐴",
+    "source": "generated",
+    "wordEn": "horse",
+    "japaneseEquivalent": "馬",
+    "examples": [
+      {
+        "ja": "私は馬が好きです。",
+        "kana": "わたしはうまがすきです。",
+        "th": "ฉันชอบม้า",
+        "en": "I like horses.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と馬に乗りました。",
+        "kana": "ともだちとうまにのりました。",
+        "th": "ฉันขี่ม้ากับเพื่อน",
+        "en": "I rode a horse with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "馬"
+    ]
+  },
+  {
+    "id": "n5-ushi",
+    "jlptLevel": "N5",
+    "kanji": "牛",
+    "kana": "うし",
+    "romaji": "ushi",
+    "meaningTh": "วัว",
+    "meaningEn": "cow",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "牛",
+        "kana": "うし",
+        "th": "วัว",
+        "en": "cow"
+      },
+      "phrase": {
+        "ja": "牛がいる",
+        "kana": "うしがいる",
+        "th": "มีวัว",
+        "en": "there is a cow"
+      },
+      "simpleSentence": {
+        "ja": "私は牛が好きです。",
+        "kana": "わたしはうしがすきです。",
+        "th": "ฉันชอบวัว",
+        "en": "I like cows."
+      },
+      "contextSentence": {
+        "ja": "牧場で牛を見ました。",
+        "kana": "ぼくじょうでうしをみました。",
+        "th": "ฉันเห็นวัวที่ทุ่งเลี้ยงสัตว์",
+        "en": "I saw cows at the ranch."
+      }
+    },
+    "audioUrl": "うし",
+    "emoji": "🐮",
+    "source": "generated",
+    "wordEn": "cow",
+    "japaneseEquivalent": "牛",
+    "examples": [
+      {
+        "ja": "私は牛が好きです。",
+        "kana": "わたしはうしがすきです。",
+        "th": "ฉันชอบวัว",
+        "en": "I like cows.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "牧場で牛を見ました。",
+        "kana": "ぼくじょうでうしをみました。",
+        "th": "ฉันเห็นวัวที่ทุ่งเลี้ยงสัตว์",
+        "en": "I saw cows at the ranch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "牛"
+    ]
+  },
+  {
+    "id": "n5-buta",
+    "jlptLevel": "N5",
+    "kanji": "豚",
+    "kana": "ぶた",
+    "romaji": "buta",
+    "meaningTh": "หมู",
+    "meaningEn": "pig",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "豚",
+        "kana": "ぶた",
+        "th": "หมู",
+        "en": "pig"
+      },
+      "phrase": {
+        "ja": "豚肉",
+        "kana": "ぶたにく",
+        "th": "เนื้อหมู",
+        "en": "pork"
+      },
+      "simpleSentence": {
+        "ja": "私は肉が好きです。",
+        "kana": "わたしはにくがすきです。",
+        "th": "ฉันชอบเนื้อ",
+        "en": "I like meat."
+      },
+      "contextSentence": {
+        "ja": "母は豚肉の料理を作りました。",
+        "kana": "はははぶたにくのりょうりをつくりました。",
+        "th": "แม่ทำอาหารเนื้อหมู",
+        "en": "My mother cooked a pork dish."
+      }
+    },
+    "audioUrl": "ぶた",
+    "emoji": "🐷",
+    "source": "generated",
+    "wordEn": "pig",
+    "japaneseEquivalent": "豚",
+    "examples": [
+      {
+        "ja": "私は肉が好きです。",
+        "kana": "わたしはにくがすきです。",
+        "th": "ฉันชอบเนื้อ",
+        "en": "I like meat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母は豚肉の料理を作りました。",
+        "kana": "はははぶたにくのりょうりをつくりました。",
+        "th": "แม่ทำอาหารเนื้อหมู",
+        "en": "My mother cooked a pork dish.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "豚"
+    ]
+  },
+  {
+    "id": "n5-hitsuji",
+    "jlptLevel": "N5",
+    "kanji": "羊",
+    "kana": "ひつじ",
+    "romaji": "hitsuji",
+    "meaningTh": "แกะ",
+    "meaningEn": "sheep",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "羊",
+        "kana": "ひつじ",
+        "th": "แกะ",
+        "en": "sheep"
+      },
+      "phrase": {
+        "ja": "羊がいる",
+        "kana": "ひつじがいる",
+        "th": "มีแกะ",
+        "en": "there are sheep"
+      },
+      "simpleSentence": {
+        "ja": "私は羊が好きです。",
+        "kana": "わたしはひつじがすきです。",
+        "th": "ฉันชอบแกะ",
+        "en": "I like sheep."
+      },
+      "contextSentence": {
+        "ja": "牧場で羊を見ました。",
+        "kana": "ぼくじょうでひつじをみました。",
+        "th": "ฉันเห็นแกะที่ทุ่งเลี้ยงสัตว์",
+        "en": "I saw sheep at the ranch."
+      }
+    },
+    "audioUrl": "ひつじ",
+    "emoji": "🐏",
+    "source": "generated",
+    "wordEn": "sheep",
+    "japaneseEquivalent": "羊",
+    "examples": [
+      {
+        "ja": "私は羊が好きです。",
+        "kana": "わたしはひつじがすきです。",
+        "th": "ฉันชอบแกะ",
+        "en": "I like sheep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "牧場で羊を見ました。",
+        "kana": "ぼくじょうでひつじをみました。",
+        "th": "ฉันเห็นแกะที่ทุ่งเลี้ยงสัตว์",
+        "en": "I saw sheep at the ranch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "羊"
+    ]
+  },
+  {
+    "id": "n5-usagi",
+    "jlptLevel": "N5",
+    "kanji": "兎",
+    "kana": "うさぎ",
+    "romaji": "usagi",
+    "meaningTh": "กระต่าย",
+    "meaningEn": "rabbit",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "兎",
+        "kana": "うさぎ",
+        "th": "กระต่าย",
+        "en": "rabbit"
+      },
+      "phrase": {
+        "ja": "兎が跳ねる",
+        "kana": "うさぎはねる",
+        "th": "กระต่ายกระโดด",
+        "en": "a rabbit hops"
+      },
+      "simpleSentence": {
+        "ja": "私は兎が好きです。",
+        "kana": "わたしはうさぎがすきです。",
+        "th": "ฉันชอบกระต่าย",
+        "en": "I like rabbits."
+      },
+      "contextSentence": {
+        "ja": "公園で小さな兎を見ました。",
+        "kana": "こうえんでちいさなうさぎをみました。",
+        "th": "ฉันเห็นกระต่ายตัวน้อยที่สวนสาธารณะ",
+        "en": "I saw a small rabbit at the park."
+      }
+    },
+    "audioUrl": "うさぎ",
+    "emoji": "🐰",
+    "source": "generated",
+    "wordEn": "rabbit",
+    "japaneseEquivalent": "兎",
+    "examples": [
+      {
+        "ja": "私は兎が好きです。",
+        "kana": "わたしはうさぎがすきです。",
+        "th": "ฉันชอบกระต่าย",
+        "en": "I like rabbits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園で小さな兎を見ました。",
+        "kana": "こうえんでちいさなうさぎをみました。",
+        "th": "ฉันเห็นกระต่ายตัวน้อยที่สวนสาธารณะ",
+        "en": "I saw a small rabbit at the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "兎"
+    ]
+  },
+  {
+    "id": "n5-nezumi",
+    "jlptLevel": "N5",
+    "kanji": "鼠",
+    "kana": "ねずみ",
+    "romaji": "nezumi",
+    "meaningTh": "หนู",
+    "meaningEn": "mouse / rat",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鼠",
+        "kana": "ねずみ",
+        "th": "หนู",
+        "en": "mouse / rat"
+      },
+      "phrase": {
+        "ja": "鼠がいる",
+        "kana": "ねずみがいる",
+        "th": "มีหนู",
+        "en": "there is a mouse"
+      },
+      "simpleSentence": {
+        "ja": "私は鼠が嫌いです。",
+        "kana": "わたしはねずみがきらいです。",
+        "th": "ฉันไม่ชอบหนู",
+        "en": "I do not like mice."
+      },
+      "contextSentence": {
+        "ja": "家の中に小さな鼠がいました。",
+        "kana": "いえのなかにちいさなねずみがいました。",
+        "th": "มีหนูตัวน้อยในบ้าน",
+        "en": "There was a small mouse in the house."
+      }
+    },
+    "audioUrl": "ねずみ",
+    "emoji": "🐭",
+    "source": "generated",
+    "wordEn": "mouse / rat",
+    "japaneseEquivalent": "鼠",
+    "examples": [
+      {
+        "ja": "私は鼠が嫌いです。",
+        "kana": "わたしはねずみがきらいです。",
+        "th": "ฉันไม่ชอบหนู",
+        "en": "I do not like mice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家の中に小さな鼠がいました。",
+        "kana": "いえのなかにちいさなねずみがいました。",
+        "th": "มีหนูตัวน้อยในบ้าน",
+        "en": "There was a small mouse in the house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼠"
+    ]
+  },
+  {
+    "id": "n5-cho",
+    "jlptLevel": "N5",
+    "kanji": "蝶",
+    "kana": "ちょう",
+    "romaji": "chou",
+    "meaningTh": "ผีเสื้อ",
+    "meaningEn": "butterfly",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蝶",
+        "kana": "ちょう",
+        "th": "ผีเสื้อ",
+        "en": "butterfly"
+      },
+      "phrase": {
+        "ja": "蝶が飛ぶ",
+        "kana": "ちょうがとぶ",
+        "th": "ผีเสื้อบิन",
+        "en": "a butterfly flies"
+      },
+      "simpleSentence": {
+        "ja": "蝶が花のところを飛んでいます。",
+        "kana": "ちょうがはなのところをとんでいます。",
+        "th": "ผีเสื้อบินอยู่ที่ดอกไม้",
+        "en": "A butterfly is flying around the flowers."
+      },
+      "contextSentence": {
+        "ja": "春にきれいな蝶を見ました。",
+        "kana": "はるにきれいなちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อสวยๆ ในฤดูใบไม้ผลิ",
+        "en": "I saw beautiful butterflies in spring."
+      }
+    },
+    "audioUrl": "ちょう",
+    "emoji": "🦋",
+    "source": "generated",
+    "wordEn": "butterfly",
+    "japaneseEquivalent": "蝶",
+    "examples": [
+      {
+        "ja": "蝶が花のところを飛んでいます。",
+        "kana": "ちょうがはなのところをとんでいます。",
+        "th": "ผีเสื้อบินอยู่ที่ดอกไม้",
+        "en": "A butterfly is flying around the flowers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春にきれいな蝶を見ました。",
+        "kana": "はるにきれいなちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อสวยๆ ในฤดูใบไม้ผลิ",
+        "en": "I saw beautiful butterflies in spring.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蝶"
+    ]
+  },
+  {
+    "id": "n5-hana",
+    "jlptLevel": "N5",
+    "kanji": "花",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "ดอกไม้",
+    "meaningEn": "flower",
+    "partOfSpeech": "noun",
+    "category": "plants",
+    "tags": [
+      "plant",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "花",
+        "kana": "はな",
+        "th": "ดอกไม้",
+        "en": "flower"
+      },
+      "phrase": {
+        "ja": "花が咲く",
+        "kana": "はながさく",
+        "th": "ดอกไม้บาน",
+        "en": "flowers bloom"
+      },
+      "simpleSentence": {
+        "ja": "私は花が好きです。",
+        "kana": "わたしははながすきです。",
+        "th": "ฉันชอบดอกไม้",
+        "en": "I like flowers."
+      },
+      "contextSentence": {
+        "ja": "庭にきれいな花が咲いています。",
+        "kana": "にわにきれいなはながさいています。",
+        "th": "ดอกไม้สวยๆ บานอยู่ในสวน",
+        "en": "Beautiful flowers are blooming in the garden."
+      }
+    },
+    "audioUrl": "はな",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "flower",
+    "japaneseEquivalent": "花",
+    "examples": [
+      {
+        "ja": "私は花が好きです。",
+        "kana": "わたしははながすきです。",
+        "th": "ฉันชอบดอกไม้",
+        "en": "I like flowers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "庭にきれいな花が咲いています。",
+        "kana": "にわにきれいなはながさいています。",
+        "th": "ดอกไม้สวยๆ บานอยู่ในสวน",
+        "en": "Beautiful flowers are blooming in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "花"
+    ]
+  },
+  {
+    "id": "n5-ki",
+    "jlptLevel": "N5",
+    "kanji": "木",
+    "kana": "き",
+    "romaji": "ki",
+    "meaningTh": "ต้นไม้",
+    "meaningEn": "tree",
+    "partOfSpeech": "noun",
+    "category": "plants",
+    "tags": [
+      "plant",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "木",
+        "kana": "き",
+        "th": "ต้นไม้",
+        "en": "tree"
+      },
+      "phrase": {
+        "ja": "木がある",
+        "kana": "きがある",
+        "th": "มีต้นไม้",
+        "en": "there is a tree"
+      },
+      "simpleSentence": {
+        "ja": "公園に大きい木があります。",
+        "kana": "こうえんにおおきいきがあります。",
+        "th": "มีต้นไม้ใหญ่ที่สวนสาธารณะ",
+        "en": "There is a big tree in the park."
+      },
+      "contextSentence": {
+        "ja": "学校の前に大きな木があります。",
+        "kana": "がっこうのまえにおおきなきがあります。",
+        "th": "มีต้นไม้ใหญ่อยู่หน้าโรงเรียน",
+        "en": "There is a big tree in front of the school."
+      }
+    },
+    "audioUrl": "き",
+    "emoji": "🌳",
+    "source": "generated",
+    "wordEn": "tree",
+    "japaneseEquivalent": "木",
+    "examples": [
+      {
+        "ja": "公園に大きい木があります。",
+        "kana": "こうえんにおおきいきがあります。",
+        "th": "มีต้นไม้ใหญ่ที่สวนสาธารณะ",
+        "en": "There is a big tree in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校の前に大きな木があります。",
+        "kana": "がっこうのまえにおおきなきがあります。",
+        "th": "มีต้นไม้ใหญ่อยู่หน้าโรงเรียน",
+        "en": "There is a big tree in front of the school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "木"
+    ]
+  },
+  {
+    "id": "n5-kusa",
+    "jlptLevel": "N5",
+    "kanji": "草",
+    "kana": "くさ",
+    "romaji": "kusa",
+    "meaningTh": "หญ้า",
+    "meaningEn": "grass",
+    "partOfSpeech": "noun",
+    "category": "plants",
+    "tags": [
+      "plant",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "草",
+        "kana": "くさ",
+        "th": "หญ้า",
+        "en": "grass"
+      },
+      "phrase": {
+        "ja": "草が生える",
+        "kana": "くさがはえる",
+        "th": "หญ้าเติบโต",
+        "en": "grass grows"
+      },
+      "simpleSentence": {
+        "ja": "公園に緑の草があります。",
+        "kana": "こうえんのみどりのくさがあります。",
+        "th": "มีหญ้าสีเขียวที่สวนสาธารณะ",
+        "en": "There is green grass in the park."
+      },
+      "contextSentence": {
+        "ja": "庭にたくさんの草が生えています。",
+        "kana": "にわにたくさんのくさがはえています。",
+        "th": "หญ้าเติบโตเต็มไปหมดในสวน",
+        "en": "A lot of grass is growing in the garden."
+      }
+    },
+    "audioUrl": "くさ",
+    "emoji": "🌿",
+    "source": "generated",
+    "wordEn": "grass",
+    "japaneseEquivalent": "草",
+    "examples": [
+      {
+        "ja": "公園に緑の草があります。",
+        "kana": "こうえんのみどりのくさがあります。",
+        "th": "มีหญ้าสีเขียวที่สวนสาธารณะ",
+        "en": "There is green grass in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "庭にたくさんの草が生えています。",
+        "kana": "にわにたくさんのくさがはえています。",
+        "th": "หญ้าเติบโตเต็มไปหมดในสวน",
+        "en": "A lot of grass is growing in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "草"
+    ]
+  },
+  {
+    "id": "n5-ha",
+    "jlptLevel": "N5",
+    "kanji": "葉",
+    "kana": "は",
+    "romaji": "ha",
+    "meaningTh": "ใบไม้",
+    "meaningEn": "leaf",
+    "partOfSpeech": "noun",
+    "category": "plants",
+    "tags": [
+      "plant",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "葉",
+        "kana": "は",
+        "th": "ใบไม้",
+        "en": "leaf"
+      },
+      "phrase": {
+        "ja": "葉が落ちる",
+        "kana": "はがおちる",
+        "th": "ใบไม้ร่วง",
+        "en": "leaves fall"
+      },
+      "simpleSentence": {
+        "ja": "秋に葉が赤くなります。",
+        "kana": "あきにはがあかくなります。",
+        "th": "ใบไม้เปลี่ยนเป็นสีแดงในฤดูใบไม้ร่วง",
+        "en": "Leaves turn red in autumn."
+      },
+      "contextSentence": {
+        "ja": "道にたくさんの葉が落ちています。",
+        "kana": "みちにたくさんのおはがおちています。",
+        "th": "ใบไม้ร่วงเต็มถนน",
+        "en": "Many leaves have fallen on the road."
+      }
+    },
+    "audioUrl": "は",
+    "emoji": "🍃",
+    "source": "generated",
+    "wordEn": "leaf",
+    "japaneseEquivalent": "葉",
+    "examples": [
+      {
+        "ja": "秋に葉が赤くなります。",
+        "kana": "あきにはがあかくなります。",
+        "th": "ใบไม้เปลี่ยนเป็นสีแดงในฤดูใบไม้ร่วง",
+        "en": "Leaves turn red in autumn.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "道にたくさんの葉が落ちています。",
+        "kana": "みちにたくさんのおはがおちています。",
+        "th": "ใบไม้ร่วงเต็มถนน",
+        "en": "Many leaves have fallen on the road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "葉"
+    ]
+  },
+  {
+    "id": "n5-mori",
+    "jlptLevel": "N5",
+    "kanji": "森",
+    "kana": "もり",
+    "romaji": "mori",
+    "meaningTh": "ป่า",
+    "meaningEn": "forest",
+    "partOfSpeech": "noun",
+    "category": "plants",
+    "tags": [
+      "plant",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "森",
+        "kana": "もり",
+        "th": "ป่า",
+        "en": "forest"
+      },
+      "phrase": {
+        "ja": "森がある",
+        "kana": "もりがある",
+        "th": "มีป่า",
+        "en": "there is a forest"
+      },
+      "simpleSentence": {
+        "ja": "この近くに森があります。",
+        "kana": "このちかくにもりがあります。",
+        "th": "มีป่าอยู่ใกล้ๆ ที่นี่",
+        "en": "There is a forest near here."
+      },
+      "contextSentence": {
+        "ja": "日本にはきれいな森がたくさんあります。",
+        "kana": "にほんにはきれいなもりがたくさんあります。",
+        "th": "ญี่ปุ่นมีป่าที่สวยงามมากมาย",
+        "en": "Japan has many beautiful forests."
+      }
+    },
+    "audioUrl": "もり",
+    "emoji": "🌲",
+    "source": "generated",
+    "wordEn": "forest",
+    "japaneseEquivalent": "森",
+    "examples": [
+      {
+        "ja": "この近くに森があります。",
+        "kana": "このちかくにもりがあります。",
+        "th": "มีป่าอยู่ใกล้ๆ ที่นี่",
+        "en": "There is a forest near here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本にはきれいな森がたくさんあります。",
+        "kana": "にほんにはきれいなもりがたくさんあります。",
+        "th": "ญี่ปุ่นมีป่าที่สวยงามมากมาย",
+        "en": "Japan has many beautiful forests.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "森"
+    ]
+  }
+]

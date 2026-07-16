@@ -1,0 +1,696 @@
+[
+  {
+    "id": "n5-tofu",
+    "jlptLevel": "N5",
+    "kanji": "豆腐",
+    "kana": "とうふ",
+    "romaji": "toufu",
+    "meaningTh": "เต้าหู้",
+    "meaningEn": "tofu",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "豆腐",
+        "kana": "とうふ",
+        "th": "เต้าหู้",
+        "en": "tofu"
+      },
+      "phrase": {
+        "ja": "豆腐を食べる",
+        "kana": "とうふをたべる",
+        "th": "กินเต้าหู้",
+        "en": "eat tofu"
+      },
+      "simpleSentence": {
+        "ja": "私は豆腐が好きです。",
+        "kana": "わたしはとうふがすきです。",
+        "th": "ฉันชอบเต้าหู้",
+        "en": "I like tofu."
+      },
+      "contextSentence": {
+        "ja": "夏は冷たい豆腐が食べたいです。",
+        "kana": "なつはつめたいとうふがたべたいです。",
+        "th": "ฤดูร้อนอยากกินเต้าหู้เย็นๆ",
+        "en": "In summer, I want to eat cold tofu."
+      }
+    },
+    "audioUrl": "とうふ",
+    "emoji": "🧊",
+    "source": "generated",
+    "wordEn": "tofu",
+    "japaneseEquivalent": "豆腐",
+    "examples": [
+      {
+        "ja": "私は豆腐が好きです。",
+        "kana": "わたしはとうふがすきです。",
+        "th": "ฉันชอบเต้าหู้",
+        "en": "I like tofu.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は冷たい豆腐が食べたいです。",
+        "kana": "なつはつめたいとうふがたべたいです。",
+        "th": "ฤดูร้อนอยากกินเต้าหู้เย็นๆ",
+        "en": "In summer, I want to eat cold tofu.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "豆",
+      "腐"
+    ]
+  },
+  {
+    "id": "n5-natto",
+    "jlptLevel": "N5",
+    "kanji": "納豆",
+    "kana": "なっとう",
+    "romaji": "nattou",
+    "meaningTh": "นัโตะ",
+    "meaningEn": "natto",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "納豆",
+        "kana": "なっとう",
+        "th": "นัโตะ",
+        "en": "natto"
+      },
+      "phrase": {
+        "ja": "納豆を食べる",
+        "kana": "なっとうをたべる",
+        "th": "กินนัโตะ",
+        "en": "eat natto"
+      },
+      "simpleSentence": {
+        "ja": "納豆は体にいいです。",
+        "kana": "なっとうはからだにいいです。",
+        "th": "นัโตะดีต่อสุขภาพ",
+        "en": "Natto is good for your health."
+      },
+      "contextSentence": {
+        "ja": "朝ご飯に納豆を食べました。",
+        "kana": "あさごはんになっとうをたべました。",
+        "th": "กินนัโตะเป็นอาหารเช้า",
+        "en": "I ate natto for breakfast."
+      }
+    },
+    "audioUrl": "なっとう",
+    "emoji": "🫘",
+    "source": "generated",
+    "wordEn": "natto",
+    "japaneseEquivalent": "納豆",
+    "examples": [
+      {
+        "ja": "納豆は体にいいです。",
+        "kana": "なっとうはからだにいいです。",
+        "th": "นัโตะดีต่อสุขภาพ",
+        "en": "Natto is good for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝ご飯に納豆を食べました。",
+        "kana": "あさごはんになっとうをたべました。",
+        "th": "กินนัโตะเป็นอาหารเช้า",
+        "en": "I ate natto for breakfast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "納",
+      "豆"
+    ]
+  },
+  {
+    "id": "n5-miso",
+    "jlptLevel": "N5",
+    "kanji": "味噌",
+    "kana": "みそ",
+    "romaji": "miso",
+    "meaningTh": "มิโซะ / เต้าจี้ยวญี่ปุ่น",
+    "meaningEn": "miso (fermented soybean paste)",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "seasoning",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "味噌",
+        "kana": "みそ",
+        "th": "มิโซะ / เต้าจี้ยวญี่ปุ่น",
+        "en": "miso"
+      },
+      "phrase": {
+        "ja": "味噌を作る",
+        "kana": "みそをつくる",
+        "th": "ทำมิโซะ",
+        "en": "make miso"
+      },
+      "simpleSentence": {
+        "ja": "味噌は甘いです。",
+        "kana": "みそはあまいです。",
+        "th": "มิโซะหวาน",
+        "en": "Miso is sweet."
+      },
+      "contextSentence": {
+        "ja": "おみそ汁のみそはおいしいですね。",
+        "kana": "おみそしるのみそはおいしいですね。",
+        "th": "มิโซะในซุปมิโซะอร่อยจังเลย",
+        "en": "The miso in miso soup is delicious."
+      }
+    },
+    "audioUrl": "みそ",
+    "emoji": "🥣",
+    "source": "generated",
+    "wordEn": "miso (fermented soybean paste)",
+    "japaneseEquivalent": "味噌",
+    "examples": [
+      {
+        "ja": "味噌は甘いです。",
+        "kana": "みそはあまいです。",
+        "th": "มิโซะหวาน",
+        "en": "Miso is sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おみそ汁のみそはおいしいですね。",
+        "kana": "おみそしるのみそはおいしいですね。",
+        "th": "มิโซะในซุปมิโซะอร่อยจังเลย",
+        "en": "The miso in miso soup is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "味",
+      "噌"
+    ]
+  },
+  {
+    "id": "n5-shouyu",
+    "jlptLevel": "N5",
+    "kanji": "醤油",
+    "kana": "しょうゆ",
+    "romaji": "shouyu",
+    "meaningTh": "ซีอิ๊ว",
+    "meaningEn": "soy sauce",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "seasoning",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "醤油",
+        "kana": "しょうゆ",
+        "th": "ซีอิ๊ว",
+        "en": "soy sauce"
+      },
+      "phrase": {
+        "ja": "醤油をかける",
+        "kana": "しょうゆをかける",
+        "th": "ราดซีอิ๊ว",
+        "en": "pour soy sauce"
+      },
+      "simpleSentence": {
+        "ja": "醤油は塩辛いです。",
+        "kana": "しょうゆはしおからいです。",
+        "th": "ซีอิ๊วเค็ม",
+        "en": "Soy sauce is salty."
+      },
+      "contextSentence": {
+        "ja": "寿司に醤油をかけます。",
+        "kana": "すしにしょうゆをかけます。",
+        "th": "ราดซีอิ๊วบนซูชิ",
+        "en": "I put soy sauce on sushi."
+      }
+    },
+    "audioUrl": "しょうゆ",
+    "emoji": "🧂",
+    "source": "generated",
+    "wordEn": "soy sauce",
+    "japaneseEquivalent": "醤油",
+    "examples": [
+      {
+        "ja": "醤油は塩辛いです。",
+        "kana": "しょうゆはしおからいです。",
+        "th": "ซีอิ๊วเค็ม",
+        "en": "Soy sauce is salty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寿司に醤油をかけます。",
+        "kana": "すしにしょうゆをかけます。",
+        "th": "ราดซีอิ๊วบนซูชิ",
+        "en": "I put soy sauce on sushi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "醤",
+      "油"
+    ]
+  },
+  {
+    "id": "n5-satou",
+    "jlptLevel": "N5",
+    "kanji": "砂糖",
+    "kana": "さとう",
+    "romaji": "satou",
+    "meaningTh": "น้ำตาล",
+    "meaningEn": "sugar",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "seasoning",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "砂糖",
+        "kana": "さとう",
+        "th": "น้ำตาล",
+        "en": "sugar"
+      },
+      "phrase": {
+        "ja": "砂糖を入れる",
+        "kana": "さとうをいれる",
+        "th": "ใส่น้ำตาล",
+        "en": "add sugar"
+      },
+      "simpleSentence": {
+        "ja": "砂糖は白いです。",
+        "kana": "さとうはしろいです。",
+        "th": "น้ำตาลสีขาว",
+        "en": "Sugar is white."
+      },
+      "contextSentence": {
+        "ja": "コーヒーに砂糖を入れます。",
+        "kana": "コーヒーにさとうをいれます。",
+        "th": "ใส่น้ำตาลลงในกาแฟ",
+        "en": "I add sugar to my coffee."
+      }
+    },
+    "audioUrl": "さとう",
+    "emoji": "🍬",
+    "source": "generated",
+    "wordEn": "sugar",
+    "japaneseEquivalent": "砂糖",
+    "examples": [
+      {
+        "ja": "砂糖は白いです。",
+        "kana": "さとうはしろいです。",
+        "th": "น้ำตาลสีขาว",
+        "en": "Sugar is white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "コーヒーに砂糖を入れます。",
+        "kana": "コーヒーにさとうをいれます。",
+        "th": "ใส่น้ำตาลลงในกาแฟ",
+        "en": "I add sugar to my coffee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "砂",
+      "糖"
+    ]
+  },
+  {
+    "id": "n5-shio",
+    "jlptLevel": "N5",
+    "kanji": "塩",
+    "kana": "しお",
+    "romaji": "shio",
+    "meaningTh": "เกลือ",
+    "meaningEn": "salt",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "seasoning",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "塩",
+        "kana": "しお",
+        "th": "เกลือ",
+        "en": "salt"
+      },
+      "phrase": {
+        "ja": "塩をかける",
+        "kana": "しおをかける",
+        "th": "โรยเกลือ / ใส่เกลือ",
+        "en": "sprinkle salt"
+      },
+      "simpleSentence": {
+        "ja": "塩は白いです。",
+        "kana": "しおはしろいです。",
+        "th": "เกลือสีขาว",
+        "en": "Salt is white."
+      },
+      "contextSentence": {
+        "ja": "野菜に塩をかけます。",
+        "kana": "やさいにしおをかけます。",
+        "th": "โรยเกลือบนผัก",
+        "en": "I sprinkle salt on vegetables."
+      }
+    },
+    "audioUrl": "しお",
+    "emoji": "🧂",
+    "source": "generated",
+    "wordEn": "salt",
+    "japaneseEquivalent": "塩",
+    "examples": [
+      {
+        "ja": "塩は白いです。",
+        "kana": "しおはしろいです。",
+        "th": "เกลือสีขาว",
+        "en": "Salt is white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "野菜に塩をかけます。",
+        "kana": "やさいにしおをかけます。",
+        "th": "โรยเกลือบนผัก",
+        "en": "I sprinkle salt on vegetables.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "塩"
+    ]
+  },
+  {
+    "id": "n5-koshou",
+    "jlptLevel": "N5",
+    "kanji": "胡椒",
+    "kana": "こしょう",
+    "romaji": "koshou",
+    "meaningTh": "พริกไทย",
+    "meaningEn": "pepper",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "seasoning",
+      "ingredient"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "胡椒",
+        "kana": "こしょう",
+        "th": "พริกไทย",
+        "en": "pepper"
+      },
+      "phrase": {
+        "ja": "胡椒をかける",
+        "kana": "こしょうをかける",
+        "th": "โรยพริกไทย",
+        "en": "sprinkle pepper"
+      },
+      "simpleSentence": {
+        "ja": "胡椒はいいにおいがします。",
+        "kana": "こしょうはいいにおいがします。",
+        "th": "พริกไทยมีกลิ่นหอม",
+        "en": "Pepper has a good smell."
+      },
+      "contextSentence": {
+        "ja": "肉に胡椒をかけます。",
+        "kana": "にくにこしょうをかけます。",
+        "th": "โรยพริกไทยบนเนื้อ",
+        "en": "I sprinkle pepper on meat."
+      }
+    },
+    "audioUrl": "こしょう",
+    "emoji": "🌶️",
+    "source": "generated",
+    "wordEn": "pepper",
+    "japaneseEquivalent": "胡椒",
+    "examples": [
+      {
+        "ja": "胡椒はいいにおいがします。",
+        "kana": "こしょうはいいにおいがします。",
+        "th": "พริกไทยมีกลิ่นหอม",
+        "en": "Pepper has a good smell.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "肉に胡椒をかけます。",
+        "kana": "にくにこしょうをかけます。",
+        "th": "โรยพริกไทยบนเนื้อ",
+        "en": "I sprinkle pepper on meat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "胡",
+      "椒"
+    ]
+  },
+  {
+    "id": "n5-misoshiru",
+    "jlptLevel": "N5",
+    "kanji": "味噌汁",
+    "kana": "みそしる",
+    "romaji": "misoshiru",
+    "meaningTh": "ซุปมิโซะ",
+    "meaningEn": "miso soup",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "soup",
+      "breakfast"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "味噌汁",
+        "kana": "みそしる",
+        "th": "ซุปมิโซะ",
+        "en": "miso soup"
+      },
+      "phrase": {
+        "ja": "味噌汁を作る",
+        "kana": "みそしるをつくる",
+        "th": "ทำซุปมิโซะ",
+        "en": "make miso soup"
+      },
+      "simpleSentence": {
+        "ja": "味噌汁はおいしいです。",
+        "kana": "みそしるはおいしいです。",
+        "th": "ซุปมิโซะอร่อย",
+        "en": "Miso soup is delicious."
+      },
+      "contextSentence": {
+        "ja": "毎朝、味噌汁を飲みます。",
+        "kana": "まいあさ、みそしるをのみます。",
+        "th": "ทุกเช้ากินซุปมิโซะ",
+        "en": "Every morning, I drink miso soup."
+      }
+    },
+    "audioUrl": "みそしる",
+    "emoji": "🥣",
+    "source": "generated",
+    "wordEn": "miso soup",
+    "japaneseEquivalent": "味噌汁",
+    "examples": [
+      {
+        "ja": "味噌汁はおいしいです。",
+        "kana": "みそしるはおいしいです。",
+        "th": "ซุปมิโซะอร่อย",
+        "en": "Miso soup is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、味噌汁を飲みます。",
+        "kana": "まいあさ、みそしるをのみます。",
+        "th": "ทุกเช้ากินซุปมิโซะ",
+        "en": "Every morning, I drink miso soup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "味",
+      "噌",
+      "汁"
+    ]
+  },
+  {
+    "id": "n5-yakiniku",
+    "jlptLevel": "N5",
+    "kanji": "焼き肉",
+    "kana": "やきにく",
+    "romaji": "yakiniku",
+    "meaningTh": "ปิ้งย่ากิกะ / เนื้อย่าง",
+    "meaningEn": "grilled meat / yakiniku",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "restaurant",
+      "meat"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "焼き肉",
+        "kana": "やきにく",
+        "th": "ปิ้งย่ากิกะ / เนื้อย่าง",
+        "en": "yakiniku / grilled meat"
+      },
+      "phrase": {
+        "ja": "焼き肉を食べる",
+        "kana": "やきにくをたべる",
+        "th": "กินเนื้อย่าง",
+        "en": "eat yakiniku"
+      },
+      "simpleSentence": {
+        "ja": "焼き肉はおいしいです。",
+        "kana": "やきにくはおいしいです。",
+        "th": "เนื้อย่างอร่อยมาก",
+        "en": "Yakiniku is delicious."
+      },
+      "contextSentence": {
+        "ja": "友達と焼き肉に行きました。",
+        "kana": "ともだちとやきにくにいきました。",
+        "th": "ไปกินเนื้อย่างกับเพื่อน",
+        "en": "I went to eat yakiniku with my friends."
+      }
+    },
+    "audioUrl": "やきにく",
+    "emoji": "🥩",
+    "source": "generated",
+    "wordEn": "grilled meat / yakiniku",
+    "japaneseEquivalent": "焼き肉",
+    "examples": [
+      {
+        "ja": "焼き肉はおいしいです。",
+        "kana": "やきにくはおいしいです。",
+        "th": "เนื้อย่างอร่อยมาก",
+        "en": "Yakiniku is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と焼き肉に行きました。",
+        "kana": "ともだちとやきにくにいきました。",
+        "th": "ไปกินเนื้อย่างกับเพื่อน",
+        "en": "I went to eat yakiniku with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "焼",
+      "肉"
+    ]
+  },
+  {
+    "id": "n5-nabe",
+    "jlptLevel": "N5",
+    "kanji": "鍋",
+    "kana": "なべ",
+    "romaji": "nabe",
+    "meaningTh": "หม้อ / นาเบะ (หม้อไฟ)",
+    "meaningEn": "pot / hot pot",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "food",
+      "japanese-food",
+      "cooking",
+      "utensil"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鍋",
+        "kana": "なべ",
+        "th": "หม้อ / นาเบะ",
+        "en": "pot / hot pot"
+      },
+      "phrase": {
+        "ja": "鍋で料理する",
+        "kana": "なべでりょうりする",
+        "th": "ทำอาหารในหม้อ",
+        "en": "cook in a pot"
+      },
+      "simpleSentence": {
+        "ja": "この鍋は大きいです。",
+        "kana": "このなべはおおきいです。",
+        "th": "หม้อนี้ใหญ่",
+        "en": "This pot is big."
+      },
+      "contextSentence": {
+        "ja": "冬は家族と鍋を食べます。",
+        "kana": "ふゆはかぞくなべをたべます。",
+        "th": "ฤดูหนาวกินนาเบะกับครอบครัว",
+        "en": "In winter, I eat hot pot with my family."
+      }
+    },
+    "audioUrl": "なべ",
+    "emoji": "🍲",
+    "source": "generated",
+    "wordEn": "pot / hot pot",
+    "japaneseEquivalent": "鍋",
+    "examples": [
+      {
+        "ja": "この鍋は大きいです。",
+        "kana": "このなべはおおきいです。",
+        "th": "หม้อนี้ใหญ่",
+        "en": "This pot is big.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冬は家族と鍋を食べます。",
+        "kana": "ふゆはかぞくなべをたべます。",
+        "th": "ฤดูหนาวกินนาเบะกับครอบครัว",
+        "en": "In winter, I eat hot pot with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鍋"
+    ]
+  }
+]

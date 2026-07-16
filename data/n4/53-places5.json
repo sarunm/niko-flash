@@ -1,0 +1,830 @@
+[
+  {
+    "id": "n4-kuukou",
+    "jlptLevel": "N4",
+    "kanji": "空港",
+    "kana": "くうこう",
+    "romaji": "kuukou",
+    "meaningTh": "สนามบิน",
+    "meaningEn": "airport",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "travel",
+      "transport",
+      "public"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "空港",
+        "kana": "くうこう",
+        "th": "สนามบิน",
+        "en": "airport"
+      },
+      "phrase": {
+        "ja": "空港に着く",
+        "kana": "くうこうにつく",
+        "th": "มาถึงสนามบิน",
+        "en": "arrive at the airport"
+      },
+      "simpleSentence": {
+        "ja": "空港までタクシーで行きました。",
+        "kana": "くうこうまでたくしいでいきました。",
+        "th": "ฉันไปสนามบินด้วยแท็กซี่",
+        "en": "I went to the airport by taxi."
+      },
+      "contextSentence": {
+        "ja": "空港の手続きが終わった後で、友達に電話しました。",
+        "kana": "くうこうのてつづきがおわったあとで、ともだちにでんわしました。",
+        "th": "หลังจากเรื่องราวที่สนามบินเสร็จ ฉันโทรหาเพื่อน",
+        "en": "After finishing the procedures at the airport, I called my friend."
+      }
+    },
+    "audioUrl": "くうこう",
+    "emoji": "🛫",
+    "source": "generated",
+    "wordEn": "airport",
+    "japaneseEquivalent": "空港",
+    "examples": [
+      {
+        "ja": "空港までタクシーで行きました。",
+        "kana": "くうこうまでたくしいでいきました。",
+        "th": "ฉันไปสนามบินด้วยแท็กซี่",
+        "en": "I went to the airport by taxi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "空港の手続きが終わった後で、友達に電話しました。",
+        "kana": "くうこうのてつづきがおわったあとで、ともだちにでんわしました。",
+        "th": "หลังจากเรื่องราวที่สนามบินเสร็จ ฉันโทรหาเพื่อน",
+        "en": "After finishing the procedures at the airport, I called my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "空",
+      "港"
+    ]
+  },
+  {
+    "id": "n4-minato",
+    "jlptLevel": "N4",
+    "kanji": "港",
+    "kana": "みなと",
+    "romaji": "minato",
+    "meaningTh": "ท่าเรือ",
+    "meaningEn": "port / harbor",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "travel",
+      "transport",
+      "nature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "港",
+        "kana": "みなと",
+        "th": "ท่าเรือ",
+        "en": "port / harbor"
+      },
+      "phrase": {
+        "ja": "港を出る",
+        "kana": "みなとをでる",
+        "th": "ออกจากท่าเรือ",
+        "en": "leave the port"
+      },
+      "simpleSentence": {
+        "ja": "この港には大きな船があります。",
+        "kana": "このみなとにはおおきなふねがあります。",
+        "th": "ท่าเรือนี้มีเรือขนาดใหญ่",
+        "en": "This port has large ships."
+      },
+      "contextSentence": {
+        "ja": "港の近くのレストランで、新鮮な魚を食べました。",
+        "kana": "みなとのちかくのすとらんで、しんせんなさかなをたべました。",
+        "th": "ฉันกินปลาสดๆ ที่ร้านอาหารใกล้ท่าเรือ",
+        "en": "I ate fresh fish at a restaurant near the port."
+      }
+    },
+    "audioUrl": "みなと",
+    "emoji": "⚓",
+    "source": "generated",
+    "wordEn": "port / harbor",
+    "japaneseEquivalent": "港",
+    "examples": [
+      {
+        "ja": "この港には大きな船があります。",
+        "kana": "このみなとにはおおきなふねがあります。",
+        "th": "ท่าเรือนี้มีเรือขนาดใหญ่",
+        "en": "This port has large ships.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "港の近くのレストランで、新鮮な魚を食べました。",
+        "kana": "みなとのちかくのすとらんで、しんせんなさかなをたべました。",
+        "th": "ฉันกินปลาสดๆ ที่ร้านอาหารใกล้ท่าเรือ",
+        "en": "I ate fresh fish at a restaurant near the port.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "港"
+    ]
+  },
+  {
+    "id": "n4-ekimae",
+    "jlptLevel": "N4",
+    "kanji": "駅前",
+    "kana": "えきまえ",
+    "romaji": "ekimae",
+    "meaningTh": "หน้าสถานี",
+    "meaningEn": "in front of the station",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "transport",
+      "daily",
+      "location"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "駅前",
+        "kana": "えきまえ",
+        "th": "หน้าสถานี",
+        "en": "in front of the station"
+      },
+      "phrase": {
+        "ja": "駅前に立つ",
+        "kana": "えきまえにたつ",
+        "th": "ยืนหน้าสถานี",
+        "en": "stand in front of the station"
+      },
+      "simpleSentence": {
+        "ja": "駅前に新しい店ができました。",
+        "kana": "えきまえにあたらしいみせができました。",
+        "th": "มีร้านใหม่เปิดหน้าสถานี",
+        "en": "A new shop opened in front of the station."
+      },
+      "contextSentence": {
+        "ja": "駅前の交差点を右に曲がると、図書館があります。",
+        "kana": "えきまえのこうさてんをみぎにまがると、としょかんがあります。",
+        "th": "ถ้าเลี้ยวขวาที่ทางแยกหน้าสถานี จะมีห้องสมุด",
+        "en": "If you turn right at the intersection in front of the station, there's a library."
+      }
+    },
+    "audioUrl": "えきまえ",
+    "emoji": "🚉",
+    "source": "generated",
+    "wordEn": "in front of the station",
+    "japaneseEquivalent": "駅前",
+    "examples": [
+      {
+        "ja": "駅前に新しい店ができました。",
+        "kana": "えきまえにあたらしいみせができました。",
+        "th": "มีร้านใหม่เปิดหน้าสถานี",
+        "en": "A new shop opened in front of the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅前の交差点を右に曲がると、図書館があります。",
+        "kana": "えきまえのこうさてんをみぎにまがると、としょかんがあります。",
+        "th": "ถ้าเลี้ยวขวาที่ทางแยกหน้าสถานี จะมีห้องสมุด",
+        "en": "If you turn right at the intersection in front of the station, there's a library.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "駅",
+      "前"
+    ]
+  },
+  {
+    "id": "n4-shiyakusho",
+    "jlptLevel": "N4",
+    "kanji": "市役所",
+    "kana": "しやくしょ",
+    "romaji": "shiyakusho",
+    "meaningTh": "สำนักงานเทศบาล",
+    "meaningEn": "city hall",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "government",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "市役所",
+        "kana": "しやくしょ",
+        "th": "สำนักงานเทศบาล",
+        "en": "city hall"
+      },
+      "phrase": {
+        "ja": "市役所で手続きをする",
+        "kana": "しやくしょでてつづきをする",
+        "th": "ทำเรื่องที่สำนักงานเทศบาล",
+        "en": "do paperwork at city hall"
+      },
+      "simpleSentence": {
+        "ja": "市役所は駅から歩いて5分です。",
+        "kana": "しやくしょはえきからあるいてごふんです。",
+        "th": "สำนักงานเทศบาลห่างจากสถานี 5 นาทีเดิน",
+        "en": "City hall is a 5-minute walk from the station."
+      },
+      "contextSentence": {
+        "ja": "引っ越した時、市役所に届けなければなりません。",
+        "kana": "ひっこしたとき、しやくしょにとどけなければなりません。",
+        "th": "เวลาย้ายบ้าน ต้องไปแจ้งที่สำนักงานเทศบาล",
+        "en": "When you move, you must notify city hall."
+      }
+    },
+    "audioUrl": "しやくしょ",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "city hall",
+    "japaneseEquivalent": "市役所",
+    "examples": [
+      {
+        "ja": "市役所は駅から歩いて5分です。",
+        "kana": "しやくしょはえきからあるいてごふんです。",
+        "th": "สำนักงานเทศบาลห่างจากสถานี 5 นาทีเดิน",
+        "en": "City hall is a 5-minute walk from the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "引っ越した時、市役所に届けなければなりません。",
+        "kana": "ひっこしたとき、しやくしょにとどけなければなりません。",
+        "th": "เวลาย้ายบ้าน ต้องไปแจ้งที่สำนักงานเทศบาล",
+        "en": "When you move, you must notify city hall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "市",
+      "役",
+      "所"
+    ]
+  },
+  {
+    "id": "n4-keisatsusho",
+    "jlptLevel": "N4",
+    "kanji": "警察署",
+    "kana": "けいさつしょ",
+    "romaji": "keisatsusho",
+    "meaningTh": "สถานีตำรวจ",
+    "meaningEn": "police station",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "safety",
+      "government"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "警察署",
+        "kana": "けいさつしょ",
+        "th": "สถานีตำรวจ",
+        "en": "police station"
+      },
+      "phrase": {
+        "ja": "警察署に届け出す",
+        "kana": "けいさつしょにとどけだす",
+        "th": "แจ้งความที่สถานีตำรวจ",
+        "en": "report to the police station"
+      },
+      "simpleSentence": {
+        "ja": "警察署で道を教えてもらいました。",
+        "kana": "けいさつしょでみちをおそえてもらいました。",
+        "th": "ฉันขอถามทางที่สถานีตำรวจ",
+        "en": "I was told the way at the police station."
+      },
+      "contextSentence": {
+        "ja": "財布を落としたので、警察署に行きました。",
+        "kana": "さいふをおとしたので、けいさつしょにいきました。",
+        "th": "เพราะทิ้งกระเป๋าตังค์เลยไปที่สถานีตำรวจ",
+        "en": "I dropped my wallet, so I went to the police station."
+      }
+    },
+    "audioUrl": "けいさつしょ",
+    "emoji": "🚔",
+    "source": "generated",
+    "wordEn": "police station",
+    "japaneseEquivalent": "警察署",
+    "examples": [
+      {
+        "ja": "警察署で道を教えてもらいました。",
+        "kana": "けいさつしょでみちをおそえてもらいました。",
+        "th": "ฉันขอถามทางที่สถานีตำรวจ",
+        "en": "I was told the way at the police station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "財布を落としたので、警察署に行きました。",
+        "kana": "さいふをおとしたので、けいさつしょにいきました。",
+        "th": "เพราะทิ้งกระเป๋าตังค์เลยไปที่สถานีตำรวจ",
+        "en": "I dropped my wallet, so I went to the police station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "警",
+      "察",
+      "署"
+    ]
+  },
+  {
+    "id": "n4-kouban",
+    "jlptLevel": "N4",
+    "kanji": "交番",
+    "kana": "こうばん",
+    "romaji": "kouban",
+    "meaningTh": "ตู้ตำรวจ",
+    "meaningEn": "police box",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "safety",
+      "daily"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "交番",
+        "kana": "こうばん",
+        "th": "ตู้ตำรวจ",
+        "en": "police box"
+      },
+      "phrase": {
+        "ja": "交番に相談する",
+        "kana": "こうばんにそうだんする",
+        "th": "ปรึกษาที่ตู้ตำรวจ",
+        "en": "consult at the police box"
+      },
+      "simpleSentence": {
+        "ja": "交番のおまわりさんに聞きました。",
+        "kana": "こうばんのおまわりさんにききました。",
+        "th": "ฉันถามตำรวจที่ตู้ตำรวจ",
+        "en": "I asked the police officer at the police box."
+      },
+      "contextSentence": {
+        "ja": "道に迷った時は、交番で聞くといいです。",
+        "kana": "みちにまよったときは、こうばんできくといいです。",
+        "th": "เวลาหลงทาง ควรถามที่ตู้ตำรวจ",
+        "en": "When you get lost, it's good to ask at a police box."
+      }
+    },
+    "audioUrl": "こうばん",
+    "emoji": "👮",
+    "source": "generated",
+    "wordEn": "police box",
+    "japaneseEquivalent": "交番",
+    "examples": [
+      {
+        "ja": "交番のおまわりさんに聞きました。",
+        "kana": "こうばんのおまわりさんにききました。",
+        "th": "ฉันถามตำรวจที่ตู้ตำรวจ",
+        "en": "I asked the police officer at the police box.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "道に迷った時は、交番で聞くといいです。",
+        "kana": "みちにまよったときは、こうばんできくといいです。",
+        "th": "เวลาหลงทาง ควรถามที่ตู้ตำรวจ",
+        "en": "When you get lost, it's good to ask at a police box.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "交",
+      "番"
+    ]
+  },
+  {
+    "id": "n4-jinja",
+    "jlptLevel": "N4",
+    "kanji": "神社",
+    "kana": "じんじゃ",
+    "romaji": "jinja",
+    "meaningTh": "ศาลเจ้า",
+    "meaningEn": "Shinto shrine",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "religion",
+      "japanese"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "神社",
+        "kana": "じんじゃ",
+        "th": "ศาลเจ้า",
+        "en": "Shinto shrine"
+      },
+      "phrase": {
+        "ja": "神社にお参りする",
+        "kana": "じんじゃにおまいりする",
+        "th": "ไปไหว้ที่ศาลเจ้า",
+        "en": "visit a shrine to pray"
+      },
+      "simpleSentence": {
+        "ja": "この神社は有名です。",
+        "kana": "このじんじゃはゆうめいです。",
+        "th": "ศาลเจ้านี้มีชื่อเสียง",
+        "en": "This shrine is famous."
+      },
+      "contextSentence": {
+        "ja": "お正月に、家族と神社にお参りに行きました。",
+        "kana": "おしょうがつに、かぞくとじんじゃにおまいりにいきました。",
+        "th": "วันขึ้นปีใหม่ ฉันไปไหว้ที่ศาลเจ้ากับครอบครัว",
+        "en": "On New Year's, I went to pray at the shrine with my family."
+      }
+    },
+    "audioUrl": "じんじゃ",
+    "emoji": "⛩️",
+    "source": "generated",
+    "wordEn": "Shinto shrine",
+    "japaneseEquivalent": "神社",
+    "examples": [
+      {
+        "ja": "この神社は有名です。",
+        "kana": "このじんじゃはゆうめいです。",
+        "th": "ศาลเจ้านี้มีชื่อเสียง",
+        "en": "This shrine is famous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お正月に、家族と神社にお参りに行きました。",
+        "kana": "おしょうがつに、かぞくとじんじゃにおまいりにいきました。",
+        "th": "วันขึ้นปีใหม่ ฉันไปไหว้ที่ศาลเจ้ากับครอบครัว",
+        "en": "On New Year's, I went to pray at the shrine with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "神",
+      "社"
+    ]
+  },
+  {
+    "id": "n4-tera",
+    "jlptLevel": "N4",
+    "kanji": "寺",
+    "kana": "てら",
+    "romaji": "tera",
+    "meaningTh": "วัด",
+    "meaningEn": "Buddhist temple",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "religion",
+      "japanese"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "寺",
+        "kana": "てら",
+        "th": "วัด",
+        "en": "Buddhist temple"
+      },
+      "phrase": {
+        "ja": "寺を訪ねる",
+        "kana": "てらをたずねる",
+        "th": "ไปเยี่ยมวัด",
+        "en": "visit a temple"
+      },
+      "simpleSentence": {
+        "ja": "この寺は古いです。",
+        "kana": "このてらはふるいです。",
+        "th": "วัดนี้เก่าแก่",
+        "en": "This temple is old."
+      },
+      "contextSentence": {
+        "ja": "京都には美しい寺がたくさんあります。",
+        "kana": "きょうとにはうつくしいてらがたくさんあります。",
+        "th": "เกียวโตมีวัดสวยๆ มากมาย",
+        "en": "Kyoto has many beautiful temples."
+      }
+    },
+    "audioUrl": "てら",
+    "emoji": "🏯",
+    "source": "generated",
+    "wordEn": "Buddhist temple",
+    "japaneseEquivalent": "寺",
+    "examples": [
+      {
+        "ja": "この寺は古いです。",
+        "kana": "このてらはふるいです。",
+        "th": "วัดนี้เก่าแก่",
+        "en": "This temple is old.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "京都には美しい寺がたくさんあります。",
+        "kana": "きょうとにはうつくしいてらがたくさんあります。",
+        "th": "เกียวโตมีวัดสวยๆ มากมาย",
+        "en": "Kyoto has many beautiful temples.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "寺"
+    ]
+  },
+  {
+    "id": "n4-kyoukai",
+    "jlptLevel": "N4",
+    "kanji": "教会",
+    "kana": "きょうかい",
+    "romaji": "kyoukai",
+    "meaningTh": "โบสถ์",
+    "meaningEn": "church",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "religion"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "教会",
+        "kana": "きょうかい",
+        "th": "โบสถ์",
+        "en": "church"
+      },
+      "phrase": {
+        "ja": "教会で結婚式を挙げる",
+        "kana": "きょうかいでけっこんしきをあげる",
+        "th": "จัดงานแต่งงานที่โบสถ์",
+        "en": "hold a wedding at a church"
+      },
+      "simpleSentence": {
+        "ja": "教会の鐘の音が聞こえます。",
+        "kana": "きょうかいのかねのおとがきこえます。",
+        "th": "ได้ยินเสียงระฆังโบสถ์",
+        "en": "I can hear the sound of the church bell."
+      },
+      "contextSentence": {
+        "ja": "日曜日に、近くの教会でコンサートがありました。",
+        "kana": "にちようびに、ちかくのきょうかいでこんさーとがありました。",
+        "th": "วันอาทิตย์มีคอนเสิร์ตที่โบสถ์ใกล้ๆ",
+        "en": "On Sunday, there was a concert at a nearby church."
+      }
+    },
+    "audioUrl": "きょうかい",
+    "emoji": "⛪",
+    "source": "generated",
+    "wordEn": "church",
+    "japaneseEquivalent": "教会",
+    "examples": [
+      {
+        "ja": "教会の鐘の音が聞こえます。",
+        "kana": "きょうかいのかねのおとがきこえます。",
+        "th": "ได้ยินเสียงระฆังโบสถ์",
+        "en": "I can hear the sound of the church bell.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日に、近くの教会でコンサートがありました。",
+        "kana": "にちようびに、ちかくのきょうかいでこんさーとがありました。",
+        "th": "วันอาทิตย์มีคอนเสิร์ตที่โบสถ์ใกล้ๆ",
+        "en": "On Sunday, there was a concert at a nearby church.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-bochi",
+    "jlptLevel": "N4",
+    "kanji": "墓地",
+    "kana": "ぼち",
+    "romaji": "bochi",
+    "meaningTh": "สุสาน",
+    "meaningEn": "cemetery",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "place"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "墓地",
+        "kana": "ぼち",
+        "th": "สุสาน",
+        "en": "cemetery"
+      },
+      "phrase": {
+        "ja": "墓地を訪れる",
+        "kana": "ぼちをおとずれる",
+        "th": "ไปเยี่ยมสุสาน",
+        "en": "visit a cemetery"
+      },
+      "simpleSentence": {
+        "ja": "墓地は静かな場所です。",
+        "kana": "ぼちはしずかなばしょです。",
+        "th": "สุสานเป็นสถานที่เงียบสงบ",
+        "en": "A cemetery is a quiet place."
+      },
+      "contextSentence": {
+        "ja": "お墓参りに墓地に行きました。",
+        "kana": "おはかまいりにぼちにいきました。",
+        "th": "ฉันไปเยี่ยมหลุมศพที่สุสาน",
+        "en": "I went to the cemetery to visit the grave."
+      }
+    },
+    "audioUrl": "ぼち",
+    "emoji": "🪦",
+    "source": "generated",
+    "wordEn": "cemetery",
+    "japaneseEquivalent": "墓地",
+    "examples": [
+      {
+        "ja": "墓地は静かな場所です。",
+        "kana": "ぼちはしずかなばしょです。",
+        "th": "สุสานเป็นสถานที่เงียบสงบ",
+        "en": "A cemetery is a quiet place.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お墓参りに墓地に行きました。",
+        "kana": "おはかまいりにぼちにいきました。",
+        "th": "ฉันไปเยี่ยมหลุมศพที่สุสาน",
+        "en": "I went to the cemetery to visit the grave.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "墓",
+      "地"
+    ]
+  },
+  {
+    "id": "n4-chikatetsu",
+    "jlptLevel": "N4",
+    "kanji": "地下鉄",
+    "kana": "ちかてつ",
+    "romaji": "chikatetsu",
+    "meaningTh": "รถไฟใต้ดิน",
+    "meaningEn": "subway",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "transport",
+      "daily",
+      "public"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "地下鉄",
+        "kana": "ちかてつ",
+        "th": "รถไฟใต้ดิน",
+        "en": "subway"
+      },
+      "phrase": {
+        "ja": "地下鉄に乗り換える",
+        "kana": "ちかてつにのりかえる",
+        "th": "เปลี่ยนขึ้นรถไฟใต้ดิน",
+        "en": "transfer to the subway"
+      },
+      "simpleSentence": {
+        "ja": "地下鉄で学校に行きます。",
+        "kana": "ちかてつでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยรถไฟใต้ดิน",
+        "en": "I go to school by subway."
+      },
+      "contextSentence": {
+        "ja": "朝の地下鉄はとても込んでいます。",
+        "kana": "あさのちかてつはとてもこんでいます。",
+        "th": "รถไฟใต้ดินตอนเช้าแออัดมาก",
+        "en": "The morning subway is very crowded."
+      }
+    },
+    "audioUrl": "ちかてつ",
+    "emoji": "🚇",
+    "source": "generated",
+    "wordEn": "subway",
+    "japaneseEquivalent": "地下鉄",
+    "examples": [
+      {
+        "ja": "地下鉄で学校に行きます。",
+        "kana": "ちかてつでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยรถไฟใต้ดิน",
+        "en": "I go to school by subway.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝の地下鉄はとても込んでいます。",
+        "kana": "あさのちかてつはとてもこんでいます。",
+        "th": "รถไฟใต้ดินตอนเช้าแออัดมาก",
+        "en": "The morning subway is very crowded.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "地",
+      "下",
+      "鉄"
+    ]
+  },
+  {
+    "id": "n4-kousokudouro",
+    "jlptLevel": "N4",
+    "kanji": "高速道路",
+    "kana": "こうそくどうろ",
+    "romaji": "kousokudouro",
+    "meaningTh": "ทางด่วน",
+    "meaningEn": "highway",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "高速道路",
+        "kana": "こうそくどうろ",
+        "th": "ทางด่วน",
+        "en": "highway"
+      },
+      "phrase": {
+        "ja": "高速道路を走る",
+        "kana": "こうそくどうろをはしる",
+        "th": "ขับรถบนทางด่วน",
+        "en": "drive on the highway"
+      },
+      "simpleSentence": {
+        "ja": "高速道路で渋滞しました。",
+        "kana": "こうそくどうろでじゅうたいしました。",
+        "th": "รถติดบนทางด่วน",
+        "en": "There was traffic on the highway."
+      },
+      "contextSentence": {
+        "ja": "旅行に行く時、高速道路を使います。",
+        "kana": "りょこうにいくとき、こうそくどうろをつかいます。",
+        "th": "เวลาไปเที่ยว ฉันใช้ทางด่วน",
+        "en": "When I go on a trip, I use the highway."
+      }
+    },
+    "audioUrl": "こうそくどうろ",
+    "emoji": "🛣️",
+    "source": "generated",
+    "wordEn": "highway",
+    "japaneseEquivalent": "高速道路",
+    "examples": [
+      {
+        "ja": "高速道路で渋滞しました。",
+        "kana": "こうそくどうろでじゅうたいしました。",
+        "th": "รถติดบนทางด่วน",
+        "en": "There was traffic on the highway.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅行に行く時、高速道路を使います。",
+        "kana": "りょこうにいくとき、こうそくどうろをつかいます。",
+        "th": "เวลาไปเที่ยว ฉันใช้ทางด่วน",
+        "en": "When I go on a trip, I use the highway.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "高",
+      "速",
+      "道",
+      "路"
+    ]
+  }
+]

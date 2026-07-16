@@ -1,0 +1,674 @@
+[
+  {
+    "id": "n5-sensei",
+    "jlptLevel": "N5",
+    "kanji": "先生",
+    "kana": "せんせい",
+    "romaji": "sensei",
+    "meaningTh": "ครู / อาจารย์",
+    "meaningEn": "teacher",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "person"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "先生",
+        "kana": "せんせい",
+        "th": "ครู / อาจารย์",
+        "en": "teacher"
+      },
+      "phrase": {
+        "ja": "先生に聞く",
+        "kana": "せんせいにきく",
+        "th": "ถามครู",
+        "en": "ask the teacher"
+      },
+      "simpleSentence": {
+        "ja": "先生は優しいです。",
+        "kana": "せんせいやさしいです。",
+        "th": "ครูใจดี",
+        "en": "The teacher is kind."
+      },
+      "contextSentence": {
+        "ja": "日本語の先生は上手に教えます。",
+        "kana": "にほんごのせんせいにはじょうずにおしえます。",
+        "th": "ครูสอนภาษาญี่ปุ่นสอนเก่งมาก",
+        "en": "The Japanese teacher teaches well."
+      }
+    },
+    "audioUrl": "せんせい",
+    "emoji": "👨‍🏫",
+    "source": "generated",
+    "wordEn": "teacher",
+    "japaneseEquivalent": "先生",
+    "examples": [
+      {
+        "ja": "先生は優しいです。",
+        "kana": "せんせいやさしいです。",
+        "th": "ครูใจดี",
+        "en": "The teacher is kind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の先生は上手に教えます。",
+        "kana": "にほんごのせんせいにはじょうずにおしえます。",
+        "th": "ครูสอนภาษาญี่ปุ่นสอนเก่งมาก",
+        "en": "The Japanese teacher teaches well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "先",
+      "生"
+    ]
+  },
+  {
+    "id": "n5-gakusei",
+    "jlptLevel": "N5",
+    "kanji": "学生",
+    "kana": "がくせい",
+    "romaji": "gakusei",
+    "meaningTh": "นักศึกษา",
+    "meaningEn": "student",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "person"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "学生",
+        "kana": "がくせい",
+        "th": "นักศึกษา",
+        "en": "student"
+      },
+      "phrase": {
+        "ja": "大学生になる",
+        "kana": "だいがくせいになる",
+        "th": "เป็นนักศึกษามหาวิทยาลัย",
+        "en": "become a university student"
+      },
+      "simpleSentence": {
+        "ja": "私は学生です。",
+        "kana": "わたしはがくせいです。",
+        "th": "ฉันเป็นนักศึกษา",
+        "en": "I am a student."
+      },
+      "contextSentence": {
+        "ja": "大学で日本語を勉強しています。",
+        "kana": "だいがくでにほんごをべんきょうしています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นอยู่ที่มหาวิทยาลัย",
+        "en": "I am studying Japanese at university."
+      }
+    },
+    "audioUrl": "がくせい",
+    "emoji": "🧑‍🎓",
+    "source": "generated",
+    "wordEn": "student",
+    "japaneseEquivalent": "学生",
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "kana": "わたしはがくせいです。",
+        "th": "ฉันเป็นนักศึกษา",
+        "en": "I am a student.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学で日本語を勉強しています。",
+        "kana": "だいがくでにほんごをべんきょうしています。",
+        "th": "ฉันเรียนภาษาญี่ปุ่นอยู่ที่มหาวิทยาลัย",
+        "en": "I am studying Japanese at university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "学",
+      "生"
+    ]
+  },
+  {
+    "id": "n5-namae",
+    "jlptLevel": "N5",
+    "kanji": "名前",
+    "kana": "なまえ",
+    "romaji": "namae",
+    "meaningTh": "ชื่อ",
+    "meaningEn": "name",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "person"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "名前",
+        "kana": "なまえ",
+        "th": "ชื่อ",
+        "en": "name"
+      },
+      "phrase": {
+        "ja": "名前を言う",
+        "kana": "なまえをいう",
+        "th": "บอกชื่อ",
+        "en": "say one's name"
+      },
+      "simpleSentence": {
+        "ja": "私の名前はタナカです。",
+        "kana": "わたしのなまえはたなかです。",
+        "th": "ชื่อของฉันคือทานากะ",
+        "en": "My name is Tanaka."
+      },
+      "contextSentence": {
+        "ja": "初めまして、私の名前はタナカです。",
+        "kana": "はじめまして、わたしのなまえはたなかです。",
+        "th": "ยินดีที่ได้รู้จัก ฉันชื่อทานากะ",
+        "en": "Nice to meet you, my name is Tanaka."
+      }
+    },
+    "audioUrl": "なまえ",
+    "emoji": "📛",
+    "source": "generated",
+    "wordEn": "name",
+    "japaneseEquivalent": "名前",
+    "examples": [
+      {
+        "ja": "私の名前はタナカです。",
+        "kana": "わたしのなまえはたなかです。",
+        "th": "ชื่อของฉันคือทานากะ",
+        "en": "My name is Tanaka.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "初めまして、私の名前はタナカです。",
+        "kana": "はじめまして、わたしのなまえはたなかです。",
+        "th": "ยินดีที่ได้รู้จัก ฉันชื่อทานากะ",
+        "en": "Nice to meet you, my name is Tanaka.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "名",
+      "前"
+    ]
+  },
+  {
+    "id": "n5-hon",
+    "jlptLevel": "N5",
+    "kanji": "本",
+    "kana": "ほん",
+    "romaji": "hon",
+    "meaningTh": "หนังสือ",
+    "meaningEn": "book",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "object"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "本",
+        "kana": "ほん",
+        "th": "หนังสือ",
+        "en": "book"
+      },
+      "phrase": {
+        "ja": "本を読む",
+        "kana": "ほんをよむ",
+        "th": "อ่านหนังสือ",
+        "en": "read a book"
+      },
+      "simpleSentence": {
+        "ja": "私は本を読みます。",
+        "kana": "わたしはほんをよみます。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read a book."
+      },
+      "contextSentence": {
+        "ja": "昨日、面白い本を買いました。",
+        "kana": "きのう、おもしろいほんをかいました。",
+        "th": "เมื่อวานฉันซื้อหนังสือสนุกๆ มา",
+        "en": "Yesterday, I bought an interesting book."
+      }
+    },
+    "audioUrl": "ほん",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "book",
+    "japaneseEquivalent": "本",
+    "examples": [
+      {
+        "ja": "私は本を読みます。",
+        "kana": "わたしはほんをよみます。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read a book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、面白い本を買いました。",
+        "kana": "きのう、おもしろいほんをかいました。",
+        "th": "เมื่อวานฉันซื้อหนังสือสนุกๆ มา",
+        "en": "Yesterday, I bought an interesting book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "本"
+    ]
+  },
+  {
+    "id": "n5-pen",
+    "jlptLevel": "N5",
+    "kanji": "ペン",
+    "kana": "ぺん",
+    "romaji": "pen",
+    "meaningTh": "ปากกา",
+    "meaningEn": "pen",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "object"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ペン",
+        "kana": "ぺん",
+        "th": "ปากกา",
+        "en": "pen"
+      },
+      "phrase": {
+        "ja": "ペンで書く",
+        "kana": "ぺんでかく",
+        "th": "เขียนด้วยปากกา",
+        "en": "write with a pen"
+      },
+      "simpleSentence": {
+        "ja": "このペンは軽いです。",
+        "kana": "このぺんはかるいです。",
+        "th": "ปากกาตัวนี้เบา",
+        "en": "This pen is light."
+      },
+      "contextSentence": {
+        "ja": "授業でペンを使ってノートを取ります。",
+        "kana": "じゅぎょうでぺんをつかってのーをとります。",
+        "th": "ในห้องเรียน ฉันใช้ปากกาจดโน้ต",
+        "en": "In class, I use a pen to take notes."
+      }
+    },
+    "audioUrl": "ぺん",
+    "emoji": "🖊️",
+    "source": "generated",
+    "wordEn": "pen",
+    "japaneseEquivalent": "ペン",
+    "examples": [
+      {
+        "ja": "このペンは軽いです。",
+        "kana": "このぺんはかるいです。",
+        "th": "ปากกาตัวนี้เบา",
+        "en": "This pen is light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業でペンを使ってノートを取ります。",
+        "kana": "じゅぎょうでぺんをつかってのーをとります。",
+        "th": "ในห้องเรียน ฉันใช้ปากกาจดโน้ต",
+        "en": "In class, I use a pen to take notes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-kami",
+    "jlptLevel": "N5",
+    "kanji": "紙",
+    "kana": "かみ",
+    "romaji": "kami",
+    "meaningTh": "กระดาษ",
+    "meaningEn": "paper",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "object"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "紙",
+        "kana": "かみ",
+        "th": "กระดาษ",
+        "en": "paper"
+      },
+      "phrase": {
+        "ja": "紙を切る",
+        "kana": "かみをきる",
+        "th": "ตัดกระดาษ",
+        "en": "cut paper"
+      },
+      "simpleSentence": {
+        "ja": "紙をください。",
+        "kana": "かみをください。",
+        "th": "ขอกระดาษหน่อย",
+        "en": "Please give me some paper."
+      },
+      "contextSentence": {
+        "ja": "テストの前に紙を用意してください。",
+        "kana": "てすとのまえにかみをよういしてください。",
+        "th": "ก่อนสอบ กรุณาเตรียมกระดาษให้พร้อม",
+        "en": "Before the test, please prepare paper."
+      }
+    },
+    "audioUrl": "かみ",
+    "emoji": "📄",
+    "source": "generated",
+    "wordEn": "paper",
+    "japaneseEquivalent": "紙",
+    "examples": [
+      {
+        "ja": "紙をください。",
+        "kana": "かみをください。",
+        "th": "ขอกระดาษหน่อย",
+        "en": "Please give me some paper.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "テストの前に紙を用意してください。",
+        "kana": "てすとのまえにかみをよういしてください。",
+        "th": "ก่อนสอบ กรุณาเตรียมกระดาษให้พร้อม",
+        "en": "Before the test, please prepare paper.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "紙"
+    ]
+  },
+  {
+    "id": "n5-benkyou",
+    "jlptLevel": "N5",
+    "kanji": "勉強",
+    "kana": "べんきょう",
+    "romaji": "benkyou",
+    "meaningTh": "เรียน / การเรียน",
+    "meaningEn": "study",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "勉強",
+        "kana": "べんきょう",
+        "th": "เรียน / การเรียน",
+        "en": "study"
+      },
+      "phrase": {
+        "ja": "日本語を勉強する",
+        "kana": "にほんごをべんきょうする",
+        "th": "เรียนภาษาญี่ปุ่น",
+        "en": "study Japanese"
+      },
+      "simpleSentence": {
+        "ja": "毎日、日本語を勉強します。",
+        "kana": "まいにち、にほんごをべんきょうします。",
+        "th": "ทุกวันฉันเรียนภาษาญี่ปุ่น",
+        "en": "I study Japanese every day."
+      },
+      "contextSentence": {
+        "ja": "テストのために、たくさん勉強しました。",
+        "kana": "てすとのために、たくさんべんきょうしました。",
+        "th": "เพื่อสอบ ฉันเรียนไปเยอะมาก",
+        "en": "I studied a lot for the test."
+      }
+    },
+    "audioUrl": "べんきょう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "study",
+    "japaneseEquivalent": "勉強",
+    "examples": [
+      {
+        "ja": "毎日、日本語を勉強します。",
+        "kana": "まいにち、にほんごをべんきょうします。",
+        "th": "ทุกวันฉันเรียนภาษาญี่ปุ่น",
+        "en": "I study Japanese every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "テストのために、たくさん勉強しました。",
+        "kana": "てすとのために、たくさんべんきょうしました。",
+        "th": "เพื่อสอบ ฉันเรียนไปเยอะมาก",
+        "en": "I studied a lot for the test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勉",
+      "強"
+    ]
+  },
+  {
+    "id": "n5-test",
+    "jlptLevel": "N5",
+    "kanji": "テスト",
+    "kana": "てすと",
+    "romaji": "tesuto",
+    "meaningTh": "สอบ / การสอบ",
+    "meaningEn": "test / exam",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "event"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "テスト",
+        "kana": "てすと",
+        "th": "สอบ / การสอบ",
+        "en": "test / exam"
+      },
+      "phrase": {
+        "ja": "テストを受ける",
+        "kana": "てすとをうける",
+        "th": "สอบ",
+        "en": "take a test"
+      },
+      "simpleSentence": {
+        "ja": "明日はテストです。",
+        "kana": "あしたはてすとです。",
+        "th": "พรุ่งนี้มีสอบ",
+        "en": "There is a test tomorrow."
+      },
+      "contextSentence": {
+        "ja": "来週の月曜日に、日本語のテストがあります。",
+        "kana": "らいしゅうのげつようびに、にほんごのてすとがあります。",
+        "th": "สัปดาห์หน้าวันจันทร์ จะมีสอบภาษาญี่ปุ่น",
+        "en": "Next Monday, there is a Japanese test."
+      }
+    },
+    "audioUrl": "てすと",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "test / exam",
+    "japaneseEquivalent": "テスト",
+    "examples": [
+      {
+        "ja": "明日はテストです。",
+        "kana": "あしたはてすとです。",
+        "th": "พรุ่งนี้มีสอบ",
+        "en": "There is a test tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週の月曜日に、日本語のテストがあります。",
+        "kana": "らいしゅうのげつようびに、にほんごのてすとがあります。",
+        "th": "สัปดาห์หน้าวันจันทร์ จะมีสอบภาษาญี่ปุ่น",
+        "en": "Next Monday, there is a Japanese test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shitsumon",
+    "jlptLevel": "N5",
+    "kanji": "質問",
+    "kana": "しつもん",
+    "romaji": "shitsumon",
+    "meaningTh": "คำถาม",
+    "meaningEn": "question",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "質問",
+        "kana": "しつもん",
+        "th": "คำถาม",
+        "en": "question"
+      },
+      "phrase": {
+        "ja": "質問をする",
+        "kana": "しつもんをする",
+        "th": "ถามคำถาม",
+        "en": "ask a question"
+      },
+      "simpleSentence": {
+        "ja": "質問があります。",
+        "kana": "しつもんがあります。",
+        "th": "มีคำถามครับ",
+        "en": "I have a question."
+      },
+      "contextSentence": {
+        "ja": "授業の後で、先生に質問しました。",
+        "kana": "じゅぎょうのあとで、せんせいにしつもんしました。",
+        "th": "หลังเลิกเรียน ฉันถามครู",
+        "en": "After class, I asked the teacher a question."
+      }
+    },
+    "audioUrl": "しつもん",
+    "emoji": "❓",
+    "source": "generated",
+    "wordEn": "question",
+    "japaneseEquivalent": "質問",
+    "examples": [
+      {
+        "ja": "質問があります。",
+        "kana": "しつもんがあります。",
+        "th": "มีคำถามครับ",
+        "en": "I have a question.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業の後で、先生に質問しました。",
+        "kana": "じゅぎょうのあとで、せんせいにしつもんしました。",
+        "th": "หลังเลิกเรียน ฉันถามครู",
+        "en": "After class, I asked the teacher a question.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "質",
+      "問"
+    ]
+  },
+  {
+    "id": "n5-jugyou",
+    "jlptLevel": "N5",
+    "kanji": "授業",
+    "kana": "じゅぎょう",
+    "romaji": "jugyou",
+    "meaningTh": "คาบเรียน / การเรียนการสอน",
+    "meaningEn": "class / lesson",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "event"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "授業",
+        "kana": "じゅぎょう",
+        "th": "คาบเรียน / การเรียนการสอน",
+        "en": "class / lesson"
+      },
+      "phrase": {
+        "ja": "授業に出る",
+        "kana": "じゅぎょうにでる",
+        "th": "เข้าเรียน",
+        "en": "attend class"
+      },
+      "simpleSentence": {
+        "ja": "授業は8時からです。",
+        "kana": "じゅぎょうははちじからです。",
+        "th": "คาบเรียนเริ่มเวลา 8 โมง",
+        "en": "Class starts at 8 o'clock."
+      },
+      "contextSentence": {
+        "ja": "毎朝、9時に授業が始まります。",
+        "kana": "まいあさ、くじにじゅぎょうがはじまります。",
+        "th": "ทุกเช้าตอน 9 โมง จะเริ่มเรียน",
+        "en": "Every morning, class starts at 9 o'clock."
+      }
+    },
+    "audioUrl": "じゅぎょう",
+    "emoji": "🏫",
+    "source": "generated",
+    "wordEn": "class / lesson",
+    "japaneseEquivalent": "授業",
+    "examples": [
+      {
+        "ja": "授業は8時からです。",
+        "kana": "じゅぎょうははちじからです。",
+        "th": "คาบเรียนเริ่มเวลา 8 โมง",
+        "en": "Class starts at 8 o'clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、9時に授業が始まります。",
+        "kana": "まいあさ、くじにじゅぎょうがはじまります。",
+        "th": "ทุกเช้าตอน 9 โมง จะเริ่มเรียน",
+        "en": "Every morning, class starts at 9 o'clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "授",
+      "業"
+    ]
+  }
+]

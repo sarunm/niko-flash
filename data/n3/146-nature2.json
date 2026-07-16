@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-yama",
+    "jlptLevel": "N3",
+    "kanji": "山",
+    "kana": "やま",
+    "romaji": "yama",
+    "meaningTh": "ภูเขา",
+    "meaningEn": "mountain",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "landscape", "outdoors", "geography"],
+    "hamburger": {
+      "word": {
+        "ja": "山",
+        "kana": "やま",
+        "th": "ภูเขา",
+        "en": "mountain"
+      },
+      "phrase": {
+        "ja": "山に登る",
+        "kana": "やまにのぼる",
+        "th": "ปีนภูเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "山が高くそびえている。",
+        "kana": "やまがたかくそびえている。",
+        "th": "ภูเขาสูงตระหง่าน",
+        "en": "A mountain towers high."
+      },
+      "contextSentence": {
+        "ja": "先週の週末に友達と富士山に登りました。",
+        "kana": "せんしゅうのしゅうまともだちとふじさんにのぼりました。",
+        "th": "เมื่อสุดสัปดาห์ที่แล้ว ฉันปีนภูเขาฟูจิไปกับเพื่อน",
+        "en": "Last weekend I climbed Mount Fuji with a friend."
+      }
+    },
+    "audioUrl": "やま",
+    "emoji": "\uD83C\uDFD4\uFE0F",
+    "source": "generated",
+    "wordEn": "mountain",
+    "japaneseEquivalent": "山",
+    "examples": [
+      {
+        "ja": "山が高くそびえている。",
+        "kana": "やまがたかくそびえている。",
+        "th": "ภูเขาสูงตระหง่าน",
+        "en": "A mountain towers high.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先週の週末に友達と富士山に登りました。",
+        "kana": "せんしゅうのしゅうまともだちとふじさんにのぼりました。",
+        "th": "เมื่อสุดสัปดาห์ที่แล้ว ฉันปีนภูเขาฟูจิไปกับเพื่อน",
+        "en": "Last weekend I climbed Mount Fuji with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["山"]
+  },
+  {
+    "id": "n3-kawa",
+    "jlptLevel": "N3",
+    "kanji": "川",
+    "kana": "かわ",
+    "romaji": "kawa",
+    "meaningTh": "แม่น้ำ",
+    "meaningEn": "river",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "landscape", "outdoors", "geography", "water"],
+    "hamburger": {
+      "word": {
+        "ja": "川",
+        "kana": "かわ",
+        "th": "แม่น้ำ",
+        "en": "river"
+      },
+      "phrase": {
+        "ja": "川沿いを歩く",
+        "kana": "かわぞいをあるく",
+        "th": "เดินตามริมแม่น้ำ",
+        "en": "walk along the river"
+      },
+      "simpleSentence": {
+        "ja": "川の水がきれいだ。",
+        "kana": "かわのみずがきれいだ。",
+        "th": "น้ำในแม่น้ำใส",
+        "en": "The river water is clean."
+      },
+      "contextSentence": {
+        "ja": "春になると、川沿いの桜が咲き始めます。",
+        "kana": "はるになると、かわぞいのさくらがさきはじめます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ซากุระตามริมแม่น้ำจะเริ่มผลิบาน",
+        "en": "When spring comes, the cherry trees along the river begin to bloom."
+      }
+    },
+    "audioUrl": "かわ",
+    "emoji": "\uD83C\uDF0A",
+    "source": "generated",
+    "wordEn": "river",
+    "japaneseEquivalent": "川",
+    "examples": [
+      {
+        "ja": "川の水がきれいだ。",
+        "kana": "かわのみずがきれいだ。",
+        "th": "น้ำในแม่น้ำใส",
+        "en": "The river water is clean.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春になると、川沿いの桜が咲き始めます。",
+        "kana": "はるになると、かわぞいのさくらがさきはじめます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ซากุระตามริมแม่น้ำจะเริ่มผลิบาน",
+        "en": "When spring comes, the cherry trees along the river begin to bloom.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["川"]
+  },
+  {
+    "id": "n3-umi",
+    "jlptLevel": "N3",
+    "kanji": "海",
+    "kana": "うみ",
+    "romaji": "umi",
+    "meaningTh": "ทะเล",
+    "meaningEn": "sea / ocean",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "landscape", "outdoors", "geography", "water"],
+    "hamburger": {
+      "word": {
+        "ja": "海",
+        "kana": "うみ",
+        "th": "ทะเล",
+        "en": "sea / ocean"
+      },
+      "phrase": {
+        "ja": "海を見に行く",
+        "kana": "うみをみにいく",
+        "th": "ไปดูทะเล",
+        "en": "go see the sea"
+      },
+      "simpleSentence": {
+        "ja": "海が広くて美しい。",
+        "kana": "うみがひろくてうつくしい。",
+        "th": "ทะเลกว้างและสวยงาม",
+        "en": "The sea is wide and beautiful."
+      },
+      "contextSentence": {
+        "ja": "夏休みに家族で沖縄の海に行ってきました。",
+        "kana": "なつやすみにかぞくでおきなわのうみにいってきました。",
+        "th": "ตอนปิดเทรมร้อนฉันไปทะเลโอะกินะวะกับครอบครัว",
+        "en": "During summer vacation, I went to the sea in Okinawa with my family."
+      }
+    },
+    "audioUrl": "うみ",
+    "emoji": "\uD83C\uDF0A",
+    "source": "generated",
+    "wordEn": "sea / ocean",
+    "japaneseEquivalent": "海",
+    "examples": [
+      {
+        "ja": "海が広くて美しい。",
+        "kana": "うみがひろくてうつくしい。",
+        "th": "ทะเลกว้างและสวยงาม",
+        "en": "The sea is wide and beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに家族で沖縄の海に行ってきました。",
+        "kana": "なつやすみにかぞくでおきなわのうみにいってきました。",
+        "th": "ตอนปิดเทรมร้อนฉันไปทะเลโอะกินะวะกับครอบครัว",
+        "en": "During summer vacation, I went to the sea in Okinawa with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["海"]
+  },
+  {
+    "id": "n3-sora",
+    "jlptLevel": "N3",
+    "kanji": "空",
+    "kana": "そら",
+    "romaji": "sora",
+    "meaningTh": "ท้องฟ้า",
+    "meaningEn": "sky",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "outdoors", "landscape", "sky"],
+    "hamburger": {
+      "word": {
+        "ja": "空",
+        "kana": "そら",
+        "th": "ท้องฟ้า",
+        "en": "sky"
+      },
+      "phrase": {
+        "ja": "空を見上げる",
+        "kana": "そらをみあげる",
+        "th": "มองขึ้นไปบนท้องฟ้า",
+        "en": "look up at the sky"
+      },
+      "simpleSentence": {
+        "ja": "空がとても青い。",
+        "kana": "そらがとてもあおい。",
+        "th": "ท้องฟ้าสีฟ้ามาก",
+        "en": "The sky is very blue."
+      },
+      "contextSentence": {
+        "ja": "雨が上がって、空に美しい虹が出ました。",
+        "kana": "あめがあがって、そらにうつくしいにじがでました。",
+        "th": "ฝนฟ้างแล้ง มีรุ้งสวยปรากฏบนท้องฟ้า",
+        "en": "The rain stopped, and a beautiful rainbow appeared in the sky."
+      }
+    },
+    "audioUrl": "そら",
+    "emoji": "\uD83C\uDF08",
+    "source": "generated",
+    "wordEn": "sky",
+    "japaneseEquivalent": "空",
+    "examples": [
+      {
+        "ja": "空がとても青い。",
+        "kana": "そらがとてもあおい。",
+        "th": "ท้องฟ้าสีฟ้ามาก",
+        "en": "The sky is very blue.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨が上がって、空に美しい虹が出ました。",
+        "kana": "あめがあがって、そらにうつくしいにじがでました。",
+        "th": "ฝนฟ้างแล้ง มีรุ้งสวยปรากฏบนท้องฟ้า",
+        "en": "The rain stopped, and a beautiful rainbow appeared in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["空"]
+  },
+  {
+    "id": "n3-taiyō",
+    "jlptLevel": "N3",
+    "kanji": "太陽",
+    "kana": "たいよう",
+    "romaji": "taiyō",
+    "meaningTh": "ดวงอาทิตย์ / พระอาทิตย์",
+    "meaningEn": "sun",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "sky", "astronomy", "sun"],
+    "hamburger": {
+      "word": {
+        "ja": "太陽",
+        "kana": "たいよう",
+        "th": "ดวงอาทิตย์",
+        "en": "sun"
+      },
+      "phrase": {
+        "ja": "太陽が昇る",
+        "kana": "たいようがのぼる",
+        "th": "ดวงอาทิตย์ขึ้น",
+        "en": "the sun rises"
+      },
+      "simpleSentence": {
+        "ja": "太陽が明るく輝いている。",
+        "kana": "たいようがあかるくかがやいている。",
+        "th": "ดวงอาทิตย์ส่องแสงเจื้อยู่",
+        "en": "The sun is shining brightly."
+      },
+      "contextSentence": {
+        "ja": "今朝は雲がなく、太陽が顔を出しました。",
+        "kana": "けしはくもがなく、たいようがかおをだしました。",
+        "th": "เช้านี้ไม่มีเมฆ ดวงอาทิตย์โผล่พ้นเมฆ",
+        "en": "This morning there were no clouds, and the sun came out."
+      }
+    },
+    "audioUrl": "たいよう",
+    "emoji": "\uD83C\uDF1E",
+    "source": "generated",
+    "wordEn": "sun",
+    "japaneseEquivalent": "太陽",
+    "examples": [
+      {
+        "ja": "太陽が明るく輝いている。",
+        "kana": "たいようがあかるくかがやいている。",
+        "th": "ดวงอาทิตย์ส่องแสงเจื้อยู่",
+        "en": "The sun is shining brightly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今朝は雲がなく、太陽が顔を出しました。",
+        "kana": "けしはくもがなく、たいようがかおをだしました。",
+        "th": "เช้านี้ไม่มีเมฆ ดวงอาทิตย์โผล่พ้นเมฆ",
+        "en": "This morning there were no clouds, and the sun came out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["太", "陽"]
+  },
+  {
+    "id": "n3-tsuki",
+    "jlptLevel": "N3",
+    "kanji": "月",
+    "kana": "つき",
+    "romaji": "tsuki",
+    "meaningTh": "ดวงจันทร์ / พระจันทร์",
+    "meaningEn": "moon",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "sky", "astronomy", "moon"],
+    "hamburger": {
+      "word": {
+        "ja": "月",
+        "kana": "つき",
+        "th": "ดวงจันทร์",
+        "en": "moon"
+      },
+      "phrase": {
+        "ja": "月が冴える",
+        "kana": "つきがさえる",
+        "th": "ดวงจันทร์ส่องแสงโชติช่วง",
+        "en": "the moon shines brightly"
+      },
+      "simpleSentence": {
+        "ja": "月がとても明るい夜です。",
+        "kana": "つきがとてもあかるいよるです。",
+        "th": "คืนนี้ดวงจันทร์สว่างมาก",
+        "en": "It is a night when the moon is very bright."
+      },
+      "contextSentence": {
+        "ja": "今夜は満月なので、月を眺めながら散歩しました。",
+        "kana": "こんやはまんげつなので、つきをながめながらさんぽしました。",
+        "th": "คืนนี้เป็นวันพระจันทร์เต็มดวง ฉันเดินเล่นชมดวงจันทร์",
+        "en": "Tonight is a full moon, so I took a walk looking at the moon."
+      }
+    },
+    "audioUrl": "つき",
+    "emoji": "\uD83C\uDF19",
+    "source": "generated",
+    "wordEn": "moon",
+    "japaneseEquivalent": "月",
+    "examples": [
+      {
+        "ja": "月がとても明るい夜です。",
+        "kana": "つきがとてもあかるいよるです。",
+        "th": "คืนนี้ดวงจันทร์สว่างมาก",
+        "en": "It is a night when the moon is very bright.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今夜は満月なので、月を眺めながら散歩しました。",
+        "kana": "こんやはまんげつなので、つきをながめながらさんぽしました。",
+        "th": "คืนนี้เป็นวันพระจันทร์เต็มดวง ฉันเดินเล่นชมดวงจันทร์",
+        "en": "Tonight is a full moon, so I took a walk looking at the moon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["月"]
+  },
+  {
+    "id": "n3-hoshi",
+    "jlptLevel": "N3",
+    "kanji": "星",
+    "kana": "ほし",
+    "romaji": "hoshi",
+    "meaningTh": "ดาว",
+    "meaningEn": "star",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "sky", "astronomy", "star"],
+    "hamburger": {
+      "word": {
+        "ja": "星",
+        "kana": "ほし",
+        "th": "ดาว",
+        "en": "star"
+      },
+      "phrase": {
+        "ja": "星が輝く",
+        "kana": "ほしがかがやく",
+        "th": "ดาวระยิบระยับอยู่บนท้องฟ้า",
+        "en": "stars shine in the sky"
+      },
+      "simpleSentence": {
+        "ja": "星がたくさん見える。",
+        "kana": "ほしがたくさんみえる。",
+        "th": "มองเห็นดาวเยอะแยะ",
+        "en": "Many stars are visible."
+      },
+      "contextSentence": {
+        "ja": "田舎に行くと、暗い空に星がたくさん見えました。",
+        "kana": "いなかいくと、くらいそらにほしがたくさんみえました。",
+        "th": "เมื่อไปชนบท ฉันมองเห็นดาวเต็มท้องฟ้ายามค่ำคืน",
+        "en": "When I went to the countryside, I saw many stars in the night sky."
+      }
+    },
+    "audioUrl": "ほし",
+    "emoji": "\uD83C\uDF1F",
+    "source": "generated",
+    "wordEn": "star",
+    "japaneseEquivalent": "星",
+    "examples": [
+      {
+        "ja": "星がたくさん見える。",
+        "kana": "ほしがたくさんみえる。",
+        "th": "มองเห็นดาวเยอะแยะ",
+        "en": "Many stars are visible.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "田舎に行くと、暗い空に星がたくさん見えました。",
+        "kana": "いなかいくと、くらいそらにほしがたくさんみえました。",
+        "th": "เมื่อไปชนบท ฉันมองเห็นดาวเต็มท้องฟ้ายามค่ำคืน",
+        "en": "When I went to the countryside, I saw many stars in the night sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["星"]
+  },
+  {
+    "id": "n3-ame",
+    "jlptLevel": "N3",
+    "kanji": "雨",
+    "kana": "あめ",
+    "romaji": "ame",
+    "meaningTh": "ฝน",
+    "meaningEn": "rain",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "rain", "outdoors"],
+    "hamburger": {
+      "word": {
+        "ja": "雨",
+        "kana": "あめ",
+        "th": "ฝน",
+        "en": "rain"
+      },
+      "phrase": {
+        "ja": "雨が降る",
+        "kana": "あめがふる",
+        "th": "ฝนตก",
+        "en": "it rains"
+      },
+      "simpleSentence": {
+        "ja": "雨が降っています。",
+        "kana": "あめがふっています。",
+        "th": "กำลังมีฝนตก",
+        "en": "It is raining."
+      },
+      "contextSentence": {
+        "ja": "明日は大雨になるかもしれないので、傘を持って行きましょう。",
+        "kana": "あしたはおおあめになるかもしれないので、かさをもっていきましょう。",
+        "th": "พรุ่งนี้อาจจะมีฝนตกหนัก เรามีกันชนไปด้วยเถอะ",
+        "en": "There may be heavy rain tomorrow, so let's take an umbrella."
+      }
+    },
+    "audioUrl": "あめ",
+    "emoji": "\uD83C\uDF27\uFE0F",
+    "source": "generated",
+    "wordEn": "rain",
+    "japaneseEquivalent": "雨",
+    "examples": [
+      {
+        "ja": "雨が降っています。",
+        "kana": "あめがふっています。",
+        "th": "กำลังมีฝนตก",
+        "en": "It is raining.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日は大雨になるかもしれないので、傘を持って行きましょう。",
+        "kana": "あしたはおおあめになるかもしれないので、かさをもっていきましょう。",
+        "th": "พรุ่งนี้อาจจะมีฝนตกหนัก เรามีกันชนไปด้วยเถอะ",
+        "en": "There may be heavy rain tomorrow, so let's take an umbrella.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雨"]
+  },
+  {
+    "id": "n3-yuki",
+    "jlptLevel": "N3",
+    "kanji": "雪",
+    "kana": "ゆき",
+    "romaji": "yuki",
+    "meaningTh": "หิมะ",
+    "meaningEn": "snow",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "winter", "snow", "outdoors"],
+    "hamburger": {
+      "word": {
+        "ja": "雪",
+        "kana": "ゆき",
+        "th": "หิมะ",
+        "en": "snow"
+      },
+      "phrase": {
+        "ja": "雪が積もる",
+        "kana": "ゆきがつもる",
+        "th": "หิมะสะสม",
+        "en": "snow piles up"
+      },
+      "simpleSentence": {
+        "ja": "雪が白く積もっている。",
+        "kana": "ゆきがしろくつもっている。",
+        "th": "หิมะสะสมเป็นสีขาว",
+        "en": "Snow is piled up white."
+      },
+      "contextSentence": {
+        "ja": "北海道では十二月から雪が降り始めます。",
+        "kana": "ほっかいどうではじゅうにがつからゆきがふりはじめます。",
+        "th": "ที่ฮอกไกโด หิมะจะเริ่มตั้งแต่เดือนธันวาคม",
+        "en": "In Hokkaido, snow begins to fall from December."
+      }
+    },
+    "audioUrl": "ゆき",
+    "emoji": "\u2744\uFE0F",
+    "source": "generated",
+    "wordEn": "snow",
+    "japaneseEquivalent": "雪",
+    "examples": [
+      {
+        "ja": "雪が白く積もっている。",
+        "kana": "ゆきがしろくつもっている。",
+        "th": "หิมะสะสมเป็นสีขาว",
+        "en": "Snow is piled up white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "北海道では十二月から雪が降り始めます。",
+        "kana": "ほっかいどうではじゅうにがつからゆきがふりはじめます。",
+        "th": "ที่ฮอกไกโด หิมะจะเริ่มตั้งแต่เดือนธันวาคม",
+        "en": "In Hokkaido, snow begins to fall from December.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雪"]
+  },
+  {
+    "id": "n3-kaze",
+    "jlptLevel": "N3",
+    "kanji": "風",
+    "kana": "かぜ",
+    "romaji": "kaze",
+    "meaningTh": "ลม",
+    "meaningEn": "wind",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "wind", "outdoors"],
+    "hamburger": {
+      "word": {
+        "ja": "風",
+        "kana": "かぜ",
+        "th": "ลม",
+        "en": "wind"
+      },
+      "phrase": {
+        "ja": "風が吹く",
+        "kana": "かぜがふく",
+        "th": "ลมพัด",
+        "en": "wind blows"
+      },
+      "simpleSentence": {
+        "ja": "風が気持ちよく吹いている。",
+        "kana": "かぜがきもちよくふいている。",
+        "th": "ลมพัดเย็นสบาย",
+        "en": "The wind is blowing pleasantly."
+      },
+      "contextSentence": {
+        "ja": "春になると、暖かい風が吹き始めます。",
+        "kana": "はるになると、あたたかいかぜがふきはじめます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ลมอุ่นๆ จะเริ่มมาพัด",
+        "en": "When spring comes, warm wind begins to blow."
+      }
+    },
+    "audioUrl": "かぜ",
+    "emoji": "\uD83C\uDF2C\uFE0F",
+    "source": "generated",
+    "wordEn": "wind",
+    "japaneseEquivalent": "風",
+    "examples": [
+      {
+        "ja": "風が気持ちよく吹いている。",
+        "kana": "かぜがきもちよくふいている。",
+        "th": "ลมพัดเย็นสบาย",
+        "en": "The wind is blowing pleasantly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春になると、暖かい風が吹き始めます。",
+        "kana": "はるになると、あたたかいかぜがふきはじめます。",
+        "th": "เมื่อฤดูใบไม้ผลิมาถึง ลมอุ่นๆ จะเริ่มมาพัด",
+        "en": "When spring comes, warm wind begins to blow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["風"]
+  },
+  {
+    "id": "n3-kumo",
+    "jlptLevel": "N3",
+    "kanji": "雲",
+    "kana": "くも",
+    "romaji": "kumo",
+    "meaningTh": "เมฆ",
+    "meaningEn": "cloud",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "sky", "outdoors", "cloud"],
+    "hamburger": {
+      "word": {
+        "ja": "雲",
+        "kana": "くも",
+        "th": "เมฆ",
+        "en": "cloud"
+      },
+      "phrase": {
+        "ja": "雲が浮かぶ",
+        "kana": "くもがうかぶ",
+        "th": "เมฆลอยอยู่บนท้องฟ้า",
+        "en": "clouds float in the sky"
+      },
+      "simpleSentence": {
+        "ja": "白い雲が浮かんでいる。",
+        "kana": "しろいくもがうかんでいる。",
+        "th": "มีเมฆขาวลอยอยู่บนท้องฟ้า",
+        "en": "White clouds are floating in the sky."
+      },
+      "contextSentence": {
+        "ja": "空に黒い雲が広がって、もうすぐ雨が降りそうだ。",
+        "kana": "そらにくろいくもがひろがって、もうすぐあめがふりそうだ。",
+        "th": "เมฆดำปกคลุมท้องฟ้า ดูเหมือนจะมีฝนตก",
+        "en": "Black clouds are spreading across the sky, and it looks like it will rain soon."
+      }
+    },
+    "audioUrl": "くも",
+    "emoji": "\u2601\uFE0F",
+    "source": "generated",
+    "wordEn": "cloud",
+    "japaneseEquivalent": "雲",
+    "examples": [
+      {
+        "ja": "白い雲が浮かんでいる。",
+        "kana": "しろいくもがうかんでいる。",
+        "th": "มีเมฆขาวลอยอยู่บนท้องฟ้า",
+        "en": "White clouds are floating in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "空に黒い雲が広がって、もうすぐ雨が降りそうだ。",
+        "kana": "そらにくろいくもがひろがって、もうすぐあめがふりそうだ。",
+        "th": "เมฆดำปกคลุมท้องฟ้า ดูเหมือนจะมีฝนตก",
+        "en": "Black clouds are spreading across the sky, and it looks like it will rain soon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雲"]
+  },
+  {
+    "id": "n3-kiri",
+    "jlptLevel": "N3",
+    "kanji": "霧",
+    "kana": "きり",
+    "romaji": "kiri",
+    "meaningTh": "หมอก",
+    "meaningEn": "fog",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "outdoors", "fog", "landscape"],
+    "hamburger": {
+      "word": {
+        "ja": "霧",
+        "kana": "きり",
+        "th": "หมอก",
+        "en": "fog"
+      },
+      "phrase": {
+        "ja": "霧が立ち込める",
+        "kana": "きりがたちこめる",
+        "th": "หมอกหนาคลุม",
+        "en": "fog hangs in the air"
+      },
+      "simpleSentence": {
+        "ja": "濃い霧が出ている。",
+        "kana": "こいきりがでている。",
+        "th": "มีหมอกหนา",
+        "en": "Dense fog is around."
+      },
+      "contextSentence": {
+        "ja": "今朝は深い霧が出ていたので、車に気をつけて運転しました。",
+        "kana": "けしはふかいきりがでていたので、くるまにきをつけてうんてんしました。",
+        "th": "เช้านี้มีหมอกหนามาก ฉันจึงขับรถด้วยความระมัดระวัง",
+        "en": "This morning there was deep fog, so I drove the car carefully."
+      }
+    },
+    "audioUrl": "きり",
+    "emoji": "\uD83C\uDF2B\uFE0F",
+    "source": "generated",
+    "wordEn": "fog",
+    "japaneseEquivalent": "霧",
+    "examples": [
+      {
+        "ja": "濃い霧が出ている。",
+        "kana": "こいきりがでている。",
+        "th": "มีหมอกหนา",
+        "en": "Dense fog is around.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今朝は深い霧が出ていたので、車に気をつけて運転しました。",
+        "kana": "けしはふかいきりがでていたので、くるまにきをつけてうんてんしました。",
+        "th": "เช้านี้มีหมอกหนามาก ฉันจึงขับรถด้วยความระมัดระวัง",
+        "en": "This morning there was deep fog, so I drove the car carefully.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["霧"]
+  },
+  {
+    "id": "n3-niji",
+    "jlptLevel": "N3",
+    "kanji": "虹",
+    "kana": "にじ",
+    "romaji": "niji",
+    "meaningTh": "รุ้ง",
+    "meaningEn": "rainbow",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "sky", "rainbow", "landscape"],
+    "hamburger": {
+      "word": {
+        "ja": "虹",
+        "kana": "にじ",
+        "th": "รุ้ง",
+        "en": "rainbow"
+      },
+      "phrase": {
+        "ja": "虹がかかる",
+        "kana": "にじがかかる",
+        "th": "รุ้งขึ้นบนท้องฟ้า",
+        "en": "a rainbow forms"
+      },
+      "simpleSentence": {
+        "ja": "虹が七色に輝いている。",
+        "kana": "にじがななにちにかがやいている。",
+        "th": "รุ้งเปล่งประกายเจ็ดสี",
+        "en": "The rainbow is shining in seven colors."
+      },
+      "contextSentence": {
+        "ja": "大雨の後に、空に美しい虹が見えました。",
+        "kana": "おおあめのあとに、そらにうつくしいにじがみえました。",
+        "th": "หลังจากฝนตกหนัก มีรุ้งสวยปรากฏบนท้องฟ้า",
+        "en": "After the heavy rain, a beautiful rainbow appeared in the sky."
+      }
+    },
+    "audioUrl": "にじ",
+    "emoji": "\uD83C\uDF08",
+    "source": "generated",
+    "wordEn": "rainbow",
+    "japaneseEquivalent": "虹",
+    "examples": [
+      {
+        "ja": "虹が七色に輝いている。",
+        "kana": "にじがななにちにかがやいている。",
+        "th": "รุ้งเปล่งประกายเจ็ดสี",
+        "en": "The rainbow is shining in seven colors.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大雨の後に、空に美しい虹が見えました。",
+        "kana": "おおあめのあとに、そらにうつくしいにじがみえました。",
+        "th": "หลังจากฝนตกหนัก มีรุ้งสวยปรากฏบนท้องฟ้า",
+        "en": "After the heavy rain, a beautiful rainbow appeared in the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["虹"]
+  },
+  {
+    "id": "n3-kaminari",
+    "jlptLevel": "N3",
+    "kanji": "雷",
+    "kana": "かみなり",
+    "romaji": "kaminari",
+    "meaningTh": "ฟ้าร้อง / ฟ้าผ่า",
+    "meaningEn": "thunder / lightning",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "thunder", "outdoors"],
+    "hamburger": {
+      "word": {
+        "ja": "雷",
+        "kana": "かみなり",
+        "th": "ฟ้าร้อง",
+        "en": "thunder"
+      },
+      "phrase": {
+        "ja": "雷が落ちる",
+        "kana": "かみなりがおちる",
+        "th": "ฟ้าผ่า",
+        "en": "lightning strikes"
+      },
+      "simpleSentence": {
+        "ja": "雷が大きく鳴っている。",
+        "kana": "かみなりがおおきくなっている。",
+        "th": "ฟ้าร้องดังมาก",
+        "en": "Thunder is roaring loudly."
+      },
+      "contextSentence": {
+        "ja": "雷が恐かったので、子供は母にしがみついた。",
+        "kana": "かみなりがこわかったので、こどもははにはしがみついた。",
+        "th": "เด็กน้อยกลัวฟ้าร้องจึงกอดแม่ไว้แน่น",
+        "en": "Because the thunder was scary, the child clung to its mother."
+      }
+    },
+    "audioUrl": "かみなり",
+    "emoji": "\u26A1",
+    "source": "generated",
+    "wordEn": "thunder",
+    "japaneseEquivalent": "雷",
+    "examples": [
+      {
+        "ja": "雷が大きく鳴っている。",
+        "kana": "かみなりがおおきくなっている。",
+        "th": "ฟ้าร้องดังมาก",
+        "en": "Thunder is roaring loudly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雷が恐かったので、子供は母にしがみついた。",
+        "kana": "かみなりがこわかったので、こどもははにはしがみついた。",
+        "th": "เด็กน้อยกลัวฟ้าร้องจึงกอดแม่ไว้แน่น",
+        "en": "Because the thunder was scary, the child clung to its mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雷"]
+  },
+  {
+    "id": "n3-inabikari",
+    "jlptLevel": "N3",
+    "kanji": "電光",
+    "kana": "いなびかり",
+    "romaji": "inabikari",
+    "meaningTh": "ฟ้าแลบ / สายฟ้า",
+    "meaningEn": "lightning / flash of lightning",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "weather", "lightning", "thunder", "outdoors"],
+    "hamburger": {
+      "word": {
+        "ja": "電光",
+        "kana": "いなびかり",
+        "th": "ฟ้าแลบ",
+        "en": "lightning"
+      },
+      "phrase": {
+        "ja": "電光が走る",
+        "kana": "いなびかりがはしる",
+        "th": "สายฟ้าลั่น",
+        "en": "lightning streaks"
+      },
+      "simpleSentence": {
+        "ja": "暗い空に電光が走った。",
+        "kana": "くらいそないながびかりがはしった。",
+        "th": "สายฟ้าลั่นขึ้นบนท้องฟ้าที่มืดมิด",
+        "en": "Lightning streaked across the dark sky."
+      },
+      "contextSentence": {
+        "ja": "雷が落ちた瞬間、電光が走って辺りが明るく光った。",
+        "kana": "かみなりがおちたいっせつ、いながびかりがはしってあたりがあかるくひかった。",
+        "th": "ในช่วงเวลาที่ฟ้าผ่า สายฟ้าก็ลั่นขึ้นและบริเวณโดยรอบก็สว่างขึ้น",
+        "en": "The moment lightning struck, lightning streaked and the surroundings lit up brightly."
+      }
+    },
+    "audioUrl": "いなびかり",
+    "emoji": "\u26A1",
+    "source": "generated",
+    "wordEn": "lightning",
+    "japaneseEquivalent": "電光",
+    "examples": [
+      {
+        "ja": "暗い空に電光が走った。",
+        "kana": "くらいそないながびかりがはしった。",
+        "th": "สายฟ้าลั่นขึ้นบนท้องฟ้าที่มืดมิด",
+        "en": "Lightning streaked across the dark sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雷が落ちた瞬間、電光が走って辺りが明るく光った。",
+        "kana": "かみなりがおちたいっせつ、いながびかりがはしってあたりがあかるくひかった。",
+        "th": "ในช่วงเวลาที่ฟ้าผ่า สายฟ้าก็ลั่นขึ้นและบริเวณโดยรอบก็สว่างขึ้น",
+        "en": "The moment lightning struck, lightning streaked and the surroundings lit up brightly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["電", "光"]
+  }
+]

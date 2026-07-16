@@ -1,0 +1,832 @@
+[
+  {
+    "id": "n4-tenkou",
+    "jlptLevel": "N4",
+    "kanji": "天候",
+    "kana": "てんこう",
+    "romaji": "tenkou",
+    "meaningTh": "สภาพอากาศ",
+    "meaningEn": "weather",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "condition"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "天候",
+        "kana": "てんこう",
+        "th": "สภาพอากาศ",
+        "en": "weather"
+      },
+      "phrase": {
+        "ja": "天候が悪い",
+        "kana": "てんこうがわるい",
+        "th": "สภาพอากาศไม่ดี",
+        "en": "the weather is bad"
+      },
+      "simpleSentence": {
+        "ja": "天候が心配です。",
+        "kana": "てんこうがしんぱいです。",
+        "th": "กังวลเรื่องสภาพอากาศ",
+        "en": "I'm worried about the weather."
+      },
+      "contextSentence": {
+        "ja": "天候が悪いので、旅行は中止になりました。",
+        "kana": "てんこうがわるいので、りょこうはちゅうしになりました。",
+        "th": "เนื่องจากสภาพอากาศไม่ดี การเดินทางถูกยกเลิก",
+        "en": "Because the weather was bad, the trip was cancelled."
+      }
+    },
+    "audioUrl": "てんこう",
+    "emoji": "🌥️",
+    "source": "generated",
+    "wordEn": "weather",
+    "japaneseEquivalent": "天候",
+    "examples": [
+      {
+        "ja": "天候が心配です。",
+        "kana": "てんこうがしんぱいです。",
+        "th": "กังวลเรื่องสภาพอากาศ",
+        "en": "I'm worried about the weather.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "天候が悪いので、旅行は中止になりました。",
+        "kana": "てんこうがわるいので、りょこうはちゅうしになりました。",
+        "th": "เนื่องจากสภาพอากาศไม่ดี การเดินทางถูกยกเลิก",
+        "en": "Because the weather was bad, the trip was cancelled.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "天",
+      "候"
+    ]
+  },
+  {
+    "id": "n4-raiua",
+    "jlptLevel": "N4",
+    "kanji": "雷雨",
+    "kana": "らいう",
+    "romaji": "raiu",
+    "meaningTh": "พายุฝนฟ้าคะนอง",
+    "meaningEn": "thunderstorm",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "rain",
+      "storm"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "雷雨",
+        "kana": "らいう",
+        "th": "พายุฝนฟ้าคะนอง",
+        "en": "thunderstorm"
+      },
+      "phrase": {
+        "ja": "雷雨になる",
+        "kana": "らいうになる",
+        "th": "กลายเป็นพายุฝนฟ้าคะนอง",
+        "en": "become a thunderstorm"
+      },
+      "simpleSentence": {
+        "ja": "今夜は雷雨になるかもしれません。",
+        "kana": "こんやはらいうになるかもしれません。",
+        "th": "คืนนี้อาจจะเป็นพายุฝนฟ้าคะนอง",
+        "en": "It might become a thunderstorm tonight."
+      },
+      "contextSentence": {
+        "ja": "雷雨が近づいているので、早く帰りましょう。",
+        "kana": "らいうがちづいているので、はやくかえりましょう。",
+        "th": "พายุฟนฟ้าคะนองกำลังเข้าใกล้ รีบกลับบ้านกันเถอะ",
+        "en": "A thunderstorm is approaching, so let's go home quickly."
+      }
+    },
+    "audioUrl": "らいう",
+    "emoji": "⛈️",
+    "source": "generated",
+    "wordEn": "thunderstorm",
+    "japaneseEquivalent": "雷雨",
+    "examples": [
+      {
+        "ja": "今夜は雷雨になるかもしれません。",
+        "kana": "こんやはらいうになるかもしれません。",
+        "th": "คืนนี้อาจจะเป็นพายุฝนฟ้าคะนอง",
+        "en": "It might become a thunderstorm tonight.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雷雨が近づいているので、早く帰りましょう。",
+        "kana": "らいうがちづいているので、はやくかえりましょう。",
+        "th": "พายุฟนฟ้าคะนองกำลังเข้าใกล้ รีบกลับบ้านกันเถอะ",
+        "en": "A thunderstorm is approaching, so let's go home quickly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "雷",
+      "雨"
+    ]
+  },
+  {
+    "id": "n4-shimo",
+    "jlptLevel": "N4",
+    "kanji": "霜",
+    "kana": "しも",
+    "romaji": "shimo",
+    "meaningTh": "น้ำค้างแข็ง / น้ำค้างยามเช้า",
+    "meaningEn": "frost",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "winter",
+      "cold"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "霜",
+        "kana": "しも",
+        "th": "น้ำค้างแข็ง",
+        "en": "frost"
+      },
+      "phrase": {
+        "ja": "霜が降りる",
+        "kana": "しもがおりる",
+        "th": "น้ำค้างแข็งลง",
+        "en": "frost falls"
+      },
+      "simpleSentence": {
+        "ja": "冬の朝は霜が降りています。",
+        "kana": "ふゆのあさはしもがおりています。",
+        "th": "เช้าในฤดูหนาวมีน้ำค้างแข็ง",
+        "en": "On winter mornings, frost has formed."
+      },
+      "contextSentence": {
+        "ja": "霜が降りた朝は、庭が白く見えます。",
+        "kana": "しもがおりたあさは、にわがしろくみえます。",
+        "th": "เช้าที่มีน้ำค้างแข็ง สวนดูเป็นสีขาว",
+        "en": "On a morning with frost, the garden looks white."
+      }
+    },
+    "audioUrl": "しも",
+    "emoji": "🥶",
+    "source": "generated",
+    "wordEn": "frost",
+    "japaneseEquivalent": "霜",
+    "examples": [
+      {
+        "ja": "冬の朝は霜が降りています。",
+        "kana": "ふゆのあさはしもがおりています。",
+        "th": "เช้าในฤดูหนาวมีน้ำค้างแข็ง",
+        "en": "On winter mornings, frost has formed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "霜が降りた朝は、庭が白く見えます。",
+        "kana": "しもがおりたあさは、にわがしろくみえます。",
+        "th": "เช้าที่มีน้ำค้างแข็ง สวนดูเป็นสีขาว",
+        "en": "On a morning with frost, the garden looks white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "霜"
+    ]
+  },
+  {
+    "id": "n4-are",
+    "jlptLevel": "N4",
+    "kanji": "霰",
+    "kana": "あられ",
+    "romaji": "are",
+    "meaningTh": "ลูกเห็บ",
+    "meaningEn": "hail / small ice pellets",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "storm",
+      "winter",
+      "ice"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "霰",
+        "kana": "あられ",
+        "th": "ลูกเห็บ",
+        "en": "hail"
+      },
+      "phrase": {
+        "ja": "霰が降る",
+        "kana": "あられがふる",
+        "th": "ลูกเห็บตก",
+        "en": "hail falls"
+      },
+      "simpleSentence": {
+        "ja": "あられが降って、びっくりしました。",
+        "kana": "あられがふって、びっくりしました。",
+        "th": "ลูกเห็บตก ฉันตกใจมาก",
+        "en": "Hail fell, and I was surprised."
+      },
+      "contextSentence": {
+        "ja": "雪だと思ったら、あられでした。",
+        "kana": "ゆきだとおもったら、あられでした。",
+        "th": "คิดว่าเป็นหิมะ ทั้งที่เป็นลูกเห็บ",
+        "en": "I thought it was snow, but it was hail."
+      }
+    },
+    "audioUrl": "あられ",
+    "emoji": "🧊",
+    "source": "generated",
+    "wordEn": "hail / small ice pellets",
+    "japaneseEquivalent": "霰",
+    "examples": [
+      {
+        "ja": "あられが降って、びっくりしました。",
+        "kana": "あられがふって、びっくりしました。",
+        "th": "ลูกเห็บตก ฉันตกใจมาก",
+        "en": "Hail fell, and I was surprised.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雪だと思ったら、あられでした。",
+        "kana": "ゆきだとおもったら、あられでした。",
+        "th": "คิดว่าเป็นหิมะ ทั้งที่เป็นลูกเห็บ",
+        "en": "I thought it was snow, but it was hail.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "霰"
+    ]
+  },
+  {
+    "id": "n4-tatsumaki",
+    "jlptLevel": "N4",
+    "kanji": "竜巻",
+    "kana": "たつまき",
+    "romaji": "tatsumaki",
+    "meaningTh": "พายุทอร์นาโด",
+    "meaningEn": "tornado",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "disaster",
+      "wind"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "竜巻",
+        "kana": "たつまき",
+        "th": "พายุทอร์นาโด",
+        "en": "tornado"
+      },
+      "phrase": {
+        "ja": "竜巻が起こる",
+        "kana": "たつまきがおきる",
+        "th": "เกิดพายุทอร์นาโด",
+        "en": "a tornado occurs"
+      },
+      "simpleSentence": {
+        "ja": "テレビで竜巻のニュースを見ました。",
+        "kana": "テレビでたつまきのニュースをみました。",
+        "th": "ฉันดูข่าวพายุทอร์นาโดทางทีวี",
+        "en": "I saw tornado news on TV."
+      },
+      "contextSentence": {
+        "ja": "竜巻が来たら、すぐに避難してください。",
+        "kana": "たつまきがきたら、すぐにひなんしてください。",
+        "th": "ถ้าพายุทอร์นาโดมา ให้หลบภัยทันที",
+        "en": "If a tornado comes, evacuate immediately."
+      }
+    },
+    "audioUrl": "たつまき",
+    "emoji": "🌪️",
+    "source": "generated",
+    "wordEn": "tornado",
+    "japaneseEquivalent": "竜巻",
+    "examples": [
+      {
+        "ja": "テレビで竜巻のニュースを見ました。",
+        "kana": "テレビでたつまきのニュースをみました。",
+        "th": "ฉันดูข่าวพายุทอร์นาโดทางทีวี",
+        "en": "I saw tornado news on TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "竜巻が来たら、すぐに避難してください。",
+        "kana": "たつまきがきたら、すぐにひなんしてください。",
+        "th": "ถ้าพายุทอร์นาโดมา ให้หลบภัยทันที",
+        "en": "If a tornado comes, evacuate immediately.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "竜",
+      "巻"
+    ]
+  },
+  {
+    "id": "n4-tsunami",
+    "jlptLevel": "N4",
+    "kanji": "津波",
+    "kana": "つなみ",
+    "romaji": "tsunami",
+    "meaningTh": "สึนามิ",
+    "meaningEn": "tsunami / tidal wave",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "disaster",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "津波",
+        "kana": "つなみ",
+        "th": "สึนามิ",
+        "en": "tsunami"
+      },
+      "phrase": {
+        "ja": "津波が来る",
+        "kana": "つなみがくる",
+        "th": "สึนามิจะมา",
+        "en": "a tsunami comes"
+      },
+      "simpleSentence": {
+        "ja": "地震の後、津波のおそれがあります。",
+        "kana": "じしんのあと、つなみのおそれがあります。",
+        "th": "หลังแผ่นดินไหว มีความเสี่ยงจากสึนามิ",
+        "en": "After the earthquake, there is a risk of tsunami."
+      },
+      "contextSentence": {
+        "ja": "津波のおそれがあるときは、高いところに避難しましょう。",
+        "kana": "つなみのおそれがあるときは、たかいところにひなんしましょう。",
+        "th": "เมื่อมีความเสี่ยงจากสึนามิ ให้หลบภัยไปยังที่สูง",
+        "en": "When there is a risk of tsunami, evacuate to high ground."
+      }
+    },
+    "audioUrl": "つなみ",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "tsunami / tidal wave",
+    "japaneseEquivalent": "津波",
+    "examples": [
+      {
+        "ja": "地震の後、津波のおそれがあります。",
+        "kana": "じしんのあと、つなみのおそれがあります。",
+        "th": "หลังแผ่นดินไหว มีความเสี่ยงจากสึนามิ",
+        "en": "After the earthquake, there is a risk of tsunami.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "津波のおそれがあるときは、高いところに避難しましょう。",
+        "kana": "つなみのおそれがあるときは、たかいところにひなんしましょう。",
+        "th": "เมื่อมีความเสี่ยงจากสึนามิ ให้หลบภัยไปยังที่สูง",
+        "en": "When there is a risk of tsunami, evacuate to high ground.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "津",
+      "波"
+    ]
+  },
+  {
+    "id": "n4-zensen",
+    "jlptLevel": "N4",
+    "kanji": "前線",
+    "kana": "ぜんせん",
+    "romaji": "zensen",
+    "meaningTh": "แนวปะทะอากาศ",
+    "meaningEn": "weather front",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "condition"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "前線",
+        "kana": "ぜんせん",
+        "th": "แนวปะทะอากาศ",
+        "en": "weather front"
+      },
+      "phrase": {
+        "ja": "前線が近づく",
+        "kana": "ぜんせんがちづく",
+        "th": "แนวปะทะอากาศเข้าใกล้",
+        "en": "a weather front approaches"
+      },
+      "simpleSentence": {
+        "ja": "前線が近づいて、雨が降りました。",
+        "kana": "ぜんせんがちづいて、あめがふりました。",
+        "th": "แนวปะทะอากาศเข้าใกล้ แล้วฝนก็ตก",
+        "en": "A weather front approached, and it rained."
+      },
+      "contextSentence": {
+        "ja": "前線が近づいているので、明日は雨が降るでしょう。",
+        "kana": "ぜんせんがちづいているので、あしたはあめがふるでしょう。",
+        "th": "แนวปะทะอากาศกำลังเข้าใกล้ พรุ่งนี้น่าจะฝนตก",
+        "en": "A weather front is approaching, so it will probably rain tomorrow."
+      }
+    },
+    "audioUrl": "ぜんせん",
+    "emoji": "🌦️",
+    "source": "generated",
+    "wordEn": "weather front",
+    "japaneseEquivalent": "前線",
+    "examples": [
+      {
+        "ja": "前線が近づいて、雨が降りました。",
+        "kana": "ぜんせんがちづいて、あめがふりました。",
+        "th": "แนวปะทะอากาศเข้าใกล้ แล้วฝนก็ตก",
+        "en": "A weather front approached, and it rained.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "前線が近づいているので、明日は雨が降るでしょう。",
+        "kana": "ぜんせんがちづいているので、あしたはあめがふるでしょう。",
+        "th": "แนวปะทะอากาศกำลังเข้าใกล้ พรุ่งนี้น่าจะฝนตก",
+        "en": "A weather front is approaching, so it will probably rain tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "前",
+      "線"
+    ]
+  },
+  {
+    "id": "n4-hizashi",
+    "jlptLevel": "N4",
+    "kanji": "日差し",
+    "kana": "ひざし",
+    "romaji": "hizashi",
+    "meaningTh": "แสงแดด",
+    "meaningEn": "sunlight / sunbeam",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "sun",
+      "light"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "日差し",
+        "kana": "ひざし",
+        "th": "แสงแดด",
+        "en": "sunlight"
+      },
+      "phrase": {
+        "ja": "日差しが強い",
+        "kana": "ひざしがつよい",
+        "th": "แสงแดดแรง",
+        "en": "the sunlight is strong"
+      },
+      "simpleSentence": {
+        "ja": "今日は日差しがとても強いです。",
+        "kana": "きょうはひざしがとてもつよいです。",
+        "th": "วันนี้แสงแดดแรงมาก",
+        "en": "Today the sunlight is very strong."
+      },
+      "contextSentence": {
+        "ja": "日差しが強い日は、日焼け止めを塗ってください。",
+        "kana": "ひざしがつよいひは、ひやけどめをぬってください。",
+        "th": "วันที่แสงแดดแรง กรุณาทาซันสกรีน",
+        "en": "On days with strong sunlight, please apply sunscreen."
+      }
+    },
+    "audioUrl": "ひざし",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "sunlight / sunbeam",
+    "japaneseEquivalent": "日差し",
+    "examples": [
+      {
+        "ja": "今日は日差しがとても強いです。",
+        "kana": "きょうはひざしがとてもつよいです。",
+        "th": "วันนี้แสงแดดแรงมาก",
+        "en": "Today the sunlight is very strong.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日差しが強い日は、日焼け止めを塗ってください。",
+        "kana": "ひざしがつよいひは、ひやけどめをぬってください。",
+        "th": "วันที่แสงแดดแรง กรุณาทาซันสกรีน",
+        "en": "On days with strong sunlight, please apply sunscreen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "日",
+      "差"
+    ]
+  },
+  {
+    "id": "n4-teikiatsu",
+    "jlptLevel": "N4",
+    "kanji": "低気圧",
+    "kana": "ていきあつ",
+    "romaji": "teikiatsu",
+    "meaningTh": "ความกดอากาศต่ำ",
+    "meaningEn": "low pressure",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "condition"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "低気圧",
+        "kana": "ていきあつ",
+        "th": "ความกดอากาศต่ำ",
+        "en": "low pressure"
+      },
+      "phrase": {
+        "ja": "低気圧が近づく",
+        "kana": "ていきあつがちづく",
+        "th": "ความกดอากาศต่ำเข้าใกล้",
+        "en": "a low pressure system approaches"
+      },
+      "simpleSentence": {
+        "ja": "低気圧が近づいています。",
+        "kana": "ていきあつがちづいています。",
+        "th": "ความกดอากาศต่ำกำลังเข้าใกล้",
+        "en": "A low pressure system is approaching."
+      },
+      "contextSentence": {
+        "ja": "低気圧のせいで、頭が痛くなることがあります。",
+        "kana": "ていきあつのせいで、あたまがいたくなることがあります。",
+        "th": "เพราะความกดอากาศต่ำ บางทีอาจปวดหัวได้",
+        "en": "Because of the low pressure, you might get headaches sometimes."
+      }
+    },
+    "audioUrl": "ていきあつ",
+    "emoji": "🔵",
+    "source": "generated",
+    "wordEn": "low pressure",
+    "japaneseEquivalent": "低気圧",
+    "examples": [
+      {
+        "ja": "低気圧が近づいています。",
+        "kana": "ていきあつがちづいています。",
+        "th": "ความกดอากาศต่ำกำลังเข้าใกล้",
+        "en": "A low pressure system is approaching.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "低気圧のせいで、頭が痛くなることがあります。",
+        "kana": "ていきあつのせいで、あたまがいたくなることがあります。",
+        "th": "เพราะความกดอากาศต่ำ บางทีอาจปวดหัวได้",
+        "en": "Because of the low pressure, you might get headaches sometimes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "低",
+      "気",
+      "圧"
+    ]
+  },
+  {
+    "id": "n4-koukiatsu",
+    "jlptLevel": "N4",
+    "kanji": "高気圧",
+    "kana": "こうきあつ",
+    "romaji": "koukiatsu",
+    "meaningTh": "ความกดอากาศสูง",
+    "meaningEn": "high pressure",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "condition"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "高気圧",
+        "kana": "こうきあつ",
+        "th": "ความกดอากาศสูง",
+        "en": "high pressure"
+      },
+      "phrase": {
+        "ja": "高気圧が近づく",
+        "kana": "こうきあつがちづく",
+        "th": "ความกดอากาศสูงเข้าใกล้",
+        "en": "a high pressure system approaches"
+      },
+      "simpleSentence": {
+        "ja": "高気圧が近づいています。",
+        "kana": "こうきあつがちづいています。",
+        "th": "ความกดอากาศสูงกำลังเข้าใกล้",
+        "en": "A high pressure system is approaching."
+      },
+      "contextSentence": {
+        "ja": "高気圧が近づくと、いい天気になります。",
+        "kana": "こうきあつがちづくと、いいてんきになります。",
+        "th": "เมื่อความกดอากาศสูงเข้าใกล้ จะมีอากาศดี",
+        "en": "When high pressure approaches, the weather becomes nice."
+      }
+    },
+    "audioUrl": "こうきあつ",
+    "emoji": "🔴",
+    "source": "generated",
+    "wordEn": "high pressure",
+    "japaneseEquivalent": "高気圧",
+    "examples": [
+      {
+        "ja": "高気圧が近づいています。",
+        "kana": "こうきあつがちづいています。",
+        "th": "ความกดอากาศสูงกำลังเข้าใกล้",
+        "en": "A high pressure system is approaching.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "高気圧が近づくと、いい天気になります。",
+        "kana": "こうきあつがちづくと、いいてんきになります。",
+        "th": "เมื่อความกดอากาศสูงเข้าใกล้ จะมีอากาศดี",
+        "en": "When high pressure approaches, the weather becomes nice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "高",
+      "気",
+      "圧"
+    ]
+  },
+  {
+    "id": "n4-hikage",
+    "jlptLevel": "N4",
+    "kanji": "日陰",
+    "kana": "ひかげ",
+    "romaji": "hikage",
+    "meaningTh": "ที่ร่ม",
+    "meaningEn": "shade / shady spot",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "sun",
+      "light"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "日陰",
+        "kana": "ひかげ",
+        "th": "ที่ร่ม",
+        "en": "shade"
+      },
+      "phrase": {
+        "ja": "日陰で休む",
+        "kana": "ひかげでやすむ",
+        "th": "พักผ่อนในที่ร่ม",
+        "en": "rest in the shade"
+      },
+      "simpleSentence": {
+        "ja": "暑い日は日陰で休みましょう。",
+        "kana": "あついひはひかげでやすみましょう。",
+        "th": "วันที่ร้อน ให้พักผ่อนในที่ร่ม",
+        "en": "On hot days, let's rest in the shade."
+      },
+      "contextSentence": {
+        "ja": "日陰は日なたよりずっと涼しいです。",
+        "kana": "ひかげはひなたよりずっとすずしいです。",
+        "th": "ที่ร่มเย็นกว่ากลางแจ้งมาก",
+        "en": "Shady spots are much cooler than sunny spots."
+      }
+    },
+    "audioUrl": "ひかげ",
+    "emoji": "🌘",
+    "source": "generated",
+    "wordEn": "shade / shady spot",
+    "japaneseEquivalent": "日陰",
+    "examples": [
+      {
+        "ja": "暑い日は日陰で休みましょう。",
+        "kana": "あついひはひかげでやすみましょう。",
+        "th": "วันที่ร้อน ให้พักผ่อนในที่ร่ม",
+        "en": "On hot days, let's rest in the shade.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日陰は日なたよりずっと涼しいです。",
+        "kana": "ひかげはひなたよりずっとすずしいです。",
+        "th": "ที่ร่มเย็นกว่ากลางแจ้งมาก",
+        "en": "Shady spots are much cooler than sunny spots.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "日",
+      "陰"
+    ]
+  },
+  {
+    "id": "n4-soramoyou",
+    "jlptLevel": "N4",
+    "kanji": "空模様",
+    "kana": "そらもよう",
+    "romaji": "soramoyou",
+    "meaningTh": "ลักษณะท้องฟ้า / สภาพอากาศ",
+    "meaningEn": "sky condition / look of the sky",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "空模様",
+        "kana": "そらもよう",
+        "th": "ลักษณะท้องฟ้า",
+        "en": "sky condition"
+      },
+      "phrase": {
+        "ja": "空模様が変わる",
+        "kana": "そらもようがかわる",
+        "th": "ลักษณะท้องฟ้าเปลี่ยนแปลง",
+        "en": "the sky condition changes"
+      },
+      "simpleSentence": {
+        "ja": "空模様が怪しいので、傘を持って行きましょう。",
+        "kana": "そらもようがあやしいので、かさをもっていきましょう。",
+        "th": "ท้องฟ้าดูไม่ดีน่าจะฝน พกร่มไปเถอะ",
+        "en": "The sky looks threatening, so let's take an umbrella."
+      },
+      "contextSentence": {
+        "ja": "空模様からすると、夜は雨になりそうです。",
+        "kana": "そらもようからすると、よるはあめになりそうです。",
+        "th": "ดูจากลักษณะท้องฟ้า ดูเหมือนกลางคืนจะฝนตก",
+        "en": "Judging from the sky, it looks like it will rain at night."
+      }
+    },
+    "audioUrl": "そらもよう",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "sky condition / look of the sky",
+    "japaneseEquivalent": "空模様",
+    "examples": [
+      {
+        "ja": "空模様が怪しいので、傘を持って行きましょう。",
+        "kana": "そらもようがあやしいので、かさをもっていきましょう。",
+        "th": "ท้องฟ้าดูไม่ดีน่าจะฝน พกร่มไปเถอะ",
+        "en": "The sky looks threatening, so let's take an umbrella.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "空模様からすると、夜は雨になりそうです。",
+        "kana": "そらもようからすると、よるはあめになりそうです。",
+        "th": "ดูจากลักษณะท้องฟ้า ดูเหมือนกลางคืนจะฝนตก",
+        "en": "Judging from the sky, it looks like it will rain at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "空",
+      "模",
+      "様"
+    ]
+  }
+]

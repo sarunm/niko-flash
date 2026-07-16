@@ -1,0 +1,830 @@
+[
+  {
+    "id": "n4-shinkansen",
+    "jlptLevel": "N4",
+    "kanji": "新幹線",
+    "kana": "しんかんせん",
+    "romaji": "shinkansen",
+    "meaningTh": "รถไฟชินกันเซ็น",
+    "meaningEn": "bullet train / Shinkansen",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "travel",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "新幹線",
+        "kana": "しんかんせん",
+        "th": "รถไฟชินกันเซ็น",
+        "en": "bullet train"
+      },
+      "phrase": {
+        "ja": "新幹線に乗る",
+        "kana": "しんかんせんにのる",
+        "th": "ขึ้นรถไฟชินกันเซ็น",
+        "en": "ride the bullet train"
+      },
+      "simpleSentence": {
+        "ja": "新幹線で東京へ行きます。",
+        "kana": "しんかんせんでとうきょうへいきます。",
+        "th": "ฉันจะไปโตเกียวโดยรถไฟชินกันเซ็น",
+        "en": "I will go to Tokyo by bullet train."
+      },
+      "contextSentence": {
+        "ja": "来月、新大阪まで新幹線で行くつもりです。",
+        "kana": "らいげつ、しんおおさかまでしんかんせんでいくつもりです。",
+        "th": "เดือนหน้าฉันว่าจะไปชินโอซากะโดยรถไฟชินกันเซ็น",
+        "en": "Next month, I plan to go to Shin-Osaka by bullet train."
+      }
+    },
+    "audioUrl": "しんかんせん",
+    "emoji": "🚄",
+    "source": "generated",
+    "wordEn": "bullet train / Shinkansen",
+    "japaneseEquivalent": "新幹線",
+    "examples": [
+      {
+        "ja": "新幹線で東京へ行きます。",
+        "kana": "しんかんせんでとうきょうへいきます。",
+        "th": "ฉันจะไปโตเกียวโดยรถไฟชินกันเซ็น",
+        "en": "I will go to Tokyo by bullet train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、新大阪まで新幹線で行くつもりです。",
+        "kana": "らいげつ、しんおおさかまでしんかんせんでいくつもりです。",
+        "th": "เดือนหน้าฉันว่าจะไปชินโอซากะโดยรถไฟชินกันเซ็น",
+        "en": "Next month, I plan to go to Shin-Osaka by bullet train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "新",
+      "幹",
+      "線"
+    ]
+  },
+  {
+    "id": "n4-shingou",
+    "jlptLevel": "N4",
+    "kanji": "信号",
+    "kana": "しんごう",
+    "romaji": "shingou",
+    "meaningTh": "ไฟจราจร",
+    "meaningEn": "traffic light",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "city",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "信号",
+        "kana": "しんごう",
+        "th": "ไฟจราจร",
+        "en": "traffic light"
+      },
+      "phrase": {
+        "ja": "信号が赤い",
+        "kana": "しんごうがあかい",
+        "th": "ไฟจราจรเป็นสีแดง",
+        "en": "the traffic light is red"
+      },
+      "simpleSentence": {
+        "ja": "信号で止まります。",
+        "kana": "しんごうでとまります。",
+        "th": "ฉันหยุดที่ไฟจราจร",
+        "en": "I stop at the traffic light."
+      },
+      "contextSentence": {
+        "ja": "信号の前で、車が止まっています。",
+        "kana": "しんごうのまえで、くるまがとまっています。",
+        "th": "หน้าไฟจราจร รถหยุดอยู่",
+        "en": "In front of the traffic light, cars are stopped."
+      }
+    },
+    "audioUrl": "しんごう",
+    "emoji": "🚦",
+    "source": "generated",
+    "wordEn": "traffic light",
+    "japaneseEquivalent": "信号",
+    "examples": [
+      {
+        "ja": "信号で止まります。",
+        "kana": "しんごうでとまります。",
+        "th": "ฉันหยุดที่ไฟจราจร",
+        "en": "I stop at the traffic light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "信号の前で、車が止まっています。",
+        "kana": "しんごうのまえで、くるまがとまっています。",
+        "th": "หน้าไฟจราจร รถหยุดอยู่",
+        "en": "In front of the traffic light, cars are stopped.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "信",
+      "号"
+    ]
+  },
+  {
+    "id": "n4-kousaten",
+    "jlptLevel": "N4",
+    "kanji": "交差点",
+    "kana": "こうさてん",
+    "romaji": "kousaten",
+    "meaningTh": "ทางแยก",
+    "meaningEn": "intersection",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "city",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "交差点",
+        "kana": "こうさてん",
+        "th": "ทางแยก",
+        "en": "intersection"
+      },
+      "phrase": {
+        "ja": "交差点を渡る",
+        "kana": "こうさてんをわたる",
+        "th": "ข้ามทางแยก",
+        "en": "cross the intersection"
+      },
+      "simpleSentence": {
+        "ja": "交差点で右に曲がります。",
+        "kana": "こうさてんでみぎにまがります。",
+        "th": "ฉันเลี้ยวขวาที่ทางแยก",
+        "en": "I turn right at the intersection."
+      },
+      "contextSentence": {
+        "ja": "あの交差点で、よく友達に会います。",
+        "kana": "あのこうさてんで、よくともだちにあいます。",
+        "th": "ฉันพบเพื่อนบ่อยๆ ที่ทางแยกนั้น",
+        "en": "I often meet friends at that intersection."
+      }
+    },
+    "audioUrl": "こうさてん",
+    "emoji": "✖️",
+    "source": "generated",
+    "wordEn": "intersection",
+    "japaneseEquivalent": "交差点",
+    "examples": [
+      {
+        "ja": "交差点で右に曲がります。",
+        "kana": "こうさてんでみぎにまがります。",
+        "th": "ฉันเลี้ยวขวาที่ทางแยก",
+        "en": "I turn right at the intersection.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの交差点で、よく友達に会います。",
+        "kana": "あのこうさてんで、よくともだちにあいます。",
+        "th": "ฉันพบเพื่อนบ่อยๆ ที่ทางแยกนั้น",
+        "en": "I often meet friends at that intersection.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "交",
+      "差",
+      "点"
+    ]
+  },
+  {
+    "id": "n4-kaisatsu",
+    "jlptLevel": "N4",
+    "kanji": "改札",
+    "kana": "かいさつ",
+    "romaji": "kaisatsu",
+    "meaningTh": "ประตูตรวจบัตร",
+    "meaningEn": "ticket gate",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "station",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "改札",
+        "kana": "かいさつ",
+        "th": "ประตูตรวจบัตร",
+        "en": "ticket gate"
+      },
+      "phrase": {
+        "ja": "改札を通る",
+        "kana": "かいさつをとおる",
+        "th": "ผ่านประตูตรวจบัตร",
+        "en": "pass through the ticket gate"
+      },
+      "simpleSentence": {
+        "ja": "改札で切符を見せます。",
+        "kana": "かいさつできっぷをみせます。",
+        "th": "ฉันแสดงตั๋วที่ประตูตรวจบัตร",
+        "en": "I show my ticket at the ticket gate."
+      },
+      "contextSentence": {
+        "ja": "改札の前で、切符を探しました。",
+        "kana": "かいさつのまえで、きっぷをさがしました。",
+        "th": "ฉันค้นหาตั๋วอยู่หน้าประตูตรวจบัตร",
+        "en": "I looked for my ticket in front of the ticket gate."
+      }
+    },
+    "audioUrl": "かいさつ",
+    "emoji": "🎫",
+    "source": "generated",
+    "wordEn": "ticket gate",
+    "japaneseEquivalent": "改札",
+    "examples": [
+      {
+        "ja": "改札で切符を見せます。",
+        "kana": "かいさつできっぷをみせます。",
+        "th": "ฉันแสดงตั๋วที่ประตูตรวจบัตร",
+        "en": "I show my ticket at the ticket gate.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "改札の前で、切符を探しました。",
+        "kana": "かいさつのまえで、きっぷをさがしました。",
+        "th": "ฉันค้นหาตั๋วอยู่หน้าประตูตรวจบัตร",
+        "en": "I looked for my ticket in front of the ticket gate.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "改",
+      "札"
+    ]
+  },
+  {
+    "id": "n4-oriru",
+    "jlptLevel": "N4",
+    "kanji": "降りる",
+    "kana": "おりる",
+    "romaji": "oriru",
+    "meaningTh": "ลง (จากรถ/รถไฟ)",
+    "meaningEn": "get off",
+    "partOfSpeech": "ichidan verb",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "everyday",
+      "verb"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "降りる",
+        "kana": "おりる",
+        "th": "ลง (จากรถ/รถไฟ)",
+        "en": "get off"
+      },
+      "phrase": {
+        "ja": "電車を降りる",
+        "kana": "でんしゃをおりる",
+        "th": "ลงรถไฟ",
+        "en": "get off the train"
+      },
+      "simpleSentence": {
+        "ja": "次の駅で降ります。",
+        "kana": "つぎのえきでおります。",
+        "th": "ฉันจะลงที่สถานีถัดไป",
+        "en": "I get off at the next station."
+      },
+      "contextSentence": {
+        "ja": "電車を降りて、右に曲がります。",
+        "kana": "でんしゃをおりて、みぎにまがります。",
+        "th": "ฉันลงจากรถไฟแล้วเลี้ยวขวา",
+        "en": "I get off the train and turn right."
+      }
+    },
+    "audioUrl": "おりる",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "get off",
+    "japaneseEquivalent": "降りる",
+    "examples": [
+      {
+        "ja": "次の駅で降ります。",
+        "kana": "つぎのえきでおります。",
+        "th": "ฉันจะลงที่สถานีถัดไป",
+        "en": "I get off at the next station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車を降りて、右に曲がります。",
+        "kana": "でんしゃをおりて、みぎにまがります。",
+        "th": "ฉันลงจากรถไฟแล้วเลี้ยวขวา",
+        "en": "I get off the train and turn right.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "降"
+    ]
+  },
+  {
+    "id": "n4-norikae",
+    "jlptLevel": "N4",
+    "kanji": "乗り換える",
+    "kana": "のりかえる",
+    "romaji": "norikaeru",
+    "meaningTh": "เปลี่ยนรถ / ต่อรถ",
+    "meaningEn": "transfer",
+    "partOfSpeech": "ichidan verb",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "station",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "乗り換える",
+        "kana": "のりかえる",
+        "th": "เปลี่ยนรถ / ต่อรถ",
+        "en": "transfer"
+      },
+      "phrase": {
+        "ja": "駅で乗り換える",
+        "kana": "えきでのりかえる",
+        "th": "เปลี่ยนรถที่สถานี",
+        "en": "transfer at the station"
+      },
+      "simpleSentence": {
+        "ja": "東京駅で急行に乗り換えます。",
+        "kana": "とうきょうえきできゅうこうにのりかえます。",
+        "th": "ฉันจะเปลี่ยนขึ้นรถด่วนที่สถานีโตเกียว",
+        "en": "I transfer to the express at Tokyo Station."
+      },
+      "contextSentence": {
+        "ja": "次の駅で、大阪行きに乗り換えます。",
+        "kana": "つぎのえきで、おおさかゆきにのりかえます。",
+        "th": "ที่สถานีถัดไป ฉันจะเปลี่ยนขึ้นรถที่ไปโอซากะ",
+        "en": "At the next station, I transfer to the train to Osaka."
+      }
+    },
+    "audioUrl": "のりかえる",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "transfer",
+    "japaneseEquivalent": "乗り換える",
+    "examples": [
+      {
+        "ja": "東京駅で急行に乗り換えます。",
+        "kana": "とうきょうえきできゅうこうにのりかえます。",
+        "th": "ฉันจะเปลี่ยนขึ้นรถด่วนที่สถานีโตเกียว",
+        "en": "I transfer to the express at Tokyo Station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "次の駅で、大阪行きに乗り換えます。",
+        "kana": "つぎのえきで、おおさかゆきにのりかえます。",
+        "th": "ที่สถานีถัดไป ฉันจะเปลี่ยนขึ้นรถที่ไปโอซากะ",
+        "en": "At the next station, I transfer to the train to Osaka.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "乗",
+      "換"
+    ]
+  },
+  {
+    "id": "n4-purattohoomu",
+    "jlptLevel": "N4",
+    "kanji": "プラットホーム",
+    "kana": "プラットホーム",
+    "romaji": "purattohoomu",
+    "meaningTh": "ชานรถไฟ",
+    "meaningEn": "platform",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "station",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "プラットホーム",
+        "kana": "プラットホーム",
+        "th": "ชานรถไฟ",
+        "en": "platform"
+      },
+      "phrase": {
+        "ja": "プラットホームで待つ",
+        "kana": "プラットホームでまつ",
+        "th": "รอบนชานรถไฟ",
+        "en": "wait on the platform"
+      },
+      "simpleSentence": {
+        "ja": "電車がプラットホームに着きます。",
+        "kana": "でんしゃがプラットホームにつきます。",
+        "th": "รถไฟมาถึงชานรถไฟ",
+        "en": "The train arrives at the platform."
+      },
+      "contextSentence": {
+        "ja": "電車が来るまで、プラットホームで待っています。",
+        "kana": "でんしゃがくるまで、プラットホームでまっています。",
+        "th": "ฉันกำลังรอบนชานรถไฟจนกว่ารถไฟจะมา",
+        "en": "I'm waiting on the platform for the train to come."
+      }
+    },
+    "audioUrl": "プラットホーム",
+    "emoji": "🚉",
+    "source": "generated",
+    "wordEn": "platform",
+    "japaneseEquivalent": "プラットホーム",
+    "examples": [
+      {
+        "ja": "電車がプラットホームに着きます。",
+        "kana": "でんしゃがプラットホームにつきます。",
+        "th": "รถไฟมาถึงชานรถไฟ",
+        "en": "The train arrives at the platform.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車が来るまで、プラットホームで待っています。",
+        "kana": "でんしゃがくるまで、プラットホームでまっています。",
+        "th": "ฉันกำลังรอบนชานรถไฟจนกว่ารถไฟจะมา",
+        "en": "I'm waiting on the platform for the train to come.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-jikokuhyou",
+    "jlptLevel": "N4",
+    "kanji": "時刻表",
+    "kana": "じこくひょう",
+    "romaji": "jikokuhyou",
+    "meaningTh": "ตารางเวลา",
+    "meaningEn": "timetable",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "station",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "時刻表",
+        "kana": "じこくひょう",
+        "th": "ตารางเวลา",
+        "en": "timetable"
+      },
+      "phrase": {
+        "ja": "時刻表を見る",
+        "kana": "じこくひょうをみる",
+        "th": "ดูตารางเวลา",
+        "en": "look at the timetable"
+      },
+      "simpleSentence": {
+        "ja": "電車の時刻表を見ました。",
+        "kana": "でんしゃのじこくひょうをみました。",
+        "th": "ฉันดูตารางเวลารถไฟ",
+        "en": "I looked at the train timetable."
+      },
+      "contextSentence": {
+        "ja": "駅の時刻表で、電車の時間を確認します。",
+        "kana": "えきのじこくひょうで、でんしゃのじかんをかくにんします。",
+        "th": "ฉันตรวจสอบเวลารถไฟจากตารางเวลาที่สถานี",
+        "en": "I check the train times on the timetable at the station."
+      }
+    },
+    "audioUrl": "じこくひょう",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "timetable",
+    "japaneseEquivalent": "時刻表",
+    "examples": [
+      {
+        "ja": "電車の時刻表を見ました。",
+        "kana": "でんしゃのじこくひょうをみました。",
+        "th": "ฉันดูตารางเวลารถไฟ",
+        "en": "I looked at the train timetable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅の時刻表で、電車の時間を確認します。",
+        "kana": "えきのじこくひょうで、でんしゃのじかんをかくにんします。",
+        "th": "ฉันตรวจสอบเวลารถไฟจากตารางเวลาที่สถานี",
+        "en": "I check the train times on the timetable at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "時",
+      "刻",
+      "表"
+    ]
+  },
+  {
+    "id": "n4-tsuukin",
+    "jlptLevel": "N4",
+    "kanji": "通勤",
+    "kana": "つうきん",
+    "romaji": "tsuukin",
+    "meaningTh": "การเดินทางไปทำงาน",
+    "meaningEn": "commuting",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "everyday",
+      "work"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "通勤",
+        "kana": "つうきん",
+        "th": "การเดินทางไปทำงาน",
+        "en": "commuting"
+      },
+      "phrase": {
+        "ja": "会社に通勤する",
+        "kana": "かいしゃにつうきんする",
+        "th": "เดินทางไปทำงานที่บริษัท",
+        "en": "commute to the company"
+      },
+      "simpleSentence": {
+        "ja": "毎日、電車で通勤します。",
+        "kana": "まいにち、でんしゃでつうきんします。",
+        "th": "ทุกวันฉันเดินทางไปทำงานโดยรถไฟ",
+        "en": "Every day, I commute by train."
+      },
+      "contextSentence": {
+        "ja": "通勤の時間は、いつも混んでいます。",
+        "kana": "つうきんのじかんは、いつもこんでいます。",
+        "th": "ช่วงเวลาการเดินทางไปทำงานมักจะแออัดเสมอ",
+        "en": "The commuting time is always crowded."
+      }
+    },
+    "audioUrl": "つうきん",
+    "emoji": "🏢",
+    "source": "generated",
+    "wordEn": "commuting",
+    "japaneseEquivalent": "通勤",
+    "examples": [
+      {
+        "ja": "毎日、電車で通勤します。",
+        "kana": "まいにち、でんしゃでつうきんします。",
+        "th": "ทุกวันฉันเดินทางไปทำงานโดยรถไฟ",
+        "en": "Every day, I commute by train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "通勤の時間は、いつも混んでいます。",
+        "kana": "つうきんのじかんは、いつもこんでいます。",
+        "th": "ช่วงเวลาการเดินทางไปทำงานมักจะแออัดเสมอ",
+        "en": "The commuting time is always crowded.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "通",
+      "勤"
+    ]
+  },
+  {
+    "id": "n4-hodou",
+    "jlptLevel": "N4",
+    "kanji": "歩道",
+    "kana": "ほどう",
+    "romaji": "hodou",
+    "meaningTh": "ทางเท้า",
+    "meaningEn": "sidewalk",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "city",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歩道",
+        "kana": "ほどう",
+        "th": "ทางเท้า",
+        "en": "sidewalk"
+      },
+      "phrase": {
+        "ja": "歩道を歩く",
+        "kana": "ほどうをあるく",
+        "th": "เดินบนทางเท้า",
+        "en": "walk on the sidewalk"
+      },
+      "simpleSentence": {
+        "ja": "この歩道は広いです。",
+        "kana": "このほどうはひろいです。",
+        "th": "ทางเテ้านี้กว้าง",
+        "en": "This sidewalk is wide."
+      },
+      "contextSentence": {
+        "ja": "歩道の右側を歩いてください。",
+        "kana": "ほどうのみぎがわをあるいてください。",
+        "th": "กรุณาเดินทางด้านขวาของทางเท้า",
+        "en": "Please walk on the right side of the sidewalk."
+      }
+    },
+    "audioUrl": "ほどう",
+    "emoji": "🚶‍♂️",
+    "source": "generated",
+    "wordEn": "sidewalk",
+    "japaneseEquivalent": "歩道",
+    "examples": [
+      {
+        "ja": "この歩道は広いです。",
+        "kana": "このほどうはひろいです。",
+        "th": "ทางเテ้านี้กว้าง",
+        "en": "This sidewalk is wide.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "歩道の右側を歩いてください。",
+        "kana": "ほどうのみぎがわをあるいてください。",
+        "th": "กรุณาเดินทางด้านขวาของทางเท้า",
+        "en": "Please walk on the right side of the sidewalk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歩",
+      "道"
+    ]
+  },
+  {
+    "id": "n4-fumikiri",
+    "jlptLevel": "N4",
+    "kanji": "踏切",
+    "kana": "ふきり",
+    "romaji": "fumikiri",
+    "meaningTh": "ทางรถไฟข้ามถนน",
+    "meaningEn": "railroad crossing",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "city",
+      "safety"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "踏切",
+        "kana": "ふきり",
+        "th": "ทางรถไฟข้ามถนน",
+        "en": "railroad crossing"
+      },
+      "phrase": {
+        "ja": "踏切を通る",
+        "kana": "ふきりをとおる",
+        "th": "ผ่านทางรถไฟข้ามถนน",
+        "en": "pass through the railroad crossing"
+      },
+      "simpleSentence": {
+        "ja": "踏切で止まります。",
+        "kana": "ふきりでとまります。",
+        "th": "ฉันหยุดที่ทางรถไฟข้ามถนน",
+        "en": "I stop at the railroad crossing."
+      },
+      "contextSentence": {
+        "ja": "踏切の前で、左右を見てください。",
+        "kana": "ふきりのまえで、さゆうをみてください。",
+        "th": "หน้าทางรถไฟข้ามถนน กรุณามองไปทั้งซ้ายและขวา",
+        "en": "In front of the railroad crossing, please look both left and right."
+      }
+    },
+    "audioUrl": "ふきり",
+    "emoji": "🚂",
+    "source": "generated",
+    "wordEn": "railroad crossing",
+    "japaneseEquivalent": "踏切",
+    "examples": [
+      {
+        "ja": "踏切で止まります。",
+        "kana": "ふきりでとまります。",
+        "th": "ฉันหยุดที่ทางรถไฟข้ามถนน",
+        "en": "I stop at the railroad crossing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "踏切の前で、左右を見てください。",
+        "kana": "ふきりのまえで、さゆうをみてください。",
+        "th": "หน้าทางรถไฟข้ามถนน กรุณามองไปทั้งซ้ายและขวา",
+        "en": "In front of the railroad crossing, please look both left and right.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "踏",
+      "切"
+    ]
+  },
+  {
+    "id": "n4-chuushajou",
+    "jlptLevel": "N4",
+    "kanji": "駐車場",
+    "kana": "ちゅうしゃじょう",
+    "romaji": "chuushajou",
+    "meaningTh": "ที่จอดรถ",
+    "meaningEn": "parking lot",
+    "partOfSpeech": "noun",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "city",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "駐車場",
+        "kana": "ちゅうしゃじょう",
+        "th": "ที่จอดรถ",
+        "en": "parking lot"
+      },
+      "phrase": {
+        "ja": "駐車場に入る",
+        "kana": "ちゅうしゃじょうにはいる",
+        "th": "เข้าไปในที่จอดรถ",
+        "en": "enter the parking lot"
+      },
+      "simpleSentence": {
+        "ja": "ここには駐車場がありません。",
+        "kana": "ここにはちゅうしゃじょうがありません。",
+        "th": "ที่นี่ไม่มีที่จอดรถ",
+        "en": "There is no parking lot here."
+      },
+      "contextSentence": {
+        "ja": "駅の近くの駐車場は高いです。",
+        "kana": "えきのちかくのちゅうしゃじょうはたかいです。",
+        "th": "ที่จอดรถแถวสถานีแพง",
+        "en": "The parking near the station is expensive."
+      }
+    },
+    "audioUrl": "ちゅうしゃじょう",
+    "emoji": "🅿️",
+    "source": "generated",
+    "wordEn": "parking lot",
+    "japaneseEquivalent": "駐車場",
+    "examples": [
+      {
+        "ja": "ここには駐車場がありません。",
+        "kana": "ここにはちゅうしゃじょうがありません。",
+        "th": "ที่นี่ไม่มีที่จอดรถ",
+        "en": "There is no parking lot here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅の近くの駐車場は高いです。",
+        "kana": "えきのちかくのちゅうしゃじょうはたかいです。",
+        "th": "ที่จอดรถแถวสถานีแพง",
+        "en": "The parking near the station is expensive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "駐",
+      "車",
+      "場"
+    ]
+  }
+]

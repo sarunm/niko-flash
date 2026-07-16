@@ -1,0 +1,682 @@
+[
+  {
+    "id": "n5-adj-nagai",
+    "jlptLevel": "N5",
+    "kanji": "長い",
+    "kana": "ながい",
+    "romaji": "nagai",
+    "meaningTh": "ยาว",
+    "meaningEn": "long",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "size",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "長い",
+        "kana": "ながい",
+        "th": "ยาว",
+        "en": "long"
+      },
+      "phrase": {
+        "ja": "長い髪",
+        "kana": "ながいかみ",
+        "th": "ผมยาว",
+        "en": "long hair"
+      },
+      "simpleSentence": {
+        "ja": "この髪は長いです。",
+        "kana": "このかみはながいです。",
+        "th": "ผมแบบนี้ยาว",
+        "en": "This hair is long."
+      },
+      "contextSentence": {
+        "ja": "彼女の髪はとても長いですね。",
+        "kana": "かのじょのかみはとてもながいですね。",
+        "th": "ผมของเธอยาวมากเลย",
+        "en": "Her hair is very long."
+      }
+    },
+    "audioUrl": "ながい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "long",
+    "japaneseEquivalent": "長い",
+    "examples": [
+      {
+        "ja": "この髪は長いです。",
+        "kana": "このかみはながいです。",
+        "th": "ผมแบบนี้ยาว",
+        "en": "This hair is long.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼女の髪はとても長いですね。",
+        "kana": "かのじょのかみはとてもながいですね。",
+        "th": "ผมของเธอยาวมากเลย",
+        "en": "Her hair is very long.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "長"
+    ]
+  },
+  {
+    "id": "n5-adj-mijikai",
+    "jlptLevel": "N5",
+    "kanji": "短い",
+    "kana": "みじかい",
+    "romaji": "mijikai",
+    "meaningTh": "สั้น",
+    "meaningEn": "short",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "size",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "短い",
+        "kana": "みじかい",
+        "th": "สั้น",
+        "en": "short"
+      },
+      "phrase": {
+        "ja": "短いズボン",
+        "kana": "みじかいずぼん",
+        "th": "กางเกงขาสั้น",
+        "en": "short pants"
+      },
+      "simpleSentence": {
+        "ja": "このズボンは短いです。",
+        "kana": "このずぼんはみじかいです。",
+        "th": "กางเกงตัวนี้สั้น",
+        "en": "These pants are short."
+      },
+      "contextSentence": {
+        "ja": "夏は短いズボンを履きます。",
+        "kana": "なつはみじかいずぼんをはきます。",
+        "th": "ฤดูร้อนผมใส่กางเกงขาสั้น",
+        "en": "In summer, I wear short pants."
+      }
+    },
+    "audioUrl": "みじかい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "short",
+    "japaneseEquivalent": "短い",
+    "examples": [
+      {
+        "ja": "このズボンは短いです。",
+        "kana": "このずぼんはみじかいです。",
+        "th": "กางเกงตัวนี้สั้น",
+        "en": "These pants are short.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は短いズボンを履きます。",
+        "kana": "なつはみじかいずぼんをはきます。",
+        "th": "ฤดูร้อนผมใส่กางเกงขาสั้น",
+        "en": "In summer, I wear short pants.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "短"
+    ]
+  },
+  {
+    "id": "n5-adj-karui",
+    "jlptLevel": "N5",
+    "kanji": "軽い",
+    "kana": "かるい",
+    "romaji": "karui",
+    "meaningTh": "เบา",
+    "meaningEn": "light (weight)",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "weight",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "軽い",
+        "kana": "かるい",
+        "th": "เบา",
+        "en": "light"
+      },
+      "phrase": {
+        "ja": "軽いかばん",
+        "kana": "かるいかばん",
+        "th": "กระเป๋าเบา ๆ",
+        "en": "light bag"
+      },
+      "simpleSentence": {
+        "ja": "このかばんは軽いです。",
+        "kana": "このかばんはかるいです。",
+        "th": "กระเป๋าใบนี้เบา",
+        "en": "This bag is light."
+      },
+      "contextSentence": {
+        "ja": "軽いかばんで旅行に行きます。",
+        "kana": "かるいかばんでりょこうにいきます。",
+        "th": "ผมเดินทางไปกับกระเป๋าที่เบา",
+        "en": "I travel with a light bag."
+      }
+    },
+    "audioUrl": "かるい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "light (weight)",
+    "japaneseEquivalent": "軽い",
+    "examples": [
+      {
+        "ja": "このかばんは軽いです。",
+        "kana": "このかばんはかるいです。",
+        "th": "กระเป๋าใบนี้เบา",
+        "en": "This bag is light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "軽いかばんで旅行に行きます。",
+        "kana": "かるいかばんでりょこうにいきます。",
+        "th": "ผมเดินทางไปกับกระเป๋าที่เบา",
+        "en": "I travel with a light bag.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "軽"
+    ]
+  },
+  {
+    "id": "n5-adj-omoi",
+    "jlptLevel": "N5",
+    "kanji": "重い",
+    "kana": "おもい",
+    "romaji": "omoi",
+    "meaningTh": "หนัก",
+    "meaningEn": "heavy",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "weight",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "重い",
+        "kana": "おもい",
+        "th": "หนัก",
+        "en": "heavy"
+      },
+      "phrase": {
+        "ja": "重い荷物",
+        "kana": "おもいにもつ",
+        "th": "กระเป๋าหนัก ๆ",
+        "en": "heavy luggage"
+      },
+      "simpleSentence": {
+        "ja": "この荷物は重いです。",
+        "kana": "このにもつはおもいです。",
+        "th": "กระเป๋าใบนี้หนัก",
+        "en": "This luggage is heavy."
+      },
+      "contextSentence": {
+        "ja": "重い荷物を持って大変でした。",
+        "kana": "おもいにもつをもってたいへんでした。",
+        "th": "แบกกระเป๋าหนักแย่จริง ๆ",
+        "en": "It was tough carrying heavy luggage."
+      }
+    },
+    "audioUrl": "おもい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "heavy",
+    "japaneseEquivalent": "重い",
+    "examples": [
+      {
+        "ja": "この荷物は重いです。",
+        "kana": "このにもつはおもいです。",
+        "th": "กระเป๋าใบนี้หนัก",
+        "en": "This luggage is heavy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "重い荷物を持って大変でした。",
+        "kana": "おもいにもつをもってたいへんでした。",
+        "th": "แบกกระเป๋าหนักแย่จริง ๆ",
+        "en": "It was tough carrying heavy luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "重"
+    ]
+  },
+  {
+    "id": "n5-adj-yawarakai",
+    "jlptLevel": "N5",
+    "kanji": "柔らかい",
+    "kana": "やわらかい",
+    "romaji": "yawarakai",
+    "meaningTh": "นุ่ม",
+    "meaningEn": "soft",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "texture",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "柔らかい",
+        "kana": "やわらかい",
+        "th": "นุ่ม",
+        "en": "soft"
+      },
+      "phrase": {
+        "ja": "柔らかいパン",
+        "kana": "やわらかいぱん",
+        "th": "ขนมปังนุ่ม ๆ",
+        "en": "soft bread"
+      },
+      "simpleSentence": {
+        "ja": "このパンは柔らかいです。",
+        "kana": "このぱんはやわらかいです。",
+        "th": "ขนมปังตัวนี้นุ่ม",
+        "en": "This bread is soft."
+      },
+      "contextSentence": {
+        "ja": "少し置くとパンが硬くなります。",
+        "kana": "すこしおくとぱんがかたくなります。",
+        "th": "ถ้าวิ่งไว้สักพักขนมปังจะแข็ง",
+        "en": "If you leave it a while, the bread gets hard."
+      }
+    },
+    "audioUrl": "やわらかい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "soft",
+    "japaneseEquivalent": "柔らかい",
+    "examples": [
+      {
+        "ja": "このパンは柔らかいです。",
+        "kana": "このぱんはやわらかいです。",
+        "th": "ขนมปังตัวนี้นุ่ม",
+        "en": "This bread is soft.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "少し置くとパンが硬くなります。",
+        "kana": "すこしおくとぱんがかたくなります。",
+        "th": "ถ้าวิ่งไว้สักพักขนมปังจะแข็ง",
+        "en": "If you leave it a while, the bread gets hard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "柔"
+    ]
+  },
+  {
+    "id": "n5-adj-katai",
+    "jlptLevel": "N5",
+    "kanji": "固い",
+    "kana": "かたい",
+    "romaji": "katai",
+    "meaningTh": "แข็ง",
+    "meaningEn": "hard / firm",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "texture",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "固い",
+        "kana": "かたい",
+        "th": "แข็ง",
+        "en": "hard / firm"
+      },
+      "phrase": {
+        "ja": "固いベッド",
+        "kana": "かたいべっど",
+        "th": "เตียงแข็ง ๆ",
+        "en": "hard bed"
+      },
+      "simpleSentence": {
+        "ja": "このベッドは固いです。",
+        "kana": "このべっどはかたいです。",
+        "th": "เตียงตัวนี้แข็ง",
+        "en": "This bed is hard."
+      },
+      "contextSentence": {
+        "ja": "固いベッドだと眠れません。",
+        "kana": "かたいべっどだとねむれません。",
+        "th": "นอนเตียงแข็งแบบนี้นอนไม่หลับ",
+        "en": "I can't sleep on a hard bed."
+      }
+    },
+    "audioUrl": "かたい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "hard / firm",
+    "japaneseEquivalent": "固い",
+    "examples": [
+      {
+        "ja": "このベッドは固いです。",
+        "kana": "このべっどはかたいです。",
+        "th": "เตียงตัวนี้แข็ง",
+        "en": "This bed is hard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "固いベッドだと眠れません。",
+        "kana": "かたいべっどだとねむれません。",
+        "th": "นอนเตียงแข็งแบบนี้นอนไม่หลับ",
+        "en": "I can't sleep on a hard bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "固"
+    ]
+  },
+  {
+    "id": "n5-adj-atatakai",
+    "jlptLevel": "N5",
+    "kanji": "暖かい",
+    "kana": "あたたかい",
+    "romaji": "atatakai",
+    "meaningTh": "อบอุ่น",
+    "meaningEn": "warm",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "weather",
+      "temperature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "暖かい",
+        "kana": "あたたかい",
+        "th": "อบอุ่น",
+        "en": "warm"
+      },
+      "phrase": {
+        "ja": "暖かい日",
+        "kana": "あたたかいひ",
+        "th": "วันที่อบอุ่น",
+        "en": "warm day"
+      },
+      "simpleSentence": {
+        "ja": "今日は暖かいです。",
+        "kana": "きょうはあたたかいです。",
+        "th": "วันนี้อากาศอบอุ่น",
+        "en": "Today is warm."
+      },
+      "contextSentence": {
+        "ja": "春になって暖かくなりましたね。",
+        "kana": "はるになってあたたかくなりましたね。",
+        "th": "ถึงฤดูใบไม้ผลิแล้ว อากาศก็อบอุ่นขึ้น",
+        "en": "Spring has come and it's gotten warm."
+      }
+    },
+    "audioUrl": "あたたかい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "warm",
+    "japaneseEquivalent": "暖かい",
+    "examples": [
+      {
+        "ja": "今日は暖かいです。",
+        "kana": "きょうはあたたかいです。",
+        "th": "วันนี้อากาศอบอุ่น",
+        "en": "Today is warm.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春になって暖かくなりましたね。",
+        "kana": "はるになってあたたかくなりましたね。",
+        "th": "ถึงฤดูใบไม้ผลิแล้ว อากาศก็อบอุ่นขึ้น",
+        "en": "Spring has come and it's gotten warm.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "暖"
+    ]
+  },
+  {
+    "id": "n5-adj-suzushii",
+    "jlptLevel": "N5",
+    "kanji": "涼しい",
+    "kana": "すずしい",
+    "romaji": "suzushii",
+    "meaningTh": "เย็นสบาย",
+    "meaningEn": "cool (weather)",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "weather",
+      "temperature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "涼しい",
+        "kana": "すずしい",
+        "th": "เย็นสบาย",
+        "en": "cool"
+      },
+      "phrase": {
+        "ja": "涼しい風",
+        "kana": "すずしいかぜ",
+        "th": "ลมเย็น ๆ",
+        "en": "cool breeze"
+      },
+      "simpleSentence": {
+        "ja": "今日は涼しいです。",
+        "kana": "きょうはすずしいです。",
+        "th": "วันนี้อากาศเย็นสบาย",
+        "en": "Today is cool."
+      },
+      "contextSentence": {
+        "ja": "秋は涼しくて過ごしやすいです。",
+        "kana": "あきはすずしくてごしやすいです。",
+        "th": "ฤดูใบไม้ร่วงอากาศเย็นสบายและอยู่สบาย",
+        "en": "Autumn is cool and comfortable."
+      }
+    },
+    "audioUrl": "すずしい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "cool (weather)",
+    "japaneseEquivalent": "涼しい",
+    "examples": [
+      {
+        "ja": "今日は涼しいです。",
+        "kana": "きょうはすずしいです。",
+        "th": "วันนี้อากาศเย็นสบาย",
+        "en": "Today is cool.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋は涼しくて過ごしやすいです。",
+        "kana": "あきはすずしくてごしやすいです。",
+        "th": "ฤดูใบไม้ร่วงอากาศเย็นสบายและอยู่สบาย",
+        "en": "Autumn is cool and comfortable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "涼"
+    ]
+  },
+  {
+    "id": "n5-adj-semai",
+    "jlptLevel": "N5",
+    "kanji": "狭い",
+    "kana": "せまい",
+    "romaji": "semai",
+    "meaningTh": "แคบ",
+    "meaningEn": "narrow / cramped",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "space",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "狭い",
+        "kana": "せまい",
+        "th": "แคบ",
+        "en": "narrow"
+      },
+      "phrase": {
+        "ja": "狭い道",
+        "kana": "せまいみち",
+        "th": "ทางแคบ ๆ",
+        "en": "narrow road"
+      },
+      "simpleSentence": {
+        "ja": "この道は狭いです。",
+        "kana": "このみちはせまいです。",
+        "th": "ถนนแบบนี้แคบ",
+        "en": "This road is narrow."
+      },
+      "contextSentence": {
+        "ja": "この部屋は少し狭いですね。",
+        "kana": "このへやはすこしせまいですね。",
+        "th": "ห้องนี้มันเล็กแคบไปหน่อย",
+        "en": "This room is a bit narrow."
+      }
+    },
+    "audioUrl": "せまい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "narrow / cramped",
+    "japaneseEquivalent": "狭い",
+    "examples": [
+      {
+        "ja": "この道は狭いです。",
+        "kana": "このみちはせまいです。",
+        "th": "ถนนแบบนี้แคบ",
+        "en": "This road is narrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この部屋は少し狭いですね。",
+        "kana": "このへやはすこしせまいですね。",
+        "th": "ห้องนี้มันเล็กแคบไปหน่อย",
+        "en": "This room is a bit narrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "狭"
+    ]
+  },
+  {
+    "id": "n5-adj-hiroi",
+    "jlptLevel": "N5",
+    "kanji": "広い",
+    "kana": "ひろい",
+    "romaji": "hiroi",
+    "meaningTh": "กว้าง",
+    "meaningEn": "wide / spacious",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": [
+      "everyday",
+      "space",
+      "description"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "広い",
+        "kana": "ひろい",
+        "th": "กว้าง",
+        "en": "wide / spacious"
+      },
+      "phrase": {
+        "ja": "広い部屋",
+        "kana": "ひろいへや",
+        "th": "ห้องกว้าง ๆ",
+        "en": "spacious room"
+      },
+      "simpleSentence": {
+        "ja": "この部屋は広いです。",
+        "kana": "このへやはひろいです。",
+        "th": "ห้องนี้กว้าง",
+        "en": "This room is spacious."
+      },
+      "contextSentence": {
+        "ja": "新しい家は広くて気持ちいいです。",
+        "kana": "あたらしいいえはひろくてきもちいいです。",
+        "th": "บ้านใหม่กว้างและรู้สึกดี",
+        "en": "My new house is spacious and feels great."
+      }
+    },
+    "audioUrl": "ひろい",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "wide / spacious",
+    "japaneseEquivalent": "広い",
+    "examples": [
+      {
+        "ja": "この部屋は広いです。",
+        "kana": "このへやはひろいです。",
+        "th": "ห้องนี้กว้าง",
+        "en": "This room is spacious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい家は広くて気持ちいいです。",
+        "kana": "あたらしいいえはひろくてきもちいいです。",
+        "th": "บ้านใหม่กว้างและรู้สึกดี",
+        "en": "My new house is spacious and feels great.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "広"
+    ]
+  }
+]

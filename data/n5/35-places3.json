@@ -1,0 +1,688 @@
+[
+  {
+    "id": "n5-kuni",
+    "jlptLevel": "N5",
+    "kanji": "国",
+    "kana": "くに",
+    "romaji": "kuni",
+    "meaningTh": "ประเทศ / บ้านเกิด",
+    "meaningEn": "country / hometown",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "country"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "国",
+        "kana": "くに",
+        "th": "ประเทศ / บ้านเกิด",
+        "en": "country / hometown"
+      },
+      "phrase": {
+        "ja": "国に帰る",
+        "kana": "くににかえる",
+        "th": "กลับประเทศ / กลับบ้าน",
+        "en": "return to one's country"
+      },
+      "simpleSentence": {
+        "ja": "私の国はタイです。",
+        "kana": "わたしのくにはタイです。",
+        "th": "ประเทศของฉันคือไทย",
+        "en": "My country is Thailand."
+      },
+      "contextSentence": {
+        "ja": "夏休みに国へ帰りました。",
+        "kana": "なつやすみにくにへかえりました。",
+        "th": "วันหยุดฤดูรอนฉันกลับประเทศ",
+        "en": "I went back to my country during summer vacation."
+      }
+    },
+    "audioUrl": "くに",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "country / hometown",
+    "japaneseEquivalent": "国",
+    "examples": [
+      {
+        "ja": "私の国はタイです。",
+        "kana": "わたしのくにはタイです。",
+        "th": "ประเทศของฉันคือไทย",
+        "en": "My country is Thailand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに国へ帰りました。",
+        "kana": "なつやすみにくにへかえりました。",
+        "th": "วันหยุดฤดูรอนฉันกลับประเทศ",
+        "en": "I went back to my country during summer vacation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "国"
+    ]
+  },
+  {
+    "id": "n5-machi",
+    "jlptLevel": "N5",
+    "kanji": "町",
+    "kana": "まち",
+    "romaji": "machi",
+    "meaningTh": "เมือง / ชุมชน",
+    "meaningEn": "town / city",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "town"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "町",
+        "kana": "まち",
+        "th": "เมือง / ชุมชน",
+        "en": "town / city"
+      },
+      "phrase": {
+        "ja": "町を歩く",
+        "kana": "まちをあるく",
+        "th": "เดินเล่นในเมือง",
+        "en": "walk around town"
+      },
+      "simpleSentence": {
+        "ja": "この町は静かです。",
+        "kana": "このまちはしずかです。",
+        "th": "เมืองนี้เงียบ",
+        "en": "This town is quiet."
+      },
+      "contextSentence": {
+        "ja": "小さな町で育ちました。",
+        "kana": "ちいさなまちでそだちました。",
+        "th": "ฉันเติบโตในเมืองเล็กๆ",
+        "en": "I grew up in a small town."
+      }
+    },
+    "audioUrl": "まち",
+    "emoji": "🏘️",
+    "source": "generated",
+    "wordEn": "town / city",
+    "japaneseEquivalent": "町",
+    "examples": [
+      {
+        "ja": "この町は静かです。",
+        "kana": "このまちはしずかです。",
+        "th": "เมืองนี้เงียบ",
+        "en": "This town is quiet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "小さな町で育ちました。",
+        "kana": "ちいさなまちでそだちました。",
+        "th": "ฉันเติบโตในเมืองเล็กๆ",
+        "en": "I grew up in a small town.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "町"
+    ]
+  },
+  {
+    "id": "n5-mura",
+    "jlptLevel": "N5",
+    "kanji": "村",
+    "kana": "むら",
+    "romaji": "mura",
+    "meaningTh": "หมู่บ้าน / ชนบท",
+    "meaningEn": "village / rural area",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "village"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "村",
+        "kana": "むら",
+        "th": "หมู่บ้าน / ชนบท",
+        "en": "village / rural area"
+      },
+      "phrase": {
+        "ja": "村に住む",
+        "kana": "むらにすむ",
+        "th": "อาศัยอยู่ในหมู่บ้าน",
+        "en": "live in a village"
+      },
+      "simpleSentence": {
+        "ja": "あの村は山の中にあります。",
+        "kana": "あのむらはやまのなかにあります。",
+        "th": "หมู่บ้านนั้นอยู่ในภูเขา",
+        "en": "That village is in the mountains."
+      },
+      "contextSentence": {
+        "ja": "祖母は田舎の村に住んでいます。",
+        "kana": "そぼはいなかのむらにすんでいます。",
+        "th": "ยายอาศัยอยู่ในหมู่บ้านชนบท",
+        "en": "My grandmother lives in a countryside village."
+      }
+    },
+    "audioUrl": "むら",
+    "emoji": "🏡",
+    "source": "generated",
+    "wordEn": "village / rural area",
+    "japaneseEquivalent": "村",
+    "examples": [
+      {
+        "ja": "あの村は山の中にあります。",
+        "kana": "あのむらはやまのなかにあります。",
+        "th": "หมู่บ้านนั้นอยู่ในภูเขา",
+        "en": "That village is in the mountains.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "祖母は田舎の村に住んでいます。",
+        "kana": "そぼはいなかのむらにすんでいます。",
+        "th": "ยายอาศัยอยู่ในหมู่บ้านชนบท",
+        "en": "My grandmother lives in a countryside village.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "村"
+    ]
+  },
+  {
+    "id": "n5-kaigai",
+    "jlptLevel": "N5",
+    "kanji": "海外",
+    "kana": "かいがい",
+    "romaji": "kaigai",
+    "meaningTh": "ต่างประเทศ / ต่างแดน",
+    "meaningEn": "overseas / abroad",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "overseas"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "海外",
+        "kana": "かいがい",
+        "th": "ต่างประเทศ / ต่างแดน",
+        "en": "overseas / abroad"
+      },
+      "phrase": {
+        "ja": "海外に行く",
+        "kana": "かいがいにいく",
+        "th": "ไปต่างประเทศ",
+        "en": "go overseas"
+      },
+      "simpleSentence": {
+        "ja": "来月、海外へ行きます。",
+        "kana": "らいげつ、かいがいへいきます。",
+        "th": "เดือนหน้าฉันจะไปต่างประเทศ",
+        "en": "I will go overseas next month."
+      },
+      "contextSentence": {
+        "ja": "仕事で海外に住んでいました。",
+        "kana": "しごとでかいがいにすんでいました。",
+        "th": "เมื่อก่อนฉันอาศัยอยู่ต่างประเทศเพราะงาน",
+        "en": "I used to live abroad for work."
+      }
+    },
+    "audioUrl": "かいがい",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "overseas / abroad",
+    "japaneseEquivalent": "海外",
+    "examples": [
+      {
+        "ja": "来月、海外へ行きます。",
+        "kana": "らいげつ、かいがいへいきます。",
+        "th": "เดือนหน้าฉันจะไปต่างประเทศ",
+        "en": "I will go overseas next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事で海外に住んでいました。",
+        "kana": "しごとでかいがいにすんでいました。",
+        "th": "เมื่อก่อนฉันอาศัยอยู่ต่างประเทศเพราะงาน",
+        "en": "I used to live abroad for work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "海",
+      "外"
+    ]
+  },
+  {
+    "id": "n5-niwa",
+    "jlptLevel": "N5",
+    "kanji": "庭",
+    "kana": "にわ",
+    "romaji": "niwa",
+    "meaningTh": "สวน (บ้าน) / สวนหญ้า",
+    "meaningEn": "garden / yard",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "庭",
+        "kana": "にわ",
+        "th": "สวน (บ้าน)",
+        "en": "garden / yard"
+      },
+      "phrase": {
+        "ja": "庭で遊ぶ",
+        "kana": "にわであそぶ",
+        "th": "เล่นในสวน",
+        "en": "play in the garden"
+      },
+      "simpleSentence": {
+        "ja": "家に庭があります。",
+        "kana": "いえににわがあります。",
+        "th": "บ้านมีสวน",
+        "en": "My house has a garden."
+      },
+      "contextSentence": {
+        "ja": "毎朝、庭でコーヒーを飲みます。",
+        "kana": "まいあさ、にわでコーヒーをのみます。",
+        "th": "ทุกเช้าฉันดื่มกาแฟในสวน",
+        "en": "I drink coffee in the garden every morning."
+      }
+    },
+    "audioUrl": "にわ",
+    "emoji": "🌳",
+    "source": "generated",
+    "wordEn": "garden / yard",
+    "japaneseEquivalent": "庭",
+    "examples": [
+      {
+        "ja": "家に庭があります。",
+        "kana": "いえににわがあります。",
+        "th": "บ้านมีสวน",
+        "en": "My house has a garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、庭でコーヒーを飲みます。",
+        "kana": "まいあさ、にわでコーヒーをのみます。",
+        "th": "ทุกเช้าฉันดื่มกาแฟในสวน",
+        "en": "I drink coffee in the garden every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "庭"
+    ]
+  },
+  {
+    "id": "n5-kaidan",
+    "jlptLevel": "N5",
+    "kanji": "階段",
+    "kana": "かいだん",
+    "romaji": "kaidan",
+    "meaningTh": "บันได",
+    "meaningEn": "stairs / staircase",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "building"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "階段",
+        "kana": "かいだん",
+        "th": "บันได",
+        "en": "stairs / staircase"
+      },
+      "phrase": {
+        "ja": "階段を上がる",
+        "kana": "かいだんをあがる",
+        "th": "ขึ้นบันได",
+        "en": "go up the stairs"
+      },
+      "simpleSentence": {
+        "ja": "階段を降ります。",
+        "kana": "かいだんをおりる",
+        "th": "ฉันลงบันได",
+        "en": "I go down the stairs."
+      },
+      "contextSentence": {
+        "ja": "エレベーターがないので、階段を使います。",
+        "kana": "エレベーターがないので、かいだんをつかいます。",
+        "th": "ไม่มีลิฟต์เลยใช้บันไดแทน",
+        "en": "There's no elevator, so I use the stairs."
+      }
+    },
+    "audioUrl": "かいだん",
+    "emoji": "🪜",
+    "source": "generated",
+    "wordEn": "stairs / staircase",
+    "japaneseEquivalent": "階段",
+    "examples": [
+      {
+        "ja": "階段を降ります。",
+        "kana": "かいだんをおりる",
+        "th": "ฉันลงบันได",
+        "en": "I go down the stairs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "エレベーターがないので、階段を使います。",
+        "kana": "エレベーターがないので、かいだんをつかいます。",
+        "th": "ไม่มีลิฟต์เลยใช้บันไดแทน",
+        "en": "There's no elevator, so I use the stairs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "階",
+      "段"
+    ]
+  },
+  {
+    "id": "n5-genkan",
+    "jlptLevel": "N5",
+    "kanji": "玄関",
+    "kana": "げんかん",
+    "romaji": "genkan",
+    "meaningTh": "ทางเข้าบ้าน / บานหน้าต่าง",
+    "meaningEn": "entrance / genkan (Japanese entryway)",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "玄関",
+        "kana": "げんかん",
+        "th": "ทางเข้าบ้าน",
+        "en": "entrance / genkan"
+      },
+      "phrase": {
+        "ja": "玄関で靴を脱ぐ",
+        "kana": "げんかんでくつをぬぐ",
+        "th": "ถอดรองเท้าที่ทางเข้าบ้าน",
+        "en": "take off shoes at the entrance"
+      },
+      "simpleSentence": {
+        "ja": "靴は玄関に置いてください。",
+        "kana": "くつはげんかんにおいてください。",
+        "th": "กรุณาวางรองเท้าไว้ที่ทางเข้าบ้าน",
+        "en": "Please leave your shoes at the entrance."
+      },
+      "contextSentence": {
+        "ja": "友達が玄関に来ました。",
+        "kana": "ともだちがげんかんにきました。",
+        "th": "เพื่อนมาที่ทางเข้าบ้าน",
+        "en": "My friend came to the entrance."
+      }
+    },
+    "audioUrl": "げんかん",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "entrance / genkan (Japanese entryway)",
+    "japaneseEquivalent": "玄関",
+    "examples": [
+      {
+        "ja": "靴は玄関に置いてください。",
+        "kana": "くつはげんかんにおいてください。",
+        "th": "กรุณาวางรองเท้าไว้ที่ทางเข้าบ้าน",
+        "en": "Please leave your shoes at the entrance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が玄関に来ました。",
+        "kana": "ともだちがげんかんにきました。",
+        "th": "เพื่อนมาที่ทางเข้าบ้าน",
+        "en": "My friend came to the entrance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "玄",
+      "関"
+    ]
+  },
+  {
+    "id": "n5-daidokoro",
+    "jlptLevel": "N5",
+    "kanji": "台所",
+    "kana": "だいどころ",
+    "romaji": "daidokoro",
+    "meaningTh": "ห้องครัว",
+    "meaningEn": "kitchen",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "台所",
+        "kana": "だいどころ",
+        "th": "ห้องครัว",
+        "en": "kitchen"
+      },
+      "phrase": {
+        "ja": "台所で料理する",
+        "kana": "だいどころでりょうりする",
+        "th": "ทำอาหารที่ห้องครัว",
+        "en": "cook in the kitchen"
+      },
+      "simpleSentence": {
+        "ja": "母は台所にいます。",
+        "kana": "はははだいどころにいます。",
+        "th": "แม่อยู่ที่ห้องครัว",
+        "en": "My mother is in the kitchen."
+      },
+      "contextSentence": {
+        "ja": "台所からいい匂いがします。",
+        "kana": "だいどころからいいにおいがします。",
+        "th": "มีกลิ่นหอมจากห้องครัว",
+        "en": "A nice smell comes from the kitchen."
+      }
+    },
+    "audioUrl": "だいどころ",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "kitchen",
+    "japaneseEquivalent": "台所",
+    "examples": [
+      {
+        "ja": "母は台所にいます。",
+        "kana": "はははだいどころにいます。",
+        "th": "แม่อยู่ที่ห้องครัว",
+        "en": "My mother is in the kitchen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "台所からいい匂いがします。",
+        "kana": "だいどころからいいにおいがします。",
+        "th": "มีกลิ่นหอมจากห้องครัว",
+        "en": "A nice smell comes from the kitchen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "台",
+      "所"
+    ]
+  },
+  {
+    "id": "n5-otearai",
+    "jlptLevel": "N5",
+    "kanji": "お手洗い",
+    "kana": "おてあらい",
+    "romaji": "otearai",
+    "meaningTh": "ห้องน้ำ / ห้องสุขา",
+    "meaningEn": "bathroom / toilet / restroom",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "facility"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "お手洗い",
+        "kana": "おてあらい",
+        "th": "ห้องน้ำ / ห้องสุขา",
+        "en": "bathroom / restroom"
+      },
+      "phrase": {
+        "ja": "お手洗いに行く",
+        "kana": "おてあらいにいく",
+        "th": "ไปห้องน้ำ",
+        "en": "go to the restroom"
+      },
+      "simpleSentence": {
+        "ja": "お手洗いはどこですか。",
+        "kana": "おてあらいはどこですか。",
+        "th": "ห้องน้ำอยู่ที่ไหนคะ/ครับ",
+        "en": "Where is the restroom?"
+      },
+      "contextSentence": {
+        "ja": "駅の中でお手洗いを探しました。",
+        "kana": "えきのなかでおてあらいをさがしました。",
+        "th": "ฉันหาห้องน้ำอยู่ภายในสถานี",
+        "en": "I looked for a restroom inside the station."
+      }
+    },
+    "audioUrl": "おてあらい",
+    "emoji": "🚽",
+    "source": "generated",
+    "wordEn": "bathroom / toilet / restroom",
+    "japaneseEquivalent": "お手洗い",
+    "examples": [
+      {
+        "ja": "お手洗いはどこですか。",
+        "kana": "おてあらいはどこですか。",
+        "th": "ห้องน้ำอยู่ที่ไหนคะ/ครับ",
+        "en": "Where is the restroom?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅の中でお手洗いを探しました。",
+        "kana": "えきのなかでおてあらいをさがしました。",
+        "th": "ฉันหาห้องน้ำอยู่ภายในสถานี",
+        "en": "I looked for a restroom inside the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手",
+      "洗"
+    ]
+  },
+  {
+    "id": "n5-okujou",
+    "jlptLevel": "N5",
+    "kanji": "屋上",
+    "kana": "おくじょう",
+    "romaji": "okujō",
+    "meaningTh": "หลังคา / พื้นบนดาว",
+    "meaningEn": "rooftop / roof",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "places",
+      "location",
+      "building"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "屋上",
+        "kana": "おくじょう",
+        "th": "หลังคา / พื้นบนดาว",
+        "en": "rooftop / roof"
+      },
+      "phrase": {
+        "ja": "屋上に出る",
+        "kana": "おくじょうにでる",
+        "th": "ขึ้นไปบนหลังคา",
+        "en": "go out to the rooftop"
+      },
+      "simpleSentence": {
+        "ja": "学校に屋上があります。",
+        "kana": "がっこうにおくじょうがあります。",
+        "th": "โรงเรียนมีพื้นบนดาว",
+        "en": "The school has a rooftop."
+      },
+      "contextSentence": {
+        "ja": "屋上が見えるのが好きです。",
+        "kana": "おくじょうがみえるのがすきです。",
+        "th": "ฉันชอบที่เห็นหลังคา",
+        "en": "I like being able to see the rooftop."
+      }
+    },
+    "audioUrl": "おくじょう",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "rooftop / roof",
+    "japaneseEquivalent": "屋上",
+    "examples": [
+      {
+        "ja": "学校に屋上があります。",
+        "kana": "がっこうにおくじょうがあります。",
+        "th": "โรงเรียนมีพื้นบนดาว",
+        "en": "The school has a rooftop.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "屋上が見えるのが好きです。",
+        "kana": "おくじょうがみえるのがすきです。",
+        "th": "ฉันชอบที่เห็นหลังคา",
+        "en": "I like being able to see the rooftop.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "屋",
+      "上"
+    ]
+  }
+]

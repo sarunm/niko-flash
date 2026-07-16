@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-fukuzatsu-3",
+    "jlptLevel": "N3",
+    "kanji": "複雑",
+    "kana": "ふくざつ",
+    "romaji": "fukuzatsu",
+    "meaningTh": "ซับซ้อน",
+    "meaningEn": "complicated / complex",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "complexity", "state"],
+    "hamburger": {
+      "word": {
+        "ja": "複雑",
+        "kana": "ふくざつ",
+        "th": "ซับซ้อน",
+        "en": "complicated / complex"
+      },
+      "phrase": {
+        "ja": "複雑な問題",
+        "kana": "ふくざつなもんだい",
+        "th": "ปัญหาที่ซับซ้อน",
+        "en": "a complicated problem"
+      },
+      "simpleSentence": {
+        "ja": "この説明書は複雑です。",
+        "kana": "このせつめいしょはふくざつです。",
+        "th": "คู่มือนี้ซับซ้อน",
+        "en": "This manual is complicated."
+      },
+      "contextSentence": {
+        "ja": "この説明書は複雑で、わかりにくいです。",
+        "kana": "このせつめいしょはふくざつで、わかりにくいです。",
+        "th": "คู่มือนี้ซับซ้อนและเข้าใจยาก",
+        "en": "This manual is complicated and hard to understand."
+      }
+    },
+    "audioUrl": "ふくざつ",
+    "emoji": "🧩",
+    "source": "generated",
+    "wordEn": "complicated / complex",
+    "japaneseEquivalent": "複雑",
+    "examples": [
+      {
+        "ja": "この説明書は複雑です。",
+        "kana": "このせつめいしょはふくざつです。",
+        "th": "คู่มือนี้ซับซ้อน",
+        "en": "This manual is complicated.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この説明書は複雑で、わかりにくいです。",
+        "kana": "このせつめいしょはふくざつで、わかりにくいです。",
+        "th": "คู่มือนี้ซับซ้อนและเข้าใจยาก",
+        "en": "This manual is complicated and hard to understand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["複", "雑"]
+  },
+  {
+    "id": "n3-kantan-3",
+    "jlptLevel": "N3",
+    "kanji": "簡単",
+    "kana": "かんたん",
+    "romaji": "kantan",
+    "meaningTh": "ง่าย / เรียบง่าย",
+    "meaningEn": "easy / simple",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "ease", "difficulty"],
+    "hamburger": {
+      "word": {
+        "ja": "簡単",
+        "kana": "かんたん",
+        "th": "ง่าย / เรียบง่าย",
+        "en": "easy / simple"
+      },
+      "phrase": {
+        "ja": "簡単な言葉",
+        "kana": "かんたんなことば",
+        "th": "คำศัพท์ง่ายๆ",
+        "en": "easy words"
+      },
+      "simpleSentence": {
+        "ja": "このテストは簡単でした。",
+        "kana": "このてすとはかんたんでした。",
+        "th": "ข้อสอบนี้ง่ายมาก",
+        "en": "This test was easy."
+      },
+      "contextSentence": {
+        "ja": "難しい言葉を簡単に説明してください。",
+        "kana": "むずかしいことばをかんたんにせつめいしてください。",
+        "th": "ช่วยอธิบายคำยากๆ ให้ง่ายๆ หน่อย",
+        "en": "Please explain the difficult words in a simple way."
+      }
+    },
+    "audioUrl": "かんたん",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "easy / simple",
+    "japaneseEquivalent": "簡単",
+    "examples": [
+      {
+        "ja": "このテストは簡単でした。",
+        "kana": "このてすとはかんたんでした。",
+        "th": "ข้อสอบนี้ง่ายมาก",
+        "en": "This test was easy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "難しい言葉を簡単に説明してください。",
+        "kana": "むずかしいことばをかんたんにせつめいしてください。",
+        "th": "ช่วยอธิบายคำยากๆ ให้ง่ายๆ หน่อย",
+        "en": "Please explain the difficult words in a simple way.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["簡", "単"]
+  },
+  {
+    "id": "n3-juuyou-3",
+    "jlptLevel": "N3",
+    "kanji": "重要",
+    "kana": "じゅうよう",
+    "romaji": "juuyou",
+    "meaningTh": "สำคัญ",
+    "meaningEn": "important / essential",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "importance", "priority"],
+    "hamburger": {
+      "word": {
+        "ja": "重要",
+        "kana": "じゅうよう",
+        "th": "สำคัญ",
+        "en": "important / essential"
+      },
+      "phrase": {
+        "ja": "重要な書類",
+        "kana": "じゅうようなしょるい",
+        "th": "เอกสารสำคัญ",
+        "en": "important documents"
+      },
+      "simpleSentence": {
+        "ja": "この書類はとても重要です。",
+        "kana": "このしょるいはとてもじゅうようです。",
+        "th": "เอกสารนี้สำคัญมาก",
+        "en": "These documents are very important."
+      },
+      "contextSentence": {
+        "ja": "健康を守ることが一番重要です。",
+        "kana": "けんこうをまもることがいちばんじゅうようです。",
+        "th": "การรักษาสุขภาพเป็นเรื่องสำคัญที่สุด",
+        "en": "Protecting your health is the most important thing."
+      }
+    },
+    "audioUrl": "じゅうよう",
+    "emoji": "⭐",
+    "source": "generated",
+    "wordEn": "important / essential",
+    "japaneseEquivalent": "重要",
+    "examples": [
+      {
+        "ja": "この書類はとても重要です。",
+        "kana": "このしょるいはとてもじゅうようです。",
+        "th": "เอกสารนี้สำคัญมาก",
+        "en": "These documents are very important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康を守ることが一番重要です。",
+        "kana": "けんこうをまもることがいちばんじゅうようです。",
+        "th": "การรักษาสุขภาพเป็นเรื่องสำคัญที่สุด",
+        "en": "Protecting your health is the most important thing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["重", "要"]
+  },
+  {
+    "id": "n3-seikaku-3",
+    "jlptLevel": "N3",
+    "kanji": "正確",
+    "kana": "せいかく",
+    "romaji": "seikaku",
+    "meaningTh": "ถูกต้อง / แม่นยำ",
+    "meaningEn": "accurate / correct / exact",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "accuracy", "precision"],
+    "hamburger": {
+      "word": {
+        "ja": "正確",
+        "kana": "せいかく",
+        "th": "ถูกต้อง / แม่นยำ",
+        "en": "accurate / correct / exact"
+      },
+      "phrase": {
+        "ja": "正確な情報",
+        "kana": "せいかくなじょうほう",
+        "th": "ข้อมูลที่ถูกต้อง",
+        "en": "accurate information"
+      },
+      "simpleSentence": {
+        "ja": "彼の説明は正確です。",
+        "kana": "かれのせつめいはせいかくです。",
+        "th": "คำอธิบายของเขาถูกต้อง",
+        "en": "His explanation is accurate."
+      },
+      "contextSentence": {
+        "ja": "正確な時間を教えてください。",
+        "kana": "せいかくなじかをおしえてください。",
+        "th": "ช่วยบอกเวลาที่แม่นยำให้หน่อย",
+        "en": "Please tell me the exact time."
+      }
+    },
+    "audioUrl": "せいかく",
+    "emoji": "🎯",
+    "source": "generated",
+    "wordEn": "accurate / correct / exact",
+    "japaneseEquivalent": "正確",
+    "examples": [
+      {
+        "ja": "彼の説明は正確です。",
+        "kana": "かれのせつめいはせいかくです。",
+        "th": "คำอธิบายของเขาถูกต้อง",
+        "en": "His explanation is accurate.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "正確な時間を教えてください。",
+        "kana": "せいかくなじかをおしえてください。",
+        "th": "ช่วยบอกเวลาที่แม่นยำให้หน่อย",
+        "en": "Please tell me the exact time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["正", "確"]
+  },
+  {
+    "id": "n3-tokubetsu-3",
+    "jlptLevel": "N3",
+    "kanji": "特別",
+    "kana": "とくべつ",
+    "romaji": "tokubetsu",
+    "meaningTh": "พิเศษ",
+    "meaningEn": "special / particular",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "special", "exceptional"],
+    "hamburger": {
+      "word": {
+        "ja": "特別",
+        "kana": "とくべつ",
+        "th": "พิเศษ",
+        "en": "special / particular"
+      },
+      "phrase": {
+        "ja": "特別な日",
+        "kana": "とくべつなひ",
+        "th": "วันพิเศษ",
+        "en": "a special day"
+      },
+      "simpleSentence": {
+        "ja": "今日は特別な日です。",
+        "kana": "きょうはとくべつなひです。",
+        "th": "วันนี้เป็นวันพิเศษ",
+        "en": "Today is a special day."
+      },
+      "contextSentence": {
+        "ja": "この場所は私にとって特別です。",
+        "kana": "このばしょはわたしにとくべつです。",
+        "th": "สถานที่นี้มีความหมายพิเศษสำหรับฉัน",
+        "en": "This place is special to me."
+      }
+    },
+    "audioUrl": "とくべつ",
+    "emoji": "✨",
+    "source": "generated",
+    "wordEn": "special / particular",
+    "japaneseEquivalent": "特別",
+    "examples": [
+      {
+        "ja": "今日は特別な日です。",
+        "kana": "きょうはとくべつなひです。",
+        "th": "วันนี้เป็นวันพิเศษ",
+        "en": "Today is a special day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この場所は私にとって特別です。",
+        "kana": "このばしょはわたしにとくべつです。",
+        "th": "สถานที่นี้มีความหมายพิเศษสำหรับฉัน",
+        "en": "This place is special to me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["特", "別"]
+  },
+  {
+    "id": "n3-jiyuu-3",
+    "jlptLevel": "N3",
+    "kanji": "自由",
+    "kana": "じゆう",
+    "romaji": "jiyuu",
+    "meaningTh": "อิสระ / อิสรภาพ",
+    "meaningEn": "free / freedom / liberty",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "freedom", "choice"],
+    "hamburger": {
+      "word": {
+        "ja": "自由",
+        "kana": "じゆう",
+        "th": "อิสระ / อิสรภาพ",
+        "en": "free / freedom / liberty"
+      },
+      "phrase": {
+        "ja": "自由な時間",
+        "kana": "じゆうなじかん",
+        "th": "เวลาว่างที่อิสระ",
+        "en": "free time"
+      },
+      "simpleSentence": {
+        "ja": "週末は自由に過ごします。",
+        "kana": "しゅうまつはじゆうにすごします。",
+        "th": "ช่วงสุดสัปดาห์ใช้เวลาอย่างอิสระ",
+        "en": "I spend my weekends freely."
+      },
+      "contextSentence": {
+        "ja": "日本では自由に意見を言うことができます。",
+        "kana": "にほんではじゆうにいけんをいうことができます。",
+        "th": "ในญี่ปุ่นสามารถแสดงความคิดเห็นได้อย่างอิสระ",
+        "en": "In Japan, you can express your opinions freely."
+      }
+    },
+    "audioUrl": "じゆう",
+    "emoji": "🕊️",
+    "source": "generated",
+    "wordEn": "free / freedom / liberty",
+    "japaneseEquivalent": "自由",
+    "examples": [
+      {
+        "ja": "週末は自由に過ごします。",
+        "kana": "しゅうまつはじゆうにすごします。",
+        "th": "ช่วงสุดสัปดาห์ใช้เวลาอย่างอิสระ",
+        "en": "I spend my weekends freely.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本では自由に意見を言うことができます。",
+        "kana": "にほんではじゆうにいけんをいうことができます。",
+        "th": "ในญี่ปุ่นสามารถแสดงความคิดเห็นได้อย่างอิสระ",
+        "en": "In Japan, you can express your opinions freely.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["自", "由"]
+  },
+  {
+    "id": "n3-anzen-3",
+    "jlptLevel": "N3",
+    "kanji": "安全",
+    "kana": "あんぜん",
+    "romaji": "anzen",
+    "meaningTh": "ปลอดภัย",
+    "meaningEn": "safe / secure",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "safety", "security"],
+    "hamburger": {
+      "word": {
+        "ja": "安全",
+        "kana": "あんぜん",
+        "th": "ปลอดภัย",
+        "en": "safe / secure"
+      },
+      "phrase": {
+        "ja": "安全な場所",
+        "kana": "あんぜんなばしょ",
+        "th": "สถานที่ปลอดภัย",
+        "en": "a safe place"
+      },
+      "simpleSentence": {
+        "ja": "この地域は安全です。",
+        "kana": "このちいきはあんぜんです。",
+        "th": "ย่านนี้ปลอดภัยดี",
+        "en": "This area is safe."
+      },
+      "contextSentence": {
+        "ja": "安全に暮らすことが大切です。",
+        "kana": "あんぜんにくらすることがたいせつです。",
+        "th": "การใช้ชีวิตอย่างปลอดภัยเป็นสิ่งสำคัญ",
+        "en": "Living safely is important."
+      }
+    },
+    "audioUrl": "あんぜん",
+    "emoji": "🛡️",
+    "source": "generated",
+    "wordEn": "safe / secure",
+    "japaneseEquivalent": "安全",
+    "examples": [
+      {
+        "ja": "この地域は安全です。",
+        "kana": "このちいきはあんぜんです。",
+        "th": "ย่านนี้ปลอดภัยดี",
+        "en": "This area is safe.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "安全に暮らすことが大切です。",
+        "kana": "あんぜんにくらすることがたいせつです。",
+        "th": "การใช้ชีวิตอย่างปลอดภัยเป็นสิ่งสำคัญ",
+        "en": "Living safely is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["安", "全"]
+  },
+  {
+    "id": "n3-kiken-3",
+    "jlptLevel": "N3",
+    "kanji": "危険",
+    "kana": "きけん",
+    "romaji": "kiken",
+    "meaningTh": "อันตราย",
+    "meaningEn": "dangerous / perilous",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "danger", "risk"],
+    "hamburger": {
+      "word": {
+        "ja": "危険",
+        "kana": "きけん",
+        "th": "อันตราย",
+        "en": "dangerous / perilous"
+      },
+      "phrase": {
+        "ja": "危険な道",
+        "kana": "きけんなみち",
+        "th": "เส้นทางที่อันตราย",
+        "en": "a dangerous road"
+      },
+      "simpleSentence": {
+        "ja": "この道は危険です。",
+        "kana": "このみちはきけんです。",
+        "th": "ถนนนี้อันตราย",
+        "en": "This road is dangerous."
+      },
+      "contextSentence": {
+        "ja": "夜道を一人で歩くのは危険です。",
+        "kana": "よみちをひとりであるくのはきけんです。",
+        "th": "การเดินตามถนนในเวลากลางคันอย่างคนเดียวนั้นอันตราย",
+        "en": "Walking alone on the streets at night is dangerous."
+      }
+    },
+    "audioUrl": "きけん",
+    "emoji": "⚠️",
+    "source": "generated",
+    "wordEn": "dangerous / perilous",
+    "japaneseEquivalent": "危険",
+    "examples": [
+      {
+        "ja": "この道は危険です。",
+        "kana": "このみちはきけんです。",
+        "th": "ถนนนี้อันตราย",
+        "en": "This road is dangerous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜道を一人で歩くのは危険です。",
+        "kana": "よみちをひとりであるくのはきけんです。",
+        "th": "การเดินตามถนนในเวลากลางคันอย่างคนเดียวนั้นอันตราย",
+        "en": "Walking alone on the streets at night is dangerous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["危", "険"]
+  },
+  {
+    "id": "n3-hitsuyou-3",
+    "jlptLevel": "N3",
+    "kanji": "必要",
+    "kana": "ひつよう",
+    "romaji": "hitsuyou",
+    "meaningTh": "จำเป็น / ต้องการ",
+    "meaningEn": "necessary / needed / essential",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "necessity", "requirement"],
+    "hamburger": {
+      "word": {
+        "ja": "必要",
+        "kana": "ひつよう",
+        "th": "จำเป็น / ต้องการ",
+        "en": "necessary / needed"
+      },
+      "phrase": {
+        "ja": "必要な書類",
+        "kana": "ひつようなしょるい",
+        "th": "เอกสารที่จำเป็น",
+        "en": "necessary documents"
+      },
+      "simpleSentence": {
+        "ja": "パスポートが必要です。",
+        "kana": "ぱすぽーとがひつようです。",
+        "th": "ต้องมีหนังสือเดินทาง",
+        "en": "A passport is necessary."
+      },
+      "contextSentence": {
+        "ja": "留学するために、多くの準備が必要です。",
+        "kana": "りゅうがくするために、おおくのじゅんびがひつようです。",
+        "th": "เพื่อไปเรียนต่อของจำเป็นต้องเตรียมตัวมากมาย",
+        "en": "Many preparations are needed to study abroad."
+      }
+    },
+    "audioUrl": "ひつよう",
+    "emoji": "📌",
+    "source": "generated",
+    "wordEn": "necessary / needed / essential",
+    "japaneseEquivalent": "必要",
+    "examples": [
+      {
+        "ja": "パスポートが必要です。",
+        "kana": "ぱすぽーとがひつようです。",
+        "th": "ต้องมีหนังสือเดินทาง",
+        "en": "A passport is necessary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "留学するために、多くの準備が必要です。",
+        "kana": "りゅうがくするために、おおくのじゅんびがひつようです。",
+        "th": "เพื่อไปเรียนต่อของจำเป็นต้องเตรียมตัวมากมาย",
+        "en": "Many preparations are needed to study abroad.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["必", "要"]
+  },
+  {
+    "id": "n3-juubun-3",
+    "jlptLevel": "N3",
+    "kanji": "十分",
+    "kana": "じゅうぶん",
+    "romaji": "juubun",
+    "meaningTh": "เพียงพอ",
+    "meaningEn": "sufficient / enough",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "sufficiency", "amount"],
+    "hamburger": {
+      "word": {
+        "ja": "十分",
+        "kana": "じゅうぶん",
+        "th": "เพียงพอ",
+        "en": "sufficient / enough"
+      },
+      "phrase": {
+        "ja": "十分な時間",
+        "kana": "じゅうぶんなじかん",
+        "th": "เวลาที่เพียงพอ",
+        "en": "enough time"
+      },
+      "simpleSentence": {
+        "ja": "時間は十分にあります。",
+        "kana": "じかんはじゅうぶんにあります。",
+        "th": "มีเวลาเพียงพอ",
+        "en": "There is enough time."
+      },
+      "contextSentence": {
+        "ja": "睡眠を十分に取ることが大切です。",
+        "kana": "すいみんをじゅうぶんにとることがたいせつです。",
+        "th": "การนอนหลับให้เพียงพอเป็นสิ่งสำคัญ",
+        "en": "It's important to get enough sleep."
+      }
+    },
+    "audioUrl": "じゅうぶん",
+    "emoji": "💯",
+    "source": "generated",
+    "wordEn": "sufficient / enough",
+    "japaneseEquivalent": "十分",
+    "examples": [
+      {
+        "ja": "時間は十分にあります。",
+        "kana": "じかんはじゅうぶんにあります。",
+        "th": "มีเวลาเพียงพอ",
+        "en": "There is enough time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "睡眠を十分に取ることが大切です。",
+        "kana": "すいみんをじゅうぶんにとることがたいせつです。",
+        "th": "การนอนหลับให้เพียงพอเป็นสิ่งสำคัญ",
+        "en": "It's important to get enough sleep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["十", "分"]
+  },
+  {
+    "id": "n3-taihen-3",
+    "jlptLevel": "N3",
+    "kanji": "大変",
+    "kana": "たいへん",
+    "romaji": "taihen",
+    "meaningTh": "แย่มาก / ยากลำบาก / รุนแรง",
+    "meaningEn": "terrible / tough / serious",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "difficulty", "hardship"],
+    "hamburger": {
+      "word": {
+        "ja": "大変",
+        "kana": "たいへん",
+        "th": "แย่มาก / ยากลำบาก",
+        "en": "terrible / tough / serious"
+      },
+      "phrase": {
+        "ja": "大変な仕事",
+        "kana": "たいへんなしごと",
+        "th": "งานที่ยากลำบาก",
+        "en": "tough work"
+      },
+      "simpleSentence": {
+        "ja": "仕事が大変です。",
+        "kana": "しごとがたいへんです。",
+        "th": "งานหนักมาก",
+        "en": "Work is tough."
+      },
+      "contextSentence": {
+        "ja": "今年の夏は大変暑かったです。",
+        "kana": "ことしのなつはたいへんあつかったです。",
+        "th": "ฤดูร้อนปีนี้ร้อนมาก",
+        "en": "This summer was very hot."
+      }
+    },
+    "audioUrl": "たいへん",
+    "emoji": "😰",
+    "source": "generated",
+    "wordEn": "terrible / tough / serious",
+    "japaneseEquivalent": "大変",
+    "examples": [
+      {
+        "ja": "仕事が大変です。",
+        "kana": "しごとがたいへんです。",
+        "th": "งานหนักมาก",
+        "en": "Work is tough.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今年の夏は大変暑かったです。",
+        "kana": "ことしのなつはたいへんあつかったです。",
+        "th": "ฤดูร้อนปีนี้ร้อนมาก",
+        "en": "This summer was very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["大", "変"]
+  },
+  {
+    "id": "n3-shinkoku-3",
+    "jlptLevel": "N3",
+    "kanji": "深刻",
+    "kana": "しんこく",
+    "romaji": "shinkoku",
+    "meaningTh": "รุนแรง / ร้ายแรง",
+    "meaningEn": "serious / grave / severe",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "seriousness", "severity"],
+    "hamburger": {
+      "word": {
+        "ja": "深刻",
+        "kana": "しんこく",
+        "th": "รุนแรง / ร้ายแรง",
+        "en": "serious / grave / severe"
+      },
+      "phrase": {
+        "ja": "深刻な問題",
+        "kana": "しんこくなもんだい",
+        "th": "ปัญหาที่รุนแรง",
+        "en": "a serious problem"
+      },
+      "simpleSentence": {
+        "ja": "環境問題は深刻です。",
+        "kana": "かんきょうもんだいはしんこくです。",
+        "th": "ปัญหาสิ่งแวดล้อมรุนแรง",
+        "en": "Environmental problems are serious."
+      },
+      "contextSentence": {
+        "ja": "経済は深刻な状況にあります。",
+        "kana": "けいざいはしんこくなじょうきょうにあります。",
+        "th": "เศรษฐกิจอยู่ในสถานการณ์ที่รุนแรง",
+        "en": "The economy is in a serious situation."
+      }
+    },
+    "audioUrl": "しんこく",
+    "emoji": "😟",
+    "source": "generated",
+    "wordEn": "serious / grave / severe",
+    "japaneseEquivalent": "深刻",
+    "examples": [
+      {
+        "ja": "環境問題は深刻です。",
+        "kana": "かんきょうもんだいはしんこくです。",
+        "th": "ปัญหาสิ่งแวดล้อมรุนแรง",
+        "en": "Environmental problems are serious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "経済は深刻な状況にあります。",
+        "kana": "けいざいはしんこくなじょうきょうにあります。",
+        "th": "เศรษฐกิจอยู่ในสถานการณ์ที่รุนแรง",
+        "en": "The economy is in a serious situation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["深", "刻"]
+  },
+  {
+    "id": "n3-meikaku-3",
+    "jlptLevel": "N3",
+    "kanji": "明確",
+    "kana": "めいかく",
+    "romaji": "meikaku",
+    "meaningTh": "ชัดเจน / แน่นอน",
+    "meaningEn": "clear / definite / explicit",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "clarity", "clearness"],
+    "hamburger": {
+      "word": {
+        "ja": "明確",
+        "kana": "めいかく",
+        "th": "ชัดเจน / แน่นอน",
+        "en": "clear / definite / explicit"
+      },
+      "phrase": {
+        "ja": "明確な答え",
+        "kana": "めいかくなこたえ",
+        "th": "คำตอบที่ชัดเจน",
+        "en": "a clear answer"
+      },
+      "simpleSentence": {
+        "ja": "彼の意見は明確です。",
+        "kana": "かれのいけんはめいかくです。",
+        "th": "ความคิดเห็นของเขาชัดเจน",
+        "en": "His opinion is clear."
+      },
+      "contextSentence": {
+        "ja": "約束の時間を明確にしておきましょう。",
+        "kana": "やくそくのじかをめいかくにしておきましょう。",
+        "th": "มากำหนดเวลานัดหมันให้ชัดเจนกันเถิด",
+        "en": "Let's make the appointment time clear."
+      }
+    },
+    "audioUrl": "めいかく",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "clear / definite / explicit",
+    "japaneseEquivalent": "明確",
+    "examples": [
+      {
+        "ja": "彼の意見は明確です。",
+        "kana": "かれのいけんはめいかくです。",
+        "th": "ความคิดเห็นของเขาชัดเจน",
+        "en": "His opinion is clear.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "約束の時間を明確にしておきましょう。",
+        "kana": "やくそくのじかをめいかくにしておきましょう。",
+        "th": "มากำหนดเวลานัดหมันให้ชัดเจนกันเถิด",
+        "en": "Let's make the appointment time clear.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["明", "確"]
+  },
+  {
+    "id": "n3-gutaiteki-3",
+    "jlptLevel": "N3",
+    "kanji": "具体的",
+    "kana": "ぐたいてき",
+    "romaji": "gutaiteki",
+    "meaningTh": "เป็นรูปธรรม / เฉพาะเจาะจง",
+    "meaningEn": "concrete / specific / tangible",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "concrete", "specific"],
+    "hamburger": {
+      "word": {
+        "ja": "具体的",
+        "kana": "ぐたいてき",
+        "th": "เป็นรูปธรรม / เฉพาะเจาะจง",
+        "en": "concrete / specific / tangible"
+      },
+      "phrase": {
+        "ja": "具体的な例",
+        "kana": "ぐたいてきなれい",
+        "th": "ตัวอย่างที่เป็นรูปธรรม",
+        "en": "a concrete example"
+      },
+      "simpleSentence": {
+        "ja": "具体的な計画を立てましょう。",
+        "kana": "ぐたいてきなけいかくをたてましょう。",
+        "th": "มาวางแผนที่เป็นรูปธรรมกันเถิด",
+        "en": "Let's make a concrete plan."
+      },
+      "contextSentence": {
+        "ja": "アイデアを具体的な行動に移しましょう。",
+        "kana": "あいだいあをぐたいてきなこうどうにうつしましょう。",
+        "th": "มาเปลี่ยนไอเดียให้เป็นการกระทำที่เป็นรูปธรรมกัน",
+        "en": "Let's turn the idea into concrete action."
+      }
+    },
+    "audioUrl": "ぐたいてき",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "concrete / specific / tangible",
+    "japaneseEquivalent": "具体的",
+    "examples": [
+      {
+        "ja": "具体的な計画を立てましょう。",
+        "kana": "ぐたいてきなけいかくをたてましょう。",
+        "th": "มาวางแผนที่เป็นรูปธรรมกันเถิด",
+        "en": "Let's make a concrete plan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "アイデアを具体的な行動に移しましょう。",
+        "kana": "あいだいあをぐたいてきなこうどうにうつしましょう。",
+        "th": "มาเปลี่ยนไอเดียให้เป็นการกระทำที่เป็นรูปธรรมกัน",
+        "en": "Let's turn the idea into concrete action.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["具", "体", "的"]
+  },
+  {
+    "id": "n3-chuushouteki-3",
+    "jlptLevel": "N3",
+    "kanji": "抽象的",
+    "kana": "ちゅうしょうてき",
+    "romaji": "chuushouteki",
+    "meaningTh": "เป็นนามธรรม",
+    "meaningEn": "abstract / conceptual",
+    "partOfSpeech": "na-adjective",
+    "category": "descriptions",
+    "tags": ["na-adjective", "abstract", "concept"],
+    "hamburger": {
+      "word": {
+        "ja": "抽象的",
+        "kana": "ちゅうしょうてき",
+        "th": "เป็นนามธรรม",
+        "en": "abstract / conceptual"
+      },
+      "phrase": {
+        "ja": "抽象的な考え",
+        "kana": "ちゅうしょうてきなかんがえ",
+        "th": "ความคิดที่เป็นนามธรรม",
+        "en": "an abstract idea"
+      },
+      "simpleSentence": {
+        "ja": "この絵は抽象的です。",
+        "kana": "このえはちゅうしょうてきです。",
+        "th": "ภาพวาดนี้เป็นนามธรรม",
+        "en": "This painting is abstract."
+      },
+      "contextSentence": {
+        "ja": "抽象的な概念は説明するのが難しいです。",
+        "kana": "ちゅうしょうてきながいねんはせつめいするのがむずかしいです。",
+        "th": "แนวคิดเชิงนามธรรมนั้นยากที่จะอธิบาย",
+        "en": "Abstract concepts are difficult to explain."
+      }
+    },
+    "audioUrl": "ちゅうしょうてき",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "abstract / conceptual",
+    "japaneseEquivalent": "抽象的",
+    "examples": [
+      {
+        "ja": "この絵は抽象的です。",
+        "kana": "このえはちゅうしょうてきです。",
+        "th": "ภาพวาดนี้เป็นนามธรรม",
+        "en": "This painting is abstract.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "抽象的な概念は説明するのが難しいです。",
+        "kana": "ちゅうしょうてきながいねんはせつめいするのがむずかしいです。",
+        "th": "แนวคิดเชิงนามธรรมนั้นยากที่จะอธิบาย",
+        "en": "Abstract concepts are difficult to explain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["抽", "象", "的"]
+  }
+]

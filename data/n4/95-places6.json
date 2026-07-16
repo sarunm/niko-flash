@@ -1,0 +1,840 @@
+[
+  {
+    "id": "n4-chuushajou",
+    "jlptLevel": "N4",
+    "kanji": "駐車場",
+    "kana": "ちゅうしゃじょう",
+    "romaji": "chuushajou",
+    "meaningTh": "ที่จอดรถ",
+    "meaningEn": "parking lot",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "facility",
+      "car",
+      "transport"
+    ],
+    "audioUrl": "ちゅうしゃじょう",
+    "emoji": "🅿️",
+    "hamburger": {
+      "word": {
+        "ja": "駐車場",
+        "kana": "ちゅうしゃじょう",
+        "th": "ที่จอดรถ",
+        "en": "parking lot"
+      },
+      "phrase": {
+        "ja": "駐車場に車を止める",
+        "kana": "ちゅうしゃじょうにくるまをとめる",
+        "th": "จอดรถที่ที่จอดรถ",
+        "en": "park the car in the parking lot"
+      },
+      "simpleSentence": {
+        "ja": "駅の近くに駐車場があります。",
+        "kana": "えきのちかくにちゅうしゃじょうがあります。",
+        "th": "มีที่จอดรถใกล้สถานี",
+        "en": "There is a parking lot near the station."
+      },
+      "contextSentence": {
+        "ja": "この駐車場は夜八時まで無料です。",
+        "kana": "このちゅうしゃじょうはよるはちじまでむりょうです。",
+        "th": "ที่จอดรถแห่งนี้ฟรีจนถึงสองทุ่ม",
+        "en": "This parking lot is free until 8 PM."
+      }
+    },
+    "source": "generated",
+    "wordEn": "parking lot",
+    "japaneseEquivalent": "駐車場",
+    "examples": [
+      {
+        "ja": "駅の近くに駐車場があります。",
+        "kana": "えきのちかくにちゅうしゃじょうがあります。",
+        "th": "มีที่จอดรถใกล้สถานี",
+        "en": "There is a parking lot near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この駐車場は夜八時まで無料です。",
+        "kana": "このちゅうしゃじょうはよるはちじまでむりょうです。",
+        "th": "ที่จอดรถแห่งนี้ฟรีจนถึงสองทุ่ม",
+        "en": "This parking lot is free until 8 PM.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "駐",
+      "車",
+      "場"
+    ]
+  },
+  {
+    "id": "n4-shoubousho",
+    "jlptLevel": "N4",
+    "kanji": "消防署",
+    "kana": "しょうぼうしょ",
+    "romaji": "shoubousho",
+    "meaningTh": "สถานีดับเพลิง",
+    "meaningEn": "fire station",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "safety",
+      "emergency"
+    ],
+    "audioUrl": "しょうぼうしょ",
+    "emoji": "🚒",
+    "hamburger": {
+      "word": {
+        "ja": "消防署",
+        "kana": "しょうぼうしょ",
+        "th": "สถานีดับเพลิง",
+        "en": "fire station"
+      },
+      "phrase": {
+        "ja": "消防署に電話する",
+        "kana": "しょうぼうしょにでんわする",
+        "th": "โทรหาสถานีดับเพลิง",
+        "en": "call the fire station"
+      },
+      "simpleSentence": {
+        "ja": "火事の時に消防署に電話します。",
+        "kana": "かじのときにしょうぼうしょにでんわします。",
+        "th": "เมื่อเกิดเพลิงไหม้ ให้โทรหาสถานีดับเพลิง",
+        "en": "Call the fire station in case of fire."
+      },
+      "contextSentence": {
+        "ja": "消防士は消防署で待機しています。",
+        "kana": "しょうぼうしはしょうぼうしょでたいきしています。",
+        "th": "นักดับเพลิงอยู่เฝ้าที่สถานีดับเพลิง",
+        "en": "The firefighters are on standby at the fire station."
+      }
+    },
+    "source": "generated",
+    "wordEn": "fire station",
+    "japaneseEquivalent": "消防署",
+    "examples": [
+      {
+        "ja": "火事の時に消防署に電話します。",
+        "kana": "かじのときにしょうぼうしょにでんわします。",
+        "th": "เมื่อเกิดเพลิงไหม้ ให้โทรหาสถานีดับเพลิง",
+        "en": "Call the fire station in case of fire.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "消防士は消防署で待機しています。",
+        "kana": "しょうぼうしはしょうぼうしょでたいきしています。",
+        "th": "นักดับเพลิงอยู่เฝ้าที่สถานีดับเพลิง",
+        "en": "The firefighters are on standby at the fire station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "消",
+      "防",
+      "署"
+    ]
+  },
+  {
+    "id": "n4-shiyakusho",
+    "jlptLevel": "N4",
+    "kanji": "市役所",
+    "kana": "しやくしょ",
+    "romaji": "shiyakusho",
+    "meaningTh": "ที่ว่าการเมือง",
+    "meaningEn": "city hall",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "government",
+      "facility"
+    ],
+    "audioUrl": "しやくしょ",
+    "emoji": "🏛️",
+    "hamburger": {
+      "word": {
+        "ja": "市役所",
+        "kana": "しやくしょ",
+        "th": "ที่ว่าการเมือง",
+        "en": "city hall"
+      },
+      "phrase": {
+        "ja": "市役所で手続きをする",
+        "kana": "しやくしょでてつづきをする",
+        "th": "ทำเรื่องที่ที่ว่าการเมือง",
+        "en": "do paperwork at city hall"
+      },
+      "simpleSentence": {
+        "ja": "新しい住所を市役所に届けました。",
+        "kana": "あたらしいじゅうしょをしやくしょにとどけました。",
+        "th": "ฉันไปแจ้งที่อยู่ใหม่ที่ที่ว่าการเมืองแล้ว",
+        "en": "I registered my new address at city hall."
+      },
+      "contextSentence": {
+        "ja": "市役所の窓口は午後五時までです。",
+        "kana": "しやくしょのまどぐちはごごごじまでです。",
+        "th": "ช่องบริการที่ที่ว่าการเมืองเปิดจนถึงห้าโมงเย็น",
+        "en": "The city hall counter is open until 5 PM."
+      }
+    },
+    "source": "generated",
+    "wordEn": "city hall",
+    "japaneseEquivalent": "市役所",
+    "examples": [
+      {
+        "ja": "新しい住所を市役所に届けました。",
+        "kana": "あたらしいじゅうしょをしやくしょにとどけました。",
+        "th": "ฉันไปแจ้งที่อยู่ใหม่ที่ที่ว่าการเมืองแล้ว",
+        "en": "I registered my new address at city hall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "市役所の窓口は午後五時までです。",
+        "kana": "しやくしょのまどぐちはごごごじまでです。",
+        "th": "ช่องบริการที่ที่ว่าการเมืองเปิดจนถึงห้าโมงเย็น",
+        "en": "The city hall counter is open until 5 PM.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "市",
+      "役",
+      "所"
+    ]
+  },
+  {
+    "id": "n4-kouminkan",
+    "jlptLevel": "N4",
+    "kanji": "公民館",
+    "kana": "こうみんかん",
+    "romaji": "kouminkan",
+    "meaningTh": "ศูนย์วัฒนธรรมชุมชน",
+    "meaningEn": "community center / public hall",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "public",
+      "community",
+      "facility"
+    ],
+    "audioUrl": "こうみんかん",
+    "emoji": "🏢",
+    "hamburger": {
+      "word": {
+        "ja": "公民館",
+        "kana": "こうみんかん",
+        "th": "ศูนย์วัฒนธรรมชุมชน",
+        "en": "community center"
+      },
+      "phrase": {
+        "ja": "公民館で教室に通う",
+        "kana": "こうみんかんできょうしつにかよう",
+        "th": "เรียนห้องที่ศูนย์วัฒนธรรมชุมชน",
+        "en": "attend a class at the community center"
+      },
+      "simpleSentence": {
+        "ja": "地域の公民館で交流会があります。",
+        "kana": "ちいきのこうみんかんでこうりゅうかいがあります。",
+        "th": "มีงานพบปะที่ศูนย์วัฒนธรรมชุมชนในพื้นที่",
+        "en": "There is a meetup at the local community center."
+      },
+      "contextSentence": {
+        "ja": "日曜日、公民館でクラブ活動をします。",
+        "kana": "にちようび、こうみんかんでくらぶかつどうをします。",
+        "th": "วันอาทิตย์ ฉันทำกิจกรรมชมรมที่ศูนย์วัฒนธรรมชุมชน",
+        "en": "On Sundays, I do club activities at the community center."
+      }
+    },
+    "source": "generated",
+    "wordEn": "community center / public hall",
+    "japaneseEquivalent": "公民館",
+    "examples": [
+      {
+        "ja": "地域の公民館で交流会があります。",
+        "kana": "ちいきのこうみんかんでこうりゅうかいがあります。",
+        "th": "มีงานพบปะที่ศูนย์วัฒนธรรมชุมชนในพื้นที่",
+        "en": "There is a meetup at the local community center.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日、公民館でクラブ活動をします。",
+        "kana": "にちようび、こうみんかんでくらぶかつどうをします。",
+        "th": "วันอาทิตย์ ฉันทำกิจกรรมชมรมที่ศูนย์วัฒนธรรมชุมชน",
+        "en": "On Sundays, I do club activities at the community center.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "公",
+      "民",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-taiikukan",
+    "jlptLevel": "N4",
+    "kanji": "体育館",
+    "kana": "たいいくかん",
+    "romaji": "taiikukan",
+    "meaningTh": "โรงยิม / สนามกีฬาในร่ม",
+    "meaningEn": "gymnasium / gym",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "school",
+      "sports",
+      "facility"
+    ],
+    "audioUrl": "たいいくかん",
+    "emoji": "🏟️",
+    "hamburger": {
+      "word": {
+        "ja": "体育館",
+        "kana": "たいいくかん",
+        "th": "โรงยิม / สนามกีฬาในร่ม",
+        "en": "gymnasium"
+      },
+      "phrase": {
+        "ja": "体育館で運動する",
+        "kana": "たいいくかんでうんどうする",
+        "th": "ออกกำลังกายที่โรงยิม",
+        "en": "exercise at the gym"
+      },
+      "simpleSentence": {
+        "ja": "雨の日は体育館で体育をします。",
+        "kana": "あめのひはたいいくかんたいいきます。",
+        "th": "วันที่ฝนตก เราเรียนพละที่โรงยิม",
+        "en": "On rainy days, we have PE in the gym."
+      },
+      "contextSentence": {
+        "ja": "学校の体育館でコンサートが開かれます。",
+        "kana": "がっこうのたいいくかんでこんさーとかかれます。",
+        "th": "มีคอนเสิร์ตที่โรงยิมของโรงเรียน",
+        "en": "A concert will be held at the school gymnasium."
+      }
+    },
+    "source": "generated",
+    "wordEn": "gymnasium / gym",
+    "japaneseEquivalent": "体育館",
+    "examples": [
+      {
+        "ja": "雨の日は体育館で体育をします。",
+        "kana": "あめのひはたいいくかんたいいきます。",
+        "th": "วันที่ฝนตก เราเรียนพละที่โรงยิม",
+        "en": "On rainy days, we have PE in the gym.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校の体育館でコンサートが開かれます。",
+        "kana": "がっこうのたいいくかんでこんさーとかかれます。",
+        "th": "มีคอนเสิร์ตที่โรงยิมของโรงเรียน",
+        "en": "A concert will be held at the school gymnasium.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "体",
+      "育",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-suizokukan",
+    "jlptLevel": "N4",
+    "kanji": "水族館",
+    "kana": "すいぞくかん",
+    "romaji": "suizokukan",
+    "meaningTh": "พิพิธภัณฑ์สัตว์น้ำ / อควาเรียม",
+    "meaningEn": "aquarium",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "leisure",
+      "animals",
+      "facility"
+    ],
+    "audioUrl": "すいぞくかん",
+    "emoji": "🐠",
+    "hamburger": {
+      "word": {
+        "ja": "水族館",
+        "kana": "すいぞくかん",
+        "th": "พิพิธภัณฑ์สัตว์น้ำ",
+        "en": "aquarium"
+      },
+      "phrase": {
+        "ja": "水族館に行く",
+        "kana": "すいぞくかんにいく",
+        "th": "ไปพิพิธภัณฑ์สัตว์น้ำ",
+        "en": "go to the aquarium"
+      },
+      "simpleSentence": {
+        "ja": "子供の頃、よく水族館に行きました。",
+        "kana": "このものころ、よくすいぞくかんにいきました。",
+        "th": "ตอนเด็ก ฉันไปพิพิธภัณฑ์สัตว์น้ำบ่อย",
+        "en": "When I was a child, I often went to the aquarium."
+      },
+      "contextSentence": {
+        "ja": "新しい水族館に巨大な水槽があります。",
+        "kana": "あたらしいすいぞくかんにきょだいなすいそうがあります。",
+        "th": "พิพิธภัณฑ์สัตว์น้ำแห่งใหม่มีตู้ปลาขนาดใหญ่",
+        "en": "The new aquarium has a giant tank."
+      }
+    },
+    "source": "generated",
+    "wordEn": "aquarium",
+    "japaneseEquivalent": "水族館",
+    "examples": [
+      {
+        "ja": "子供の頃、よく水族館に行きました。",
+        "kana": "このものころ、よくすいぞくかんにいきました。",
+        "th": "ตอนเด็ก ฉันไปพิพิธภัณฑ์สัตว์น้ำบ่อย",
+        "en": "When I was a child, I often went to the aquarium.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい水族館に巨大な水槽があります。",
+        "kana": "あたらしいすいぞくかんにきょだいなすいそうがあります。",
+        "th": "พิพิธภัณฑ์สัตว์น้ำแห่งใหม่มีตู้ปลาขนาดใหญ่",
+        "en": "The new aquarium has a giant tank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "水",
+      "族",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-yuuenchi",
+    "jlptLevel": "N4",
+    "kanji": "遊園地",
+    "kana": "ゆうえんち",
+    "romaji": "yuuenchi",
+    "meaningTh": "สวนสนุก",
+    "meaningEn": "amusement park / theme park",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "leisure",
+      "family",
+      "entertainment"
+    ],
+    "audioUrl": "ゆうえんち",
+    "emoji": "🎢",
+    "hamburger": {
+      "word": {
+        "ja": "遊園地",
+        "kana": "ゆうえんち",
+        "th": "สวนสนุก",
+        "en": "amusement park"
+      },
+      "phrase": {
+        "ja": "遊園地で遊ぶ",
+        "kana": "ゆうえんちであそぶ",
+        "th": "ไปเล่นที่สวนสนุก",
+        "en": "play at the amusement park"
+      },
+      "simpleSentence": {
+        "ja": "休みの日に遊園地に行きたいです。",
+        "kana": "やすみのひにゆうえんちにいきたいです。",
+        "th": "วันหยุดฉันอยากไปสวนสนุก",
+        "en": "On my day off, I want to go to the amusement park."
+      },
+      "contextSentence": {
+        "ja": "遊園地は十時から開きます。",
+        "kana": "ゆうえんちはじゅうじからあきます。",
+        "th": "สวนสนุกเปิดตั้งแต่สิบโมงเช้า",
+        "en": "The amusement park opens at 10 AM."
+      }
+    },
+    "source": "generated",
+    "wordEn": "amusement park / theme park",
+    "japaneseEquivalent": "遊園地",
+    "examples": [
+      {
+        "ja": "休みの日に遊園地に行きたいです。",
+        "kana": "やすみのひにゆうえんちにいきたいです。",
+        "th": "วันหยุดฉันอยากไปสวนสนุก",
+        "en": "On my day off, I want to go to the amusement park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "遊園地は十時から開きます。",
+        "kana": "ゆうえんちはじゅうじからあきます。",
+        "th": "สวนสนุกเปิดตั้งแต่สิบโมงเช้า",
+        "en": "The amusement park opens at 10 AM.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "遊",
+      "園",
+      "地"
+    ]
+  },
+  {
+    "id": "n4-kyoukai",
+    "jlptLevel": "N4",
+    "kanji": "教会",
+    "kana": "きょうかい",
+    "romaji": "kyoukai",
+    "meaningTh": "โบสถ์",
+    "meaningEn": "church",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "religion",
+      "building",
+      "cultural"
+    ],
+    "audioUrl": "きょうかい",
+    "emoji": "⛪",
+    "hamburger": {
+      "word": {
+        "ja": "教会",
+        "kana": "きょうかい",
+        "th": "โบสถ์",
+        "en": "church"
+      },
+      "phrase": {
+        "ja": "教会に行く",
+        "kana": "きょうかいにいく",
+        "th": "ไปโบสถ์",
+        "en": "go to church"
+      },
+      "simpleSentence": {
+        "ja": "近くに古い教会があります。",
+        "kana": "ちかくにふるいきょうかいがあります。",
+        "th": "มีโบสถ์เก่าอยู่ใกล้ๆ",
+        "en": "There is an old church nearby."
+      },
+      "contextSentence": {
+        "ja": "結婚式を教会で挙げます。",
+        "kana": "けっこんしきをきょうかいであげます。",
+        "th": "จัดงานแต่งงานที่โบสถ์",
+        "en": "We will hold the wedding at a church."
+      }
+    },
+    "source": "generated",
+    "wordEn": "church",
+    "japaneseEquivalent": "教会",
+    "examples": [
+      {
+        "ja": "近くに古い教会があります。",
+        "kana": "ちかくにふるいきょうかいがあります。",
+        "th": "มีโบสถ์เก่าอยู่ใกล้ๆ",
+        "en": "There is an old church nearby.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "結婚式を教会で挙げます。",
+        "kana": "けっこんしきをきょうかいであげます。",
+        "th": "จัดงานแต่งงานที่โบสถ์",
+        "en": "We will hold the wedding at a church.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-koujou",
+    "jlptLevel": "N4",
+    "kanji": "工場",
+    "kana": "こうじょう",
+    "romaji": "koujou",
+    "meaningTh": "โรงงาน",
+    "meaningEn": "factory",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "work",
+      "industry",
+      "workplace"
+    ],
+    "audioUrl": "こうじょう",
+    "emoji": "🏭",
+    "hamburger": {
+      "word": {
+        "ja": "工場",
+        "kana": "こうじょう",
+        "th": "โรงงาน",
+        "en": "factory"
+      },
+      "phrase": {
+        "ja": "工場を見学する",
+        "kana": "こうじょうをけんがくする",
+        "th": "ไปชมโรงงาน",
+        "en": "tour a factory"
+      },
+      "simpleSentence": {
+        "ja": "父は工場で働いています。",
+        "kana": "ちちはこうじょうではたらいています。",
+        "th": "พ่อทำงานที่โรงงาน",
+        "en": "My father works at a factory."
+      },
+      "contextSentence": {
+        "ja": "見学で工場の機械を見ました。",
+        "kana": "けんがくでこうじょうのきかいをみました。",
+        "th": "ฉันได้ดูเครื่องจักรในโรงงานจากไปชมมัน",
+        "en": "On the factory tour, I saw the machinery."
+      }
+    },
+    "source": "generated",
+    "wordEn": "factory",
+    "japaneseEquivalent": "工場",
+    "examples": [
+      {
+        "ja": "父は工場で働いています。",
+        "kana": "ちちはこうじょうではたらいています。",
+        "th": "พ่อทำงานที่โรงงาน",
+        "en": "My father works at a factory.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "見学で工場の機械を見ました。",
+        "kana": "けんがくでこうじょうのきかいをみました。",
+        "th": "ฉันได้ดูเครื่องจักรในโรงงานจากไปชมมัน",
+        "en": "On the factory tour, I saw the machinery.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "工",
+      "場"
+    ]
+  },
+  {
+    "id": "n4-shokubutsuen",
+    "jlptLevel": "N4",
+    "kanji": "植物園",
+    "kana": "しょくぶつえん",
+    "romaji": "shokubutsuen",
+    "meaningTh": "สวนพฤกษศาสตร์",
+    "meaningEn": "botanical garden",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "nature",
+      "leisure",
+      "facility"
+    ],
+    "audioUrl": "しょくぶつえん",
+    "emoji": "🌿",
+    "hamburger": {
+      "word": {
+        "ja": "植物園",
+        "kana": "しょくぶつえん",
+        "th": "สวนพฤกษศาสตร์",
+        "en": "botanical garden"
+      },
+      "phrase": {
+        "ja": "植物園を散歩する",
+        "kana": "しょくぶつえんをさんぽする",
+        "th": "เดินเล่นในสวนพฤกษศาสตร์",
+        "en": "take a walk in the botanical garden"
+      },
+      "simpleSentence": {
+        "ja": "植物園で珍しい植物を見ました。",
+        "kana": "しょくぶつえんめずらしいしょくぶつをみました。",
+        "th": "ฉันเห็นพืชหายากที่สวนพฤกษศาสตร์",
+        "en": "I saw rare plants at the botanical garden."
+      },
+      "contextSentence": {
+        "ja": "春は植物園に桜が咲きます。",
+        "kana": "はるはしょくぶつえんにさくらがさきます。",
+        "th": "ในฤดูใบไม้ผลิ ซากุระบานที่สวนพฤกษศาสตร์",
+        "en": "In spring, cherry blossoms bloom in the botanical garden."
+      }
+    },
+    "source": "generated",
+    "wordEn": "botanical garden",
+    "japaneseEquivalent": "植物園",
+    "examples": [
+      {
+        "ja": "植物園で珍しい植物を見ました。",
+        "kana": "しょくぶつえんめずらしいしょくぶつをみました。",
+        "th": "ฉันเห็นพืชหายากที่สวนพฤกษศาสตร์",
+        "en": "I saw rare plants at the botanical garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春は植物園に桜が咲きます。",
+        "kana": "はるはしょくぶつえんにさくらがさきます。",
+        "th": "ในฤดูใบไม้ผลิ ซากุระบานที่สวนพฤกษศาสตร์",
+        "en": "In spring, cherry blossoms bloom in the botanical garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "植",
+      "物",
+      "園"
+    ]
+  },
+  {
+    "id": "n4-bijutsukan",
+    "jlptLevel": "N4",
+    "kanji": "美術館",
+    "kana": "びじゅつかん",
+    "romaji": "bijutsukan",
+    "meaningTh": "พิพิธภัณฑ์ศิลปะ / หอศิลป์",
+    "meaningEn": "art museum",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "art",
+      "facility"
+    ],
+    "audioUrl": "びじゅつかん",
+    "emoji": "🖼️",
+    "hamburger": {
+      "word": {
+        "ja": "美術館",
+        "kana": "びじゅつかん",
+        "th": "พิพิธภัณฑ์ศิลปะ",
+        "en": "art museum"
+      },
+      "phrase": {
+        "ja": "美術館で絵を見る",
+        "kana": "びじゅつかんでえをみる",
+        "th": "ดูรูปภาพที่พิพิธภัณฑ์ศิลปะ",
+        "en": "look at paintings at the art museum"
+      },
+      "simpleSentence": {
+        "ja": "有名な画家の絵が美術館にあります。",
+        "kana": "ゆうめいながかのえがびじゅつかんにあります。",
+        "th": "ภาพวาดของจิตรกรมีชื่ออยู่ที่พิพิธภัณฑ์ศิลปะ",
+        "en": "There is a painting by a famous artist at the art museum."
+      },
+      "contextSentence": {
+        "ja": "先週、美術館で印象派の展覧会を見ました。",
+        "kana": "せんしゅう、びじゅつかんでいんしょうはのてんらんかいをみました。",
+        "th": "สัปดาห์ที่แล้ว ฉันไปดูนิทรรศการลัทธิอิมเปรสชันนิสม์ที่พิพิธภัณฑ์ศิลปะ",
+        "en": "Last week, I saw the Impressionist exhibition at the art museum."
+      }
+    },
+    "source": "generated",
+    "wordEn": "art museum",
+    "japaneseEquivalent": "美術館",
+    "examples": [
+      {
+        "ja": "有名な画家の絵が美術館にあります。",
+        "kana": "ゆうめいながかのえがびじゅつかんにあります。",
+        "th": "ภาพวาดของจิตรกรมีชื่ออยู่ที่พิพิธภัณฑ์ศิลปะ",
+        "en": "There is a painting by a famous artist at the art museum.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先週、美術館で印象派の展覧会を見ました。",
+        "kana": "せんしゅう、びじゅつかんでいんしょうはのてんらんかいをみました。",
+        "th": "สัปดาห์ที่แล้ว ฉันไปดูนิทรรศการลัทธิอิมเปรสชันนิสม์ที่พิพิธภัณฑ์ศิลปะ",
+        "en": "Last week, I saw the Impressionist exhibition at the art museum.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "美",
+      "術",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-hakubutsukan",
+    "jlptLevel": "N4",
+    "kanji": "博物館",
+    "kana": "はくぶつかん",
+    "romaji": "hakubutsukan",
+    "meaningTh": "พิพิธภัณฑ์",
+    "meaningEn": "museum",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": [
+      "culture",
+      "education",
+      "facility"
+    ],
+    "audioUrl": "はくぶつかん",
+    "emoji": "🏛️",
+    "hamburger": {
+      "word": {
+        "ja": "博物館",
+        "kana": "はくぶつかん",
+        "th": "พิพิธภัณฑ์",
+        "en": "museum"
+      },
+      "phrase": {
+        "ja": "博物館を見学する",
+        "kana": "はくぶつかんをけんがくする",
+        "th": "ไปชมพิพิธภัณฑ์",
+        "en": "tour a museum"
+      },
+      "simpleSentence": {
+        "ja": "博物館に恐竜の骨があります。",
+        "kana": "はくぶつかんにきょうりゅうのほねがあります。",
+        "th": "พิพิธภัณฑ์มีกระดูกไดโนเสาร์",
+        "en": "The museum has dinosaur bones."
+      },
+      "contextSentence": {
+        "ja": "学校の遠足で博物館に行きました。",
+        "kana": "がっこうのえんそくではくぶつかんにいきました。",
+        "th": "วันเดินทางของโรงเรียน เราไปที่พิพิธภัณฑ์",
+        "en": "On the school field trip, we went to the museum."
+      }
+    },
+    "source": "generated",
+    "wordEn": "museum",
+    "japaneseEquivalent": "博物館",
+    "examples": [
+      {
+        "ja": "博物館に恐竜の骨があります。",
+        "kana": "はくぶつかんにきょうりゅうのほねがあります。",
+        "th": "พิพิธภัณฑ์มีกระดูกไดโนเสาร์",
+        "en": "The museum has dinosaur bones.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校の遠足で博物館に行きました。",
+        "kana": "がっこうのえんそくではくぶつかんにいきました。",
+        "th": "วันเดินทางของโรงเรียน เราไปที่พิพิธภัณฑ์",
+        "en": "On the school field trip, we went to the museum.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "博",
+      "物",
+      "館"
+    ]
+  }
+]

@@ -1,0 +1,679 @@
+[
+  {
+    "id": "n5-kangaeru",
+    "jlptLevel": "N5",
+    "kanji": "考える",
+    "kana": "かんがえる",
+    "romaji": "kangaeru",
+    "meaningTh": "คิด",
+    "meaningEn": "think",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "mental",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "考える",
+        "kana": "かんがえる",
+        "th": "คิด",
+        "en": "think"
+      },
+      "phrase": {
+        "ja": "よく考える",
+        "kana": "よくかんがえる",
+        "th": "คิดให้ดี",
+        "en": "think carefully"
+      },
+      "simpleSentence": {
+        "ja": "私はよく考えます。",
+        "kana": "わたしはよくかんがえます。",
+        "th": "ฉันคิดให้ดี",
+        "en": "I think carefully."
+      },
+      "contextSentence": {
+        "ja": "いつもよく考えて答えます。",
+        "kana": "いつもよくかんがえてこたえます。",
+        "th": "ฉันมักจะคิดให้ดีก่อนตอบ",
+        "en": "I always think carefully before answering."
+      }
+    },
+    "audioUrl": "かんがえる",
+    "emoji": "💭",
+    "source": "generated",
+    "wordEn": "think",
+    "japaneseEquivalent": "考える",
+    "examples": [
+      {
+        "ja": "私はよく考えます。",
+        "kana": "わたしはよくかんがえます。",
+        "th": "ฉันคิดให้ดี",
+        "en": "I think carefully.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "いつもよく考えて答えます。",
+        "kana": "いつもよくかんがえてこたえます。",
+        "th": "ฉันมักจะคิดให้ดีก่อนตอบ",
+        "en": "I always think carefully before answering.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "考"
+    ]
+  },
+  {
+    "id": "n5-shiraberu",
+    "jlptLevel": "N5",
+    "kanji": "調べる",
+    "kana": "しらべる",
+    "romaji": "shiraberu",
+    "meaningTh": "ตรวจสอบ / ค้นหา",
+    "meaningEn": "investigate / look up",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "study",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "調べる",
+        "kana": "しらべる",
+        "th": "ตรวจสอบ / ค้นหา",
+        "en": "investigate / look up"
+      },
+      "phrase": {
+        "ja": "辞書で調べる",
+        "kana": "じしょでしらべる",
+        "th": "ค้นในพจนานุกรม",
+        "en": "look up in a dictionary"
+      },
+      "simpleSentence": {
+        "ja": "私は辞書で調べます。",
+        "kana": "わたしはじしょでしらべます。",
+        "th": "ฉันค้นในพจนานุกรม",
+        "en": "I look up in a dictionary."
+      },
+      "contextSentence": {
+        "ja": "難しい言葉を辞書で調べます。",
+        "kana": "むずかしいことばをじしょでしらべます。",
+        "th": "ฉันค้นคำที่ยากในพจนานุกรม",
+        "en": "I look up difficult words in a dictionary."
+      }
+    },
+    "audioUrl": "しらべる",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "investigate / look up",
+    "japaneseEquivalent": "調べる",
+    "examples": [
+      {
+        "ja": "私は辞書で調べます。",
+        "kana": "わたしはじしょでしらべます。",
+        "th": "ฉันค้นในพจนานุกรม",
+        "en": "I look up in a dictionary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "難しい言葉を辞書で調べます。",
+        "kana": "むずかしいことばをじしょでしらべます。",
+        "th": "ฉันค้นคำที่ยากในพจนานุกรม",
+        "en": "I look up difficult words in a dictionary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "調"
+    ]
+  },
+  {
+    "id": "n5-kotaeru",
+    "jlptLevel": "N5",
+    "kanji": "答える",
+    "kana": "こたえる",
+    "romaji": "kotaeru",
+    "meaningTh": "ตอบ",
+    "meaningEn": "answer",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "communication",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "答える",
+        "kana": "こたえる",
+        "th": "ตอบ",
+        "en": "answer"
+      },
+      "phrase": {
+        "ja": "質問に答える",
+        "kana": "しつもんにこたえる",
+        "th": "ตอบคำถาม",
+        "en": "answer a question"
+      },
+      "simpleSentence": {
+        "ja": "私は質問に答えます。",
+        "kana": "わたしはしつもんにこたえます。",
+        "th": "ฉันตอบคำถาม",
+        "en": "I answer a question."
+      },
+      "contextSentence": {
+        "ja": "先生の質問に答えます。",
+        "kana": "せんせいのしつもんにこたえます。",
+        "th": "ฉันตอบคำถามของครู",
+        "en": "I answer the teacher's questions."
+      }
+    },
+    "audioUrl": "こたえる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "answer",
+    "japaneseEquivalent": "答える",
+    "examples": [
+      {
+        "ja": "私は質問に答えます。",
+        "kana": "わたしはしつもんにこたえます。",
+        "th": "ฉันตอบคำถาม",
+        "en": "I answer a question.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生の質問に答えます。",
+        "kana": "せんせいのしつもんにこたえます。",
+        "th": "ฉันตอบคำถามของครู",
+        "en": "I answer the teacher's questions.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "答"
+    ]
+  },
+  {
+    "id": "n5-yakusoku",
+    "jlptLevel": "N5",
+    "kanji": "約束",
+    "kana": "やくそく",
+    "romaji": "yakusoku",
+    "meaningTh": "สัญญา / นัดหมาย",
+    "meaningEn": "promise / appointment",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "communication",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "約束",
+        "kana": "やくそく",
+        "th": "สัญญา / นัดหมาย",
+        "en": "promise / appointment"
+      },
+      "phrase": {
+        "ja": "約束をする",
+        "kana": "やくそくをする",
+        "th": "ให้สัญญา / นัดหมาย",
+        "en": "make a promise"
+      },
+      "simpleSentence": {
+        "ja": "私は約束をします。",
+        "kana": "わたしはやくそくをします。",
+        "th": "ฉันให้สัญญา",
+        "en": "I make a promise."
+      },
+      "contextSentence": {
+        "ja": "友達と約束をします。",
+        "kana": "ともだちとやくそくをします。",
+        "th": "ฉันนัดไว้กับเพื่อน",
+        "en": "I make plans with my friend."
+      }
+    },
+    "audioUrl": "やくそく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "promise / appointment",
+    "japaneseEquivalent": "約束",
+    "examples": [
+      {
+        "ja": "私は約束をします。",
+        "kana": "わたしはやくそくをします。",
+        "th": "ฉันให้สัญญา",
+        "en": "I make a promise.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と約束をします。",
+        "kana": "ともだちとやくそくをします。",
+        "th": "ฉันนัดไว้กับเพื่อน",
+        "en": "I make plans with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "約",
+      "束"
+    ]
+  },
+  {
+    "id": "n5-shippai",
+    "jlptLevel": "N5",
+    "kanji": "失敗",
+    "kana": "しっぱい",
+    "romaji": "shippai",
+    "meaningTh": "ความล้มเหลว / ความผิดพลาด",
+    "meaningEn": "failure / mistake",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "everyday",
+      "result"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "失敗",
+        "kana": "しっぱい",
+        "th": "ความล้มเหลว / ความผิดพลาด",
+        "en": "failure / mistake"
+      },
+      "phrase": {
+        "ja": "失敗する",
+        "kana": "しっぱいする",
+        "th": "ล้มเหลว / ผิดพลาด",
+        "en": "fail / make a mistake"
+      },
+      "simpleSentence": {
+        "ja": "私は失敗しました。",
+        "kana": "わたしはしっぱいしました。",
+        "th": "ฉันล้มเหลว",
+        "en": "I failed."
+      },
+      "contextSentence": {
+        "ja": "試験に失敗しました。",
+        "kana": "しけんにしっぱいしました。",
+        "th": "ฉันสอบตก",
+        "en": "I failed the exam."
+      }
+    },
+    "audioUrl": "しっぱい",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "failure / mistake",
+    "japaneseEquivalent": "失敗",
+    "examples": [
+      {
+        "ja": "私は失敗しました。",
+        "kana": "わたしはしっぱいしました。",
+        "th": "ฉันล้มเหลว",
+        "en": "I failed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験に失敗しました。",
+        "kana": "しけんにしっぱいしました。",
+        "th": "ฉันสอบตก",
+        "en": "I failed the exam.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "失",
+      "敗"
+    ]
+  },
+  {
+    "id": "n5-seikou",
+    "jlptLevel": "N5",
+    "kanji": "成功",
+    "kana": "せいこう",
+    "romaji": "seikou",
+    "meaningTh": "ความสำเร็จ",
+    "meaningEn": "success",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "everyday",
+      "result"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "成功",
+        "kana": "せいこう",
+        "th": "ความสำเร็จ",
+        "en": "success"
+      },
+      "phrase": {
+        "ja": "成功する",
+        "kana": "せいこうする",
+        "th": "ประสบความสำเร็จ",
+        "en": "succeed"
+      },
+      "simpleSentence": {
+        "ja": "私は成功しました。",
+        "kana": "わたしはせいこうしました。",
+        "th": "ฉันสำเร็จแล้ว",
+        "en": "I succeeded."
+      },
+      "contextSentence": {
+        "ja": "試験に成功しました。",
+        "kana": "しけんにせいこうしました。",
+        "th": "ฉันสอบผ่านแล้ว",
+        "en": "I passed the exam."
+      }
+    },
+    "audioUrl": "せいこう",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "success",
+    "japaneseEquivalent": "成功",
+    "examples": [
+      {
+        "ja": "私は成功しました。",
+        "kana": "わたしはせいこうしました。",
+        "th": "ฉันสำเร็จแล้ว",
+        "en": "I succeeded.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験に成功しました。",
+        "kana": "しけんにせいこうしました。",
+        "th": "ฉันสอบผ่านแล้ว",
+        "en": "I passed the exam.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "成",
+      "功"
+    ]
+  },
+  {
+    "id": "n5-junbi",
+    "jlptLevel": "N5",
+    "kanji": "準備",
+    "kana": "じゅんび",
+    "romaji": "junbi",
+    "meaningTh": "การเตรียม / เตรียมตัว",
+    "meaningEn": "preparation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "everyday",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "準備",
+        "kana": "じゅんび",
+        "th": "การเตรียม / เตรียมตัว",
+        "en": "preparation"
+      },
+      "phrase": {
+        "ja": "準備をする",
+        "kana": "じゅんびをする",
+        "th": "เตรียมตัว",
+        "en": "prepare"
+      },
+      "simpleSentence": {
+        "ja": "私は準備をします。",
+        "kana": "わたしはじゅんびをします。",
+        "th": "ฉันเตรียมตัว",
+        "en": "I prepare."
+      },
+      "contextSentence": {
+        "ja": "旅行の準備をします。",
+        "kana": "りょこうのじゅんびをします。",
+        "th": "ฉันเตรียมตัวสำหรับการเดินทาง",
+        "en": "I prepare for the trip."
+      }
+    },
+    "audioUrl": "じゅんび",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "preparation",
+    "japaneseEquivalent": "準備",
+    "examples": [
+      {
+        "ja": "私は準備をします。",
+        "kana": "わたしはじゅんびをします。",
+        "th": "ฉันเตรียมตัว",
+        "en": "I prepare.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅行の準備をします。",
+        "kana": "りょこうのじゅんびをします。",
+        "th": "ฉันเตรียมตัวสำหรับการเดินทาง",
+        "en": "I prepare for the trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "準",
+      "備"
+    ]
+  },
+  {
+    "id": "n5-chuumon",
+    "jlptLevel": "N5",
+    "kanji": "注文",
+    "kana": "ちゅうもん",
+    "romaji": "chuumon",
+    "meaningTh": "สั่ง (อาหาร) / สั่งซื้อ",
+    "meaningEn": "order (food) / place an order",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "注文",
+        "kana": "ちゅうもん",
+        "th": "สั่ง (อาหาร) / สั่งซื้อ",
+        "en": "order (food) / place an order"
+      },
+      "phrase": {
+        "ja": "注文する",
+        "kana": "ちゅうもんする",
+        "th": "สั่งอาหาร",
+        "en": "order food"
+      },
+      "simpleSentence": {
+        "ja": "私はピザを注文します。",
+        "kana": "わたしはぴざをちゅうもんします。",
+        "th": "ฉันสั่งพิซซ่า",
+        "en": "I order a pizza."
+      },
+      "contextSentence": {
+        "ja": "レストランで注文をします。",
+        "kana": "れすとらんでちゅうもんをします。",
+        "th": "ฉันสั่งอาหารที่ร้านอาหาร",
+        "en": "I order at a restaurant."
+      }
+    },
+    "audioUrl": "ちゅうもん",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "order (food) / place an order",
+    "japaneseEquivalent": "注文",
+    "examples": [
+      {
+        "ja": "私はピザを注文します。",
+        "kana": "わたしはぴざをちゅうもんします。",
+        "th": "ฉันสั่งพิซซ่า",
+        "en": "I order a pizza.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランで注文をします。",
+        "kana": "れすとらんでちゅうもんをします。",
+        "th": "ฉันสั่งอาหารที่ร้านอาหาร",
+        "en": "I order at a restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "注",
+      "文"
+    ]
+  },
+  {
+    "id": "n5-souji",
+    "jlptLevel": "N5",
+    "kanji": "掃除",
+    "kana": "そうじ",
+    "romaji": "souji",
+    "meaningTh": "ทำความสะอาด / การทำความสะอาด",
+    "meaningEn": "cleaning",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "housework",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "掃除",
+        "kana": "そうじ",
+        "th": "ทำความสะอาด",
+        "en": "cleaning"
+      },
+      "phrase": {
+        "ja": "掃除をする",
+        "kana": "そうじをする",
+        "th": "ทำความสะอาด",
+        "en": "clean"
+      },
+      "simpleSentence": {
+        "ja": "私は部屋の掃除をします。",
+        "kana": "わたしはへやのそうじをします。",
+        "th": "ฉันทำความสะอาดห้อง",
+        "en": "I clean my room."
+      },
+      "contextSentence": {
+        "ja": "毎日、部屋の掃除をします。",
+        "kana": "まいにち、へやのそうじをします。",
+        "th": "ทุกวันฉันทำความสะอาดห้อง",
+        "en": "Every day, I clean my room."
+      }
+    },
+    "audioUrl": "そうじ",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "cleaning",
+    "japaneseEquivalent": "掃除",
+    "examples": [
+      {
+        "ja": "私は部屋の掃除をします。",
+        "kana": "わたしはへやのそうじをします。",
+        "th": "ฉันทำความสะอาดห้อง",
+        "en": "I clean my room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、部屋の掃除をします。",
+        "kana": "まいにち、へやのそうじをします。",
+        "th": "ทุกวันฉันทำความสะอาดห้อง",
+        "en": "Every day, I clean my room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "掃",
+      "除"
+    ]
+  },
+  {
+    "id": "n5-sentaku",
+    "jlptLevel": "N5",
+    "kanji": "洗濯",
+    "kana": "せんたく",
+    "romaji": "sentaku",
+    "meaningTh": "ซักผ้า / การซักผ้า",
+    "meaningEn": "laundry / washing",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "verbs",
+    "tags": [
+      "housework",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "洗濯",
+        "kana": "せんたく",
+        "th": "ซักผ้า",
+        "en": "laundry"
+      },
+      "phrase": {
+        "ja": "洗濯をする",
+        "kana": "せんたくをする",
+        "th": "ซักผ้า",
+        "en": "do laundry"
+      },
+      "simpleSentence": {
+        "ja": "私は洗濯をします。",
+        "kana": "わたしはせんたくをします。",
+        "th": "ฉันซักผ้า",
+        "en": "I do laundry."
+      },
+      "contextSentence": {
+        "ja": "毎日、洗濯をします。",
+        "kana": "まいにち、せんたくをします。",
+        "th": "ทุกวันฉันซักผ้า",
+        "en": "Every day, I do laundry."
+      }
+    },
+    "audioUrl": "せんたく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "laundry / washing",
+    "japaneseEquivalent": "洗濯",
+    "examples": [
+      {
+        "ja": "私は洗濯をします。",
+        "kana": "わたしはせんたくをします。",
+        "th": "ฉันซักผ้า",
+        "en": "I do laundry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、洗濯をします。",
+        "kana": "まいにち、せんたくをします。",
+        "th": "ทุกวันฉันซักผ้า",
+        "en": "Every day, I do laundry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "洗",
+      "濯"
+    ]
+  }
+]

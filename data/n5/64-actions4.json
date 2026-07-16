@@ -1,0 +1,811 @@
+[
+  {
+    "id": "n5-ayamaru",
+    "jlptLevel": "N5",
+    "kanji": "謝る",
+    "kana": "あやまる",
+    "romaji": "ayamaru",
+    "meaningTh": "ขอโทษ",
+    "meaningEn": "apologize",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "apology",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "謝る",
+        "kana": "あやまる",
+        "th": "ขอโทษ",
+        "en": "apologize"
+      },
+      "phrase": {
+        "ja": "先生に謝る",
+        "kana": "せんせいにあやまる",
+        "th": "ขอโทษครู",
+        "en": "apologize to the teacher"
+      },
+      "simpleSentence": {
+        "ja": "私は友達に謝りました。",
+        "kana": "わたしはともだちにあやまりました。",
+        "th": "ฉันขอโทษเพื่อน",
+        "en": "I apologized to my friend."
+      },
+      "contextSentence": {
+        "ja": "私は学校で友達に謝りました。",
+        "kana": "わたしはがっこうでともだちにあやまりました。",
+        "th": "ฉันขอโทษเพื่อนที่โรงเรียน",
+        "en": "I apologized to my friend at school."
+      }
+    },
+    "audioUrl": "あやまる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "apologize",
+    "japaneseEquivalent": "謝る",
+    "examples": [
+      {
+        "ja": "私は友達に謝りました。",
+        "kana": "わたしはともだちにあやまりました。",
+        "th": "ฉันขอโทษเพื่อน",
+        "en": "I apologized to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私は学校で友達に謝りました。",
+        "kana": "わたしはがっこうでともだちにあやまりました。",
+        "th": "ฉันขอโทษเพื่อนที่โรงเรียน",
+        "en": "I apologized to my friend at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "謝"
+    ]
+  },
+  {
+    "id": "n5-tasukeau",
+    "jlptLevel": "N5",
+    "kanji": "助合う",
+    "kana": "たすけあう",
+    "romaji": "tasukeau",
+    "meaningTh": "ช่วยเหลือกัน",
+    "meaningEn": "help each other",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "cooperation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "助合う",
+        "kana": "たすけあう",
+        "th": "ช่วยเหลือกัน",
+        "en": "help each other"
+      },
+      "phrase": {
+        "ja": "助け合いましょう",
+        "kana": "たすけあいましょう",
+        "th": "ช่วยเหลือกันเถอะ",
+        "en": "let's help each other"
+      },
+      "simpleSentence": {
+        "ja": "私たちはいつも助け合います。",
+        "kana": "わたしたちはいつもたすけあいます。",
+        "th": "พวกเราช่วยเหลือกันเสมอ",
+        "en": "We always help each other."
+      },
+      "contextSentence": {
+        "ja": "困った時はお互いに助け合いましょう。",
+        "kana": "こまったときはおたがいにたすけあいましょう。",
+        "th": "เวลาลำบากให้ช่วยเหลือกันเถอะ",
+        "en": "When in trouble, let's help each other."
+      }
+    },
+    "audioUrl": "たすけあう",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "help each other",
+    "japaneseEquivalent": "助合う",
+    "examples": [
+      {
+        "ja": "私たちはいつも助け合います。",
+        "kana": "わたしたちはいつもたすけあいます。",
+        "th": "พวกเราช่วยเหลือกันเสมอ",
+        "en": "We always help each other.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "困った時はお互いに助け合いましょう。",
+        "kana": "こまったときはおたがいにたすけあいましょう。",
+        "th": "เวลาลำบากให้ช่วยเหลือกันเถอะ",
+        "en": "When in trouble, let's help each other.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "助",
+      "合"
+    ]
+  },
+  {
+    "id": "n5-sasou",
+    "jlptLevel": "N5",
+    "kanji": "誘う",
+    "kana": "さそう",
+    "romaji": "sasou",
+    "meaningTh": "เชิญ",
+    "meaningEn": "invite",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "invitation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "誘う",
+        "kana": "さそう",
+        "th": "เชิญ",
+        "en": "invite"
+      },
+      "phrase": {
+        "ja": "友達を誘う",
+        "kana": "ともだちをさそう",
+        "th": "เชิญเพื่อน",
+        "en": "invite a friend"
+      },
+      "simpleSentence": {
+        "ja": "私は友達を映画に誘いました。",
+        "kana": "わたしはともだちをえいがにさそいました。",
+        "th": "ฉันเชิญเพื่อนไปดูหนัง",
+        "en": "I invited my friend to the movies."
+      },
+      "contextSentence": {
+        "ja": "日曜日、友達を家に誘いました。",
+        "kana": "にちようび、ともだちをいえにさそいました。",
+        "th": "วันอาทิตย์ฉันเชิญเพื่อนมาบ้าน",
+        "en": "On Sunday, I invited my friend to my house."
+      }
+    },
+    "audioUrl": "さそう",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "invite",
+    "japaneseEquivalent": "誘う",
+    "examples": [
+      {
+        "ja": "私は友達を映画に誘いました。",
+        "kana": "わたしはともだちをえいがにさそいました。",
+        "th": "ฉันเชิญเพื่อนไปดูหนัง",
+        "en": "I invited my friend to the movies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日、友達を家に誘いました。",
+        "kana": "にちようび、ともだちをいえにさそいました。",
+        "th": "วันอาทิตย์ฉันเชิญเพื่อนมาบ้าน",
+        "en": "On Sunday, I invited my friend to my house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "誘"
+    ]
+  },
+  {
+    "id": "n5-kaeru-3",
+    "jlptLevel": "N5",
+    "kanji": "変える",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "เปลี่ยน (กิริยาสกรรม)",
+    "meaningEn": "change (transitive)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "change",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "変える",
+        "kana": "かえる",
+        "th": "เปลี่ยน",
+        "en": "change (something)"
+      },
+      "phrase": {
+        "ja": "色を変える",
+        "kana": "いろをかえる",
+        "th": "เปลี่ยนสี",
+        "en": "change the color"
+      },
+      "simpleSentence": {
+        "ja": "私は服の色を変えました。",
+        "kana": "わたしはふくのいろをかえました。",
+        "th": "ฉันเปลี่ยนสีเสื้อผ้าแล้ว",
+        "en": "I changed the color of the clothes."
+      },
+      "contextSentence": {
+        "ja": "この部屋の壁の色を変えましょう。",
+        "kana": "このへやのかべのいろをかえましょう。",
+        "th": "มาเปลี่ยนสีผนังห้องนี้กันเถอะ",
+        "en": "Let's change the color of the walls in this room."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "change (transitive)",
+    "japaneseEquivalent": "変える",
+    "examples": [
+      {
+        "ja": "私は服の色を変えました。",
+        "kana": "わたしはふくのいろをかえました。",
+        "th": "ฉันเปลี่ยนสีเสื้อผ้าแล้ว",
+        "en": "I changed the color of the clothes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この部屋の壁の色を変えましょう。",
+        "kana": "このへやのかべのいろをかえましょう。",
+        "th": "มาเปลี่ยนสีผนังห้องนี้กันเถอะ",
+        "en": "Let's change the color of the walls in this room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "変"
+    ]
+  },
+  {
+    "id": "n5-shippasuru",
+    "jlptLevel": "N5",
+    "kanji": "失敗する",
+    "kana": "しっぱいする",
+    "romaji": "shippaisuru",
+    "meaningTh": "ทำพลาด / ล้มเหลว",
+    "meaningEn": "fail / make a mistake",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "result",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "失敗する",
+        "kana": "しっぱいする",
+        "th": "ทำพลาด / ล้มเหลว",
+        "en": "fail / make a mistake"
+      },
+      "phrase": {
+        "ja": "テストで失敗する",
+        "kana": "テストでしっぱいする",
+        "th": "สอบตก",
+        "en": "fail a test"
+      },
+      "simpleSentence": {
+        "ja": "私はテストで失敗しました。",
+        "kana": "わたしはテストでしっぱいしました。",
+        "th": "ฉันสอบตก",
+        "en": "I failed the test."
+      },
+      "contextSentence": {
+        "ja": "日本語の試験で失敗しました。",
+        "kana": "にほんごのしけんでしっぱいしました。",
+        "th": "ฉันสอบภาษาญี่ปุ่นตก",
+        "en": "I failed the Japanese exam."
+      }
+    },
+    "audioUrl": "しっぱいする",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "fail / make a mistake",
+    "japaneseEquivalent": "失敗する",
+    "examples": [
+      {
+        "ja": "私はテストで失敗しました。",
+        "kana": "わたしはテストでしっぱいしました。",
+        "th": "ฉันสอบตก",
+        "en": "I failed the test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語の試験で失敗しました。",
+        "kana": "にほんごのしけんでしっぱいしました。",
+        "th": "ฉันสอบภาษาญี่ปุ่นตก",
+        "en": "I failed the Japanese exam.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "失",
+      "敗"
+    ]
+  },
+  {
+    "id": "n5-junbisuru",
+    "jlptLevel": "N5",
+    "kanji": "準備する",
+    "kana": "じゅんびする",
+    "romaji": "junbisuru",
+    "meaningTh": "เตรียม / เตรียมตัว",
+    "meaningEn": "prepare",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "preparation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "準備する",
+        "kana": "じゅんびする",
+        "th": "เตรียม / เตรียมตัว",
+        "en": "prepare"
+      },
+      "phrase": {
+        "ja": "旅行の準備をする",
+        "kana": "りょこうのじゅんびをする",
+        "th": "เตรียมตัวเดินทาง",
+        "en": "prepare for a trip"
+      },
+      "simpleSentence": {
+        "ja": "私は旅行の準備をしました。",
+        "kana": "わたしはりょこうのじゅんびをしました。",
+        "th": "ฉันเตรียมตัวเดินทางแล้ว",
+        "en": "I prepared for the trip."
+      },
+      "contextSentence": {
+        "ja": "明日の旅行の準備をしました。",
+        "kana": "あしたのりょこうのじゅんびをしました。",
+        "th": "ฉันเตรียมการเดินทางของพรุ่งนี้แล้ว",
+        "en": "I prepared for tomorrow's trip."
+      }
+    },
+    "audioUrl": "じゅんびする",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "prepare",
+    "japaneseEquivalent": "準備する",
+    "examples": [
+      {
+        "ja": "私は旅行の準備をしました。",
+        "kana": "わたしはりょこうのじゅんびをしました。",
+        "th": "ฉันเตรียมตัวเดินทางแล้ว",
+        "en": "I prepared for the trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日の旅行の準備をしました。",
+        "kana": "あしたのりょこうのじゅんびをしました。",
+        "th": "ฉันเตรียมการเดินทางของพรุ่งนี้แล้ว",
+        "en": "I prepared for tomorrow's trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "準",
+      "備"
+    ]
+  },
+  {
+    "id": "n5-kakunin",
+    "jlptLevel": "N5",
+    "kanji": "確認する",
+    "kana": "かくにんする",
+    "romaji": "kakuninsuru",
+    "meaningTh": "ยืนยัน / ตรวจสอบ",
+    "meaningEn": "confirm",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "確認する",
+        "kana": "かくにんする",
+        "th": "ยืนยัน / ตรวจสอบ",
+        "en": "confirm"
+      },
+      "phrase": {
+        "ja": "時間を確認する",
+        "kana": "じかんをかくにんする",
+        "th": "ตรวจสอบเวลา",
+        "en": "confirm the time"
+      },
+      "simpleSentence": {
+        "ja": "私は時間を確認しました。",
+        "kana": "わたしはじかんをかくにんしました。",
+        "th": "ฉันตรวจสอบเวลาแล้ว",
+        "en": "I confirmed the time."
+      },
+      "contextSentence": {
+        "ja": "試験の日を確認しました。",
+        "kana": "しけんのひをかくにんしました。",
+        "th": "ฉันตรวจสอบวันสอบแล้ว",
+        "en": "I confirmed the exam date."
+      }
+    },
+    "audioUrl": "かくにんする",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "confirm",
+    "japaneseEquivalent": "確認する",
+    "examples": [
+      {
+        "ja": "私は時間を確認しました。",
+        "kana": "わたしはじかんをかくにんしました。",
+        "th": "ฉันตรวจสอบเวลาแล้ว",
+        "en": "I confirmed the time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験の日を確認しました。",
+        "kana": "しけんのひをかくにんしました。",
+        "th": "ฉันตรวจสอบวันสอบแล้ว",
+        "en": "I confirmed the exam date.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "確",
+      "認"
+    ]
+  },
+  {
+    "id": "n5-shiyou",
+    "jlptLevel": "N5",
+    "kanji": "使用する",
+    "kana": "しようする",
+    "romaji": "shiyou suru",
+    "meaningTh": "ใช้ (ทางการ)",
+    "meaningEn": "use (formal)",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "formal"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "使用する",
+        "kana": "しようする",
+        "th": "ใช้ (ทางการ)",
+        "en": "use (formal)"
+      },
+      "phrase": {
+        "ja": "日本語を使用する",
+        "kana": "にほんごをしようする",
+        "th": "ใช้ภาษาญี่ปุ่น",
+        "en": "use Japanese"
+      },
+      "simpleSentence": {
+        "ja": "学校では日本語を使用します。",
+        "kana": "がっこうではにほんごをしようします。",
+        "th": "ใช้ภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I use Japanese at school."
+      },
+      "contextSentence": {
+        "ja": "日本では日本語を使用します。",
+        "kana": "にほんではにほんごをしようします。",
+        "th": "ที่ญี่ปุ่นใช้ภาษาญี่ปุ่นกัน",
+        "en": "In Japan, Japanese is used."
+      }
+    },
+    "audioUrl": "しようする",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "use (formal)",
+    "japaneseEquivalent": "使用する",
+    "examples": [
+      {
+        "ja": "学校では日本語を使用します。",
+        "kana": "がっこうではにほんごをしようします。",
+        "th": "ใช้ภาษาญี่ปุ่นที่โรงเรียน",
+        "en": "I use Japanese at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本では日本語を使用します。",
+        "kana": "にほんではにほんごをしようします。",
+        "th": "ที่ญี่ปุ่นใช้ภาษาญี่ปุ่นกัน",
+        "en": "In Japan, Japanese is used.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "使",
+      "用"
+    ]
+  },
+  {
+    "id": "n5-kubaru",
+    "jlptLevel": "N5",
+    "kanji": "配る",
+    "kana": "くばる",
+    "romaji": "kubaru",
+    "meaningTh": "แจก / แจกจ่าย",
+    "meaningEn": "distribute / hand out",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "配る",
+        "kana": "くばる",
+        "th": "แจก / แจกจ่าย",
+        "en": "distribute / hand out"
+      },
+      "phrase": {
+        "ja": "チラシを配る",
+        "kana": "ちらしをくばる",
+        "th": "แจกใบปลิว",
+        "en": "hand out flyers"
+      },
+      "simpleSentence": {
+        "ja": "私は駅でチラシを配りました。",
+        "kana": "わたしはえきでちらしをくばりました。",
+        "th": "ฉันแจกใบปลิวที่สถานี",
+        "en": "I handed out flyers at the station."
+      },
+      "contextSentence": {
+        "ja": "店の人はたくさんの人にチラシを配っています。",
+        "kana": "みせのひとはたくさんのひとにちらしをくばっています。",
+        "th": "พนักงานร้านกำลังแจกใบปลิวให้คนจำนวนมาก",
+        "en": "The store clerk is handing out flyers to many people."
+      }
+    },
+    "audioUrl": "くばる",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "distribute / hand out",
+    "japaneseEquivalent": "配る",
+    "examples": [
+      {
+        "ja": "私は駅でチラシを配りました。",
+        "kana": "わたしはえきでちらしをくばりました。",
+        "th": "ฉันแจกใบปลิวที่สถานี",
+        "en": "I handed out flyers at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "店の人はたくさんの人にチラシを配っています。",
+        "kana": "みせのひとはたくさんのひとにちらしをくばっています。",
+        "th": "พนักงานร้านกำลังแจกใบปลิวให้คนจำนวนมาก",
+        "en": "The store clerk is handing out flyers to many people.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "配"
+    ]
+  },
+  {
+    "id": "n5-oyobu",
+    "jlptLevel": "N5",
+    "kanji": "及ぶ",
+    "kana": "およぶ",
+    "romaji": "oyobu",
+    "meaningTh": "ไปถึง / ลุกลามไปถึง",
+    "meaningEn": "reach / extend to",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "reach",
+      "extension"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "及ぶ",
+        "kana": "およぶ",
+        "th": "ไปถึง / ลุกลามถึง",
+        "en": "reach / extend to"
+      },
+      "phrase": {
+        "ja": "海に及ぶ",
+        "kana": "うみにおよぶ",
+        "th": "ไปถึงทะเล",
+        "en": "reach the sea"
+      },
+      "simpleSentence": {
+        "ja": "この川はとても長くて、海まで及びます。",
+        "kana": "このかわはとてもながくて、うみまでおよびます。",
+        "th": "แม่น้ำนี้ยาวมากและไปถึงทะเล",
+        "en": "This river is very long and reaches the sea."
+      },
+      "contextSentence": {
+        "ja": "波の音が遠くまで及びます。",
+        "kana": "なみのおとがとおくまでおよびます。",
+        "th": "เสียงคลื่นดังไปไกล",
+        "en": "The sound of the waves reaches far away."
+      }
+    },
+    "audioUrl": "およぶ",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "reach / extend to",
+    "japaneseEquivalent": "及ぶ",
+    "examples": [
+      {
+        "ja": "この川はとても長くて、海まで及びます。",
+        "kana": "このかわはとてもながくて、うみまでおよびます。",
+        "th": "แม่น้ำนี้ยาวมากและไปถึงทะเล",
+        "en": "This river is very long and reaches the sea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "波の音が遠くまで及びます。",
+        "kana": "なみのおとがとおくまでおよびます。",
+        "th": "เสียงคลื่นดังไปไกล",
+        "en": "The sound of the waves reaches far away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "及"
+    ]
+  },
+  {
+    "id": "n5-todokeru-2",
+    "jlptLevel": "N5",
+    "kanji": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "meaningTh": "ส่งถึง / ส่งมอบ",
+    "meaningEn": "deliver / hand over",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "delivery",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届ける",
+        "kana": "とどける",
+        "th": "ส่งถึง / ส่งมอบ",
+        "en": "deliver"
+      },
+      "phrase": {
+        "ja": "荷物を届ける",
+        "kana": "にもつをとどける",
+        "th": "ส่งมอบพัสดุ",
+        "en": "deliver a package"
+      },
+      "simpleSentence": {
+        "ja": "私は荷物を家に届けました。",
+        "kana": "わたしはにもつをいえにとどけました。",
+        "th": "ฉันส่งของถึงบ้าน",
+        "en": "I delivered a package to the house."
+      },
+      "contextSentence": {
+        "ja": "友達が家に荷物を届けてくれました。",
+        "kana": "ともだちがいえににもつをとどけてくれました。",
+        "th": "เพื่อนส่งของมาถึงบ้านให้",
+        "en": "My friend delivered a package to my house for me."
+      }
+    },
+    "audioUrl": "とどける",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "deliver / hand over",
+    "japaneseEquivalent": "届ける",
+    "examples": [
+      {
+        "ja": "私は荷物を家に届けました。",
+        "kana": "わたしはにもつをいえにとどけました。",
+        "th": "ฉันส่งของถึงบ้าน",
+        "en": "I delivered a package to the house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が家に荷物を届けてくれました。",
+        "kana": "ともだちがいえににもつをとどけてくれました。",
+        "th": "เพื่อนส่งของมาถึงบ้านให้",
+        "en": "My friend delivered a package to my house for me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n5-fueru",
+    "jlptLevel": "N5",
+    "kanji": "増える",
+    "kana": "ふえる",
+    "romaji": "fueru",
+    "meaningTh": "เพิ่มขึ้น",
+    "meaningEn": "increase (intransitive)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "change",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "増える",
+        "kana": "ふえる",
+        "th": "เพิ่มขึ้น",
+        "en": "increase"
+      },
+      "phrase": {
+        "ja": "友達が増える",
+        "kana": "ともだちがふえる",
+        "th": "มีเพื่อนเพิ่มขึ้น",
+        "en": "friends increase"
+      },
+      "simpleSentence": {
+        "ja": "友達が増えました。",
+        "kana": "ともだちがふえました。",
+        "th": "มีเพื่อนเพิ่มขึ้น",
+        "en": "I gained more friends."
+      },
+      "contextSentence": {
+        "ja": "日本に来てから、友達がたくさん増えました。",
+        "kana": "にほんにきてから、ともだちがたくさんふえました。",
+        "th": "ตั้งแต่มาถึงญี่ปุ่น มีเพื่อนเพิ่มขึ้นเยอะเลย",
+        "en": "Since coming to Japan, I have gained many friends."
+      }
+    },
+    "audioUrl": "ふえる",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "increase (intransitive)",
+    "japaneseEquivalent": "増える",
+    "examples": [
+      {
+        "ja": "友達が増えました。",
+        "kana": "ともだちがふえました。",
+        "th": "มีเพื่อนเพิ่มขึ้น",
+        "en": "I gained more friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本に来てから、友達がたくさん増えました。",
+        "kana": "にほんにきてから、ともだちがたくさんふえました。",
+        "th": "ตั้งแต่มาถึงญี่ปุ่น มีเพื่อนเพิ่มขึ้นเยอะเลย",
+        "en": "Since coming to Japan, I have gained many friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "増"
+    ]
+  }
+]

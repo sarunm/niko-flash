@@ -1,0 +1,678 @@
+[
+  {
+    "id": "n5-denwa",
+    "jlptLevel": "N5",
+    "kanji": "電話",
+    "kana": "でんわ",
+    "romaji": "denwa",
+    "meaningTh": "โทรศัพท์ / การโทร",
+    "meaningEn": "telephone / phone call",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電話",
+        "kana": "でんわ",
+        "th": "โทรศัพท์",
+        "en": "telephone"
+      },
+      "phrase": {
+        "ja": "電話をかける",
+        "kana": "でんわをかける",
+        "th": "โทรศัพท์ / โทร",
+        "en": "make a phone call"
+      },
+      "simpleSentence": {
+        "ja": "私は友達に電話をかけます。",
+        "kana": "わたしはともだちにでんわをかけます。",
+        "th": "ฉันโทรหาเพื่อน",
+        "en": "I call my friend."
+      },
+      "contextSentence": {
+        "ja": "毎晩、母に電話をかけます。",
+        "kana": "まいばん、ははにでんわをかけます。",
+        "th": "ทุกคืนฉันโทรหาแม่",
+        "en": "Every evening, I call my mother."
+      }
+    },
+    "audioUrl": "でんわ",
+    "emoji": "📞",
+    "source": "generated",
+    "wordEn": "telephone / phone call",
+    "japaneseEquivalent": "電話",
+    "examples": [
+      {
+        "ja": "私は友達に電話をかけます。",
+        "kana": "わたしはともだちにでんわをかけます。",
+        "th": "ฉันโทรหาเพื่อน",
+        "en": "I call my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、母に電話をかけます。",
+        "kana": "まいばん、ははにでんわをかけます。",
+        "th": "ทุกคืนฉันโทรหาแม่",
+        "en": "Every evening, I call my mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "話"
+    ]
+  },
+  {
+    "id": "n5-densha",
+    "jlptLevel": "N5",
+    "kanji": "電車",
+    "kana": "でんしゃ",
+    "romaji": "densha",
+    "meaningTh": "รถไฟ",
+    "meaningEn": "train",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電車",
+        "kana": "でんしゃ",
+        "th": "รถไฟ",
+        "en": "train"
+      },
+      "phrase": {
+        "ja": "電車に乗る",
+        "kana": "でんしゃにのる",
+        "th": "ขึ้นรถไฟ",
+        "en": "ride a train"
+      },
+      "simpleSentence": {
+        "ja": "私は電車で学校に行きます。",
+        "kana": "わたしはでんしゃでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยรถไฟ",
+        "en": "I go to school by train."
+      },
+      "contextSentence": {
+        "ja": "朝、電車で会社に行きます。",
+        "kana": "あさ、でんしゃでかいしゃにいきます。",
+        "th": "ตอนเช้าฉันไปที่ทำงานด้วยรถไฟ",
+        "en": "In the morning, I go to work by train."
+      }
+    },
+    "audioUrl": "でんしゃ",
+    "emoji": "🚃",
+    "source": "generated",
+    "wordEn": "train",
+    "japaneseEquivalent": "電車",
+    "examples": [
+      {
+        "ja": "私は電車で学校に行きます。",
+        "kana": "わたしはでんしゃでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยรถไฟ",
+        "en": "I go to school by train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、電車で会社に行きます。",
+        "kana": "あさ、でんしゃでかいしゃにいきます。",
+        "th": "ตอนเช้าฉันไปที่ทำงานด้วยรถไฟ",
+        "en": "In the morning, I go to work by train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "車"
+    ]
+  },
+  {
+    "id": "n5-kuruma",
+    "jlptLevel": "N5",
+    "kanji": "車",
+    "kana": "くるま",
+    "romaji": "kuruma",
+    "meaningTh": "รถยนต์",
+    "meaningEn": "car",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "車",
+        "kana": "くるま",
+        "th": "รถยนต์",
+        "en": "car"
+      },
+      "phrase": {
+        "ja": "車に乗る",
+        "kana": "くるまにのる",
+        "th": "นั่งรถ",
+        "en": "ride in a car"
+      },
+      "simpleSentence": {
+        "ja": "私は車で買い物に行きます。",
+        "kana": "わたしはくるまでかいものにいきます。",
+        "th": "ฉันขับรถไปซื้อของ",
+        "en": "I go shopping by car."
+      },
+      "contextSentence": {
+        "ja": "日曜日、家族と車で海に行きます。",
+        "kana": "にちようび、かぞくとくるまでうみにいきます。",
+        "th": "วันอาทิตย์ฉันไปทะเลกับครอบครัวด้วยรถยนต์",
+        "en": "On Sunday, I go to the sea with my family by car."
+      }
+    },
+    "audioUrl": "くるま",
+    "emoji": "🚗",
+    "source": "generated",
+    "wordEn": "car",
+    "japaneseEquivalent": "車",
+    "examples": [
+      {
+        "ja": "私は車で買い物に行きます。",
+        "kana": "わたしはくるまでかいものにいきます。",
+        "th": "ฉันขับรถไปซื้อของ",
+        "en": "I go shopping by car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日、家族と車で海に行きます。",
+        "kana": "にちようび、かぞくとくるまでうみにいきます。",
+        "th": "วันอาทิตย์ฉันไปทะเลกับครอบครัวด้วยรถยนต์",
+        "en": "On Sunday, I go to the sea with my family by car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "車"
+    ]
+  },
+  {
+    "id": "n5-jitensha",
+    "jlptLevel": "N5",
+    "kanji": "自転車",
+    "kana": "じてんしゃ",
+    "romaji": "jitensha",
+    "meaningTh": "จักรยาน",
+    "meaningEn": "bicycle",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "自転車",
+        "kana": "じてんしゃ",
+        "th": "จักรยาน",
+        "en": "bicycle"
+      },
+      "phrase": {
+        "ja": "自転車に乗る",
+        "kana": "じてんしゃにのる",
+        "th": "ปั่นจักรยาน",
+        "en": "ride a bicycle"
+      },
+      "simpleSentence": {
+        "ja": "私は自転車で学校に行きます。",
+        "kana": "わたしはじてんしゃでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยจักรยาน",
+        "en": "I go to school by bicycle."
+      },
+      "contextSentence": {
+        "ja": "毎日、自転車で駅に行きます。",
+        "kana": "まいにち、じてんしゃでえきにいきます。",
+        "th": "ทุกวันฉันไปสถานีด้วยจักรยาน",
+        "en": "Every day, I go to the station by bicycle."
+      }
+    },
+    "audioUrl": "じてんしゃ",
+    "emoji": "🚲",
+    "source": "generated",
+    "wordEn": "bicycle",
+    "japaneseEquivalent": "自転車",
+    "examples": [
+      {
+        "ja": "私は自転車で学校に行きます。",
+        "kana": "わたしはじてんしゃでがっこうにいきます。",
+        "th": "ฉันไปโรงเรียนด้วยจักรยาน",
+        "en": "I go to school by bicycle.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、自転車で駅に行きます。",
+        "kana": "まいにち、じてんしゃでえきにいきます。",
+        "th": "ทุกวันฉันไปสถานีด้วยจักรยาน",
+        "en": "Every day, I go to the station by bicycle.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "自",
+      "転",
+      "車"
+    ]
+  },
+  {
+    "id": "n5-shashin",
+    "jlptLevel": "N5",
+    "kanji": "写真",
+    "kana": "しゃしん",
+    "romaji": "shashin",
+    "meaningTh": "รูปถ่าย / ภาพถ่าย",
+    "meaningEn": "photo / photograph",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "写真",
+        "kana": "しゃしん",
+        "th": "รูปถ่าย",
+        "en": "photo"
+      },
+      "phrase": {
+        "ja": "写真を撮る",
+        "kana": "しゃしんをとる",
+        "th": "ถ่ายรูป",
+        "en": "take a photo"
+      },
+      "simpleSentence": {
+        "ja": "私は駅で写真を撮りました。",
+        "kana": "わたしはえきでしゃしんをとりました。",
+        "th": "ฉันถ่ายรูปที่สถานี",
+        "en": "I took a photo at the station."
+      },
+      "contextSentence": {
+        "ja": "昨日、山で写真を撮りました。",
+        "kana": "きのう、やまでしゃしんをとりました。",
+        "th": "เมื่อวานฉันถ่ายรูปบนเขา",
+        "en": "Yesterday, I took photos in the mountains."
+      }
+    },
+    "audioUrl": "しゃしん",
+    "emoji": "📷",
+    "source": "generated",
+    "wordEn": "photo / photograph",
+    "japaneseEquivalent": "写真",
+    "examples": [
+      {
+        "ja": "私は駅で写真を撮りました。",
+        "kana": "わたしはえきでしゃしんをとりました。",
+        "th": "ฉันถ่ายรูปที่สถานี",
+        "en": "I took a photo at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、山で写真を撮りました。",
+        "kana": "きのう、やまでしゃしんをとりました。",
+        "th": "เมื่อวานฉันถ่ายรูปบนเขา",
+        "en": "Yesterday, I took photos in the mountains.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "写",
+      "真"
+    ]
+  },
+  {
+    "id": "n5-tegami",
+    "jlptLevel": "N5",
+    "kanji": "手紙",
+    "kana": "てがみ",
+    "romaji": "tegami",
+    "meaningTh": "จดหมาย",
+    "meaningEn": "letter",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "手紙",
+        "kana": "てがみ",
+        "th": "จดหมาย",
+        "en": "letter"
+      },
+      "phrase": {
+        "ja": "手紙を書く",
+        "kana": "てがみをかく",
+        "th": "เขียนจดหมาย",
+        "en": "write a letter"
+      },
+      "simpleSentence": {
+        "ja": "私は友達に手紙を書きました。",
+        "kana": "わたしはともだちにてがみをかきました。",
+        "th": "ฉันเขียนจดหมายถึงเพื่อน",
+        "en": "I wrote a letter to my friend."
+      },
+      "contextSentence": {
+        "ja": "昨日、母に手紙を書きました。",
+        "kana": "きのう、ははにてがみをかきました。",
+        "th": "เมื่อวานฉันเขียนจดหมายถึงแม่",
+        "en": "Yesterday, I wrote a letter to my mother."
+      }
+    },
+    "audioUrl": "てがみ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "letter",
+    "japaneseEquivalent": "手紙",
+    "examples": [
+      {
+        "ja": "私は友達に手紙を書きました。",
+        "kana": "わたしはともだちにてがみをかきました。",
+        "th": "ฉันเขียนจดหมายถึงเพื่อน",
+        "en": "I wrote a letter to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、母に手紙を書きました。",
+        "kana": "きのう、ははにてがみをかきました。",
+        "th": "เมื่อวานฉันเขียนจดหมายถึงแม่",
+        "en": "Yesterday, I wrote a letter to my mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "手",
+      "紙"
+    ]
+  },
+  {
+    "id": "n5-sumu",
+    "jlptLevel": "N5",
+    "kanji": "住む",
+    "kana": "すむ",
+    "romaji": "sumu",
+    "meaningTh": "อาศัยอยู่ / อยู่อาศัย",
+    "meaningEn": "live / reside",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "life"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "住む",
+        "kana": "すむ",
+        "th": "อาศัยอยู่",
+        "en": "live / reside"
+      },
+      "phrase": {
+        "ja": "東京に住む",
+        "kana": "とうきょうにすむ",
+        "th": "อาศัยอยู่โตเกียว",
+        "en": "live in Tokyo"
+      },
+      "simpleSentence": {
+        "ja": "私は東京に住んでいます。",
+        "kana": "わたしはとうきょうにすんでいます。",
+        "th": "ฉันอาศัยอยู่โตเกียว",
+        "en": "I live in Tokyo."
+      },
+      "contextSentence": {
+        "ja": "家族と一緒に大阪に住んでいます。",
+        "kana": "かぞくといっしょにおおさかにすんでいます。",
+        "th": "ฉันอาศัยอยู่โอซาก้ากับครอบครัว",
+        "en": "I live in Osaka with my family."
+      }
+    },
+    "audioUrl": "すむ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "live / reside",
+    "japaneseEquivalent": "住む",
+    "examples": [
+      {
+        "ja": "私は東京に住んでいます。",
+        "kana": "わたしはとうきょうにすんでいます。",
+        "th": "ฉันอาศัยอยู่โตเกียว",
+        "en": "I live in Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家族と一緒に大阪に住んでいます。",
+        "kana": "かぞくといっしょにおおさかにすんでいます。",
+        "th": "ฉันอาศัยอยู่โอซาก้ากับครอบครัว",
+        "en": "I live in Osaka with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "住"
+    ]
+  },
+  {
+    "id": "n5-tsutomeru",
+    "jlptLevel": "N5",
+    "kanji": "勤める",
+    "kana": "つとめる",
+    "romaji": "tsutomeru",
+    "meaningTh": "ทำงาน (ให้บริษัท)",
+    "meaningEn": "work (for a company)",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "work"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "勤める",
+        "kana": "つとめる",
+        "th": "ทำงาน (ให้บริษัท)",
+        "en": "work (for a company)"
+      },
+      "phrase": {
+        "ja": "会社に勤める",
+        "kana": "かいしゃにつとめる",
+        "th": "ทำงานอยู่ที่บริษัท",
+        "en": "work for a company"
+      },
+      "simpleSentence": {
+        "ja": "私は銀行に勤めています。",
+        "kana": "わたしはぎんこうにつとめています。",
+        "th": "ฉันทำงานอยู่ที่ธนาคาร",
+        "en": "I work at a bank."
+      },
+      "contextSentence": {
+        "ja": "父は大きい会社に勤めています。",
+        "kana": "ちちはおおきいかいしゃにつとめています。",
+        "th": "พ่อทำงานอยู่ที่บริษัทใหญ่",
+        "en": "My father works at a large company."
+      }
+    },
+    "audioUrl": "つとめる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "work (for a company)",
+    "japaneseEquivalent": "勤める",
+    "examples": [
+      {
+        "ja": "私は銀行に勤めています。",
+        "kana": "わたしはぎんこうにつとめています。",
+        "th": "ฉันทำงานอยู่ที่ธนาคาร",
+        "en": "I work at a bank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父は大きい会社に勤めています。",
+        "kana": "ちちはおおきいかいしゃにつとめています。",
+        "th": "พ่อทำงานอยู่ที่บริษัทใหญ่",
+        "en": "My father works at a large company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勤"
+    ]
+  },
+  {
+    "id": "n5-au",
+    "jlptLevel": "N5",
+    "kanji": "会う",
+    "kana": "あう",
+    "romaji": "au",
+    "meaningTh": "พบ / พบปะ",
+    "meaningEn": "meet",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "会う",
+        "kana": "あう",
+        "th": "พบ",
+        "en": "meet"
+      },
+      "phrase": {
+        "ja": "友達に会う",
+        "kana": "ともだちにあう",
+        "th": "พบเพื่อน",
+        "en": "meet a friend"
+      },
+      "simpleSentence": {
+        "ja": "明日、駅で友達に会います。",
+        "kana": "あした、えきでともだちにあいます。",
+        "th": "พรุ่งนี้ฉันจะไปเจอเพื่อนที่สถานี",
+        "en": "Tomorrow, I will meet my friend at the station."
+      },
+      "contextSentence": {
+        "ja": "週末、公園で友達と会いました。",
+        "kana": "しゅうまつ、こうえんでともだちとあいました。",
+        "th": "สุดสัปดาห์ที่แล้วฉันไปเจอเพื่อนที่สวนสาธารณะ",
+        "en": "Last weekend, I met my friend at the park."
+      }
+    },
+    "audioUrl": "あう",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "meet",
+    "japaneseEquivalent": "会う",
+    "examples": [
+      {
+        "ja": "明日、駅で友達に会います。",
+        "kana": "あした、えきでともだちにあいます。",
+        "th": "พรุ่งนี้ฉันจะไปเจอเพื่อนที่สถานี",
+        "en": "Tomorrow, I will meet my friend at the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末、公園で友達と会いました。",
+        "kana": "しゅうまつ、こうえんでともだちとあいました。",
+        "th": "สุดสัปดาห์ที่แล้วฉันไปเจอเพื่อนที่สวนสาธารณะ",
+        "en": "Last weekend, I met my friend at the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "会"
+    ]
+  },
+  {
+    "id": "n5-yasumu",
+    "jlptLevel": "N5",
+    "kanji": "休む",
+    "kana": "やすむ",
+    "romaji": "yasumu",
+    "meaningTh": "พักผ่อน / หยุด / ขาด",
+    "meaningEn": "rest / take a day off",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "life"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "休む",
+        "kana": "やすむ",
+        "th": "พักผ่อน",
+        "en": "rest"
+      },
+      "phrase": {
+        "ja": "会社を休む",
+        "kana": "かいしゃをやすむ",
+        "th": "ขาดงาน / หยุดงาน",
+        "en": "take a day off work"
+      },
+      "simpleSentence": {
+        "ja": "今日、会社を休みます。",
+        "kana": "きょう、かいしゃをやすみます。",
+        "th": "วันนี้ฉันขาดงาน",
+        "en": "Today, I take the day off work."
+      },
+      "contextSentence": {
+        "ja": "病気で学校を休みました。",
+        "kana": "びょうきでがっこうをやすみました。",
+        "th": "เพราะป่วย ฉันเลยขาดเรียน",
+        "en": "I was absent from school because I was sick."
+      }
+    },
+    "audioUrl": "やすむ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "rest / take a day off",
+    "japaneseEquivalent": "休む",
+    "examples": [
+      {
+        "ja": "今日、会社を休みます。",
+        "kana": "きょう、かいしゃをやすみます。",
+        "th": "วันนี้ฉันขาดงาน",
+        "en": "Today, I take the day off work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "病気で学校を休みました。",
+        "kana": "びょうきでがっこうをやすみました。",
+        "th": "เพราะป่วย ฉันเลยขาดเรียน",
+        "en": "I was absent from school because I was sick.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "休"
+    ]
+  }
+]

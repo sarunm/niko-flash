@@ -1,0 +1,799 @@
+[
+  {
+    "id": "n4-susumeru",
+    "jlptLevel": "N4",
+    "kanji": "勧める",
+    "kana": "すすめる",
+    "romaji": "susumeru",
+    "meaningTh": "แนะนำ",
+    "meaningEn": "recommend",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "advice",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "勧める",
+        "kana": "すすめる",
+        "th": "แนะนำ",
+        "en": "recommend"
+      },
+      "phrase": {
+        "ja": "本を勧める",
+        "kana": "ほんをすすめる",
+        "th": "แนะนำหนังสือ",
+        "en": "recommend a book"
+      },
+      "simpleSentence": {
+        "ja": "先生はこの本を勧めました。",
+        "kana": "せんせいはこのほんをすすめました。",
+        "th": "ครูแนะนำหนังสือเล่มนี้",
+        "en": "The teacher recommended this book."
+      },
+      "contextSentence": {
+        "ja": "友達にいいレストランを勧めました。",
+        "kana": "ともだちにいいレストランをすすめました。",
+        "th": "แนะนำร้านอาหารดีๆ ให้เพื่อน",
+        "en": "I recommended a good restaurant to my friend."
+      }
+    },
+    "audioUrl": "すすめる",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "recommend",
+    "japaneseEquivalent": "勧める",
+    "examples": [
+      {
+        "ja": "先生はこの本を勧めました。",
+        "kana": "せんせいはこのほんをすすめました。",
+        "th": "ครูแนะนำหนังสือเล่มนี้",
+        "en": "The teacher recommended this book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達にいいレストランを勧めました。",
+        "kana": "ともだちにいいレストランをすすめました。",
+        "th": "แนะนำร้านอาหารดีๆ ให้เพื่อน",
+        "en": "I recommended a good restaurant to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勧"
+    ]
+  },
+  {
+    "id": "n4-akirameru",
+    "jlptLevel": "N4",
+    "kanji": "あきらめる",
+    "kana": "あきらめる",
+    "romaji": "akirameru",
+    "meaningTh": "ยอมแพ้",
+    "meaningEn": "give up",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "emotion"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "あきらめる",
+        "kana": "あきらめる",
+        "th": "ยอมแพ้",
+        "en": "give up"
+      },
+      "phrase": {
+        "ja": "夢をあきらめる",
+        "kana": "ゆめをあきらめる",
+        "th": "ยอมแพ้ความฝัน",
+        "en": "give up a dream"
+      },
+      "simpleSentence": {
+        "ja": "日本語の勉強をあきらめません。",
+        "kana": "にほんごのべんきょうをあきらめません。",
+        "th": "ไม่ยอมแพ้การเรียนภาษาญี่ปุ่น",
+        "en": "I won't give up studying Japanese."
+      },
+      "contextSentence": {
+        "ja": "大雨で登山をあきらめました。",
+        "kana": "おおあめでとざんをあきらめました。",
+        "th": "ยอมแพ้การปีนเขาเพราะฝนตกหนัก",
+        "en": "I gave up mountain climbing because of heavy rain."
+      }
+    },
+    "audioUrl": "あきらめる",
+    "emoji": "🏳️",
+    "source": "generated",
+    "wordEn": "give up",
+    "japaneseEquivalent": "あきらめる",
+    "examples": [
+      {
+        "ja": "日本語の勉強をあきらめません。",
+        "kana": "にほんごのべんきょうをあきらめません。",
+        "th": "ไม่ยอมแพ้การเรียนภาษาญี่ปุ่น",
+        "en": "I won't give up studying Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大雨で登山をあきらめました。",
+        "kana": "おおあめでとざんをあきらめました。",
+        "th": "ยอมแพ้การปีนเขาเพราะฝนตกหนัก",
+        "en": "I gave up mountain climbing because of heavy rain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-yameru",
+    "jlptLevel": "N4",
+    "kanji": "やめる",
+    "kana": "やめる",
+    "romaji": "yameru",
+    "meaningTh": "เลิก",
+    "meaningEn": "quit / stop",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "habit"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "やめる",
+        "kana": "やめる",
+        "th": "เลิก",
+        "en": "quit / stop"
+      },
+      "phrase": {
+        "ja": "たばこをやめる",
+        "kana": "たばこをやめる",
+        "th": "เลิกบุหรี่",
+        "en": "quit smoking"
+      },
+      "simpleSentence": {
+        "ja": "来月、たばこをやめます。",
+        "kana": "らいげつ、たばこをやめます。",
+        "th": "เดือนหน้าจะเลิกบุหรี่",
+        "en": "I will quit smoking next month."
+      },
+      "contextSentence": {
+        "ja": "健康のためにたばこをやめました。",
+        "kana": "けんこうのためにたばこをやめました。",
+        "th": "เลิกบุหรี่เพื่อสุขภาพ",
+        "en": "I quit smoking for my health."
+      }
+    },
+    "audioUrl": "やめる",
+    "emoji": "🚫",
+    "source": "generated",
+    "wordEn": "quit / stop",
+    "japaneseEquivalent": "やめる",
+    "examples": [
+      {
+        "ja": "来月、たばこをやめます。",
+        "kana": "らいげつ、たばこをやめます。",
+        "th": "เดือนหน้าจะเลิกบุหรี่",
+        "en": "I will quit smoking next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のためにたばこをやめました。",
+        "kana": "けんこうのためにたばこをやめました。",
+        "th": "เลิกบุหรี่เพื่อสุขภาพ",
+        "en": "I quit smoking for my health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-tsuzukeru",
+    "jlptLevel": "N4",
+    "kanji": "続ける",
+    "kana": "つづける",
+    "romaji": "tsuzukeru",
+    "meaningTh": "ทำต่อ",
+    "meaningEn": "continue (transitive)",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "続ける",
+        "kana": "つづける",
+        "th": "ทำต่อ",
+        "en": "continue (transitive)"
+      },
+      "phrase": {
+        "ja": "勉強を続ける",
+        "kana": "べんきょうをつづける",
+        "th": "เรียนต่อ",
+        "en": "continue studying"
+      },
+      "simpleSentence": {
+        "ja": "日本語を続けます。",
+        "kana": "にほんごをつづけます。",
+        "th": "เรียนภาษาญี่ปุ่นต่อ",
+        "en": "I will continue Japanese."
+      },
+      "contextSentence": {
+        "ja": "毎日、運動を続けています。",
+        "kana": "まいにち、うんどうをつづけています。",
+        "th": "ออกกำลังกายทุกวันต่อเนื่อง",
+        "en": "I continue exercising every day."
+      }
+    },
+    "audioUrl": "つづける",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "continue (transitive)",
+    "japaneseEquivalent": "続ける",
+    "examples": [
+      {
+        "ja": "日本語を続けます。",
+        "kana": "にほんごをつづけます。",
+        "th": "เรียนภาษาญี่ปุ่นต่อ",
+        "en": "I will continue Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、運動を続けています。",
+        "kana": "まいにち、うんどうをつづけています。",
+        "th": "ออกกำลังกายทุกวันต่อเนื่อง",
+        "en": "I continue exercising every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "続"
+    ]
+  },
+  {
+    "id": "n4-oeru",
+    "jlptLevel": "N4",
+    "kanji": "終える",
+    "kana": "おえる",
+    "romaji": "oeru",
+    "meaningTh": "จบ",
+    "meaningEn": "finish (transitive)",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "work"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "終える",
+        "kana": "おえる",
+        "th": "จบ",
+        "en": "finish (transitive)"
+      },
+      "phrase": {
+        "ja": "仕事を終える",
+        "kana": "しごとをおえる",
+        "th": "จบงาน",
+        "en": "finish work"
+      },
+      "simpleSentence": {
+        "ja": "宿題を終えました。",
+        "kana": "しゅくだいをおえました。",
+        "th": "จบการบ้านแล้ว",
+        "en": "I finished my homework."
+      },
+      "contextSentence": {
+        "ja": "やっとレポートを終えました。",
+        "kana": "やっとレポートをおえました。",
+        "th": "ในที่สุดก็จบรายงานแล้ว",
+        "en": "I finally finished the report."
+      }
+    },
+    "audioUrl": "おえる",
+    "emoji": "🏁",
+    "source": "generated",
+    "wordEn": "finish (transitive)",
+    "japaneseEquivalent": "終える",
+    "examples": [
+      {
+        "ja": "宿題を終えました。",
+        "kana": "しゅくだいをおえました。",
+        "th": "จบการบ้านแล้ว",
+        "en": "I finished my homework.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "やっとレポートを終えました。",
+        "kana": "やっとレポートをおえました。",
+        "th": "ในที่สุดก็จบรายงานแล้ว",
+        "en": "I finally finished the report.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "終"
+    ]
+  },
+  {
+    "id": "n4-tsuzuku",
+    "jlptLevel": "N4",
+    "kanji": "つづく",
+    "kana": "つづく",
+    "romaji": "tsuzuku",
+    "meaningTh": "ต่อเนื่อง",
+    "meaningEn": "continue (intransitive)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "state"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "つづく",
+        "kana": "つづく",
+        "th": "ต่อเนื่อง",
+        "en": "continue (intransitive)"
+      },
+      "phrase": {
+        "ja": "雨がつづく",
+        "kana": "あめがつづく",
+        "th": "ฝนตกต่อเนื่อง",
+        "en": "rain continues"
+      },
+      "simpleSentence": {
+        "ja": "会議がまだつづいています。",
+        "kana": "かいぎがまだつづいています。",
+        "th": "การประชุมยังดำเนินต่อไป",
+        "en": "The meeting is still continuing."
+      },
+      "contextSentence": {
+        "ja": "この映画は長くつづきます。",
+        "kana": "このえいがはながくつづきます。",
+        "th": "หนังเรื่องนี้ยาวนานมาก",
+        "en": "This movie goes on for a long time."
+      }
+    },
+    "audioUrl": "つづく",
+    "emoji": "➡️",
+    "source": "generated",
+    "wordEn": "continue (intransitive)",
+    "japaneseEquivalent": "つづく",
+    "examples": [
+      {
+        "ja": "会議がまだつづいています。",
+        "kana": "かいぎがまだつづいています。",
+        "th": "การประชุมยังดำเนินต่อไป",
+        "en": "The meeting is still continuing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この映画は長くつづきます。",
+        "kana": "このえいがはながくつづきます。",
+        "th": "หนังเรื่องนี้ยาวนานมาก",
+        "en": "This movie goes on for a long time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-naosu",
+    "jlptLevel": "N4",
+    "kanji": "直す",
+    "kana": "なおす",
+    "romaji": "naosu",
+    "meaningTh": "ซ่อมแซม / รักษา",
+    "meaningEn": "repair / cure",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "repair"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "直す",
+        "kana": "なおす",
+        "th": "ซ่อมแซม",
+        "en": "repair / cure"
+      },
+      "phrase": {
+        "ja": "自転車を直す",
+        "kana": "じてんしゃをなおす",
+        "th": "ซ่อมจักรยาน",
+        "en": "repair a bicycle"
+      },
+      "simpleSentence": {
+        "ja": "時計を直しました。",
+        "kana": "とけいをなおしました。",
+        "th": "ซ่อมนาฬิกาแล้ว",
+        "en": "I repaired the clock."
+      },
+      "contextSentence": {
+        "ja": "古いパソコンを直しました。",
+        "kana": "ふるいパソコンをなおしました。",
+        "th": "ซ่อมคอมพิวเตอร์เก่าแล้ว",
+        "en": "I repaired the old computer."
+      }
+    },
+    "audioUrl": "なおす",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "repair / cure",
+    "japaneseEquivalent": "直す",
+    "examples": [
+      {
+        "ja": "時計を直しました。",
+        "kana": "とけいをなおしました。",
+        "th": "ซ่อมนาฬิกาแล้ว",
+        "en": "I repaired the clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古いパソコンを直しました。",
+        "kana": "ふるいパソコンをなおしました。",
+        "th": "ซ่อมคอมพิวเตอร์เก่าแล้ว",
+        "en": "I repaired the old computer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "直"
+    ]
+  },
+  {
+    "id": "n4-naoru",
+    "jlptLevel": "N4",
+    "kanji": "なおる",
+    "kana": "なおる",
+    "romaji": "naoru",
+    "meaningTh": "หาย / ซ่อมเสร็จ",
+    "meaningEn": "be fixed / recover",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "state",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "なおる",
+        "kana": "なおる",
+        "th": "หาย",
+        "en": "be fixed / recover"
+      },
+      "phrase": {
+        "ja": "風邪がなおる",
+        "kana": "かぜがなおる",
+        "th": "หายป่วย",
+        "en": "recover from a cold"
+      },
+      "simpleSentence": {
+        "ja": "けがが治りました。",
+        "kana": "けががなおりました。",
+        "th": "บาดเจ็บหายแล้ว",
+        "en": "The injury healed."
+      },
+      "contextSentence": {
+        "ja": "車が直りました。",
+        "kana": "くるまがなおりました。",
+        "th": "รถซ่อมเสร็จแล้ว",
+        "en": "The car got fixed."
+      }
+    },
+    "audioUrl": "なおる",
+    "emoji": "💚",
+    "source": "generated",
+    "wordEn": "be fixed / recover",
+    "japaneseEquivalent": "なおる",
+    "examples": [
+      {
+        "ja": "けがが治りました。",
+        "kana": "けががなおりました。",
+        "th": "บาดเจ็บหายแล้ว",
+        "en": "The injury healed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "車が直りました。",
+        "kana": "くるまがなおりました。",
+        "th": "รถซ่อมเสร็จแล้ว",
+        "en": "The car got fixed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-atsumeru",
+    "jlptLevel": "N4",
+    "kanji": "集める",
+    "kana": "あつめる",
+    "romaji": "atsumeru",
+    "meaningTh": "สะสม",
+    "meaningEn": "collect / gather",
+    "partOfSpeech": "i-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "hobby"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "集める",
+        "kana": "あつめる",
+        "th": "สะสม",
+        "en": "collect / gather"
+      },
+      "phrase": {
+        "ja": "切手を集める",
+        "kana": "きってをあつめる",
+        "th": "สะสมแสตมป์",
+        "en": "collect stamps"
+      },
+      "simpleSentence": {
+        "ja": "写真を集めています。",
+        "kana": "しゃしんをあつめています。",
+        "th": "สะสมรูปถ่ายอยู่",
+        "en": "I am collecting photos."
+      },
+      "contextSentence": {
+        "ja": "友達を家に集めました。",
+        "kana": "ともだちをいえにあつめました。",
+        "th": "รวมเพื่อนที่บ้าน",
+        "en": "I gathered friends at home."
+      }
+    },
+    "audioUrl": "あつめる",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "collect / gather",
+    "japaneseEquivalent": "集める",
+    "examples": [
+      {
+        "ja": "写真を集めています。",
+        "kana": "しゃしんをあつめています。",
+        "th": "สะสมรูปถ่ายอยู่",
+        "en": "I am collecting photos.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達を家に集めました。",
+        "kana": "ともだちをいえにあつめました。",
+        "th": "รวมเพื่อนที่บ้าน",
+        "en": "I gathered friends at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "集"
+    ]
+  },
+  {
+    "id": "n4-tooru",
+    "jlptLevel": "N4",
+    "kanji": "通る",
+    "kana": "とおる",
+    "romaji": "tooru",
+    "meaningTh": "ผ่าน",
+    "meaningEn": "pass through",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "通る",
+        "kana": "とおる",
+        "th": "ผ่าน",
+        "en": "pass through"
+      },
+      "phrase": {
+        "ja": "トンネルを通る",
+        "kana": "トンネルをとおる",
+        "th": "ผ่านอุโมงค์",
+        "en": "pass through a tunnel"
+      },
+      "simpleSentence": {
+        "ja": "この道を通って学校へ行きます。",
+        "kana": "このみちをとおってがっこうへいきます。",
+        "th": "เดินผ่านถนนแถวนี้ไปโรงเรียน",
+        "en": "I pass through this road to go to school."
+      },
+      "contextSentence": {
+        "ja": "毎日、公園を通ります。",
+        "kana": "まいにち、こうえんをとおります。",
+        "th": "ผ่านสวนสาธารณะทุกวัน",
+        "en": "I pass through the park every day."
+      }
+    },
+    "audioUrl": "とおる",
+    "emoji": "🛣️",
+    "source": "generated",
+    "wordEn": "pass through",
+    "japaneseEquivalent": "通る",
+    "examples": [
+      {
+        "ja": "この道を通って学校へ行きます。",
+        "kana": "このみちをとおってがっこうへいきます。",
+        "th": "เดินผ่านถนนแถวนี้ไปโรงเรียน",
+        "en": "I pass through this road to go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、公園を通ります。",
+        "kana": "まいにち、こうえんをとおります。",
+        "th": "ผ่านสวนสาธารณะทุกวัน",
+        "en": "I pass through the park every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "通"
+    ]
+  },
+  {
+    "id": "n4-yokogiru",
+    "jlptLevel": "N4",
+    "kanji": "横切る",
+    "kana": "よこぎる",
+    "romaji": "yokogiru",
+    "meaningTh": "ขวาง",
+    "meaningEn": "cross",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "横切る",
+        "kana": "よこぎる",
+        "th": "ขวาง",
+        "en": "cross"
+      },
+      "phrase": {
+        "ja": "道を横切る",
+        "kana": "みちをよこぎる",
+        "th": "ขวางถนน",
+        "en": "cross the road"
+      },
+      "simpleSentence": {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวขวางถนน",
+        "en": "A cat crossed the road."
+      },
+      "contextSentence": {
+        "ja": "子供が横断歩道を横切ります。",
+        "kana": "こどもがおうだんほどうをよこぎります。",
+        "th": "เด็กขวางทางม้าลาย",
+        "en": "Children cross the pedestrian crossing."
+      }
+    },
+    "audioUrl": "よこぎる",
+    "emoji": "🚸",
+    "source": "generated",
+    "wordEn": "cross",
+    "japaneseEquivalent": "横切る",
+    "examples": [
+      {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวขวางถนน",
+        "en": "A cat crossed the road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供が横断歩道を横切ります。",
+        "kana": "こどもがおうだんほどうをよこぎります。",
+        "th": "เด็กขวางทางม้าลาย",
+        "en": "Children cross the pedestrian crossing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "横",
+      "切"
+    ]
+  },
+  {
+    "id": "n4-noboru",
+    "jlptLevel": "N4",
+    "kanji": "登る",
+    "kana": "のぼる",
+    "romaji": "noboru",
+    "meaningTh": "ปีน",
+    "meaningEn": "climb",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "登る",
+        "kana": "のぼる",
+        "th": "ปีน",
+        "en": "climb"
+      },
+      "phrase": {
+        "ja": "山に登る",
+        "kana": "やまにのぼる",
+        "th": "ปีนเขา",
+        "en": "climb a mountain"
+      },
+      "simpleSentence": {
+        "ja": "富士山に登りました。",
+        "kana": "ふじさんにのぼりました。",
+        "th": "ปีนเขาฟูจิ",
+        "en": "I climbed Mt. Fuji."
+      },
+      "contextSentence": {
+        "ja": "毎年、友達と山に登ります。",
+        "kana": "まいとし、ともだちとやまにのぼります。",
+        "th": "ทุกปีฉันปีนเขากับเพื่อน",
+        "en": "Every year, I climb a mountain with friends."
+      }
+    },
+    "audioUrl": "のぼる",
+    "emoji": "🏔️",
+    "source": "generated",
+    "wordEn": "climb",
+    "japaneseEquivalent": "登る",
+    "examples": [
+      {
+        "ja": "富士山に登りました。",
+        "kana": "ふじさんにのぼりました。",
+        "th": "ปีนเขาฟูจิ",
+        "en": "I climbed Mt. Fuji.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎年、友達と山に登ります。",
+        "kana": "まいとし、ともだちとやまにのぼります。",
+        "th": "ทุกปีฉันปีนเขากับเพื่อน",
+        "en": "Every year, I climb a mountain with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "登"
+    ]
+  }
+]

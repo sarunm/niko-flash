@@ -1,0 +1,676 @@
+[
+  {
+    "id": "n5-shop-money",
+    "jlptLevel": "N5",
+    "kanji": "お金",
+    "kana": "おかね",
+    "romaji": "okane",
+    "meaningTh": "เงิน",
+    "meaningEn": "money",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "money",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "お金",
+        "kana": "おかね",
+        "th": "เงิน",
+        "en": "money"
+      },
+      "phrase": {
+        "ja": "お金を払う",
+        "kana": "おかねをはらう",
+        "th": "จ่ายเงิน",
+        "en": "to pay money"
+      },
+      "simpleSentence": {
+        "ja": "お金があります。",
+        "kana": "おかねがあります。",
+        "th": "มีเงิน",
+        "en": "I have money."
+      },
+      "contextSentence": {
+        "ja": "銀行にお金を預けました。",
+        "kana": "ぎんこうにおかねをあずけました。",
+        "th": "ฉันฝากเงินที่ธนาคารแล้ว",
+        "en": "I put money in the bank."
+      }
+    },
+    "audioUrl": "おかね",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "money",
+    "japaneseEquivalent": "お金",
+    "examples": [
+      {
+        "ja": "お金があります。",
+        "kana": "おかねがあります。",
+        "th": "มีเงิน",
+        "en": "I have money.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "銀行にお金を預けました。",
+        "kana": "ぎんこうにおかねをあずけました。",
+        "th": "ฉันฝากเงินที่ธนาคารแล้ว",
+        "en": "I put money in the bank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "金"
+    ]
+  },
+  {
+    "id": "n5-shop-yen",
+    "jlptLevel": "N5",
+    "kanji": "円",
+    "kana": "えん",
+    "romaji": "en",
+    "meaningTh": "เยน",
+    "meaningEn": "yen (Japanese currency)",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "money",
+      "numbers"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "円",
+        "kana": "えん",
+        "th": "เยน",
+        "en": "yen"
+      },
+      "phrase": {
+        "ja": "五百円",
+        "kana": "ごひゃくえん",
+        "th": "ห้าร้อยเยน",
+        "en": "five hundred yen"
+      },
+      "simpleSentence": {
+        "ja": "これは五十円です。",
+        "kana": "これはごじゅうえんです。",
+        "th": "นี่ห้าสิบเยน",
+        "en": "This is fifty yen."
+      },
+      "contextSentence": {
+        "ja": "本を買って、五百円使った。",
+        "kana": "ほんをかって、ごひゃくえんつかった。",
+        "th": "ฉันซื้อหนังสือแล้วใช้เยนไปห้าร้อยเยน",
+        "en": "I bought a book and spent 500 yen."
+      }
+    },
+    "audioUrl": "えん",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "yen (Japanese currency)",
+    "japaneseEquivalent": "円",
+    "examples": [
+      {
+        "ja": "これは五十円です。",
+        "kana": "これはごじゅうえんです。",
+        "th": "นี่ห้าสิบเยน",
+        "en": "This is fifty yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "本を買って、五百円使った。",
+        "kana": "ほんをかって、ごひゃくえんつかった。",
+        "th": "ฉันซื้อหนังสือแล้วใช้เยนไปห้าร้อยเยน",
+        "en": "I bought a book and spent 500 yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "円"
+    ]
+  },
+  {
+    "id": "n5-shop-store",
+    "jlptLevel": "N5",
+    "kanji": "店",
+    "kana": "みせ",
+    "romaji": "mise",
+    "meaningTh": "ร้านค้า / ร้านอาหาร",
+    "meaningEn": "store / shop",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "places",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "店",
+        "kana": "みせ",
+        "th": "ร้านค้า",
+        "en": "store / shop"
+      },
+      "phrase": {
+        "ja": "店に入る",
+        "kana": "みせにはいる",
+        "th": "เข้าร้านค้า",
+        "en": "to enter a store"
+      },
+      "simpleSentence": {
+        "ja": "この店は安いです。",
+        "kana": "このみせはやすいです。",
+        "th": "ร้านนี้ราคาถูก",
+        "en": "This shop is cheap."
+      },
+      "contextSentence": {
+        "ja": "友達と一緒に店を見て回った。",
+        "kana": "ともだちといっしょにみせをみてまわった。",
+        "th": "ฉันเดินดูร้านต่างๆ กับเพื่อน",
+        "en": "I walked around the shops with my friend."
+      }
+    },
+    "audioUrl": "みせ",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "store / shop",
+    "japaneseEquivalent": "店",
+    "examples": [
+      {
+        "ja": "この店は安いです。",
+        "kana": "このみせはやすいです。",
+        "th": "ร้านนี้ราคาถูก",
+        "en": "This shop is cheap.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と一緒に店を見て回った。",
+        "kana": "ともだちといっしょにみせをみてまわった。",
+        "th": "ฉันเดินดูร้านต่างๆ กับเพื่อน",
+        "en": "I walked around the shops with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "店"
+    ]
+  },
+  {
+    "id": "n5-shop-department",
+    "jlptLevel": "N5",
+    "kanji": "デパート",
+    "kana": "でぱーと",
+    "romaji": "depāto",
+    "meaningTh": "ห้างสรรพสินค้า",
+    "meaningEn": "department store",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "places",
+      "big-places"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "デパート",
+        "kana": "でぱーと",
+        "th": "ห้างสรรพสินค้า",
+        "en": "department store"
+      },
+      "phrase": {
+        "ja": "デパートに行く",
+        "kana": "でぱーとにいく",
+        "th": "ไปห้างสรรพสินค้า",
+        "en": "to go to the department store"
+      },
+      "simpleSentence": {
+        "ja": "デパートは遠いです。",
+        "kana": "でぱーとはとおいです。",
+        "th": "ห้างอยู่ไกล",
+        "en": "The department store is far."
+      },
+      "contextSentence": {
+        "ja": "友達とデパートで買い物をした。",
+        "kana": "ともだちとでぱーとでかいものをした。",
+        "th": "ฉันไปซื้อของที่ห้างกับเพื่อน",
+        "en": "I did some shopping at the department store with a friend."
+      }
+    },
+    "audioUrl": "でぱーと",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "department store",
+    "japaneseEquivalent": "デパート",
+    "examples": [
+      {
+        "ja": "デパートは遠いです。",
+        "kana": "でぱーとはとおいです。",
+        "th": "ห้างอยู่ไกล",
+        "en": "The department store is far.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達とデパートで買い物をした。",
+        "kana": "ともだちとでぱーとでかいものをした。",
+        "th": "ฉันไปซื้อของที่ห้างกับเพื่อน",
+        "en": "I did some shopping at the department store with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shop-supermarket",
+    "jlptLevel": "N5",
+    "kanji": "スーパー",
+    "kana": "すーぱー",
+    "romaji": "sūpā",
+    "meaningTh": "ซูเปอร์มาร์เก็ต",
+    "meaningEn": "supermarket",
+    "partOfSpeech": "noun",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "places",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "スーパー",
+        "kana": "すーぱー",
+        "th": "ซูเปอร์มาร์เก็ต",
+        "en": "supermarket"
+      },
+      "phrase": {
+        "ja": "スーパーで果物を買う",
+        "kana": "すーぱーでくだものをかう",
+        "th": "ซื้อผลไม้ที่ซูเปอร์มาร์เก็ต",
+        "en": "to buy fruit at the supermarket"
+      },
+      "simpleSentence": {
+        "ja": "スーパーは近いです。",
+        "kana": "すーぱーはちかいです。",
+        "th": "ซูเปอร์มาร์เก็ตอยู่ใกล้",
+        "en": "The supermarket is close."
+      },
+      "contextSentence": {
+        "ja": "毎朝、スーパーで野菜を買う。",
+        "kana": "まいあさ、すーぱーでやさいをかう。",
+        "th": "ทุกเช้าฉันซื้อผักที่ซูเปอร์มาร์เก็ต",
+        "en": "Every morning I buy vegetables at the supermarket."
+      }
+    },
+    "audioUrl": "すーぱー",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "supermarket",
+    "japaneseEquivalent": "スーパー",
+    "examples": [
+      {
+        "ja": "スーパーは近いです。",
+        "kana": "すーぱーはちかいです。",
+        "th": "ซูเปอร์มาร์เก็ตอยู่ใกล้",
+        "en": "The supermarket is close.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、スーパーで野菜を買う。",
+        "kana": "まいあさ、すーぱーでやさいをかう。",
+        "th": "ทุกเช้าฉันซื้อผักที่ซูเปอร์มาร์เก็ต",
+        "en": "Every morning I buy vegetables at the supermarket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shop-cheap",
+    "jlptLevel": "N5",
+    "kanji": "安い",
+    "kana": "やすい",
+    "romaji": "yasui",
+    "meaningTh": "ราคาถูก",
+    "meaningEn": "cheap / inexpensive",
+    "partOfSpeech": "い-adjective",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "price",
+      "adjective"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "安い",
+        "kana": "やすい",
+        "th": "ราคาถูก",
+        "en": "cheap / inexpensive"
+      },
+      "phrase": {
+        "ja": "安い車",
+        "kana": "やすいくるま",
+        "th": "รถราคาถูก",
+        "en": "a cheap car"
+      },
+      "simpleSentence": {
+        "ja": "この本は安いです。",
+        "kana": "このほんはやすいです。",
+        "th": "หนังสือเล่มนี้ราคาถูก",
+        "en": "This book is cheap."
+      },
+      "contextSentence": {
+        "ja": "あの店は安いし、雰囲気もいい。",
+        "kana": "あのみせはやすいし、ふんいきもいい。",
+        "th": "ร้านนั้นราคาถูกและบรรยากาศก็ดี",
+        "en": "That shop is cheap and has a nice atmosphere."
+      }
+    },
+    "audioUrl": "やすい",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "cheap / inexpensive",
+    "japaneseEquivalent": "安い",
+    "examples": [
+      {
+        "ja": "この本は安いです。",
+        "kana": "このほんはやすいです。",
+        "th": "หนังสือเล่มนี้ราคาถูก",
+        "en": "This book is cheap.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "あの店は安いし、雰囲気もいい。",
+        "kana": "あのみせはやすいし、ふんいきもいい。",
+        "th": "ร้านนั้นราคาถูกและบรรยากาศก็ดี",
+        "en": "That shop is cheap and has a nice atmosphere.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "安"
+    ]
+  },
+  {
+    "id": "n5-shop-expensive",
+    "jlptLevel": "N5",
+    "kanji": "高い",
+    "kana": "たかい",
+    "romaji": "takai",
+    "meaningTh": "ราคาแพง / สูง",
+    "meaningEn": "expensive / high",
+    "partOfSpeech": "い-adjective",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "price",
+      "adjective"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "高い",
+        "kana": "たかい",
+        "th": "ราคาแพง",
+        "en": "expensive"
+      },
+      "phrase": {
+        "ja": "高い時計",
+        "kana": "たかいとけい",
+        "th": "นาฬิการาคาแพง",
+        "en": "an expensive watch"
+      },
+      "simpleSentence": {
+        "ja": "この時計は高いです。",
+        "kana": "このとけいはたかいです。",
+        "th": "นาฬิกาเรือนนี้ราคาแพง",
+        "en": "This watch is expensive."
+      },
+      "contextSentence": {
+        "ja": "デパートの服は高いね。",
+        "kana": "でぱーとのふくはたかいね。",
+        "th": "เสื้อผ้าที่ห้างราคาแพงเนอะ",
+        "en": "Clothes at department stores are expensive, aren't they."
+      }
+    },
+    "audioUrl": "たかい",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "expensive / high",
+    "japaneseEquivalent": "高い",
+    "examples": [
+      {
+        "ja": "この時計は高いです。",
+        "kana": "このとけいはたかいです。",
+        "th": "นาฬิกาเรือนนี้ราคาแพง",
+        "en": "This watch is expensive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "デパートの服は高いね。",
+        "kana": "でぱーとのふくはたかいね。",
+        "th": "เสื้อผ้าที่ห้างราคาแพงเนอะ",
+        "en": "Clothes at department stores are expensive, aren't they.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "高"
+    ]
+  },
+  {
+    "id": "n5-shop-howmuch",
+    "jlptLevel": "N5",
+    "kanji": "いくら",
+    "kana": "いくら",
+    "romaji": "ikura",
+    "meaningTh": "เท่าไหร่ / ราคาเท่าไหร่",
+    "meaningEn": "how much (price)",
+    "partOfSpeech": "noun / question word",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "price",
+      "question"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "いくら",
+        "kana": "いくら",
+        "th": "เท่าไหร่",
+        "en": "how much"
+      },
+      "phrase": {
+        "ja": "これはいくらですか",
+        "kana": "これはいくらですか",
+        "th": "นี่ราคาเท่าไหร่",
+        "en": "how much is this?"
+      },
+      "simpleSentence": {
+        "ja": "このりんごはいくらですか。",
+        "kana": "このりんごはいくらですか。",
+        "th": "แอปเปิ้ลลูกนี้ราคาเท่าไหร่",
+        "en": "How much is this apple?"
+      },
+      "contextSentence": {
+        "ja": "駅前の店で、フランスパンはいくらでしたか。",
+        "kana": "えきまえのみせで、ふらんすぱんはいくらでしたか。",
+        "th": "ที่ร้านข้ามสถานี ขนมปังฝรั่งเศสราคาเท่าไหร่",
+        "en": "At the shop in front of the station, how much was the French bread?"
+      }
+    },
+    "audioUrl": "いくら",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "how much (price)",
+    "japaneseEquivalent": "いくら",
+    "examples": [
+      {
+        "ja": "このりんごはいくらですか。",
+        "kana": "このりんごはいくらですか。",
+        "th": "แอปเปิ้ลลูกนี้ราคาเท่าไหร่",
+        "en": "How much is this apple?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅前の店で、フランスパンはいくらでしたか。",
+        "kana": "えきまえのみせで、ふらんすぱんはいくらでしたか。",
+        "th": "ที่ร้านข้ามสถานี ขนมปังฝรั่งเศสราคาเท่าไหร่",
+        "en": "At the shop in front of the station, how much was the French bread?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-shop-hundred",
+    "jlptLevel": "N5",
+    "kanji": "百",
+    "kana": "ひゃく",
+    "romaji": "hyaku",
+    "meaningTh": "ร้อย",
+    "meaningEn": "hundred",
+    "partOfSpeech": "noun / number",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "numbers",
+      "money"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "百",
+        "kana": "ひゃく",
+        "th": "ร้อย",
+        "en": "hundred"
+      },
+      "phrase": {
+        "ja": "百円",
+        "kana": "ひゃくえん",
+        "th": "ร้อยเยน",
+        "en": "one hundred yen"
+      },
+      "simpleSentence": {
+        "ja": "百円を持っています。",
+        "kana": "ひゃくえんをもっています。",
+        "th": "ฉันมีเงินร้อยเยน",
+        "en": "I have one hundred yen."
+      },
+      "contextSentence": {
+        "ja": "百円のボールペンを三本買った。",
+        "kana": "ひゃくえんのぼーるぺんをさんぼんかった。",
+        "th": "ฉันซื้อปากกาลูกลื่นร้อยเยนสามด้าม",
+        "en": "I bought three 100-yen ballpoint pens."
+      }
+    },
+    "audioUrl": "ひゃく",
+    "emoji": "💯",
+    "source": "generated",
+    "wordEn": "hundred",
+    "japaneseEquivalent": "百",
+    "examples": [
+      {
+        "ja": "百円を持っています。",
+        "kana": "ひゃくえんをもっています。",
+        "th": "ฉันมีเงินร้อยเยน",
+        "en": "I have one hundred yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "百円のボールペンを三本買った。",
+        "kana": "ひゃくえんのぼーるぺんをさんぼんかった。",
+        "th": "ฉันซื้อปากกาลูกลื่นร้อยเยนสามด้าม",
+        "en": "I bought three 100-yen ballpoint pens.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "百"
+    ]
+  },
+  {
+    "id": "n5-shop-thousand",
+    "jlptLevel": "N5",
+    "kanji": "千",
+    "kana": "せん",
+    "romaji": "sen",
+    "meaningTh": "พัน",
+    "meaningEn": "thousand",
+    "partOfSpeech": "noun / number",
+    "category": "shopping",
+    "tags": [
+      "shopping",
+      "numbers",
+      "money"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "千",
+        "kana": "せん",
+        "th": "พัน",
+        "en": "thousand"
+      },
+      "phrase": {
+        "ja": "千円",
+        "kana": "せんえん",
+        "th": "พันเยน",
+        "en": "one thousand yen"
+      },
+      "simpleSentence": {
+        "ja": "千円札があります。",
+        "kana": "せんえんさつがあります。",
+        "th": "มีธนบัตรพันเยน",
+        "en": "There is a 1,000 yen bill."
+      },
+      "contextSentence": {
+        "ja": "アップルの株を千円で買った。",
+        "kana": "あっぷるのかぶをせんえんでかった。",
+        "th": "ฉันซื้อหุ้นแอปเปิ้นด้วยเงินพันเยน",
+        "en": "I bought Apple stock for a thousand yen."
+      }
+    },
+    "audioUrl": "せん",
+    "emoji": "🔱",
+    "source": "generated",
+    "wordEn": "thousand",
+    "japaneseEquivalent": "千",
+    "examples": [
+      {
+        "ja": "千円札があります。",
+        "kana": "せんえんさつがあります。",
+        "th": "มีธนบัตรพันเยน",
+        "en": "There is a 1,000 yen bill.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "アップルの株を千円で買った。",
+        "kana": "あっぷるのかぶをせんえんでかった。",
+        "th": "ฉันซื้อหุ้นแอปเปิ้นด้วยเงินพันเยน",
+        "en": "I bought Apple stock for a thousand yen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "千"
+    ]
+  }
+]

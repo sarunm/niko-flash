@@ -1,0 +1,466 @@
+[
+  {
+    "id": "n5-asa",
+    "jlptLevel": "N5",
+    "kanji": "朝",
+    "kana": "あさ",
+    "romaji": "asa",
+    "meaningTh": "เช้า / ตอนเช้า",
+    "meaningEn": "morning",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "朝",
+        "kana": "あさ",
+        "th": "เช้า",
+        "en": "morning"
+      },
+      "phrase": {
+        "ja": "朝6時に起きる",
+        "kana": "あさろくじにおきる",
+        "th": "ตื่นเวลา 6 โมงเช้า",
+        "en": "wake up at 6 am"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、散歩をします。",
+        "kana": "まいあさ、さんぽをします。",
+        "th": "ทุกเช้าฉันเดินเล่น",
+        "en": "Every morning, I take a walk."
+      },
+      "contextSentence": {
+        "ja": "夏の朝は早くから明るい。",
+        "kana": "なつのあさははやくからあかるい。",
+        "th": "หน้าร้อนเช้าสว่างตั้งแต่เช้าตรู่",
+        "en": "In summer, mornings are bright from early on."
+      }
+    },
+    "audioUrl": "あさ",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "morning",
+    "japaneseEquivalent": "朝",
+    "examples": [
+      {
+        "ja": "毎朝、散歩をします。",
+        "kana": "まいあさ、さんぽをします。",
+        "th": "ทุกเช้าฉันเดินเล่น",
+        "en": "Every morning, I take a walk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏の朝は早くから明るい。",
+        "kana": "なつのあさははやくからあかるい。",
+        "th": "หน้าร้อนเช้าสว่างตั้งแต่เช้าตรู่",
+        "en": "In summer, mornings are bright from early on.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "朝"
+    ]
+  },
+  {
+    "id": "n5-hiru",
+    "jlptLevel": "N5",
+    "kanji": "昼",
+    "kana": "ひる",
+    "romaji": "hiru",
+    "meaningTh": "กลางวัน / ตอนเที่ยง",
+    "meaningEn": "noon / daytime",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "昼",
+        "kana": "ひる",
+        "th": "กลางวัน",
+        "en": "noon / daytime"
+      },
+      "phrase": {
+        "ja": "昼休み",
+        "kana": "ひるやすみ",
+        "th": "พักกลางวัน",
+        "en": "lunch break"
+      },
+      "simpleSentence": {
+        "ja": "昼間は学校にいます。",
+        "kana": "ひるまはがっこうにいます。",
+        "th": "ตอนกลางวันฉันอยู่ที่โรงเรียน",
+        "en": "During the day, I'm at school."
+      },
+      "contextSentence": {
+        "ja": "昼の慌しい時間が好きです。",
+        "kana": "ひるのあわしいじかんがすきです。",
+        "th": "ฉันช่วยช่วงเวลาที่วุ่นวายตอนกลางวัน",
+        "en": "I like the busy time of the day."
+      }
+    },
+    "audioUrl": "ひる",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "noon / daytime",
+    "japaneseEquivalent": "昼",
+    "examples": [
+      {
+        "ja": "昼間は学校にいます。",
+        "kana": "ひるまはがっこうにいます。",
+        "th": "ตอนกลางวันฉันอยู่ที่โรงเรียน",
+        "en": "During the day, I'm at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼の慌しい時間が好きです。",
+        "kana": "ひるのあわしいじかんがすきです。",
+        "th": "ฉันช่วยช่วงเวลาที่วุ่นวายตอนกลางวัน",
+        "en": "I like the busy time of the day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昼"
+    ]
+  },
+  {
+    "id": "n5-yoru",
+    "jlptLevel": "N5",
+    "kanji": "夜",
+    "kana": "よる",
+    "romaji": "yoru",
+    "meaningTh": "กลางคืน / ตอนกลางคืน",
+    "meaningEn": "night / evening",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "夜",
+        "kana": "よる",
+        "th": "กลางคืน",
+        "en": "night"
+      },
+      "phrase": {
+        "ja": "夜更かしする",
+        "kana": "よるふかしする",
+        "th": "นอนดึก",
+        "en": "stay up late"
+      },
+      "simpleSentence": {
+        "ja": "夜は静かですね。",
+        "kana": "よるはしずかですね。",
+        "th": "กลางคืนเงียบดี",
+        "en": "The night is quiet, isn't it?"
+      },
+      "contextSentence": {
+        "ja": "夜遅く一人で外に出ないでください。",
+        "kana": "よるおそくひとりでそとをないでください。",
+        "th": "กรุณาอย่าออกไปข้างนอนคนเดียวในเวลากลางคืน",
+        "en": "Please don't go out alone late at night."
+      }
+    },
+    "audioUrl": "よる",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "night / evening",
+    "japaneseEquivalent": "夜",
+    "examples": [
+      {
+        "ja": "夜は静かですね。",
+        "kana": "よるはしずかですね。",
+        "th": "กลางคืนเงียบดี",
+        "en": "The night is quiet, isn't it?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜遅く一人で外に出ないでください。",
+        "kana": "よるおそくひとりでそとをないでください。",
+        "th": "กรุณาอย่าออกไปข้างนอนคนเดียวในเวลากลางคืน",
+        "en": "Please don't go out alone late at night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "夜"
+    ]
+  },
+  {
+    "id": "n5-kyou",
+    "jlptLevel": "N5",
+    "kanji": "今日",
+    "kana": "きょう",
+    "romaji": "kyou",
+    "meaningTh": "วันนี้",
+    "meaningEn": "today",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "今日",
+        "kana": "きょう",
+        "th": "วันนี้",
+        "en": "today"
+      },
+      "phrase": {
+        "ja": "今日の予定",
+        "kana": "きょうのよてい",
+        "th": "แผนของวันนี้",
+        "en": "today's plans"
+      },
+      "simpleSentence": {
+        "ja": "今日は暑いですね。",
+        "kana": "きょうはあついですね。",
+        "th": "วันนี้ร้อนจัง",
+        "en": "It's hot today, isn't it?"
+      },
+      "contextSentence": {
+        "ja": "今日の夕方までにレポートを書かなければなりません。",
+        "kana": "きょうのゆうがたまにはれぽーとかかなければなりません。",
+        "th": "ฉันต้องเขียนรายงานให้เสร็จก่อนโพล่งวันของวันนี้",
+        "en": "I have to finish the report by this evening."
+      }
+    },
+    "audioUrl": "きょう",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "today",
+    "japaneseEquivalent": "今日",
+    "examples": [
+      {
+        "ja": "今日は暑いですね。",
+        "kana": "きょうはあついですね。",
+        "th": "วันนี้ร้อนจัง",
+        "en": "It's hot today, isn't it?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日の夕方までにレポートを書かなければなりません。",
+        "kana": "きょうのゆうがたまにはれぽーとかかなければなりません。",
+        "th": "ฉันต้องเขียนรายงานให้เสร็จก่อนโพล่งวันของวันนี้",
+        "en": "I have to finish the report by this evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "今",
+      "日"
+    ]
+  },
+  {
+    "id": "n5-ashita",
+    "jlptLevel": "N5",
+    "kanji": "明日",
+    "kana": "あした",
+    "romaji": "ashita",
+    "meaningTh": "พรุ่งนี้",
+    "meaningEn": "tomorrow",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "明日",
+        "kana": "あした",
+        "th": "พรุ่งนี้",
+        "en": "tomorrow"
+      },
+      "phrase": {
+        "ja": "明日から夏休み",
+        "kana": "あしたからなつやすみ",
+        "th": "ตั้งแต่พรุ่งนี้เป็นต้นไปเป็นวันหยุดฤดูร้อน",
+        "en": "summer vacation starts tomorrow"
+      },
+      "simpleSentence": {
+        "ja": "明日、友達に会います。",
+        "kana": "あした、ともだちにあいます。",
+        "th": "พรุ่งนี้ฉันจะพบเพื่อน",
+        "en": "Tomorrow, I will meet a friend."
+      },
+      "contextSentence": {
+        "ja": "明日は早く起きなければなりません。",
+        "kana": "あしたははやくおきなければなりません。",
+        "th": "พรุ่งนี้ฉันต้องตื่นเชา",
+        "en": "I have to wake up early tomorrow."
+      }
+    },
+    "audioUrl": "あした",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "tomorrow",
+    "japaneseEquivalent": "明日",
+    "examples": [
+      {
+        "ja": "明日、友達に会います。",
+        "kana": "あした、ともだちにあいます。",
+        "th": "พรุ่งนี้ฉันจะพบเพื่อน",
+        "en": "Tomorrow, I will meet a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日は早く起きなければなりません。",
+        "kana": "あしたははやくおきなければなりません。",
+        "th": "พรุ่งนี้ฉันต้องตื่นเชา",
+        "en": "I have to wake up early tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "明",
+      "日"
+    ]
+  },
+  {
+    "id": "n5-kinou",
+    "jlptLevel": "N5",
+    "kanji": "昨日",
+    "kana": "きのう",
+    "romaji": "kinou",
+    "meaningTh": "เมื่อวาน",
+    "meaningEn": "yesterday",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "昨日",
+        "kana": "きのう",
+        "th": "เมื่อวาน",
+        "en": "yesterday"
+      },
+      "phrase": {
+        "ja": "昨日の夜",
+        "kana": "きのうのよる",
+        "th": "เมื่อวานกลางคืน",
+        "en": "last night"
+      },
+      "simpleSentence": {
+        "ja": "昨日は雨でした。",
+        "kana": "きのうはあめでした。",
+        "th": "เมื่อวานฝนตก",
+        "en": "It rained yesterday."
+      },
+      "contextSentence": {
+        "ja": "昨日から熱があるので学校を休みました。",
+        "kana": "きのうからねつがあるのでがっこうをやすみました。",
+        "th": "ตั้งแต่เมื่อวานฉันมีไข้เลยหยุดเรียน",
+        "en": "I've had a fever since yesterday, so I stayed home from school."
+      }
+    },
+    "audioUrl": "きのう",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "yesterday",
+    "japaneseEquivalent": "昨日",
+    "examples": [
+      {
+        "ja": "昨日は雨でした。",
+        "kana": "きのうはあめでした。",
+        "th": "เมื่อวานฝนตก",
+        "en": "It rained yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日から熱があるので学校を休みました。",
+        "kana": "きのうからねつがあるのでがっこうをやすみました。",
+        "th": "ตั้งแต่เมื่อวานฉันมีไข้เลยหยุดเรียน",
+        "en": "I've had a fever since yesterday, so I stayed home from school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昨",
+      "日"
+    ]
+  },
+  {
+    "id": "n5-asa-ashita",
+    "jlptLevel": "N5",
+    "kanji": "朝方",
+    "kana": "あさがた",
+    "romaji": "asagata",
+    "meaningTh": "เวลาเช้าตรู่ / รุ่งสาง",
+    "meaningEn": "early morning",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": [],
+    "hamburger": {
+      "word": {
+        "ja": "朝方",
+        "kana": "あさがた",
+        "th": "เช้าตรู่",
+        "en": "early morning"
+      },
+      "phrase": {
+        "ja": "朝方まで起きていた",
+        "kana": "あさがたまでおきていた",
+        "th": "ตื่นอยู่จนถึงเช้าตรู่",
+        "en": "stayed awake until early morning"
+      },
+      "simpleSentence": {
+        "ja": "明日は朝方から降るそうです。",
+        "kana": "あしたはあさがたからふるそうです。",
+        "th": "พรุ่งนี้คงจะตกตั้งแต่เช้าตรู่",
+        "en": "It seems it will rain from early tomorrow morning."
+      },
+      "contextSentence": {
+        "ja": "今日は朝方から仕事の準備をします。",
+        "kana": "きょうはあさがたからしごとじゅんびをします。",
+        "th": "วันนี้ฉันเตรียมงานตั้งแต่เช้าตรู่",
+        "en": "I'll prepare for work from early morning today."
+      }
+    },
+    "audioUrl": "あさがた",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "early morning",
+    "japaneseEquivalent": "朝方",
+    "examples": [
+      {
+        "ja": "明日は朝方から降るそうです。",
+        "kana": "あしたはあさがたからふるそうです。",
+        "th": "พรุ่งนี้คงจะตกตั้งแต่เช้าตรู่",
+        "en": "It seems it will rain from early tomorrow morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日は朝方から仕事の準備をします。",
+        "kana": "きょうはあさがたからしごとじゅんびをします。",
+        "th": "วันนี้ฉันเตรียมงานตั้งแต่เช้าตรู่",
+        "en": "I'll prepare for work from early morning today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "朝",
+      "方"
+    ]
+  }
+]

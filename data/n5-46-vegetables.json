@@ -1,0 +1,382 @@
+[
+  {
+    "id": "n5-veg-01-ninjin",
+    "jlptLevel": "N5",
+    "kanji": "人参",
+    "kana": "にんじん",
+    "romaji": "ninjin",
+    "meaningTh": "แครอท",
+    "meaningEn": "carrot",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "everyday", "healthy"],
+    "hamburger": {
+      "word": {
+        "ja": "人参",
+        "kana": "にんじん",
+        "th": "แครอท",
+        "en": "carrot"
+      },
+      "phrase": {
+        "ja": "人参を食べる",
+        "kana": "にんじんをたべる",
+        "th": "กินแครอท",
+        "en": "eat carrot"
+      },
+      "simpleSentence": {
+        "ja": "私は人参が好きです。",
+        "kana": "わたしはにんじんがすきです。",
+        "th": "ฉันชอบแครอท",
+        "en": "I like carrots."
+      },
+      "contextSentence": {
+        "ja": "人参にはビタミンが多いです。",
+        "kana": "にんじんにはビタミンがおおいです。",
+        "th": "แครอทมีวิตามินเยอะ",
+        "en": "Carrots have a lot of vitamins."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-02-tamanegi",
+    "jlptLevel": "N5",
+    "kanji": "玉ねぎ",
+    "kana": "たまねぎ",
+    "romaji": "tamanegi",
+    "meaningTh": "หอมใหญ่",
+    "meaningEn": "onion",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "everyday", "cooking"],
+    "hamburger": {
+      "word": {
+        "ja": "玉ねぎ",
+        "kana": "たまねぎ",
+        "th": "หอมใหญ่",
+        "en": "onion"
+      },
+      "phrase": {
+        "ja": "玉ねぎを切る",
+        "kana": "たまねぎをきる",
+        "th": "หั่นหอมใหญ่",
+        "en": "cut onion"
+      },
+      "simpleSentence": {
+        "ja": "私は玉ねぎが嫌いです。",
+        "kana": "わたしはたまねぎがきらいです。",
+        "th": "ฉันไม่ชอบหอมใหญ่",
+        "en": "I don't like onions."
+      },
+      "contextSentence": {
+        "ja": "カレーに玉ねぎを入れます。",
+        "kana": "かれーにたまねぎをいれます。",
+        "th": "เตรียมใส่หอมใหญ่ในแกง",
+        "en": "I put onions in the curry."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-03-jagaimo",
+    "jlptLevel": "N5",
+    "kanji": "じゃがいも",
+    "kana": "じゃがいも",
+    "romaji": "jagaimo",
+    "meaningTh": "มันฝรั่ง",
+    "meaningEn": "potato",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "everyday", "staple"],
+    "hamburger": {
+      "word": {
+        "ja": "じゃがいも",
+        "kana": "じゃがいも",
+        "th": "มันฝรั่ง",
+        "en": "potato"
+      },
+      "phrase": {
+        "ja": "じゃがいもを洗う",
+        "kana": "じゃがいもをあらう",
+        "th": "ล้างมันฝรั่ง",
+        "en": "wash potatoes"
+      },
+      "simpleSentence": {
+        "ja": "じゃがいもが好きです。",
+        "kana": "じゃがいもがすきです。",
+        "th": "ฉันชอบมันฝรั่ง",
+        "en": "I like potatoes."
+      },
+      "contextSentence": {
+        "ja": "スーパーでじゃがいもを買いました。",
+        "kana": "すーぱーでじゃがいもをかいました。",
+        "th": "ฉันซื้อมันฝรั่งที่ซูเปอร์มาร์เก็ต",
+        "en": "I bought potatoes at the supermarket."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-04-kyabetsu",
+    "jlptLevel": "N5",
+    "kanji": "キャベツ",
+    "kana": "キャベツ",
+    "romaji": "kyabetsu",
+    "meaningTh": "กะหล่ำปลี",
+    "meaningEn": "cabbage",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "everyday", "salad"],
+    "hamburger": {
+      "word": {
+        "ja": "キャベツ",
+        "kana": "キャベツ",
+        "th": "กะหล่ำปลี",
+        "en": "cabbage"
+      },
+      "phrase": {
+        "ja": "キャベツを切る",
+        "kana": "キャベツをきる",
+        "th": "หั่นกะหล่ำปลี",
+        "en": "cut cabbage"
+      },
+      "simpleSentence": {
+        "ja": "キャベツが好きですか。",
+        "kana": "キャベツがすきですか。",
+        "th": "คุณชอบกะหล่ำปลีไหม",
+        "en": "Do you like cabbage?"
+      },
+      "contextSentence": {
+        "ja": "サラダにキャベツを入れます。",
+        "kana": "さらだにキャベツをいれます。",
+        "th": "ใส่กะหล่ำปลีลงในสลัด",
+        "en": "I put cabbage in the salad."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-05-retasu",
+    "jlptLevel": "N5",
+    "kanji": "レタス",
+    "kana": "レタス",
+    "romaji": "retasu",
+    "meaningTh": "ผักกาดหอม",
+    "meaningEn": "lettuce",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "salad", "raw"],
+    "hamburger": {
+      "word": {
+        "ja": "レタス",
+        "kana": "レタス",
+        "th": "ผักกาดหอม",
+        "en": "lettuce"
+      },
+      "phrase": {
+        "ja": "レタスを食べる",
+        "kana": "レタスをたべる",
+        "th": "กินผักกาดหอม",
+        "en": "eat lettuce"
+      },
+      "simpleSentence": {
+        "ja": "レタスは好きですか。",
+        "kana": "レタスはすきですか。",
+        "th": "คุณชอบผักกาดหอมไหม",
+        "en": "Do you like lettuce?"
+      },
+      "contextSentence": {
+        "ja": "レタスはサラダにあります。",
+        "kana": "レタスはさらだにあります。",
+        "th": "มีผักกาดหอมในสลัด",
+        "en": "There is lettuce in the salad."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-06-kyuuri",
+    "jlptLevel": "N5",
+    "kanji": "胡瓜",
+    "kana": "きゅうり",
+    "romaji": "kyuuri",
+    "meaningTh": "แตงกวา",
+    "meaningEn": "cucumber",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "summer", "raw"],
+    "hamburger": {
+      "word": {
+        "ja": "胡瓜",
+        "kana": "きゅうり",
+        "th": "แตงกวา",
+        "en": "cucumber"
+      },
+      "phrase": {
+        "ja": "胡瓜を食べる",
+        "kana": "きゅうりをたべる",
+        "th": "กินแตงกวา",
+        "en": "eat cucumber"
+      },
+      "simpleSentence": {
+        "ja": "胡瓜は好きですか。",
+        "kana": "きゅうりはすきですか。",
+        "th": "คุณชอบแตงกวาไหม",
+        "en": "Do you like cucumbers?"
+      },
+      "contextSentence": {
+        "ja": "夏は胡瓜が美味しいです。",
+        "kana": "なつはきゅうりがおいしいです。",
+        "th": "แตงกวาอร่อยในฤดูร้อน",
+        "en": "Cucumbers are delicious in summer."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-07-kabocha",
+    "jlptLevel": "N5",
+    "kanji": "南瓜",
+    "kana": "かぼちゃ",
+    "romaji": "kabocha",
+    "meaningTh": "ฟักทอง",
+    "meaningEn": "pumpkin",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "autumn", "sweet"],
+    "hamburger": {
+      "word": {
+        "ja": "南瓜",
+        "kana": "かぼちゃ",
+        "th": "ฟักทอง",
+        "en": "pumpkin"
+      },
+      "phrase": {
+        "ja": "南瓜を食べる",
+        "kana": "かぼちゃをたべる",
+        "th": "กินฟักทอง",
+        "en": "eat pumpkin"
+      },
+      "simpleSentence": {
+        "ja": "南瓜は甘いです。",
+        "kana": "かぼちゃはあまいです。",
+        "th": "ฟักทองหวาน",
+        "en": "Pumpkin is sweet."
+      },
+      "contextSentence": {
+        "ja": "秋は南瓜が美味しいです。",
+        "kana": "あきはかぼちゃがおいしいです。",
+        "th": "ฟักทองอร่อยในฤดูใบไร่",
+        "en": "Pumpkins are delicious in autumn."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-08-nasu",
+    "jlptLevel": "N5",
+    "kanji": "茄子",
+    "kana": "なす",
+    "romaji": "nasu",
+    "meaningTh": "มะเขือ",
+    "meaningEn": "eggplant",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "summer", "purple"],
+    "hamburger": {
+      "word": {
+        "ja": "茄子",
+        "kana": "なす",
+        "th": "มะเขือ",
+        "en": "eggplant"
+      },
+      "phrase": {
+        "ja": "茄子を焼く",
+        "kana": "なすをやく",
+        "th": "ย่างมะเขือ",
+        "en": "grill eggplant"
+      },
+      "simpleSentence": {
+        "ja": "茄子は紫色です。",
+        "kana": "なすはむらさきいろです。",
+        "th": "มะเขือมีสีม่วง",
+        "en": "Eggplant is purple."
+      },
+      "contextSentence": {
+        "ja": "夏に茄子を食べました。",
+        "kana": "なつになすをたべました。",
+        "th": "ฉันกินมะเขือเมื่อฤดูร้อน",
+        "en": "I ate eggplant in the summer."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-09-daikon",
+    "jlptLevel": "N5",
+    "kanji": "大根",
+    "kana": "だいこん",
+    "romaji": "daikon",
+    "meaningTh": "หัวไชเท้า",
+    "meaningEn": "daikon radish",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "everyday", "japanese"],
+    "hamburger": {
+      "word": {
+        "ja": "大根",
+        "kana": "だいこん",
+        "th": "หัวไชเท้า",
+        "en": "daikon radish"
+      },
+      "phrase": {
+        "ja": "大根を食べる",
+        "kana": "だいこんをたべる",
+        "th": "กินหัวไชเท้า",
+        "en": "eat daikon radish"
+      },
+      "simpleSentence": {
+        "ja": "大根は白いです。",
+        "kana": "だいこんはしろいです。",
+        "th": "หัวไชเท้าเป็นสีขาว",
+        "en": "Daikon is white."
+      },
+      "contextSentence": {
+        "ja": "冬は大根が美味しいです。",
+        "kana": "ふゆはだいこんがおいしいです。",
+        "th": "หัวไชเท้าอร่อยในฤดูหนาว",
+        "en": "Daikon is delicious in winter."
+      }
+    }
+  },
+  {
+    "id": "n5-veg-10-renkon",
+    "jlptLevel": "N5",
+    "kanji": "蓮根",
+    "kana": "れんこん",
+    "romaji": "renkon",
+    "meaningTh": "หัวบัว",
+    "meaningEn": "lotus root",
+    "partOfSpeech": "noun",
+    "category": "vegetables",
+    "tags": ["food", "traditional", "crunchy"],
+    "hamburger": {
+      "word": {
+        "ja": "蓮根",
+        "kana": "れんこん",
+        "th": "หัวบัว",
+        "en": "lotus root"
+      },
+      "phrase": {
+        "ja": "蓮根を食べる",
+        "kana": "れんこんをたべる",
+        "th": "กินหัวบัว",
+        "en": "eat lotus root"
+      },
+      "simpleSentence": {
+        "ja": "蓮根は美味しいです。",
+        "kana": "れんこんはおいしいです。",
+        "th": "หัวบัวอร่อย",
+        "en": "Lotus root is delicious."
+      },
+      "contextSentence": {
+        "ja": "蓮根に穴があります。",
+        "kana": "れんこんにあながあります。",
+        "th": "หัวบัวมีรู",
+        "en": "Lotus root has holes."
+      }
+    }
+  }
+]

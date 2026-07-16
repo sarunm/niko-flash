@@ -1,0 +1,809 @@
+[
+  {
+    "id": "n5-kotori",
+    "jlptLevel": "N5",
+    "kanji": "小鳥",
+    "kana": "ことり",
+    "romaji": "kotori",
+    "meaningTh": "นกตัวเล็ก",
+    "meaningEn": "small bird",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "bird"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "小鳥",
+        "kana": "ことり",
+        "th": "นกตัวเล็ก",
+        "en": "small bird"
+      },
+      "phrase": {
+        "ja": "小鳥が鳴く",
+        "kana": "ことりがなく",
+        "th": "นกตัวเล็กร้อง",
+        "en": "a small bird chirps"
+      },
+      "simpleSentence": {
+        "ja": "小鳥が好きです。",
+        "kana": "ことりがすきです。",
+        "th": "ฉันชอบนกตัวเล็ก",
+        "en": "I like small birds."
+      },
+      "contextSentence": {
+        "ja": "公園で小鳥が鳴きました。",
+        "kana": "こうえんでことりがなきました。",
+        "th": "ที่สวนสาธารณะมีนกตัวเล็กร้องอยู่",
+        "en": "There were small birds chirping in the park."
+      }
+    },
+    "audioUrl": "ことり",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "small bird",
+    "japaneseEquivalent": "小鳥",
+    "examples": [
+      {
+        "ja": "小鳥が好きです。",
+        "kana": "ことりがすきです。",
+        "th": "ฉันชอบนกตัวเล็ก",
+        "en": "I like small birds.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園で小鳥が鳴きました。",
+        "kana": "こうえんでことりがなきました。",
+        "th": "ที่สวนสาธารณะมีนกตัวเล็กร้องอยู่",
+        "en": "There were small birds chirping in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "小",
+      "鳥"
+    ]
+  },
+  {
+    "id": "n5-niwatori",
+    "jlptLevel": "N5",
+    "kanji": "鶏",
+    "kana": "にわとり",
+    "romaji": "niwatori",
+    "meaningTh": "ไก่",
+    "meaningEn": "chicken",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "bird",
+      "farm"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鶏",
+        "kana": "にわとり",
+        "th": "ไก่",
+        "en": "chicken"
+      },
+      "phrase": {
+        "ja": "鶏が鳴く",
+        "kana": "にわとりがなく",
+        "th": "ไก่ร้อง",
+        "en": "a chicken crows"
+      },
+      "simpleSentence": {
+        "ja": "鶏を見ました。",
+        "kana": "にわとりをみました。",
+        "th": "ฉันเห็นไก่",
+        "en": "I saw a chicken."
+      },
+      "contextSentence": {
+        "ja": "毎朝、鶏が鳴きます。",
+        "kana": "まいあさ、にわとりがなきます。",
+        "th": "ทุกเช้าไก่ร้อง",
+        "en": "Every morning, the chicken crows."
+      }
+    },
+    "audioUrl": "にわとり",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "chicken",
+    "japaneseEquivalent": "鶏",
+    "examples": [
+      {
+        "ja": "鶏を見ました。",
+        "kana": "にわとりをみました。",
+        "th": "ฉันเห็นไก่",
+        "en": "I saw a chicken.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、鶏が鳴きます。",
+        "kana": "まいあさ、にわとりがなきます。",
+        "th": "ทุกเช้าไก่ร้อง",
+        "en": "Every morning, the chicken crows.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鶏"
+    ]
+  },
+  {
+    "id": "n5-ahiru",
+    "jlptLevel": "N5",
+    "kanji": "あひる",
+    "kana": "あひる",
+    "romaji": "ahiru",
+    "meaningTh": "เป็ด",
+    "meaningEn": "duck",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "bird",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "あひる",
+        "kana": "あひる",
+        "th": "เป็ด",
+        "en": "duck"
+      },
+      "phrase": {
+        "ja": "あひるが泳ぐ",
+        "kana": "あひるがおよぐ",
+        "th": "เป็ดว่ายน้ำ",
+        "en": "a duck swims"
+      },
+      "simpleSentence": {
+        "ja": "あひるを見ました。",
+        "kana": "あひるをみました。",
+        "th": "ฉันเห็นเป็ด",
+        "en": "I saw a duck."
+      },
+      "contextSentence": {
+        "ja": "池であひるが泳ぎます。",
+        "kana": "いけであひるがおよぎます。",
+        "th": "ที่สระน้ำมีเป็ดว่ายน้ำ",
+        "en": "There are ducks swimming in the pond."
+      }
+    },
+    "audioUrl": "あひる",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "duck",
+    "japaneseEquivalent": "あひる",
+    "examples": [
+      {
+        "ja": "あひるを見ました。",
+        "kana": "あひるをみました。",
+        "th": "ฉันเห็นเป็ด",
+        "en": "I saw a duck.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "池であひるが泳ぎます。",
+        "kana": "いけであひるがおよぎます。",
+        "th": "ที่สระน้ำมีเป็ดว่ายน้ำ",
+        "en": "There are ducks swimming in the pond.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-hato",
+    "jlptLevel": "N5",
+    "kanji": "鳩",
+    "kana": "はと",
+    "romaji": "hato",
+    "meaningTh": "นกพิราบ",
+    "meaningEn": "pigeon / dove",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "bird",
+      "city"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鳩",
+        "kana": "はと",
+        "th": "นกพิราบ",
+        "en": "pigeon / dove"
+      },
+      "phrase": {
+        "ja": "鳩が飛ぶ",
+        "kana": "はとがとぶ",
+        "th": "นกพิราบบิน",
+        "en": "a pigeon flies"
+      },
+      "simpleSentence": {
+        "ja": "鳩を見ました。",
+        "kana": "はとをみました。",
+        "th": "ฉันเห็นนกพิราบ",
+        "en": "I saw a pigeon."
+      },
+      "contextSentence": {
+        "ja": "公園に鳩がいます。",
+        "kana": "こうえんにはとがいます。",
+        "th": "มีนกพิราบอยู่ที่สวนสาธารณะ",
+        "en": "There are pigeons in the park."
+      }
+    },
+    "audioUrl": "はと",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "pigeon / dove",
+    "japaneseEquivalent": "鳩",
+    "examples": [
+      {
+        "ja": "鳩を見ました。",
+        "kana": "はとをみました。",
+        "th": "ฉันเห็นนกพิราบ",
+        "en": "I saw a pigeon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園に鳩がいます。",
+        "kana": "こうえんにはとがいます。",
+        "th": "มีนกพิราบอยู่ที่สวนสาธารณะ",
+        "en": "There are pigeons in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鳩"
+    ]
+  },
+  {
+    "id": "n5-kaeru",
+    "jlptLevel": "N5",
+    "kanji": "かえる",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "กบ",
+    "meaningEn": "frog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "nature",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "かえる",
+        "kana": "かえる",
+        "th": "กบ",
+        "en": "frog"
+      },
+      "phrase": {
+        "ja": "かえるが跳ぶ",
+        "kana": "かえるがとぶ",
+        "th": "กบกระโดด",
+        "en": "a frog jumps"
+      },
+      "simpleSentence": {
+        "ja": "かえるを見ました。",
+        "kana": "かえるをみました。",
+        "th": "ฉันเห็นกบ",
+        "en": "I saw a frog."
+      },
+      "contextSentence": {
+        "ja": "池のそばでかえるを見ました。",
+        "kana": "いけのそばでかえるをみました。",
+        "th": "ใกล้สระน้ำมีกบอยู่",
+        "en": "There were frogs near the pond."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "frog",
+    "japaneseEquivalent": "かえる",
+    "examples": [
+      {
+        "ja": "かえるを見ました。",
+        "kana": "かえるをみました。",
+        "th": "ฉันเห็นกบ",
+        "en": "I saw a frog.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "池のそばでかえるを見ました。",
+        "kana": "いけのそばでかえるをみました。",
+        "th": "ใกล้สระน้ำมีกบอยู่",
+        "en": "There were frogs near the pond.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-katatsumuri",
+    "jlptLevel": "N5",
+    "kanji": "かたつむり",
+    "kana": "かたつむり",
+    "romaji": "katatsumuri",
+    "meaningTh": "หอยทาก",
+    "meaningEn": "snail",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "nature",
+      "slow"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "かたつむり",
+        "kana": "かたつむり",
+        "th": "หอยทาก",
+        "en": "snail"
+      },
+      "phrase": {
+        "ja": "かたつむりが歩く",
+        "kana": "かたつむりがあるく",
+        "th": "หอยทากเดิน",
+        "en": "a snail walks"
+      },
+      "simpleSentence": {
+        "ja": "かたつむりを見ました。",
+        "kana": "かたつむりをみました。",
+        "th": "ฉันเห็นหอยทาก",
+        "en": "I saw a snail."
+      },
+      "contextSentence": {
+        "ja": "雨の日にかたつむりを見ました。",
+        "kana": "あめのひにかたつむりをみました。",
+        "th": "วันที่ฝนตกฉันเห็นหอยทาก",
+        "en": "I saw a snail on a rainy day."
+      }
+    },
+    "audioUrl": "かたつむり",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "snail",
+    "japaneseEquivalent": "かたつむり",
+    "examples": [
+      {
+        "ja": "かたつむりを見ました。",
+        "kana": "かたつむりをみました。",
+        "th": "ฉันเห็นหอยทาก",
+        "en": "I saw a snail.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日にかたつむりを見ました。",
+        "kana": "あめのひにかたつむりをみました。",
+        "th": "วันที่ฝนตกฉันเห็นหอยทาก",
+        "en": "I saw a snail on a rainy day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-ari",
+    "jlptLevel": "N5",
+    "kanji": "蟻",
+    "kana": "あり",
+    "romaji": "ari",
+    "meaningTh": "มด",
+    "meaningEn": "ant",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蟻",
+        "kana": "あり",
+        "th": "มด",
+        "en": "ant"
+      },
+      "phrase": {
+        "ja": "蟻が歩く",
+        "kana": "ありがあるく",
+        "th": "มดเดิน",
+        "en": "an ant walks"
+      },
+      "simpleSentence": {
+        "ja": "蟻を見ました。",
+        "kana": "ありをみました。",
+        "th": "ฉันเห็นมด",
+        "en": "I saw an ant."
+      },
+      "contextSentence": {
+        "ja": "道で蟻が歩いています。",
+        "kana": "みちであるいています。",
+        "th": "มีมดเดินอยู่บนทางเดิน",
+        "en": "There are ants walking on the road."
+      }
+    },
+    "audioUrl": "あり",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "ant",
+    "japaneseEquivalent": "蟻",
+    "examples": [
+      {
+        "ja": "蟻を見ました。",
+        "kana": "ありをみました。",
+        "th": "ฉันเห็นมด",
+        "en": "I saw an ant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "道で蟻が歩いています。",
+        "kana": "みちであるいています。",
+        "th": "มีมดเดินอยู่บนทางเดิน",
+        "en": "There are ants walking on the road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蟻"
+    ]
+  },
+  {
+    "id": "n5-tyoutyou",
+    "jlptLevel": "N5",
+    "kanji": "蝶々",
+    "kana": "ちょうちょう",
+    "romaji": "tyoutyou",
+    "meaningTh": "ผีเสื้อ",
+    "meaningEn": "butterfly",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蝶々",
+        "kana": "ちょうちょう",
+        "th": "ผีเสื้อ",
+        "en": "butterfly"
+      },
+      "phrase": {
+        "ja": "蝶々が飛ぶ",
+        "kana": "ちょうちょうがとぶ",
+        "th": "ผีเสื้อบิน",
+        "en": "a butterfly flies"
+      },
+      "simpleSentence": {
+        "ja": "蝶々を見ました。",
+        "kana": "ちょうちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อ",
+        "en": "I saw a butterfly."
+      },
+      "contextSentence": {
+        "ja": "庭で蝶々を見ました。",
+        "kana": "にわでちょうちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อในสวน",
+        "en": "I saw butterflies in the garden."
+      }
+    },
+    "audioUrl": "ちょうちょう",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "butterfly",
+    "japaneseEquivalent": "蝶々",
+    "examples": [
+      {
+        "ja": "蝶々を見ました。",
+        "kana": "ちょうちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อ",
+        "en": "I saw a butterfly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "庭で蝶々を見ました。",
+        "kana": "にわでちょうちょうをみました。",
+        "th": "ฉันเห็นผีเสื้อในสวน",
+        "en": "I saw butterflies in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蝶"
+    ]
+  },
+  {
+    "id": "n5-hachi",
+    "jlptLevel": "N5",
+    "kanji": "蜂",
+    "kana": "はち",
+    "romaji": "hachi",
+    "meaningTh": "ผึ้ง",
+    "meaningEn": "bee / wasp",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蜂",
+        "kana": "はち",
+        "th": "ผึ้ง",
+        "en": "bee / wasp"
+      },
+      "phrase": {
+        "ja": "蜂が飛ぶ",
+        "kana": "はちがとぶ",
+        "th": "ผึ้งบิน",
+        "en": "a bee flies"
+      },
+      "simpleSentence": {
+        "ja": "蜂を見ました。",
+        "kana": "はちをみました。",
+        "th": "ฉันเห็นผึ้ง",
+        "en": "I saw a bee."
+      },
+      "contextSentence": {
+        "ja": "庭に蜂がいます。",
+        "kana": "にわにはちがいます。",
+        "th": "มีผึ้งอยู่ในสวน",
+        "en": "There are bees in the garden."
+      }
+    },
+    "audioUrl": "はち",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "bee / wasp",
+    "japaneseEquivalent": "蜂",
+    "examples": [
+      {
+        "ja": "蜂を見ました。",
+        "kana": "はちをみました。",
+        "th": "ฉันเห็นผึ้ง",
+        "en": "I saw a bee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "庭に蜂がいます。",
+        "kana": "にわにはちがいます。",
+        "th": "มีผึ้งอยู่ในสวน",
+        "en": "There are bees in the garden.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蜂"
+    ]
+  },
+  {
+    "id": "n5-semi",
+    "jlptLevel": "N5",
+    "kanji": "蝉",
+    "kana": "せみ",
+    "romaji": "semi",
+    "meaningTh": "จักจั่น",
+    "meaningEn": "cicada",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蝉",
+        "kana": "せみ",
+        "th": "จักจั่น",
+        "en": "cicada"
+      },
+      "phrase": {
+        "ja": "蝉が鳴く",
+        "kana": "せみがなく",
+        "th": "จักจั่นร้อง",
+        "en": "a cicada chirps"
+      },
+      "simpleSentence": {
+        "ja": "蝉を見ました。",
+        "kana": "せみをみました。",
+        "th": "ฉันเห็นจักจั่น",
+        "en": "I saw a cicada."
+      },
+      "contextSentence": {
+        "ja": "夏に蝉が鳴きます。",
+        "kana": "なつにせみがなきます。",
+        "th": "ในฤดูร้อนจักจั่นร้อง",
+        "en": "In summer, cicadas chirp."
+      }
+    },
+    "audioUrl": "せみ",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "cicada",
+    "japaneseEquivalent": "蝉",
+    "examples": [
+      {
+        "ja": "蝉を見ました。",
+        "kana": "せみをみました。",
+        "th": "ฉันเห็นจักจั่น",
+        "en": "I saw a cicada.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏に蝉が鳴きます。",
+        "kana": "なつにせみがなきます。",
+        "th": "ในฤดูร้อนจักจั่นร้อง",
+        "en": "In summer, cicadas chirp.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蝉"
+    ]
+  },
+  {
+    "id": "n5-hotaru",
+    "jlptLevel": "N5",
+    "kanji": "蛍",
+    "kana": "ほたる",
+    "romaji": "hotaru",
+    "meaningTh": "หนอนผีเสื้อ",
+    "meaningEn": "firefly",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蛍",
+        "kana": "ほたる",
+        "th": "หนอนผีเสื้อ",
+        "en": "firefly"
+      },
+      "phrase": {
+        "ja": "蛍が光る",
+        "kana": "ほたるがひかる",
+        "th": "หนอนผีเสื้อเรืองแสง",
+        "en": "a firefly glows"
+      },
+      "simpleSentence": {
+        "ja": "蛍を見ました。",
+        "kana": "ほたるをみました。",
+        "th": "ฉันเห็นหนอนผีเสื้อ",
+        "en": "I saw fireflies."
+      },
+      "contextSentence": {
+        "ja": "夏の夜に蛍が光ります。",
+        "kana": "なつのよるにほたるがひかります。",
+        "th": "ในหน้าร้อนช่วงกลางคืนมีหนอนผีเสื้อเรืองแสง",
+        "en": "On summer nights, fireflies glow."
+      }
+    },
+    "audioUrl": "ほたる",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "firefly",
+    "japaneseEquivalent": "蛍",
+    "examples": [
+      {
+        "ja": "蛍を見ました。",
+        "kana": "ほたるをみました。",
+        "th": "ฉันเห็นหนอนผีเสื้อ",
+        "en": "I saw fireflies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏の夜に蛍が光ります。",
+        "kana": "なつのよるにほたるがひかります。",
+        "th": "ในหน้าร้อนช่วงกลางคืนมีหนอนผีเสื้อเรืองแสง",
+        "en": "On summer nights, fireflies glow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蛍"
+    ]
+  },
+  {
+    "id": "n5-kumo",
+    "jlptLevel": "N5",
+    "kanji": "蜘蛛",
+    "kana": "くも",
+    "romaji": "kumo",
+    "meaningTh": "แมงมุม",
+    "meaningEn": "spider",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": [
+      "animal",
+      "insect"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "蜘蛛",
+        "kana": "くも",
+        "th": "แมงมุม",
+        "en": "spider"
+      },
+      "phrase": {
+        "ja": "蜘蛛が歩く",
+        "kana": "くもがあるく",
+        "th": "แมงมุมเดิน",
+        "en": "a spider walks"
+      },
+      "simpleSentence": {
+        "ja": "蜘蛛を見ました。",
+        "kana": "くもをみました。",
+        "th": "ฉันเห็นแมงมุม",
+        "en": "I saw a spider."
+      },
+      "contextSentence": {
+        "ja": "部屋の隅に蜘蛛がいます。",
+        "kana": "へやのすみにくもがいます。",
+        "th": "มีแมงมุมอยู่ตรงมุมห้อง",
+        "en": "There is a spider in the corner of the room."
+      }
+    },
+    "audioUrl": "くも",
+    "emoji": "🐾",
+    "source": "generated",
+    "wordEn": "spider",
+    "japaneseEquivalent": "蜘蛛",
+    "examples": [
+      {
+        "ja": "蜘蛛を見ました。",
+        "kana": "くもをみました。",
+        "th": "ฉันเห็นแมงมุม",
+        "en": "I saw a spider.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋の隅に蜘蛛がいます。",
+        "kana": "へやのすみにくもがいます。",
+        "th": "มีแมงมุมอยู่ตรงมุมห้อง",
+        "en": "There is a spider in the corner of the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "蜘",
+      "蛛"
+    ]
+  }
+]

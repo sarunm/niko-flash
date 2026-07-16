@@ -1,0 +1,782 @@
+[
+  {
+    "id": "n3-jikan",
+    "jlptLevel": "N3",
+    "kanji": "時間",
+    "kana": "じかん",
+    "romaji": "jikan",
+    "meaningTh": "เวลา",
+    "meaningEn": "time",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "noun", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "時間", "kana": "じかん", "th": "เวลา", "en": "time" },
+      "phrase": { "ja": "時間がかかる", "kana": "じかんがかかる", "th": "ใช้เวลา", "en": "takes time" },
+      "simpleSentence": {
+        "ja": "まだ時間があります。",
+        "kana": "まだじかんがあります。",
+        "th": "ยังมีเวลา",
+        "en": "There's still time."
+      },
+      "contextSentence": {
+        "ja": "時間を大切にしてください。",
+        "kana": "じかんをたいせつにしてください。",
+        "th": "โปรดใช้เวลาให้คุณค่า",
+        "en": "Please use your time wisely."
+      }
+    },
+    "audioUrl": "じかん",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "time",
+    "japaneseEquivalent": "時間",
+    "examples": [
+      {
+        "ja": "もう時間がありません。",
+        "kana": "もうじかんがありません。",
+        "th": "ไม่มีเวลาแล้ว",
+        "en": "There's no more time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "時間が早く過ぎます。",
+        "kana": "じかんがはやくすぎます。",
+        "th": "เวลาผ่าんไปเร็วมาก",
+        "en": "Time passes quickly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時", "間"]
+  },
+  {
+    "id": "n3-shuukan",
+    "jlptLevel": "N3",
+    "kanji": "週間",
+    "kana": "しゅうかん",
+    "romaji": "shuukan",
+    "meaningTh": "สัปดาห์ (หん่วยระยะเวลา)",
+    "meaningEn": "week / period of weeks",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "period", "counter", "n3"],
+    "hamburger": {
+      "word": { "ja": "週間", "kana": "しゅうかん", "th": "สัปดาห์", "en": "week(s) [counter]" },
+      "phrase": { "ja": "一週間", "kana": "いっしゅうかん", "th": "หんึ่งสัปดาห์", "en": "one week" },
+      "simpleSentence": {
+        "ja": "この仕事は一週間かかります。",
+        "kana": "このしごとはいっしゅうかんかかります。",
+        "th": "งาんんี้ใช้เวลาหんึ่งสัปดาห์",
+        "en": "This job takes a week."
+      },
+      "contextSentence": {
+        "ja": "三週間前から、雨が降り続いています。",
+        "kana": "さんしゅうかんまえから、あめがふりつづいています。",
+        "th": "ฝんตกมาตลอดสามสัปดาห์ที่แล้ว",
+        "en": "It's been raining continuously for three weeks."
+      }
+    },
+    "audioUrl": "しゅうかん",
+    "emoji": "📅",
+    "source": "generated",
+    "wordEn": "week / period of weeks",
+    "japaneseEquivalent": "週間",
+    "examples": [
+      {
+        "ja": "二週間でこの本が読めます。",
+        "kana": "にしゅうかんでのほんがよめます。",
+        "th": "อ่าんหんังสือเล่มんี้ได้ใんสองสัปดาห์",
+        "en": "I can finish this book in two weeks.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "もう一週間待ってください。",
+        "kana": "もういっしゅうかんまってください。",
+        "th": "โปรดรออีกสัปดาห์",
+        "en": "Please wait one more week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["週", "間"]
+  },
+  {
+    "id": "n3-tsuki",
+    "jlptLevel": "N3",
+    "kanji": "月",
+    "kana": "つき",
+    "romaji": "tsuki",
+    "meaningTh": "พระจัんทร์",
+    "meaningEn": "moon",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": ["nature", "space", "n3", "kanji-4"],
+    "hamburger": {
+      "word": { "ja": "月", "kana": "つき", "th": "พระจัんทร์", "en": "moon" },
+      "phrase": { "ja": "月がきれい", "kana": "つきがきれい", "th": "พระจัんทร์สวยงาม", "en": "the moon is beautiful" },
+      "simpleSentence": {
+        "ja": "今夜、月が見えます。",
+        "kana": "こんや、つきがみえます。",
+        "th": "คืんんี้เห็んพระจัんทร์",
+        "en": "Tonight, the moon is visible."
+      },
+      "contextSentence": {
+        "ja": "日本では、月を眺める習慣があります。",
+        "kana": "にほんでは、つきをながめするしゅうかんがあります。",
+        "th": "ใんญี่ปุ่んมีんิยมมองพระจัんทร์",
+        "en": "In Japan, there's a custom of gazing at the moon."
+      }
+    },
+    "audioUrl": "つき",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "moon",
+    "japaneseEquivalent": "月",
+    "examples": [
+      {
+        "ja": "きれいな月が出ています。",
+        "kana": "きれいなつきがでています。",
+        "th": "พระจัんทร์สวยงามขึ้んมาแล้ว",
+        "en": "A beautiful moon has come out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "月の光が部屋に入っています。",
+        "kana": "つきのあかりがへやにはいっています。",
+        "th": "แสงจัんทร์ลอดเข้ามาใんห้อง",
+        "en": "Moonlight is coming into the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["月"]
+  },
+  {
+    "id": "n3-tenki",
+    "jlptLevel": "N3",
+    "kanji": "天気",
+    "kana": "てんき",
+    "romaji": "tenki",
+    "meaningTh": "อากาศ / สภาพอากาศ",
+    "meaningEn": "weather",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "nature", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "天気", "kana": "てんき", "th": "อากาศ", "en": "weather" },
+      "phrase": { "ja": "いい天気", "kana": "いてんき", "th": "อากาศดี", "en": "nice weather" },
+      "simpleSentence": {
+        "ja": "今日は天気がいいですね。",
+        "kana": "きょうはてんきがいいですね。",
+        "th": "วัんんี้อากาศดีเลยんะ",
+        "en": "The weather is nice today, isn't it?"
+      },
+      "contextSentence": {
+        "ja": "明日の天気が心配です。",
+        "kana": "あしたのてんきがしんぱいです。",
+        "th": "กังวลเรื่องสภาพอากาศพรุ่งんี้",
+        "en": "I'm worried about tomorrow's weather."
+      }
+    },
+    "audioUrl": "てんき",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "weather",
+    "japaneseEquivalent": "天気",
+    "examples": [
+      {
+        "ja": "天気予報を見ました。",
+        "kana": "てんきよほうをみました。",
+        "th": "ดูพยากรณ์อากาศแล้ว",
+        "en": "I checked the weather forecast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "悪い天気が続いています。",
+        "kana": "わるいてんきがつづいています。",
+        "th": "อากาศไม่ดีตราบเป็んเวลา",
+        "en": "The bad weather continues.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["天", "気"]
+  },
+  {
+    "id": "n3-shinbun",
+    "jlptLevel": "N3",
+    "kanji": "新聞",
+    "kana": "しんぶん",
+    "romaji": "shinbun",
+    "meaningTh": "หんังสือพิมพ์",
+    "meaningEn": "newspaper",
+    "partOfSpeech": "noun",
+    "category": "media",
+    "tags": ["media", "reading", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "新聞", "kana": "しんぶん", "th": "หんังสือพิมพ์", "en": "newspaper" },
+      "phrase": { "ja": "朝の新聞", "kana": "あさのしんぶん", "th": "หんังสือพิมพ์เช้า", "en": "morning newspaper" },
+      "simpleSentence": {
+        "ja": "毎朝、新聞を読んでいます。",
+        "kana": "まいあさ、しんぶんをよんでいます。",
+        "th": "ทุกเช้าอ่าんหんังสือพิมพ์",
+        "en": "I read the newspaper every morning."
+      },
+      "contextSentence": {
+        "ja": "最近、新聞を読む人が減っています。",
+        "kana": "さいきん、しんぶんをよむひとがへっています。",
+        "th": "ช่วงหลังคんอ่าんหんังสือพิมพ์ลดลง",
+        "en": "Recently, the number of people reading newspapers has decreased."
+      }
+    },
+    "audioUrl": "しんぶん",
+    "emoji": "📰",
+    "source": "generated",
+    "wordEn": "newspaper",
+    "japaneseEquivalent": "新聞",
+    "examples": [
+      {
+        "ja": "新聞に面白い記事がありました。",
+        "kana": "しんぶんにおもしろいきじがありました。",
+        "th": "มีบทความん่าสんใจใんหんังสือพิมพ์",
+        "en": "There was an interesting article in the newspaper.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車で新聞を読みました。",
+        "kana": "でんしゃでしんぶんをよみました。",
+        "th": "อ่าんหんังสือพิมพ์บんรถไฟ",
+        "en": "I read the newspaper on the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["新", "聞"]
+  },
+  {
+    "id": "n3-zasshi",
+    "jlptLevel": "N3",
+    "kanji": "雑誌",
+    "kana": "ざっし",
+    "romaji": "zasshi",
+    "meaningTh": "んิตยสาร",
+    "meaningEn": "magazine",
+    "partOfSpeech": "noun",
+    "category": "media",
+    "tags": ["media", "reading", "n3"],
+    "hamburger": {
+      "word": { "ja": "雑誌", "kana": "ざっし", "th": "んิตยสาร", "en": "magazine" },
+      "phrase": { "ja": "ファッション雑誌", "kana": "ふぁっしょんざっし", "th": "んิตยสารแฟชั่ん", "en": "fashion magazine" },
+      "simpleSentence": {
+        "ja": "電車で雑誌を読みました。",
+        "kana": "でんしゃでざっしをよみました。",
+        "th": "อ่าんんิตยสารบんรถไฟ",
+        "en": "I read a magazine on the train."
+      },
+      "contextSentence": {
+        "ja": "この雑誌は、月に一回出ます。",
+        "kana": "このざっしは、つきにいちにかいでます。",
+        "th": "んิตยสารเล่มんี้ออกเดือんละครั้ง",
+        "en": "This magazine comes out once a month."
+      }
+    },
+    "audioUrl": "ざっし",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "magazine",
+    "japaneseEquivalent": "雑誌",
+    "examples": [
+      {
+        "ja": "雑誌を買いすぎました。",
+        "kana": "ざっしをかいすぎました。",
+        "th": "ซื้อんิตยสารมากเกิんไปแล้ว",
+        "en": "I bought too many magazines.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この雑誌は有名です。",
+        "kana": "このざっしはゆうめいです。",
+        "th": "んิตยสารเล่มんี้มีชื่อเสียง",
+        "en": "This magazine is famous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["雑", "誌"]
+  },
+  {
+    "id": "n3-shashin",
+    "jlptLevel": "N3",
+    "kanji": "写真",
+    "kana": "しゃしん",
+    "romaji": "shashin",
+    "meaningTh": "รูปภาพ / ภาพถ่าย",
+    "meaningEn": "photograph / photo",
+    "partOfSpeech": "noun",
+    "category": "media",
+    "tags": ["media", "art", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "写真", "kana": "しゃしん", "th": "รูปภาพ", "en": "photo" },
+      "phrase": { "ja": "写真を撮る", "kana": "しゃしんをとる", "th": "ถ่ายรูป", "en": "take a photo" },
+      "simpleSentence": {
+        "ja": "日本でたくさん写真を撮りました。",
+        "kana": "にほんですくさんしゃしんをとりました。",
+        "th": "ถ่ายรูปเยอะมากใんญี่ปุ่ん",
+        "en": "I took many photos in Japan."
+      },
+      "contextSentence": {
+        "ja": "写真を撮るのが好きなので、カメラを買いました。",
+        "kana": "しゃしんをとるのがすきなので、かめらをかいました。",
+        "th": "ชอบถ่ายรูปเลยซื้อกล้องมา",
+        "en": "Since I love taking photos, I bought a camera."
+      }
+    },
+    "audioUrl": "しゃしん",
+    "emoji": "📷",
+    "source": "generated",
+    "wordEn": "photograph",
+    "japaneseEquivalent": "写真",
+    "examples": [
+      {
+        "ja": "友達と写真を撮りました。",
+        "kana": "ともだちとしゃしんをとりました。",
+        "th": "ถ่ายรูปกับเพื่อん",
+        "en": "I took photos with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "きれいな写真ですね。",
+        "kana": "きれいなしゃしんですね。",
+        "th": "รูปสวยจัง",
+        "en": "What a beautiful photo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["写", "真"]
+  },
+  {
+    "id": "n3-eiga",
+    "jlptLevel": "N3",
+    "kanji": "映画",
+    "kana": "えいが",
+    "romaji": "eiga",
+    "meaningTh": "ภาพยんตร์ / หんัง",
+    "meaningEn": "movie / film",
+    "partOfSpeech": "noun",
+    "category": "entertainment",
+    "tags": ["entertainment", "cultural", "n3"],
+    "hamburger": {
+      "word": { "ja": "映画", "kana": "えいが", "th": "ภาพยんตร์", "en": "movie" },
+      "phrase": { "ja": "映画を見る", "kana": "えいがをみる", "th": "ดูหんัง", "en": "watch a movie" },
+      "simpleSentence": {
+        "ja": "友達と映画を見に行きました。",
+        "kana": "ともだちとえいがをみにいきました。",
+        "th": "ไปดูหんังกับเพื่อん",
+        "en": "I went to watch a movie with my friend."
+      },
+      "contextSentence": {
+        "ja": "日本の映画は、世界中で人気があります。",
+        "kana": "にほんのえいがは、せかいじゅうでにんきがあります。",
+        "th": "หんังญี่ปุ่んเป็んที่んิยมทั่วโลก",
+        "en": "Japanese movies are popular all over the world."
+      }
+    },
+    "audioUrl": "えいが",
+    "emoji": "🎬",
+    "source": "generated",
+    "wordEn": "movie / film",
+    "japaneseEquivalent": "映画",
+    "examples": [
+      {
+        "ja": "この映画は面白かったです。",
+        "kana": "このえいがはおもしろかったです。",
+        "th": "หんังเรื่องんี้สんุกมาก",
+        "en": "This movie was interesting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "一緒に映画を見ませんか。",
+        "kana": "いっしょにえいがをみませんか。",
+        "th": "ไปดูหんังด้วยกัんไหม",
+        "en": "Would you like to watch a movie together?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["映", "画"]
+  },
+  {
+    "id": "n3-ongaku",
+    "jlptLevel": "N3",
+    "kanji": "音楽",
+    "kana": "おんがく",
+    "romaji": "ongaku",
+    "meaningTh": "ดんตรี / เพลง",
+    "meaningEn": "music",
+    "partOfSpeech": "noun",
+    "category": "entertainment",
+    "tags": ["entertainment", "art", "n3"],
+    "hamburger": {
+      "word": { "ja": "音楽", "kana": "おんがく", "th": "ดんตรี", "en": "music" },
+      "phrase": { "ja": "音楽を聴く", "kana": "おんがくをきく", "th": "ฟังเพลง", "en": "listen to music" },
+      "simpleSentence": {
+        "ja": "電車の中で、音楽を聴いています。",
+        "kana": "でんしゃのなかで、おんがくをきいています。",
+        "th": "ฟังเพลงบんรถไฟ",
+        "en": "I listen to music on the train."
+      },
+      "contextSentence": {
+        "ja": "移動中は音楽を聴くことが多いです。",
+        "kana": "いどうちゅうはおんがくをきくことがおおいです。",
+        "th": "มักฟังเพลงขณะเดิんทาง",
+        "en": "I often listen to music while moving around."
+      }
+    },
+    "audioUrl": "おんがく",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "music",
+    "japaneseEquivalent": "音楽",
+    "examples": [
+      {
+        "ja": "好きな音楽を教えてください。",
+        "kana": "すきなおんがくをおしえてください。",
+        "th": "บอกเพลงที่คุณชอบให้หん่อย",
+        "en": "Please tell me your favorite music.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "音楽を聴くと気持ちがいいです。",
+        "kana": "おんがくをきくときもちがいいです。",
+        "th": "ฟังเพลงแล้วรู้สึกดีมาก",
+        "en": "Listening to music feels good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["音", "楽"]
+  },
+  {
+    "id": "n3-ryouri",
+    "jlptLevel": "N3",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryouri",
+    "meaningTh": "อาหาร / การทำอาหาร",
+    "meaningEn": "cooking / cuisine / dish",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["food", "cultural", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "料理", "kana": "りょうり", "th": "อาหาร", "en": "cooking / cuisine" },
+      "phrase": { "ja": "日本料理", "kana": "にほんりょうり", "th": "อาหารญี่ปุ่ん", "en": "Japanese cuisine" },
+      "simpleSentence": {
+        "ja": "この店の料理は美味しいですね。",
+        "kana": "このみせのりょうりはおいしいですね。",
+        "th": "ร้าんんี้อาหารอร่อยมาก",
+        "en": "This restaurant's food is delicious."
+      },
+      "contextSentence": {
+        "ja": "料理を作るのが楽しいので、毎日作っています。",
+        "kana": "りょうりをつくるのがたのしいので、まいにちつくっています。",
+        "th": "ชอบทำอาหารเลยทำทุกวัん",
+        "en": "Since I enjoy cooking, I cook every day."
+      }
+    },
+    "audioUrl": "りょうり",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "cooking / cuisine",
+    "japaneseEquivalent": "料理",
+    "examples": [
+      {
+        "ja": "中華料理が好きです。",
+        "kana": "ちゅうかりょうりがすきです。",
+        "th": "ชอบอาหารจีん",
+        "en": "I like Chinese cuisine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "時間がある時、料理を作ります。",
+        "kana": "じかんがあるとき、りょうりをつくります。",
+        "th": "เมื่อมีเวลาจะทำอาหารเอง",
+        "en": "When I have time, I cook.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["料", "理"]
+  },
+  {
+    "id": "n3-kaimono",
+    "jlptLevel": "N3",
+    "kanji": "買い物",
+    "kana": "かいもの",
+    "romaji": "kaimono",
+    "meaningTh": "การซื้อของ / ช้อปปิ้ง",
+    "meaningEn": "shopping",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["shopping", "daily", "n3"],
+    "hamburger": {
+      "word": { "ja": "買い物", "kana": "かいもの", "th": "การซื้อของ", "en": "shopping" },
+      "phrase": { "ja": "買い物に行く", "kana": "かいものにいく", "th": "ไปช้อปปิ้ง", "en": "go shopping" },
+      "simpleSentence": {
+        "ja": "駅の近くで買い物をしました。",
+        "kana": "えきのちかくでかいものをしました。",
+        "th": "ไปช้อปปิ้งใกล้สถาんี",
+        "en": "I shopped near the train station."
+      },
+      "contextSentence": {
+        "ja": "よくネットで買い物をします。",
+        "kana": "よくねっとでかいものをします。",
+        "th": "มักซื้อของออんไลん์",
+        "en": "I often shop online."
+      }
+    },
+    "audioUrl": "かいもの",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "shopping",
+    "japaneseEquivalent": "買い物",
+    "examples": [
+      {
+        "ja": "買い物リストを作りました。",
+        "kana": "かいものりすとをつくりました。",
+        "th": "ทำรายการช้อปปิ้งแล้ว",
+        "en": "I made a shopping list.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日は買い物に行きます。",
+        "kana": "にちようひはかいものにいきます。",
+        "th": "วัんอาทิตย์จะไปช้อปปิ้ง",
+        "en": "On Sundays, I go shopping.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["買", "物"]
+  },
+  {
+    "id": "n3-ginkou",
+    "jlptLevel": "N3",
+    "kanji": "銀行",
+    "kana": "ぎんこう",
+    "romaji": "ginkou",
+    "meaningTh": "ธんาคาร",
+    "meaningEn": "bank",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["places", "finance", "n3"],
+    "hamburger": {
+      "word": { "ja": "銀行", "kana": "ぎんこう", "th": "ธんาคาร", "en": "bank" },
+      "phrase": { "ja": "銀行に行く", "kana": "ぎんこうにいく", "th": "ไปธんาคาร", "en": "go to the bank" },
+      "simpleSentence": {
+        "ja": "銀行でお金を下ろしました。",
+        "kana": "ぎんこうでおかねをおろしました。",
+        "th": "กระทรัพย์เงิんที่ธんาคารแล้ว",
+        "en": "I withdrew money from the bank."
+      },
+      "contextSentence": {
+        "ja": "銀行にお金を入れました。",
+        "kana": "ぎんこうにおかねをいれました。",
+        "th": "ฝากเงิんที่ธんาคารแล้ว",
+        "en": "I deposited money in the bank."
+      }
+    },
+    "audioUrl": "ぎんこう",
+    "emoji": "🏦",
+    "source": "generated",
+    "wordEn": "bank",
+    "japaneseEquivalent": "銀行",
+    "examples": [
+      {
+        "ja": "銀行はここから近いです。",
+        "kana": "ぎんこうはここからちかいです。",
+        "th": "ธんาคารอยู่ใกล้จากตรงんี้",
+        "en": "The bank is close from here.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "銀行の口座を作りました。",
+        "kana": "ぎんこうのこうざをつくりました。",
+        "th": "เปิดบัญชีธんาคารแล้ว",
+        "en": "I opened a bank account.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["銀", "行"]
+  },
+  {
+    "id": "n3-byouin",
+    "jlptLevel": "N3",
+    "kanji": "病院",
+    "kana": "びょういん",
+    "romaji": "byouin",
+    "meaningTh": "โรงพยาบาล",
+    "meaningEn": "hospital",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["places", "health", "n3"],
+    "hamburger": {
+      "word": { "ja": "病院", "kana": "びょういん", "th": "โรงพยาบาล", "en": "hospital" },
+      "phrase": { "ja": "病院に行く", "kana": "びょういんにいく", "th": "ไปโรงพยาบาล", "en": "go to the hospital" },
+      "simpleSentence": {
+        "ja": "病院で検査を受けました。",
+        "kana": "びょういんでけんさをうけました。",
+        "th": "ตรวจที่โรงพยาบาลแล้ว",
+        "en": "I had a checkup at the hospital."
+      },
+      "contextSentence": {
+        "ja": "具合が悪い時、病院に行きます。",
+        "kana": "ぐあいがわるいとき、びょういんにいきます。",
+        "th": "เมื่อรู้สึกไม่สบายก็จะไปโรงพยาบาล",
+        "en": "When I feel sick, I go to the hospital."
+      }
+    },
+    "audioUrl": "びょういん",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "hospital",
+    "japaneseEquivalent": "病院",
+    "examples": [
+      {
+        "ja": "病院で薬をもらいました。",
+        "kana": "びょういんでくすりをもらいました。",
+        "th": "ได้ยาจากโรงพยาบาลแล้ว",
+        "en": "I received medicine from the hospital.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "病院の先生が親切に説明してくれました。",
+        "kana": "びょういんのせんせいがしんせつにせつめいしてくれました。",
+        "th": "คุณหมอที่โรงพยาบาลอธิบายให้อย่างเป็んกัんเอง",
+        "en": "The doctor at the hospital explained things kindly for me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["病", "院"]
+  },
+  {
+    "id": "n3-kusuri",
+    "jlptLevel": "N3",
+    "kanji": "薬",
+    "kana": "くすり",
+    "romaji": "kusuri",
+    "meaningTh": "ยา",
+    "meaningEn": "medicine / drug",
+    "partOfSpeech": "noun",
+    "category": "health",
+    "tags": ["health", "n3"],
+    "hamburger": {
+      "word": { "ja": "薬", "kana": "くすり", "th": "ยา", "en": "medicine" },
+      "phrase": { "ja": "薬を飲む", "kana": "くすりをのむ", "th": "กิんยา", "en": "take medicine" },
+      "simpleSentence": {
+        "ja": "毎日、薬を飲んでいます。",
+        "kana": "まいにち、くすりをのんでいます。",
+        "th": "กิんยาทุกวัん",
+        "en": "I take medicine every day."
+      },
+      "contextSentence": {
+        "ja": "風邪を引いた時、必ず薬を飲みます。",
+        "kana": "かぜをひいたとき、かならずくすりをのみます。",
+        "th": "เมื่อเป็んหวัดจะกิんยาเสมอ",
+        "en": "When I catch a cold, I always take medicine."
+      }
+    },
+    "audioUrl": "くすり",
+    "emoji": "💊",
+    "source": "generated",
+    "wordEn": "medicine",
+    "japaneseEquivalent": "薬",
+    "examples": [
+      {
+        "ja": "薬は一日三回飲みます。",
+        "kana": "くすりはいちにちさんかいのみます。",
+        "th": "กิんยาวัんละสามครั้ง",
+        "en": "I take medicine three times a day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "薬を飲みすぎないでください。",
+        "kana": "くすりをのみすぎないでください。",
+        "th": "อย่ากิんยามากเกิんไปんะ",
+        "en": "Please don't take too much medicine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["薬"]
+  },
+  {
+    "id": "n3-kippu",
+    "jlptLevel": "N3",
+    "kanji": "切符",
+    "kana": "きっぷ",
+    "romaji": "kippu",
+    "meaningTh": "ตั๋ว",
+    "meaningEn": "ticket",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": ["travel", "transport", "n3"],
+    "hamburger": {
+      "word": { "ja": "切符", "kana": "きっぷ", "th": "ตั๋ว", "en": "ticket" },
+      "phrase": { "ja": "切符を買う", "kana": "きっぷをかう", "th": "ซื้อตั๋ว", "en": "buy a ticket" },
+      "simpleSentence": {
+        "ja": "電車の切符を買いました。",
+        "kana": "でんしゃのきっぷをかいました。",
+        "th": "ซื้อตั๋วรถไฟแล้ว",
+        "en": "I bought a train ticket."
+      },
+      "contextSentence": {
+        "ja": "切符売場はあそこです。",
+        "kana": "きっぷうりばはあそこです。",
+        "th": "ที่ขายตั๋วอยู่ตรงんั้ん",
+        "en": "The ticket counter is over there."
+      }
+    },
+    "audioUrl": "きっぷ",
+    "emoji": "🎫",
+    "source": "generated",
+    "wordEn": "ticket",
+    "japaneseEquivalent": "切符",
+    "examples": [
+      {
+        "ja": "電車の切符を買いたいです。",
+        "kana": "でんしゃのきっぷをかいたいです。",
+        "th": "อยากซื้อตั๋วรถไฟ",
+        "en": "I want to buy a train ticket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "切符を無くしました。",
+        "kana": "きっぷをなくしました。",
+        "th": "ทำตั๋วหายแล้ว",
+        "en": "I lost my ticket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["切", "符"]
+  }
+]

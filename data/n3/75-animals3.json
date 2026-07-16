@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n3-animals3-kame",
+    "jlptLevel": "N3",
+    "kanji": "亀",
+    "kana": "かめ",
+    "romaji": "kame",
+    "meaningTh": "เต่า",
+    "meaningEn": "turtle",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "pet", "reptile", "slow"],
+    "hamburger": {
+      "word": { "ja": "亀", "kana": "かめ", "th": "เต่า", "en": "turtle" },
+      "phrase": { "ja": "亀を飼う", "kana": "かめをかう", "th": "เลี้ยงเต่า", "en": "keep a turtle" },
+      "simpleSentence": { "ja": "公園の池で亀と会いました", "kana": "こうえんのいけでかめとあいました", "th": "ฉันพบเต่าที่สระในสวนสาธารณะ", "en": "I met a turtle at the park pond" },
+      "contextSentence": { "ja": "祖父は昔から庭で亀を飼っているそうです", "kana": "そふはむかしからにわでかめをかっているそうです", "th": "ได้ยินมาว่าคุณตาเลี้ยงเต่าในสวนมาตั้งแต่สมัยก่อน", "en": "I hear my grandfather has been keeping a turtle in the garden for a long time" }
+    },
+    "audioUrl": "かめ",
+    "emoji": "🐢",
+    "source": "generated",
+    "wordEn": "turtle",
+    "japaneseEquivalent": "亀",
+    "examples": [
+      { "ja": "この亀は甲羅がとてもきれいです", "kana": "このかめはこうらがとてもきれいです", "th": "เต่าตัวนี้มีกระดองที่สวยงามมาก", "en": "This turtle has a very beautiful shell", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "川にいる亀にえさをやりました", "kana": "かわにいるかめにえさをやりました", "th": "ฉันให้อาหารเต่าที่อยู่แม่น้ำ", "en": "I fed the turtle in the river", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["亀"]
+  },
+  {
+    "id": "n3-animals3-kingyo",
+    "jlptLevel": "N3",
+    "kanji": "金魚",
+    "kana": "きんぎょ",
+    "romaji": "kingyo",
+    "meaningTh": "ปลาทอง",
+    "meaningEn": "goldfish",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "pet", "fish", "ornamental"],
+    "hamburger": {
+      "word": { "ja": "金魚", "kana": "きんぎょ", "th": "ปลาทอง", "en": "goldfish" },
+      "phrase": { "ja": "金魚鉢", "kana": "きんぎょばち", "th": "ชามปลาทอง", "en": "goldfish bowl" },
+      "simpleSentence": { "ja": "金魚を三匹飼っています", "kana": "きんぎょをさんびきかっています", "th": "ฉันเลี้ยงปลาทองสามตัว", "en": "I keep three goldfish" },
+      "contextSentence": { "ja": "祭りですくった金魚を家で育てました", "kana": "まつりですくったきんぎょをいえでそだてました", "th": "ฉันเลี้ยงปลาทองที่ดักได้จากเทศกาลที่บ้าน", "en": "I raised a goldfish I scooped at a festival at home" }
+    },
+    "audioUrl": "きんぎょ",
+    "emoji": "🐠",
+    "source": "generated",
+    "wordEn": "goldfish",
+    "japaneseEquivalent": "金魚",
+    "examples": [
+      { "ja": "金魚は赤や白がきれいです", "kana": "きんぎょはあかやしろがきれいです", "th": "ปลาทองสีแดงและขาวสวยงาม", "en": "Goldfish are beautiful in red and white", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "金魚に毎日えさをやります", "kana": "きんぎょにまいにちえさをやります", "th": "ฉันให้อาหารปลาทองทุกวัน", "en": "I feed the goldfish every day", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["金", "魚"]
+  },
+  {
+    "id": "n3-animals3-kujaku",
+    "jlptLevel": "N3",
+    "kanji": "孔雀",
+    "kana": "くじゃく",
+    "romaji": "kujaku",
+    "meaningTh": "นกยูง",
+    "meaningEn": "peacock",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "bird", "beautiful", "exotic"],
+    "hamburger": {
+      "word": { "ja": "孔雀", "kana": "くじゃく", "th": "นกยูง", "en": "peacock" },
+      "phrase": { "ja": "孔雀の羽", "kana": "くじゃくのはね", "th": "ขนนกยูง", "en": "peacock feather" },
+      "simpleSentence": { "ja": "動物園で美しい孔雀を見ました", "kana": "どうぶつえんでうつくしいくじゃくをみました", "th": "ฉันเห็นนกยูงที่สวยงามที่สวนสัตว์", "en": "I saw a beautiful peacock at the zoo" },
+      "contextSentence": { "ja": "あの鳥園には珍しい孔雀がいます", "kana": "あのとりえんにはめずらしいくじゃくがいます", "th": "ในสวนนกแห่งนั้นมีนกยูงหายาก", "en": "That bird garden has rare peacocks" }
+    },
+    "audioUrl": "くじゃく",
+    "emoji": "🦚",
+    "source": "generated",
+    "wordEn": "peacock",
+    "japaneseEquivalent": "孔雀",
+    "examples": [
+      { "ja": "孔雀は尾を広げてとてもきれいです", "kana": "くじゃくをおひろげてとてもきれいです", "th": "นกยูงกางหางของมันและดูสวยงามมาก", "en": "Peacocks spread their tails and are very beautiful", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "緑色の孔雀は特に珍しいです", "kana": "みどりいろのくじゃくはとくにめずらしいです", "th": "นกยูงสีเขียวเป็นสิ่งที่หายากเป็นพิเศษ", "en": "Green peacocks are especially rare", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["孔", "雀"]
+  },
+  {
+    "id": "n3-animals3-flamingo",
+    "jlptLevel": "N3",
+    "kanji": null,
+    "kana": "フラミンゴ",
+    "romaji": "furamingo",
+    "meaningTh": "นกฟลามิงโก",
+    "meaningEn": "flamingo",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "bird", "pink", "exotic"],
+    "hamburger": {
+      "word": { "ja": "フラミンゴ", "kana": "フラミンゴ", "th": "นกฟลามิงโก", "en": "flamingo" },
+      "phrase": { "ja": "フラミンゴの群れ", "kana": "フラミンゴのむれ", "th": "ฝูงนกฟลามิงโก", "en": "flock of flamingos" },
+      "simpleSentence": { "ja": "フラミンゴはピンク色がきれいです", "kana": "フラミンゴはピンクいろがきれいです", "th": "นกฟลามิงโกมีสีชมพูที่สวยงาม", "en": "Flamingos have beautiful pink color" },
+      "contextSentence": { "ja": "湖の上をフラミンゴが飛んでいます", "kana": "みずうみのうえをフラミンゴがとんでいます", "th": "นกฟลามิงโกกำลังบินอยู่เหนือทะเลสาบ", "en": "Flamingos are flying over the lake" }
+    },
+    "audioUrl": "フラミンゴ",
+    "emoji": "🦩",
+    "source": "generated",
+    "wordEn": "flamingo",
+    "japaneseEquivalent": "フラミンゴ",
+    "examples": [
+      { "ja": "この動物園ではフラミンゴが見られます", "kana": "このどうぶつえんではフラミンゴがみられます", "th": "ในสวนสัตว์แห่งนี้สามารถดูนกฟลามิงโกได้", "en": "You can see flamingos at this zoo", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "フラミンゴはエビを食べるのでピンク色になります", "kana": "フラミンゴはえびをたべるのでピンクいろになります", "th": "นกฟลามิงโกมีสีชมพูเพราะกินกุ้ง", "en": "Flamingos turn pink because they eat shrimp", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-animals3-penguin",
+    "jlptLevel": "N3",
+    "kanji": null,
+    "kana": "ペンギン",
+    "romaji": "pengin",
+    "meaningTh": "เพนกวิน",
+    "meaningEn": "penguin",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "bird", "cold", "antarctic"],
+    "hamburger": {
+      "word": { "ja": "ペンギン", "kana": "ペンギン", "th": "เพนกวิน", "en": "penguin" },
+      "phrase": { "ja": "ペンギンの赤ちゃん", "kana": "ペンギンのあかちゃん", "th": "ลูกเพนกวิน", "en": "baby penguin" },
+      "simpleSentence": { "ja": "ペンギンは飛ぶことができません", "kana": "ペンギンはとぶことができません", "th": "เพนกวินบินไม่ได้", "en": "Penguins cannot fly" },
+      "contextSentence": { "ja": "ペンギンは寒い海で上手に泳ぎます", "kana": "ペンギンはさむいうみでじょうずにおよぎます", "th": "เพนกวินว่ายน้ำเก่งในทะเลที่หนาวเย็น", "en": "Penguins swim well in cold seas" }
+    },
+    "audioUrl": "ペンギン",
+    "emoji": "🐧",
+    "source": "generated",
+    "wordEn": "penguin",
+    "japaneseEquivalent": "ペンギン",
+    "examples": [
+      { "ja": "ペンギンは上手に泳げますが飛ぶのは苦手です", "kana": "ペンギンはじょうずにおよげますがとぶのがにがてです", "th": "เพนกวินว่ายน้ำเก่งแต่บินไม่เก่ง", "en": "Penguins can swim well but are not good at flying", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "ペンギンは魚を好んで食べます", "kana": "ペンギンはさかなをこのんでたべます", "th": "เพนกวินชอบกินปลา", "en": "Penguins like to eat fish", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-animals3-iruka",
+    "jlptLevel": "N3",
+    "kanji": null,
+    "kana": "イルカ",
+    "romaji": "iruka",
+    "meaningTh": "โลมา",
+    "meaningEn": "dolphin",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "sea", "marine", "smart"],
+    "hamburger": {
+      "word": { "ja": "イルカ", "kana": "イルカ", "th": "โลมา", "en": "dolphin" },
+      "phrase": { "ja": "イルカショー", "kana": "イルカショー", "th": "การแสดงโลมา", "en": "dolphin show" },
+      "simpleSentence": { "ja": "イルカは海に住む動物です", "kana": "イルカはうみにすむどうぶつです", "th": "โลมาเป็นสัตว์ที่อาศัยในทะเล", "en": "Dolphins are sea animals" },
+      "contextSentence": { "ja": "夏休みに家族で水族館に行きイルカショーを見ました", "kana": "なつやすみにかぞくですいぞくかんにいきイルカショーをみました", "th": "ช่วงปิดภาคฤดูร้อน ฉันไปดูการแสดงโลมาที่พิพิธภัณฑ์สัตว์น้ำกับครอบครัว", "en": "During summer vacation, I went to the aquarium with my family and watched a dolphin show" }
+    },
+    "audioUrl": "イルカ",
+    "emoji": "🐬",
+    "source": "generated",
+    "wordEn": "dolphin",
+    "japaneseEquivalent": "イルカ",
+    "examples": [
+      { "ja": "イルカはとても賢い動物だとされています", "kana": "イルカはとてもかしこいどうぶつだとされています", "th": "โลมาถือเป็นสัตว์ที่ฉลาดมาก", "en": "Dolphins are said to be very smart animals", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "イルカは人間に慣れやすいと言われています", "kana": "イルカはにんげんななれやすいといわれています", "th": "โลมาเป็นที่รู้จักว่าเชื่องกับมนุษย์ได้ง่าย", "en": "Dolphins are said to be easily domesticated by humans", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-animals3-kuma",
+    "jlptLevel": "N3",
+    "kanji": "熊",
+    "kana": "くま",
+    "romaji": "kuma",
+    "meaningTh": "หมี",
+    "meaningEn": "bear",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "wild", "forest", "dangerous"],
+    "hamburger": {
+      "word": { "ja": "熊", "kana": "くま", "th": "หมี", "en": "bear" },
+      "phrase": { "ja": "熊が出る", "kana": "くまがでる", "th": "มีหมีปรากฏตัว", "en": "bears appear" },
+      "simpleSentence": { "ja": "山で熊に出会わないよう気をつけてください", "kana": "やまでくまにあわないようきをつけてください", "th": "โปรดระวังอย่าให้พบหมีบนภูเขา", "en": "Please be careful not to encounter a bear in the mountains" },
+      "contextSentence": { "ja": "森の中では熊に注意する必要があります", "kana": "もりのなかではくまにちゅういするひつようがあります", "th": "ในป่าจำเป็นต้องระวังหมี", "en": "You need to be cautious of bears in the forest" }
+    },
+    "audioUrl": "くま",
+    "emoji": "🐻",
+    "source": "generated",
+    "wordEn": "bear",
+    "japaneseEquivalent": "熊",
+    "examples": [
+      { "ja": "熊は山にすむ動物の中で一番大きくて怖いです", "kana": "くまはやまにすむどうぶつのなかでいちばんおおきくてこわいです", "th": "หมีเป็นสัตว์ที่อาศัยบนภูเขาที่ใหญ่ที่สุดและน่ากลัวที่สุด", "en": "Bears are the largest and scariest animals living in the mountains", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "熊は秋に冬ごもりの準備をします", "kana": "くまはあきにふゆごもりのじゅんびをします", "th": "หมีเตรียมพร้อมสำหรับจำผลาตในฤดูใบ</longcat_think>้", "en": "Bears prepare for hibernation in autumn", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["熊"]
+  },
+  {
+    "id": "n3-animals3-wolf",
+    "jlptLevel": "N3",
+    "kanji": "狼",
+    "kana": "おおかみ",
+    "romaji": "ookami",
+    "meaningTh": "หมาป่า",
+    "meaningEn": "wolf",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "wild", "pack", "forest"],
+    "hamburger": {
+      "word": { "ja": "狼", "kana": "おおかみ", "th": "หมาป่า", "en": "wolf" },
+      "phrase": { "ja": "狼の遠吠え", "kana": "おおかみのとおぼえ", "th": "เสียงหมาป่าหอน", "en": "wolf howl" },
+      "simpleSentence": { "ja": "遠くで狼の遠吠えが聞こえました", "kana": "とおくでおおかみのとおぼえがきこえました", "th": "ได้ยินเสียงหมาป่าหอนจากระยะไกล", "en": "A wolf howl was heard in the distance" },
+      "contextSentence": { "ja": "狼は群れで狩りをする賢い動物です", "kana": "おおかみはむれでかりをするかしこいどうぶつです", "th": "หมาป่าเป็นสัตว์ที่ฉลาดซึ่งล่าเหยื่อเป็นฝูง", "en": "Wolves are intelligent animals that hunt in packs" }
+    },
+    "audioUrl": "おおかみ",
+    "emoji": "🐺",
+    "source": "generated",
+    "wordEn": "wolf",
+    "japaneseEquivalent": "狼",
+    "examples": [
+      { "ja": "昔話では狼は怖い動物として登場します", "kana": "むかしばなしではおおかみはこわいどうぶつとしてとうじょうします", "th": "ในเรื่องเก่า หมาป่าปรากฏตัวเป็นสัตว์ที่น่ากลัว", "en": "In old stories, wolves appear as scary animals", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "森が減って狼がすむ場所が少なくなりました", "kana": "もりがへっておおかみがすむばしょがすくなくなりました", "th": "เมื่อพื้นที่ป่าลดลง ที่อาศัยของหมาป่าก็น้อยลง", "en": "As forests decreased, the places where wolves live have become fewer", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["狼"]
+  },
+  {
+    "id": "n3-animals3-fox",
+    "jlptLevel": "N3",
+    "kanji": "狐",
+    "kana": "きつね",
+    "romaji": "kitsune",
+    "meaningTh": "จิ้งจอก",
+    "meaningEn": "fox",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "wild", "forest", "clever"],
+    "hamburger": {
+      "word": { "ja": "狐", "kana": "きつね", "th": "จิ้งจอก", "en": "fox" },
+      "phrase": { "ja": "狐の尾", "kana": "きつねのお", "th": "หางจิ้งจอก", "en": "fox tail" },
+      "simpleSentence": { "ja": "狐は日本で昔から有名な動物です", "kana": "きつねはにほんでむかしからゆうめいなどうぶつです", "th": "จิ้งจอกเป็นสัตว์ที่มีชื่อเสียงมาตั้งแต่สมัยก่อนในญี่ปุ่น", "en": "Foxes have been famous animals in Japan since old times" },
+      "contextSentence": { "ja": "狐は夜道で人を化かすと言われています", "kana": "きつねはよるみちでひとをばかすといわれています", "th": "จิ้งจอกเป็นที่รู้จักว่าหลอกคนที่เดินทางในเวลากลางคืน", "en": "Foxes are said to bewitch people traveling at night" }
+    },
+    "audioUrl": "きつね",
+    "emoji": "🦊",
+    "source": "generated",
+    "wordEn": "fox",
+    "japaneseEquivalent": "狐",
+    "examples": [
+      { "ja": "日本では狐はとても有名な動物です", "kana": "にほんできつねはとてもゆうめいなどうぶつです", "th": "ในญี่ปุ่น จิ้งจอกเป็นสัตว์ที่มีชื่อเสียงมาก", "en": "In Japan, foxes are very famous animals", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "狐の話は世界中にあります", "kana": "きつねのはなしはせかいじゅうにあります", "th": "มีเรื่องเกี่ยวกับจิ้งจอกอยู่ทั่วโลก", "en": "Stories about foxes exist all over the world", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["狐"]
+  },
+  {
+    "id": "n3-animals3-snake",
+    "jlptLevel": "N3",
+    "kanji": "蛇",
+    "kana": "へび",
+    "romaji": "hebi",
+    "meaningTh": "งู",
+    "meaningEn": "snake",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "reptile", "dangerous", "scary"],
+    "hamburger": {
+      "word": { "ja": "蛇", "kana": "へび", "th": "งู", "en": "snake" },
+      "phrase": { "ja": "蛇が這う", "kana": "へびがはう", "th": "งูคลาน", "en": "snakes crawl" },
+      "simpleSentence": { "ja": "庭で蛇を見て驚きました", "kana": "にわでへびをみておどろきました", "th": "ฉันตกใจเมื่อเห็นงูในสวน", "en": "I was surprised to see a snake in the garden" },
+      "contextSentence": { "ja": "毒がない蛇なら触れても大丈夫です", "kana": "どくがないへびならさわれてもだいじょうぶです", "th": "ถ้าเป็นงูไม่มีพิษก็จับได้", "en": "If it's a non-venomous snake, it's safe to touch" }
+    },
+    "audioUrl": "へび",
+    "emoji": "🐍",
+    "source": "generated",
+    "wordEn": "snake",
+    "japaneseEquivalent": "蛇",
+    "examples": [
+      { "ja": "蛇は年に二回脱皮します", "kana": "へびはねんにかいだっぴします", "th": "งูลอกคราวปีละสองครั้ง", "en": "Snakes shed their skin twice a year", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "蛇は冬の間あまり動きません", "kana": "へびはふゆのあいだあまりうごきません", "th": "งูไม่ค่อยเคลื่อนไหวในช่วงฤดูหนาว", "en": "Snakes don't move much during winter", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["蛇"]
+  },
+  {
+    "id": "n3-animals3-kaeru",
+    "jlptLevel": "N3",
+    "kanji": "蛙",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "กบ",
+    "meaningEn": "frog",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "amphibian", "pond", "small"],
+    "hamburger": {
+      "word": { "ja": "蛙", "kana": "かえる", "th": "กบ", "en": "frog" },
+      "phrase": { "ja": "蛙が鳴く", "kana": "かえるがなく", "th": "กบร้อง", "en": "frogs croak" },
+      "simpleSentence": { "ja": "雨の日は蛙がよく鳴きます", "kana": "あめのひはかえるがよくなきます", "th": "ในวันที่ฝนตก กบมักจะร้อง", "en": "On rainy days, frogs often croak" },
+      "contextSentence": { "ja": "田んぼの周りで蛙の鳴き声が聞こえます", "kana": "たんぼのまわりでかえるのなきごえがきこえます", "th": "ได้ยินเสียงกบร้องรอบๆ ทุ่งนา", "en": "Frog croaks can be heard around the rice fields" }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🐸",
+    "source": "generated",
+    "wordEn": "frog",
+    "japaneseEquivalent": "蛙",
+    "examples": [
+      { "ja": "蛙の卵は水の中にあります", "kana": "かえるのたまごはみずのなかにあります", "th": "ไข่กบอยู่ในน้ำ", "en": "Frog eggs are in the water", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "蛙は虫を捕まえて食べます", "kana": "かえるはむしをつかまえてたべます", "th": "กบจับแมลงกิน", "en": "Frogs catch and eat insects", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["蛙"]
+  },
+  {
+    "id": "n3-animals3-monkey",
+    "jlptLevel": "N3",
+    "kanji": "猿",
+    "kana": "さる",
+    "romaji": "saru",
+    "meaningTh": "ลิง",
+    "meaningEn": "monkey",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "primate", "tree", "clever"],
+    "hamburger": {
+      "word": { "ja": "猿", "kana": "さる", "th": "ลิง", "en": "monkey" },
+      "phrase": { "ja": "猿の群れ", "kana": "さるのむれ", "th": "ฝูงลิง", "en": "troop of monkeys" },
+      "simpleSentence": { "ja": "猿が木から木へ飛び移ります", "kana": "さるがきからきへとびうつります", "th": "ลิงกระโดดจากต้นไปยังต้น", "en": "Monkeys jump from tree to tree" },
+      "contextSentence": { "ja": "猿は人間に似ている動物だとよく言われます", "kana": "さるはにんげんにているどうぶつだとよくいわれます", "th": "มักจะกล่าวว่าลิงเป็นสัตว์ที่คล้ายมนุษย์", "en": "It is often said that monkeys are similar to humans" }
+    },
+    "audioUrl": "さる",
+    "emoji": "🐒",
+    "source": "generated",
+    "wordEn": "monkey",
+    "japaneseEquivalent": "猿",
+    "examples": [
+      { "ja": "猿はバナナが大好きです", "kana": "さるはバナナがだいすきです", "th": "ลิงชอบกล้วยมาก", "en": "Monkeys love bananas", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "山の猿にエサをやらないでください", "kana": "やまのさるにえさをやらないでください", "th": "อย่าให้อาหารลิงบนเขา", "en": "Please don't feed the mountain monkeys", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["猿"]
+  },
+  {
+    "id": "n3-animals3-pigeon",
+    "jlptLevel": "N3",
+    "kanji": "鳩",
+    "kana": "はと",
+    "romaji": "hato",
+    "meaningTh": "นกพิราบ",
+    "meaningEn": "pigeon / dove",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "bird", "city", "peaceful"],
+    "hamburger": {
+      "word": { "ja": "鳩", "kana": "はと", "th": "นกพิราบ", "en": "pigeon / dove" },
+      "phrase": { "ja": "鳩の群れ", "kana": "はとのむれ", "th": "ฝูงนกพิราบ", "en": "flock of pigeons" },
+      "simpleSentence": { "ja": "広場に鳩がたくさん集まっています", "kana": "ひろばにはとがたくさんあつまっています", "th": "มีนกพิราบรวมกันมากมายในจัตุรัส", "en": "Many pigeons gather in the square" },
+      "contextSentence": { "ja": "鳩は平和の象徴として有名な鳥です", "kana": "はとはへいわのしょうちょうとしてゆうめいなどりです", "th": "นกพิราบเป็นนกที่มีชื่อเสียงเป็นสัญลักษณ์แห่งสันติภาพ", "en": "Pigeons are famous birds as symbols of peace" }
+    },
+    "audioUrl": "はと",
+    "emoji": "🕊️",
+    "source": "generated",
+    "wordEn": "pigeon",
+    "japaneseEquivalent": "鳩",
+    "examples": [
+      { "ja": "鳩がパンくずを食べに来ます", "kana": "はとがパンくずをたべにきます", "th": "นกพิราบมากินเศษขนมปัง", "en": "Pigeons come to eat bread crumbs", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "公園の鳩に毎日エサをやる人がいます", "kana": "こうえんにはとにまいにちえさをやるひとがいます", "th": "มีคนที่ให้อาหารนกพิราบในสวนสาธารณะทุกวัน", "en": "There is someone who feeds the park pigeons every day", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["鳩"]
+  },
+  {
+    "id": "n3-animals3-butterfly",
+    "jlptLevel": "N3",
+    "kanji": "蝶々",
+    "kana": "ちょうちょう",
+    "romaji": "chouchou",
+    "meaningTh": "ผีเสื้อ",
+    "meaningEn": "butterfly",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "insect", "beautiful", "garden"],
+    "hamburger": {
+      "word": { "ja": "蝶々", "kana": "ちょうちょう", "th": "ผีเสื้อ", "en": "butterfly" },
+      "phrase": { "ja": "蝶々が飛ぶ", "kana": "ちょうちょうがとぶ", "th": "ผีเสื้อบิน", "en": "butterflies fly" },
+      "simpleSentence": { "ja": "庭できれいな蝶々が飛んでいます", "kana": "にわできれいなちょうちょうがとんでいます", "th": "มีผีเสื้อสวยงามบินอยู่ในสวน", "en": "Beautiful butterflies are flying in the garden" },
+      "contextSentence": { "ja": "春の野原では色とりどりの蝶々が花の蜜を吸います", "kana": "はるののはらではいろとりどりのちょうちょうがはなのみつをすいます", "th": "ที่ทุ่งหญ้าในฤดูใบไม้ผลิ มีผีเสื้อหลากสีซึ่งดูดกินน้ำผึ้งจากดอกไม้", "en": "In the spring meadow, colorful butterflies suck nectar from flowers" }
+    },
+    "audioUrl": "ちょうちょう",
+    "emoji": "🦋",
+    "source": "generated",
+    "wordEn": "butterfly",
+    "japaneseEquivalent": "蝶々",
+    "examples": [
+      { "ja": "蝶々は卵からさなぎになります", "kana": "ちょうちょうはたまごからさなぎになります", "th": "ผีเสื้อเปลี่ยนจากไข่เป็นดักแด้", "en": "Butterflies turn from eggs into chrysalides", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "モンシロチョウは白い蝶々です", "kana": "もんしろちょうはしろいちょうちょうです", "th": "ผีเสื้อขาวเป็นผีเสื้อสีขาว", "en": "Cabbage white butterflies are white butterflies", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["蝶"]
+  },
+  {
+    "id": "n3-animals3-bee",
+    "jlptLevel": "N3",
+    "kanji": "蜂",
+    "kana": "はち",
+    "romaji": "hachi",
+    "meaningTh": "ผึ้ง",
+    "meaningEn": "bee",
+    "partOfSpeech": "noun",
+    "category": "animals",
+    "tags": ["animal", "insect", "sting", "honey"],
+    "hamburger": {
+      "word": { "ja": "蜂", "kana": "はち", "th": "ผึ้ง", "en": "bee" },
+      "phrase": { "ja": "蜂に刺される", "kana": "はちにさされる", "th": "ถูกผึ้งต่อย", "en": "stung by a bee" },
+      "simpleSentence": { "ja": "蜂が花の周りを飛び回っています", "kana": "はちがはなのまわりをとびまわっています", "th": "ผึ้งบินวนรอบดอกไม้", "en": "Bees are flying around the flowers" },
+      "contextSentence": { "ja": "蜂に刺されたらすぐ病院に行ってください", "kana": "はちにさされたらすぐびょういんにいってください", "th": "ถ้าโดนผึ้งต่อยให้ไปโรงพยาบาลทันที", "en": "If stung by a bee, please go to the hospital immediately" }
+    },
+    "audioUrl": "はち",
+    "emoji": "🐝",
+    "source": "generated",
+    "wordEn": "bee",
+    "japaneseEquivalent": "蜂",
+    "examples": [
+      { "ja": "蜂は蜜を作ります", "kana": "はちはみつをつくります", "th": "ผึ้งผลิตน้ำผึ้ง", "en": "Bees make honey", "vocabularyBreakdown": [], "grammarNotes": null },
+      { "ja": "スズメバチは蜂より大きいです", "kana": "すずめばちははちよりおおきいです", "th": "ตัว wasp ใหญ่กว่าผึ้ง", "en": "Wasps are bigger than bees", "vocabularyBreakdown": [], "grammarNotes": null }
+    ],
+    "kanjiRefs": ["蜂"]
+  }
+]

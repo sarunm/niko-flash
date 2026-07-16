@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "n3-weather3-01-tenki",
+    "jlptLevel": "N3",
+    "kanji": "天気",
+    "kana": "てんき",
+    "romaji": "tenki",
+    "meaningTh": "อากาศ / สภาพอากาศ",
+    "meaningEn": "weather",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "everyday", "nature", "forecast"],
+    "hamburger": {
+      "word": {
+        "ja": "天気",
+        "kana": "てんき",
+        "th": "อากาศ / สภาพอากาศ",
+        "en": "weather"
+      },
+      "phrase": {
+        "ja": "天気がいい",
+        "kana": "てんきがいい",
+        "th": "อากาศดี",
+        "en": "the weather is nice"
+      },
+      "simpleSentence": {
+        "ja": "今日は天気がいいです。",
+        "kana": "きょうはてんきがいいです。",
+        "th": "วันนี้อากาศดี",
+        "en": "The weather is nice today."
+      },
+      "contextSentence": {
+        "ja": "天気予報によると、明日は雨が降るそうです。",
+        "kana": "てんきよほうによると、あすはあめがふるそうです。",
+        "th": "ตามการพยากรณ์อากาศ พรุ่งนี้น่าจะฝนตก",
+        "en": "According to the weather forecast, it will rain tomorrow."
+      }
+    },
+    "audioUrl": "てんき",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "weather",
+    "japaneseEquivalent": "天気",
+    "examples": [
+      {
+        "ja": "天気予報によると、明日は雨が降るそうです。",
+        "kana": "てんきよほうによると、あすはあめがふるそうです。",
+        "th": "ตามการพยากรณ์อากาศ พรุ่งนี้น่าจะฝนตก",
+        "en": "According to the weather forecast, it will rain tomorrow.",
+        "vocabularyBreakdown": [
+          { "word": "天気予報", "reading": "てんきよほう", "meaning": "weather forecast" },
+          { "word": "によると", "reading": "によると", "meaning": "according to" },
+          { "word": "降る", "reading": "ふる", "meaning": "to fall (rain/snow)" },
+          { "word": "そうです", "reading": "そうです", "meaning": "I hear that / it seems that" }
+        ],
+        "grammarNotes": "〜によると…そうです: hearsay based on a source. そうです after plain form means 'I heard that...'"
+      },
+      {
+        "ja": "最近は天気が変わりやすいので、傘を持って歩くようにしています。",
+        "kana": "さいきんはてんきがわりやすいので、かさをもってあるくようにしています。",
+        "th": "ช่วงนี้อากาศเปลี่ยนแปลงง่ายมาก ฉันจึงพกร่มไปด้วยเสมอ",
+        "en": "Recently the weather has been changeable, so I make sure to carry an umbrella when walking.",
+        "vocabularyBreakdown": [
+          { "word": "変わりやすい", "reading": "かわりやすい", "meaning": "easy to change / changeable" },
+          { "word": "ようにしています", "reading": "ようにしています", "meaning": "make it a habit to / try to" }
+        ],
+        "grammarNotes": "〜やすい = easy to do. 〜ようにしています = make a habit of doing something."
+      }
+    ],
+    "kanjiRefs": ["天", "気"]
+  },
+  {
+    "id": "n3-weather3-02-kikou",
+    "jlptLevel": "N3",
+    "kanji": "気候",
+    "kana": "きこう",
+    "romaji": "kikō",
+    "meaningTh": "ภูมิอากาศ",
+    "meaningEn": "climate",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "climate", "nature", "geography"],
+    "hamburger": {
+      "word": {
+        "ja": "気候",
+        "kana": "きこう",
+        "th": "ภูมิอากาศ",
+        "en": "climate"
+      },
+      "phrase": {
+        "ja": "温暖な気候",
+        "kana": "おんだんなきこう",
+        "th": "ภูมิอากาศอบอุ่น",
+        "en": "warm climate"
+      },
+      "simpleSentence": {
+        "ja": "この地域は温暖な気候です。",
+        "kana": "このちいきはおんだんなきこうです。",
+        "th": "แถบนี้มีภูมิอากาศอบอุ่น",
+        "en": "This region has a warm climate."
+      },
+      "contextSentence": {
+        "ja": "日本の気候は四季の変化がはっきりしています。",
+        "kana": "にほんのきこうはしきのへんかがはっきりしています。",
+        "th": "ภูมิอากาศของญี่ปุ่นมีการเปลี่ยนแปลงตามฤดูกาลที่ชัดเจน",
+        "en": "Japan's climate has clear seasonal changes."
+      }
+    },
+    "audioUrl": "きこう",
+    "emoji": "🌍",
+    "source": "generated",
+    "wordEn": "climate",
+    "japaneseEquivalent": "気候",
+    "examples": [
+      {
+        "ja": "この国は熱帯の気候に属しています。",
+        "kana": "このくにねったいのきこうにぞくしています。",
+        "th": "ประเทศนี้จัดอยู่ในภูมิอากาศเขตร้อน",
+        "en": "This country belongs to a tropical climate zone.",
+        "vocabularyBreakdown": [
+          { "word": "熱帯", "reading": "ねったい", "meaning": "tropics" },
+          { "word": "属する", "reading": "ぞくする", "meaning": "to belong to / to be classified as" }
+        ],
+        "grammarNotes": "〜に属する = to belong to / be classified under."
+      },
+      {
+        "ja": "気候の違いによって、植物の種類が変わります。",
+        "kana": "きこうのちがいによって、しょくぶつのしゅるいがかわります。",
+        "th": "ความแตกต่างของภูมิอากาศทำให้ชนิดของพืชเปลี่ยนแปลง",
+        "en": "Differences in climate change the types of plants.",
+        "vocabularyBreakdown": [
+          { "word": "違い", "reading": "ちがい", "meaning": "difference" },
+          { "word": "植物", "reading": "しょくぶつ", "meaning": "plant" },
+          { "word": "種類", "reading": "しゅるい", "meaning": "type / kind" }
+        ],
+        "grammarNotes": "〜によって = by / due to / depending on."
+      }
+    ],
+    "kanjiRefs": ["気", "候"]
+  },
+  {
+    "id": "n3-weather3-03-ondo",
+        "jlptLevel": "N3",
+        "kanji": "温度",
+    "kana": "おんど",
+    "romaji": "ondo",
+    "meaningTh": "อุณหภูมิ / องศา",
+    "meaningEn": "temperature / degree",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "temperature", "measurement", "science"],
+    "hamburger": {
+      "word": {
+        "ja": "温度",
+        "kana": "おんど",
+        "th": "อุณหภูมิ / องศา",
+        "en": "temperature / degree"
+      },
+      "phrase": {
+        "ja": "温度が高い",
+        "kana": "おんどがたかい",
+        "th": "อุณหภูมิสูง",
+        "en": "temperature is high"
+      },
+      "simpleSentence": {
+        "ja": "今日は温度が上がりました。",
+        "kana": "きょうはおんどがあがりました。",
+        "th": "วันนี้อุณหภูมิสูงขึ้น",
+        "en": "The temperature went up today."
+      },
+      "contextSentence": {
+        "ja": "この部屋の温度はちょうどいいです。",
+        "kana": "このへやのおんどはちょうどいいです。",
+        "th": "อุณหภูมิในห้องนี้พอดี",
+        "en": "The temperature in this room is just right."
+      }
+    },
+    "audioUrl": "おんど",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "temperature",
+    "japaneseEquivalent": "温度",
+    "examples": [
+      {
+        "ja": "エアコンの温度を調節してください。",
+        "kana": "エアコンのおんどをちょうせつしてください。",
+        "th": "ปรับอุณหภูมิเครื่องปรับอากาศด้วย",
+        "en": "Please adjust the air conditioner's temperature.",
+        "vocabularyBreakdown": [
+          { "word": "調節する", "reading": "ちょうせつする", "meaning": "to adjust / to regulate" }
+        ],
+        "grammarNotes": "〜てください = please do."
+      },
+      {
+        "ja": "温度の変化で風邪をひきました。",
+        "kana": "おんどのへんかでかぜをひきました。",
+        "th": "อุณหภูมิที่เปลี่ยนแปลงทำให้ฉันเป็นหวัด",
+        "en": "I caught a cold from the change in temperature.",
+        "vocabularyBreakdown": [
+          { "word": "変化", "reading": "へんか", "meaning": "change" },
+          { "word": "風邪をひく", "reading": "かぜをひく", "meaning": "to catch a cold" }
+        ],
+        "grammarNotes": "〜で (cause/reason) + result. 風邪をひく = to catch a cold."
+      }
+    ],
+    "kanjiRefs": ["温", "度"]
+  },
+  {
+    "id": "n3-weather3-04-shitsudo",
+    "jlptLevel": "N3",
+    "kanji": "湿度",
+    "kana": "しつど",
+    "romaji": "shitsudo",
+    "meaningTh": "ความชื้น",
+    "meaningEn": "humidity",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "humidity", "measurement", "comfort"],
+    "hamburger": {
+      "word": {
+        "ja": "湿度",
+        "kana": "しつど",
+        "th": "ความชื้น",
+        "en": "humidity"
+      },
+      "phrase": {
+        "ja": "湿度が低い",
+        "kana": "しつどがひくい",
+        "th": "ความชื้นต่ำ / อากาศแห้ง",
+        "en": "humidity is low"
+      },
+      "simpleSentence": {
+        "ja": "夏は湿度が高いです。",
+        "kana": "なつはしつどがたかいです。",
+        "th": "ฤดูร้อนความชื้นสูง",
+        "en": "Humidity is high in summer."
+      },
+      "contextSentence": {
+        "ja": "加湿器を使って湿度を上げました。",
+        "kana": "かしつきをつかってしつどをあげました。",
+        "th": "ใช้เครื่องเพิ่มความชื้นเพื่อให้ความชื้นสูงขึ้น",
+        "en": "I used a humidifier to raise the humidity."
+      }
+    },
+    "audioUrl": "しつど",
+    "emoji": "💧",
+    "source": "generated",
+    "wordEn": "humidity",
+    "japaneseEquivalent": "湿度",
+    "examples": [
+      {
+        "ja": "乾燥しているので湿度が下がっています。",
+        "kana": "かんそうしているのでしつどがさがっています。",
+        "th": "เพราะอากาศแห้ง ความชื้นจึงลดลง",
+        "en": "Since it's dry, the humidity is going down.",
+        "vocabularyBreakdown": [
+          { "word": "乾燥する", "reading": "かんそうする", "meaning": "to be dry / to dry out" },
+          { "word": "下がる", "reading": "さがる", "meaning": "to go down / to drop" }
+        ],
+        "grammarNotes": "〜ている = state/condition. 〜ので = because / since."
+      },
+      {
+        "ja": "湿度が高い日は体調に気をつけてください。",
+        "kana": "しつどがひくいひはたいちょうにきをつけてください。",
+        "th": "วันที่ความชื้นสูง โปรดระวังสุขภาพด้วย",
+        "en": "On days with high humidity, please take care of your health.",
+        "vocabularyBreakdown": [
+          { "word": "体調", "reading": "たいちょう", "meaning": "physical condition / health" },
+          { "word": "気をつける", "reading": "きをつける", "meaning": "to be careful / to pay attention" }
+        ],
+        "grammarNotes": "〜に気をつける = to be careful about / to watch out for."
+      }
+    ],
+    "kanjiRefs": ["湿", "度"]
+  },
+  {
+    "id": "n3-weather3-05-fuusoku",
+    "jlptLevel": "N3",
+    "kanji": "風速",
+    "kana": "ふうそく",
+    "romaji": "fūsoku",
+    "meaningTh": "ความเร็วลม",
+    "meaningEn": "wind speed",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "wind", "measurement", "disaster"],
+    "hamburger": {
+      "word": {
+        "ja": "風速",
+        "kana": "ふうそく",
+        "th": "ความเร็วลม",
+        "en": "wind speed"
+      },
+      "phrase": {
+        "ja": "風速を測る",
+        "kana": "ふうそくをはかる",
+        "th": "วัดความเร็วลม",
+        "en": "to measure wind speed"
+      },
+      "simpleSentence": {
+        "ja": "風速は時速20キロです。",
+        "kana": "ふうそくはじそくにじゅうキロです。",
+        "th": "ความเร็วลมอยู่ที่ 20 กิโลเมตรต่อชั่วโมง",
+        "en": "The wind speed is 20 km/h."
+      },
+      "contextSentence": {
+        "ja": "台風の風速が強くなりました。",
+        "kana": "たいふうのふうそくがつよくなりました。",
+        "th": "ความเร็วลมของพายุไต้ฝุ่นแรงขึ้น",
+        "en": "The wind speed of the typhoon became stronger."
+      }
+    },
+    "audioUrl": "ふうそく",
+    "emoji": "💨",
+    "source": "generated",
+    "wordEn": "wind speed",
+    "japaneseEquivalent": "風速",
+    "examples": [
+      {
+        "ja": "気象庁は風速50メートルの暴風を観測しました。",
+        "kana": "きしょうちょうはふうそくごじゅうメートルのぼうふうをかんそくしました。",
+        "th": "กรมอุตุนิยมวิทยาตรวจพบลมพัดแรงด้วยความเร็ว 50 เมตรต่อวินาที",
+        "en": "The Japan Meteorological Agency observed a gale with wind speed of 50 meters per second.",
+        "vocabularyBreakdown": [
+          { "word": "気象庁", "reading": "きしょうちょう", "meaning": "Japan Meteorological Agency" },
+          { "word": "暴風", "reading": "ぼうふう", "meaning": "storm wind / gale" },
+          { "word": "観測する", "reading": "かんそくする", "meaning": "to observe" }
+        ],
+        "grammarNotes": "Numbers + メートル = meters. 時速 = per hour."
+      },
+      {
+        "ja": "風速が強すぎると、外に出ないほうがいいです。",
+        "kana": "ふうそくがつよすぎると、そとにでないほうがいいです。",
+        "th": "ถ้าความเร็วลมแรงเกินไป ไม่ควรออกไปข้างนอก",
+        "en": "If the wind speed is too strong, it's better not to go outside.",
+        "vocabularyBreakdown": [
+          { "word": "〜すぎる", "reading": "〜すぎる", "meaning": "too much / excessive" },
+          { "word": "〜ほうがいい", "reading": "〜ほうがいい", "meaning": "it's better to" }
+        ],
+        "grammarNotes": "Verb stem + すぎる = too much. 〜ないほうがいい = it's better not to."
+      }
+    ],
+    "kanjiRefs": ["風", "速"]
+  },
+  {
+    "id": "n3-weather3-06-kousuiryou",
+    "jlptLevel": "N3",
+    "kanji": "降水量",
+    "kana": "こうすいりょう",
+    "romaji": "kōsui-ryō",
+    "meaningTh": "ปริมาณน้ำฝน",
+    "meaningEn": "precipitation amount / rainfall",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "rain", "measurement", "disaster"],
+    "hamburger": {
+      "word": {
+        "ja": "降水量",
+        "kana": "こうすいりょう",
+        "th": "ปริมาณน้ำฝน",
+        "en": "precipitation amount / rainfall"
+      },
+      "phrase": {
+        "ja": "降水量が多い",
+        "kana": "こうすいりょうがおおい",
+        "th": "ปริมาณน้ำฝนมาก",
+        "en": "precipitation is high"
+      },
+      "simpleSentence": {
+        "ja": "昨日の降水量は50ミリでした。",
+        "kana": "きのうのこうすいりょうはごじゅうミリでした。",
+        "th": "ปริมาณน้ำฝนเมื่อวานอยู่ที่ 50 มิลลิเมตร",
+        "en": "Yesterday's precipitation was 50 millimeters."
+      },
+      "contextSentence": {
+        "ja": "この地域は年間の降水量が多いです。",
+        "kana": "このちいきはねんかんのこうすいりょうがおおいです。",
+        "th": "แถบนี้มีปริมาณน้ำฝนตลอดปีเยอะ",
+        "en": "This region has high annual precipitation."
+      }
+    },
+    "audioUrl": "こうすいりょう",
+    "emoji": "🌧️",
+    "source": "generated",
+    "wordEn": "precipitation",
+    "japaneseEquivalent": "降水量",
+    "examples": [
+      {
+        "ja": "今年の夏は去年より降水量が少ないです。",
+        "kana": "ことしのなつはきのうよりこうすいりょうがすくないです。",
+        "th": "ฤดูร้อนปีนี้มีปริมาณน้ำฝนน้อยกว่าปีที่แล้ว",
+        "en": "This summer has less precipitation than last year.",
+        "vocabularyBreakdown": [
+          { "word": "去年", "reading": "きょねん", "meaning": "last year" },
+          { "word": "より", "reading": "より", "meaning": "than / compared to" },
+          { "word": "少ない", "reading": "すくない", "meaning": "few / little" }
+        ],
+        "grammarNotes": "A は B より ~ = A is ~ than B."
+      },
+      {
+        "ja": "降水量が増えると洪水の心配があります。",
+        "kana": "こうすいりょうがふえるとこうずいのしんぱいがあります。",
+        "th": "เมื่อปริมาณน้ำฝนเพิ่มขึ้น ก็มีความกังวลเรื่องน้ำท่วม",
+        "en": "When precipitation increases, there is concern about flooding.",
+        "vocabularyBreakdown": [
+          { "word": "増える", "reading": "ふえる", "meaning": "to increase" },
+          { "word": "洪水", "reading": "こうずい", "meaning": "flood" },
+          { "word": "心配", "reading": "しんぱい", "meaning": "worry / concern" }
+        ],
+        "grammarNotes": "〜と = when / if (natural consequence)."
+      }
+    ],
+    "kanjiRefs": ["降", "水", "量"]
+  },
+  {
+    "id": "n3-weather3-07-kiatsu",
+    "jlptLevel": "N3",
+    "kanji": "気圧",
+    "kana": "きあつ",
+    "romaji": "kiatsu",
+    "meaningTh": "ความกดอากาศ",
+    "meaningEn": "atmospheric pressure",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "pressure", "science", "forecast"],
+    "hamburger": {
+      "word": {
+        "ja": "気圧",
+        "kana": "きあつ",
+        "th": "ความกดอากาศ",
+        "en": "atmospheric pressure"
+      },
+      "phrase": {
+        "ja": "低気圧",
+        "kana": "ていきあつ",
+        "th": "ความกดอากาศต่ำ",
+        "en": "low pressure"
+      },
+      "simpleSentence": {
+        "ja": "低気圧が近づいています。",
+        "kana": "ていきあつがちかづいています。",
+        "th": "ความกดอากาศต่ำกำลังเข้ามาใกล้",
+        "en": "A low pressure system is approaching."
+      },
+      "contextSentence": {
+        "ja": "気圧が下がると雨が降りやすくなります。",
+        "kana": "きあつがさがるとあめがふりやすくなります。",
+        "th": "เมื่อความกดอากาศลดลง ฝนจะตกง่ายขึ้น",
+        "en": "When atmospheric pressure drops, rain becomes more likely."
+      }
+    },
+    "audioUrl": "きあつ",
+    "emoji": "🔵",
+    "source": "generated",
+    "wordEn": "atmospheric pressure",
+    "japaneseEquivalent": "気圧",
+    "examples": [
+      {
+        "ja": "高気圧に覆われて、いい天気が続いています。",
+        "kana": "こうきあつにおおわれて、いてんきがつづいています。",
+        "th": "ถูกปกคลุมด้วยความกดอากาศสูง อากาศดีต่อเนื่อง",
+        "en": "Covered by high pressure, the nice weather continues.",
+        "vocabularyBreakdown": [
+          { "word": "高気圧", "reading": "こうきあつ", "meaning": "high pressure" },
+          { "word": "覆う", "reading": "おおう", "meaning": "to cover" },
+          { "word": "続く", "reading": "つづく", "meaning": "to continue" }
+        ],
+        "grammarNotes": "〜に覆われる = to be covered by. 〜ている = ongoing state."
+      },
+      {
+        "ja": "気圧の変化で頭が痛くなることがあります。",
+        "kana": "きあつのへんかであたまがいたくなることがあります。",
+        "th": "บางครั้งการเปลี่ยนแปลงความกดอากาศทำให้ปวดหัว",
+        "en": "Sometimes I get headaches from changes in atmospheric pressure.",
+        "vocabularyBreakdown": [
+          { "word": "頭", "reading": "あたま", "meaning": "head" },
+          { "word": "痛い", "reading": "いたい", "meaning": "painful / hurt" },
+          { "word": "〜ことがある", "reading": "〜ことがある", "meaning": "there are times when / sometimes" }
+        ],
+        "grammarNotes": "〜なる = to become. 〜ことがある = sometimes / there are times when."
+      }
+    ],
+    "kanjiRefs": ["気", "圧"]
+  },
+  {
+    "id": "n3-weather3-08-tsuyu",
+    "jlptLevel": "N3",
+    "kanji": "梅雨",
+    "kana": "つゆ",
+    "romaji": "tsuyu",
+    "meaningTh": "ฤดูฝน",
+    "meaningEn": "rainy season",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "rain", "season", "japan"],
+    "hamburger": {
+      "word": {
+        "ja": "梅雨",
+        "kana": "つゆ",
+        "th": "ฤดูฝน",
+        "en": "rainy season"
+      },
+      "phrase": {
+        "ja": "梅雨入り",
+        "kana": "つゆいり",
+        "th": "เข้าฤดูฝน",
+        "en": "start of the rainy season"
+      },
+      "simpleSentence": {
+        "ja": "梅雨の間は雨が多いです。",
+        "kana": "つゆのあいだはあめがおおいです。",
+        "th": "ระหว่างฤดูฝน ฝนจะตกเยอะ",
+        "en": "During the rainy season, there is a lot of rain."
+      },
+      "contextSentence": {
+        "ja": "梅雨が終わったら夏が来ます。",
+        "kana": "つゆがおわったらなつがきます。",
+        "th": "เมื่อฤดูฝนจบลง ฤดูร้อนจะมาถึง",
+        "en": "When the rainy season ends, summer arrives."
+      }
+    },
+    "audioUrl": "つゆ",
+    "emoji": "🌦️",
+    "source": "generated",
+    "wordEn": "rainy season",
+    "japaneseEquivalent": "梅雨",
+    "examples": [
+      {
+        "ja": "今年は梅雨入りが早いです。",
+        "kana": "ことしはつゆいりがはやいです。",
+        "th": "ปีนี้เข้าฤดูฝนเร็ว",
+        "en": "This year the rainy season started early.",
+        "vocabularyBreakdown": [
+          { "word": "梅雨入り", "reading": "つゆいり", "meaning": "start of the rainy season" },
+          { "word": "早い", "reading": "はやい", "meaning": "early / fast" }
+        ],
+        "grammarNotes": "梅雨入り = the official start of the rainy season."
+      },
+      {
+        "ja": "梅雨の時期はカビに注意が必要です。",
+        "kana": "つゆのじきはカビにちゅういがひつようです。",
+        "th": "ช่วงฤดูฝนต้องระวังเรื่องรา",
+        "en": "During the rainy season, caution against mold is necessary.",
+        "vocabularyBreakdown": [
+          { "word": "時期", "reading": "じき", "meaning": "period / season" },
+          { "word": "注意", "reading": "ちゅうい", "meaning": "caution / attention" },
+          { "word": "必要", "reading": "ひつよう", "meaning": "necessary" }
+        ],
+        "grammarNotes": "〜に注意が必要 = caution regarding ~ is necessary."
+      }
+    ],
+    "kanjiRefs": ["梅", "雨"]
+  },
+  {
+    "id": "n3-weather3-09-taifuu",
+    "jlptLevel": "N3",
+    "kanji": "台風",
+    "kana": "たいふう",
+    "romaji": "taifū",
+    "meaningTh": "พายุไต้ฝุ่น",
+    "meaningEn": "typhoon",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "wind", "japan"],
+    "hamburger": {
+      "word": {
+        "ja": "台風",
+        "kana": "たいふう",
+        "th": "พายุไต้ฝุ่น",
+        "en": "typhoon"
+      },
+      "phrase": {
+        "ja": "台風接近",
+        "kana": "たいふうせっきん",
+        "th": "พายุไต้ฝุ่นเข้าใกล้",
+        "en": "typhoon approaching"
+      },
+      "simpleSentence": {
+        "ja": "台風が日本に近づいています。",
+        "kana": "たいふうがにほんにちかづいています。",
+        "th": "พายุไต้ฝุ่นกำลังเข้าใกล้ญี่ปุ่น",
+        "en": "A typhoon is approaching Japan."
+      },
+      "contextSentence": {
+        "ja": "台風の影響で電車が遅れました。",
+        "kana": "たいふうのえいきょうででんしゃがおくれました。",
+        "th": "เพราะอิทธิพลของพายุไต้ฝุ่น รถไฟมาสาย",
+        "en": "Due to the typhoon's impact, trains were delayed."
+      }
+    },
+    "audioUrl": "たいふう",
+    "emoji": "🌀",
+    "source": "generated",
+    "wordEn": "typhoon",
+    "japaneseEquivalent": "台風",
+    "examples": [
+      {
+        "ja": "台風が近づいているので注意してください。",
+        "kana": "たいふうがちかづいているのでちゅういしてください。",
+        "th": "เพราะพายุไต้ฝุ่นกำลังเข้าใกล้ โปรดระวัง",
+        "en": "Since the typhoon is approaching, please be careful.",
+        "vocabularyBreakdown": [
+          { "word": "近づく", "reading": "ちかづく", "meaning": "to approach" },
+          { "word": "注意する", "reading": "ちゅういする", "meaning": "to be careful / to caution" }
+        ],
+        "grammarNotes": "〜ので = because / since. 〜てください = please do."
+      },
+      {
+        "ja": "台風の進路を確認しましたか。",
+        "kana": "たいふうのしんろをかくにんしましたか。",
+        "th": "คุณตรวจสอบเส้นทางของพายุไต้ฝุ่นแล้วหรือยัง",
+        "en": "Have you checked the typhoon's path?",
+        "vocabularyBreakdown": [
+          { "word": "進路", "reading": "しんろ", "meaning": "course / path" },
+          { "word": "確認する", "reading": "かくにんする", "meaning": "to confirm / to check" }
+        ],
+        "grammarNotes": "〜ましたか = have you done? (polite question)."
+      }
+    ],
+    "kanjiRefs": ["台", "風"]
+  },
+  {
+    "id": "n3-weather3-10-jishin",
+    "jlptLevel": "N3",
+    "kanji": "地震",
+    "kana": "じしん",
+    "romaji": "jishin",
+    "meaningTh": "แผ่นดินไหว",
+    "meaningEn": "earthquake",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "japan", "safety"],
+    "hamburger": {
+      "word": {
+        "ja": "地震",
+        "kana": "じしん",
+        "th": "แผ่นดินไหว",
+        "en": "earthquake"
+      },
+      "phrase": {
+        "ja": "地震が起こる",
+        "kana": "じしんがおこる",
+        "th": "เกิดแผ่นดินไหว",
+        "en": "an earthquake occurs"
+      },
+      "simpleSentence": {
+        "ja": "大きな地震がありました。",
+        "kana": "おおきなじしんがありました。",
+        "th": "เกิดแผ่นดินไหวครั้งใหญ่",
+        "en": "There was a major earthquake."
+      },
+      "contextSentence": {
+        "ja": "地震の時は机の下に隠れてください。",
+        "kana": "じしんのときはつくえのしたにかくれてください。",
+        "th": "เวลาเกิดแผ่นดินไหวให้ซ่อนใต้โต๊ะ",
+        "en": "During an earthquake, hide under a desk."
+      }
+    },
+    "audioUrl": "じしん",
+    "emoji": "🌋",
+    "source": "generated",
+    "wordEn": "earthquake",
+    "japaneseEquivalent": "地震",
+    "examples": [
+      {
+        "ja": "日本は地震が多い国です。",
+        "kana": "にほんはじしんがおおいくにです。",
+        "th": "ญี่ปุ่นเป็นประเทศที่มีแผ่นดินไหวบ่อย",
+        "en": "Japan is a country with many earthquakes.",
+        "vocabularyBreakdown": [
+          { "word": "国", "reading": "くに", "meaning": "country" },
+          { "word": "多い", "reading": "おおい", "meaning": "many / a lot" }
+        ],
+        "grammarNotes": "〜が多い = there are many / is frequent."
+      },
+      {
+        "ja": "地震に備えて非常用の袋を用意しました。",
+        "kana": "じしんにそなえてひじょうようのぶくろをよういしました。",
+        "th": "เตรียมถุกุงเอาไว้สำหรับแผ่นดินไหว",
+        "en": "I prepared an emergency bag in case of an earthquake.",
+        "vocabularyBreakdown": [
+          { "word": "備える", "reading": "そなえる", "meaning": "to prepare / to provide for" },
+          { "word": "非常用", "reading": "ひじょうよう", "meaning": "emergency use" },
+          { "word": "用意する", "reading": "よういする", "meaning": "to prepare" }
+        ],
+        "grammarNotes": "〜に備えて = in preparation for / in case of."
+      }
+    ],
+    "kanjiRefs": ["地", "震"]
+  },
+  {
+    "id": "n3-weather3-11-kouzui",
+    "jlptLevel": "N3",
+    "kanji": "洪水",
+    "kana": "こうずい",
+    "romaji": "kōzui",
+    "meaningTh": "น้ำท่วม",
+    "meaningEn": "flood",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "water", "damage"],
+    "hamburger": {
+      "word": {
+        "ja": "洪水",
+        "kana": "こうずい",
+        "th": "น้ำท่วม",
+        "en": "flood"
+      },
+      "phrase": {
+        "ja": "洪水が起きる",
+        "kana": "こうずいがおきる",
+        "th": "เกิดน้ำท่วม",
+        "en": "a flood occurs"
+      },
+      "simpleSentence": {
+        "ja": "大雨で洪水が起こりました。",
+        "kana": "おおあめでこうずいがおきました。",
+        "th": "เกิดน้ำท่วมเพราะฝนตกหนัก",
+        "en": "Heavy rain caused flooding."
+      },
+      "contextSentence": {
+        "ja": "洪水の被害に注意してください。",
+        "kana": "こうずいのがいにちゅういしてください。",
+        "th": "โปรดระวังความเสียหายจากน้ำท่วม",
+        "en": "Please beware of flood damage."
+      }
+    },
+    "audioUrl": "こうずい",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "flood",
+    "japaneseEquivalent": "洪水",
+    "examples": [
+      {
+        "ja": "洪水で家が流されました。",
+        "kana": "こうずいではいがながされました。",
+        "th": "น้ำท่วมทำให้บ้านถูกกวาดล้าง",
+        "en": "Houses were swept away by the flood.",
+        "vocabularyBreakdown": [
+          { "word": "流される", "reading": "ながされる", "meaning": "to be swept away / to be washed away" }
+        ],
+        "grammarNotes": "Passive form: 流される = to be swept away."
+      },
+      {
+        "ja": "洪水の危険がある地域に住んでいます。",
+        "kana": "こうずいのきけんがあるちいきにすんでいます。",
+        "th": "ฉันอาศัยอยู่ในพื้นที่ที่มีความเสี่ยงน้ำท่วม",
+        "en": "I live in an area at risk of flooding.",
+        "vocabularyBreakdown": [
+          { "word": "危険", "reading": "きけん", "meaning": "danger / risk" },
+          { "word": "地域", "reading": "ちいき", "meaning": "area / region" },
+          { "word": "住む", "reading": "すむ", "meaning": "to live / to reside" }
+        ],
+        "grammarNotes": "〜に住む = to live in. 〜がある = there is / exists."
+      }
+    ],
+    "kanjiRefs": ["洪", "水"]
+  },
+  {
+    "id": "n3-weather3-12-kanbatsu",
+    "jlptLevel": "N3",
+    "kanji": "干ばつ",
+    "kana": "かんばつ",
+    "romaji": "kanbatsu",
+    "meaningTh": "ภัยแล้ง",
+    "meaningEn": "drought",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "disaster", "agriculture", "water"],
+    "hamburger": {
+      "word": {
+        "ja": "干ばつ",
+        "kana": "かんばつ",
+        "th": "ภัยแล้ง",
+        "en": "drought"
+      },
+      "phrase": {
+        "ja": "干ばつが続く",
+        "kana": "かんばつがつづく",
+        "th": "ภัยแล้งดำเนินต่อเนื่อง",
+        "en": "drought continues"
+      },
+      "simpleSentence": {
+        "ja": "今年は干ばつがひどいです。",
+        "kana": "ことしはかんばつがひどいです。",
+        "th": "ปีนี้ภัยแล้งรุนแรง",
+        "en": "This year the drought is severe."
+      },
+      "contextSentence": {
+        "ja": "干ばつで作物が育ちません。",
+        "kana": "かんばつでさくもつがそだちません。",
+        "th": "เพราะภัยแล้ง พืชผลไม่เติบโต",
+        "en": "Due to the drought, crops won't grow."
+      }
+    },
+    "audioUrl": "かんばつ",
+    "emoji": "🏜️",
+    "source": "generated",
+    "wordEn": "drought",
+    "japaneseEquivalent": "干ばつ",
+    "examples": [
+      {
+        "ja": "干ばつが続いて、水不足になりました。",
+        "kana": "かんばつがつづいて、みずぶそくになりました。",
+        "th": "ภัยแล้งดำเนินต่อเนื่อง ทำให้เกิดภาวะขาดแคลนน้ำ",
+        "en": "The drought continued, leading to water shortage.",
+        "vocabularyBreakdown": [
+          { "word": "水不足", "reading": "みずぶそく", "meaning": "water shortage" },
+          { "word": "〜になる", "reading": "〜になる", "meaning": "to become / to result in" }
+        ],
+        "grammarNotes": "〜て + result = leading to / resulting in."
+      },
+      {
+        "ja": "干ばつの影響で野菜の値段が上がりました。",
+        "kana": "かんばつのえいきょうでやさいのねだんがあがりました。",
+        "th": "เพราะอิทธิพลของภัยแล้ง ราคากับข้าวสูงขึ้น",
+        "en": "Due to the drought, vegetable prices went up.",
+        "vocabularyBreakdown": [
+          { "word": "野菜", "reading": "やさい", "meaning": "vegetable" },
+          { "word": "値段", "reading": "ねだん", "meaning": "price" },
+          { "word": "上がる", "reading": "あがる", "meaning": "to go up / to rise" }
+        ],
+        "grammarNotes": "〜の影響で = due to the influence of. 〜が上がる = to rise."
+      }
+    ],
+    "kanjiRefs": ["干", "ばつ"]
+  },
+  {
+    "id": "n3-weather3-13-mousho",
+    "jlptLevel": "N3",
+    "kanji": "猛暑",
+    "kana": "もうしょ",
+    "romaji": "mōsho",
+    "meaningTh": "ความร้อนรุนแรง / คลื่นความร้อน",
+    "meaningEn": "heat wave / intense heat",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "heat", "summer", "health"],
+    "hamburger": {
+      "word": {
+        "ja": "猛暑",
+        "kana": "もうしょ",
+        "th": "ความร้อนรุนแรง / คลื่นความร้อน",
+        "en": "heat wave / intense heat"
+      },
+      "phrase": {
+        "ja": "猛暑が続く",
+        "kana": "もうしょがつづく",
+        "th": "ความร้อนรุนแรงดำเนินต่อเนื่อง",
+        "en": "heat wave continues"
+      },
+      "simpleSentence": {
+        "ja": "今年の夏は猛暑です。",
+        "kana": "ことしのなつはもうしょです。",
+        "th": "ฤดูร้อนปีนี้ร้อนรุนแรง",
+        "en": "This summer is scorching."
+      },
+      "contextSentence": {
+        "ja": "猛暑でエアコンが欠かせません。",
+        "kana": "もうしょでエアコンがかかせません。",
+        "th": "ความร้อนรุนแรงทำให้เครื่องปรับอากาศขาดไม่ได้",
+        "en": "In this scorching heat, air conditioning is essential."
+      }
+    },
+    "audioUrl": "もうしょ",
+    "emoji": "🔥",
+    "source": "generated",
+    "wordEn": "heat wave",
+    "japaneseEquivalent": "猛暑",
+    "examples": [
+      {
+        "ja": "猛暑の日に外出するのは危険です。",
+        "kana": "もうしょのひにがいしゅつするのはきけんです。",
+        "th": "การออกไปข้างนอกในวันที่ร้อนรุนแรงเป็นเรื่องอันตราย",
+        "en": "Going out on a scorching day is dangerous.",
+        "vocabularyBreakdown": [
+          { "word": "外出する", "reading": "がいしゅつする", "meaning": "to go out" },
+          { "word": "危険", "reading": "きけん", "meaning": "dangerous" }
+        ],
+        "grammarNotes": "〜のは〜です = doing ~ is ~ (nominalization)."
+      },
+      {
+        "ja": "猛暑のため、熱中症の人が増えています。",
+        "kana": "もうしょのため、ねっちゅうしょうのひとがふえています。",
+        "th": "เพราะความร้อนรุนแรง จำนวนคนที่เป็นอาการลมร้อนเพิ่มขึ้น",
+        "en": "Due to the heat wave, the number of people with heatstroke is increasing.",
+        "vocabularyBreakdown": [
+          { "word": "熱中症", "reading": "ねっちゅうしょう", "meaning": "heatstroke" },
+          { "word": "増える", "reading": "ふえる", "meaning": "to increase" }
+        ],
+        "grammarNotes": "〜のため = due to / because of. 〜が増える = to increase."
+      }
+    ],
+    "kanjiRefs": ["猛", "暑"]
+  },
+  {
+    "id": "n3-weather3-14-gokkan",
+    "jlptLevel": "N3",
+    "kanji": "極寒",
+    "kana": "ごっかん",
+    "romaji": "gokkan",
+    "meaningTh": "ความหนาวเหน็บรุนแรง",
+    "meaningEn": "extreme cold / frigid cold",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "cold", "winter", "extreme"],
+    "hamburger": {
+      "word": {
+        "ja": "極寒",
+        "kana": "ごっかん",
+        "th": "ความหนาวเหน็บรุนแรง",
+        "en": "extreme cold / frigid cold"
+      },
+      "phrase": {
+        "ja": "極寒の地",
+        "kana": "ごっかんのち",
+        "th": "ดินแดนที่หนาวเย็นรุนแรง",
+        "en": "frigid land / polar region"
+      },
+      "simpleSentence": {
+        "ja": "極寒の冬はとても寒いです。",
+        "kana": "ごっかんのふゆはとてもさむいです。",
+        "th": "ฤดูหนาวที่หนาวเย็นรุนแรงนั้นหนาวมาก",
+        "en": "A frigid winter is very cold."
+      },
+      "contextSentence": {
+        "ja": "極寒の地でオーロラを見ました。",
+        "kana": "ごっかんのちでオーロラをみました。",
+        "th": "ได้เห็นแสงออโรราที่ดินแดนที่หนาวเย็นรุนแรง",
+        "en": "I saw the aurora in a frigid land."
+      }
+    },
+    "audioUrl": "ごっかん",
+    "emoji": "🥶",
+    "source": "generated",
+    "wordEn": "extreme cold",
+    "japaneseEquivalent": "極寒",
+    "examples": [
+      {
+        "ja": "極寒の地域では水道が凍ることがあります。",
+        "kana": "ごっかんのちいきではすいどうがこおることがあります。",
+        "th": "ในพื้นที่ที่หนาวเย็นรุนแรง ท่อน้ำอาจจะแข็ง",
+        "en": "In frigid regions, water pipes can freeze.",
+        "vocabularyBreakdown": [
+          { "word": "水道", "reading": "すいどう", "meaning": "water pipes / water supply" },
+          { "word": "凍る", "reading": "こおる", "meaning": "to freeze" },
+          { "word": "〜ことがある", "reading": "〜ことがある", "meaning": "there are times when / can" }
+        ],
+        "grammarNotes": "〜では = in / at (location). 〜ことがある = sometimes / can."
+      },
+      {
+        "ja": "極寒の中を歩くのは大変です。",
+        "kana": "ごっかんのなかをあるくのはたいへんです。",
+        "th": "การเดินในความหนาวเย็นรุนแรงนั้นยากลำบาก",
+        "en": "Walking in extreme cold is tough.",
+        "vocabularyBreakdown": [
+          { "word": "〜の中", "reading": "〜のなか", "meaning": "in / inside / among" },
+          { "word": "大変", "reading": "たいへん", "meaning": "tough / difficult / hard" }
+        ],
+        "grammarNotes": "〜のは〜です = doing ~ is ~ (nominalization)."
+      }
+    ],
+    "kanjiRefs": ["極", "寒"]
+  },
+  {
+    "id": "n3-weather3-15-ondanka",
+    "jlptLevel": "N3",
+    "kanji": "温暖化",
+    "kana": "おんだんか",
+    "romaji": "ondanka",
+    "meaningTh": "ภาวะโลกร้อน / การเปลี่ยนแปลงสภาพภูมิอากาศ",
+    "meaningEn": "global warming / climate change",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": ["weather", "climate", "environment", "global"],
+    "hamburger": {
+      "word": {
+        "ja": "温暖化",
+        "kana": "おんだんか",
+        "th": "ภาวะโลกร้อน / การเปลี่ยนแปลงสภาพภูมิอากาศ",
+        "en": "global warming / climate change"
+      },
+      "phrase": {
+        "ja": "地球温暖化",
+        "kana": "ちきゅうおんだんか",
+        "th": "ภาวะโลกร้อน",
+        "en": "global warming"
+      },
+      "simpleSentence": {
+        "ja": "地球温暖化は深刻な問題です。",
+        "kana": "ちきゅうおんだんかはしんこくなんだいです。",
+        "th": "ภาวะโลกร้อนเป็นปัญหาที่รุนแรง",
+        "en": "Global warming is a serious problem."
+      },
+      "contextSentence": {
+        "ja": "温暖化の影響で気温が上がっています。",
+        "kana": "おんだんかのえいきょうできおんがあがっています。",
+        "th": "เพราะอิทธิพลของภาวะโลกร้อน อุณหภูมิสูงขึ้น",
+        "en": "Due to global warming, temperatures are rising."
+      }
+    },
+    "audioUrl": "おんだんか",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "global warming",
+    "japaneseEquivalent": "温暖化",
+    "examples": [
+      {
+        "ja": "温暖化を防ぐために、CO2を減らす必要があります。",
+        "kana": "おんだんかをふせぐために、CO2をへらすひつようがあります。",
+        "th": "เพื่อป้องกันภาวะโลกร้อน จำเป็นต้องลดก๊าซคาร์บอนไดออกไซด์",
+        "en": "To prevent global warming, we need to reduce CO2.",
+        "vocabularyBreakdown": [
+          { "word": "防ぐ", "reading": "ふせぐ", "meaning": "to prevent / to protect against" },
+          { "word": "減らす", "reading": "へらす", "meaning": "to reduce / to decrease" },
+          { "word": "必要がある", "reading": "ひつようがある", "meaning": "there is a need to / must" }
+        ],
+        "grammarNotes": "〜ために = in order to / for the purpose of. 〜必要がある = need to / must."
+      },
+      {
+        "ja": "温暖化のせいで、異常気象が増えています。",
+        "kana": "おんだんかのせいで、いじょうきしょうがふえています。",
+        "th": "เพราะภาวะโลกร้อน ปรากฏการณ์อากาศผิดปกติเพิ่มขึ้น",
+        "en": "Because of global warming, extreme weather is increasing.",
+        "vocabularyBreakdown": [
+          { "word": "〜のせいで", "reading": "〜のせいで", "meaning": "because of (negative cause)" },
+          { "word": "異常気象", "reading": "いじょうきしょう", "meaning": "extreme weather / abnormal weather" },
+          { "word": "増える", "reading": "ふえる", "meaning": "to increase" }
+        ],
+        "grammarNotes": "〜のせいで = because of (negative cause). 〜が増える = to increase."
+      }
+    ],
+    "kanjiRefs": ["温", "暖", "化"]
+  }
+]

@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-time4-jikan",
+    "jlptLevel": "N3",
+    "kanji": "時間",
+    "kana": "じかん",
+    "romaji": "jikan",
+    "meaningTh": "เวลา / ชั่วโมง",
+    "meaningEn": "time / hour",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "duration", "hour", "schedule"],
+    "hamburger": {
+      "word": {
+        "ja": "時間",
+        "kana": "じかん",
+        "th": "เวลา",
+        "en": "time"
+      },
+      "phrase": {
+        "ja": "時間を大切にする",
+        "kana": "じかんをたいせつにする",
+        "th": "ให้ความสำคัญกับเวลา",
+        "en": "value time"
+      },
+      "simpleSentence": {
+        "ja": "時間が足りません。",
+        "kana": "じかんがたりません。",
+        "th": "เวลาไม่พอ",
+        "en": "There is not enough time."
+      },
+      "contextSentence": {
+        "ja": "毎日勉強するために時間を作っています。",
+        "kana": "まいにちべんきょうするためにじかんをつくっています。",
+        "th": "ฉันสร้างเวลาเพื่อเรียนทุกวัน",
+        "en": "I make time to study every day."
+      }
+    },
+    "audioUrl": "じかん",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "time",
+    "japaneseEquivalent": "時間",
+    "examples": [
+      {
+        "ja": "時間が足りません。",
+        "kana": "じかんがたりません。",
+        "th": "เวลาไม่พอ",
+        "en": "There is not enough time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日勉強するために時間を作っています。",
+        "kana": "まいにちべんきょうするためにじかんをつくっています。",
+        "th": "ฉันสร้างเวลาเพื่อเรียนทุกวัน",
+        "en": "I make time to study every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時", "間"]
+  },
+  {
+    "id": "n3-time4-kikan",
+    "jlptLevel": "N3",
+    "kanji": "期間",
+    "kana": "きかん",
+    "romaji": "kikan",
+    "meaningTh": "ระยะเวลา / ช่วงเวลา",
+    "meaningEn": "period / duration",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "period", "duration", "interval"],
+    "hamburger": {
+      "word": {
+        "ja": "期間",
+        "kana": "きかん",
+        "th": "ระยะเวลา",
+        "en": "period"
+      },
+      "phrase": {
+        "ja": "長い期間がかかる",
+        "kana": "ながいきかんがかかる",
+        "th": "ใช้ระยะเวลานาน",
+        "en": "take a long period"
+      },
+      "simpleSentence": {
+        "ja": "夏休みの期間は二ヶ月です。",
+        "kana": "なつやすみのきかんはにかげつです。",
+        "th": "ระยะเวลาวันหน้าร้อยคือสองเดือน",
+        "en": "The summer break period is two months."
+      },
+      "contextSentence": {
+        "ja": "このキャンペーンの期間は一週間だけです。",
+        "kana": "このキャンペーンのきかんはいっしゅうかんだけです。",
+        "th": "ระยะเวลาแคมเปญนี้อยู่เพียงสัปดาห์เดียว",
+        "en": "This campaign's period is only one week."
+      }
+    },
+    "audioUrl": "きかん",
+    "emoji": "🗓️",
+    "source": "generated",
+    "wordEn": "period",
+    "japaneseEquivalent": "期間",
+    "examples": [
+      {
+        "ja": "夏休みの期間は二ヶ月です。",
+        "kana": "なつやすみのきかんはにかげつです。",
+        "th": "ระยะเวลาพักฤดูร้อนคือสองเดือน",
+        "en": "The summer break period is two months.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このキャンペーンの期間は一週間だけです。",
+        "kana": "このキャンペーンのきかんはいっしゅうかんだけです。",
+        "th": "ระยะเวลาแคมเปญนี้อยู่เพียงสัปดาห์เดียว",
+        "en": "This campaign's period is only one week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["期", "間"]
+  },
+  {
+    "id": "n3-time4-jiki",
+    "jlptLevel": "N3",
+    "kanji": "時期",
+    "kana": "じき",
+    "romaji": "jiki",
+    "meaningTh": "เวลา / ช่วง / ฤดูกาล",
+    "meaningEn": "time / season / period",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "season", "period", "timing"],
+    "hamburger": {
+      "word": {
+        "ja": "時期",
+        "kana": "じき",
+        "th": "ช่วงเวลา",
+        "en": "time / period"
+      },
+      "phrase": {
+        "ja": "今が一番いい時期だ",
+        "kana": "いまがいちばんいいじきだ",
+        "th": "ตอนนี้เป็นช่วงเวลาที่ดีที่สุด",
+        "en": "now is the best time"
+      },
+      "simpleSentence": {
+        "ja": "桜の時期になりました。",
+        "kana": "さくらのじきになりました。",
+        "th": "ถึงช่วงซากุระแล้ว",
+        "en": "It's cherry blossom season."
+      },
+      "contextSentence": {
+        "ja": "旅行に行くなら、春の時期が一番おすすめです。",
+        "kana": "りょこうにいくなら、はるのじきがいちばんおすすめです。",
+        "th": "ถ้าจะไปเที่ยว ช่วงฤดูใบไม้ผลิเป็นที่แนะนำที่สุด",
+        "en": "If you're going traveling, spring is the most recommended season."
+      }
+    },
+    "audioUrl": "じき",
+    "emoji": "🌸",
+    "source": "generated",
+    "wordEn": "season",
+    "japaneseEquivalent": "時期",
+    "examples": [
+      {
+        "ja": "桜の時期になりました。",
+        "kana": "さくらのじきになりました。",
+        "th": "ถึงช่วงซากุระแล้ว",
+        "en": "It's cherry blossom season.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅行に行くなら、春の時期が一番おすすめです。",
+        "kana": "りょこうにいくなら、はるのじきがいちばんおすすめです。",
+        "th": "ถ้าจะไปเที่ยว ช่วงฤดูใบไม้ผลิเป็นที่แนะนำที่สุด",
+        "en": "If you're going traveling, spring is the most recommended season.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時", "期"]
+  },
+  {
+    "id": "n3-time4-jidai",
+    "jlptLevel": "N3",
+    "kanji": "時代",
+    "kana": "じだい",
+    "romaji": "jidai",
+    "meaningTh": "ยุค / สมัย",
+    "meaningEn": "era / age / period",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "era", "age", "history"],
+    "hamburger": {
+      "word": {
+        "ja": "時代",
+        "kana": "じだい",
+        "th": "ยุค / สมัย",
+        "en": "era / age"
+      },
+      "phrase": {
+        "ja": "昔の時代に戻りたい",
+        "kana": "むかしのじだいにもどりたい",
+        "th": "อยากกลับไปสมัยก่อน",
+        "en": "want to go back to the old days"
+      },
+      "simpleSentence": {
+        "ja": "今はインターネットの時代です。",
+        "kana": "いまはインターネットのじだいです。",
+        "th": "ตอนนี้เป็นยุคอินเทอร์เน็ต",
+        "en": "Now is the internet age."
+      },
+      "contextSentence": {
+        "ja": "私の父は戦争の時代に生まれました。",
+        "kana": "わたしのちちはせんそうのじだいにうまれました。",
+        "th": "พ่อของฉันเกิดในสมัยสงคราม",
+        "en": "My father was born in the war era."
+      }
+    },
+    "audioUrl": "じだい",
+    "emoji": "🏯",
+    "source": "generated",
+    "wordEn": "era",
+    "japaneseEquivalent": "時代",
+    "examples": [
+      {
+        "ja": "今はインターネットの時代です。",
+        "kana": "いまはインターネットのじだいです。",
+        "th": "ตอนนี้เป็นยุคอินเทอร์เน็ต",
+        "en": "Now is the internet age.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私の父は戦争の時代に生まれました。",
+        "kana": "わたしのちちはせんそうのじだいにうまれました。",
+        "th": "พ่อของฉันเกิดในสมัยสงคราม",
+        "en": "My father was born in the war era.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時", "代"]
+  },
+  {
+    "id": "n3-time4-genzai",
+    "jlptLevel": "N3",
+    "kanji": "現在",
+    "kana": "げんざい",
+    "romaji": "genzai",
+    "meaningTh": "ปัจจุบัน / ตอนนี้",
+    "meaningEn": "present / currently / now",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "present", "current", "now"],
+    "hamburger": {
+      "word": {
+        "ja": "現在",
+        "kana": "げんざい",
+        "th": "ปัจจุบัน",
+        "en": "present"
+      },
+      "phrase": {
+        "ja": "現在地を確認する",
+        "kana": "げんざいちをかくにんする",
+        "th": "ตรวจสอบตำแหน่งปัจจุบัน",
+        "en": "check current location"
+      },
+      "simpleSentence": {
+        "ja": "現在、東京に住んでいます。",
+        "kana": "げんざい、とうきょうにすんでいます。",
+        "th": "ปัจจุบันฉันอยู่โตเกียว",
+        "en": "Currently, I live in Tokyo."
+      },
+      "contextSentence": {
+        "ja": "現在、このプロジェクトに参加しています。",
+        "kana": "げんざい、このプロジェクトにさんかしています。",
+        "th": "ปัจจุบันฉันกำลังเข้าร่วมโปรเจกต์นี้",
+        "en": "Currently, I am participating in this project."
+      }
+    },
+    "audioUrl": "げんざい",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "present",
+    "japaneseEquivalent": "現在",
+    "examples": [
+      {
+        "ja": "現在、東京に住んでいます。",
+        "kana": "げんざい、とうきょうにすんでいます。",
+        "th": "ปัจจุบันฉันอยู่โตเกียว",
+        "en": "Currently, I live in Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "現在、このプロジェクトに参加しています。",
+        "kana": "げんざい、このプロジェクトにさんかしています。",
+        "th": "ปัจจุบันฉันกำลังเข้าร่วมโปรเจกต์นี้",
+        "en": "Currently, I am participating in this project.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["現", "在"]
+  },
+  {
+    "id": "n3-time4-mirai",
+    "jlptLevel": "N3",
+    "kanji": "未来",
+    "kana": "みらい",
+    "romaji": "mirai",
+    "meaningTh": "อนาคต",
+    "meaningEn": "future",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "future", "hope", "dream"],
+    "hamburger": {
+      "word": {
+        "ja": "未来",
+        "kana": "みらい",
+        "th": "อนาคต",
+        "en": "future"
+      },
+      "phrase": {
+        "ja": "未来を信じる",
+        "kana": "みらいをしんじる",
+        "th": "เชื่อในอนาคต",
+        "en": "believe in the future"
+      },
+      "simpleSentence": {
+        "ja": "未来の夢を描いています。",
+        "kana": "みらいのゆめをえがいています。",
+        "th": "ฉันวาดฝันเกี่ยวกับอนาคต",
+        "en": "I am drawing dreams of the future."
+      },
+      "contextSentence": {
+        "ja": "この技術は未来を変えるでしょう。",
+        "kana": "このぎじゅつはみらいをかえるでしょう。",
+        "th": "เทคโนโลยีนี้จะเปลี่ยนอนาคต",
+        "en": "This technology will change the future."
+      }
+    },
+    "audioUrl": "みらい",
+    "emoji": "🔮",
+    "source": "generated",
+    "wordEn": "future",
+    "japaneseEquivalent": "未来",
+    "examples": [
+      {
+        "ja": "未来の夢を描いています。",
+        "kana": "みらいのゆめをえがいています。",
+        "th": "ฉันวาดฝันเกี่ยวกับอนาคต",
+        "en": "I am drawing dreams of the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この技術は未来を変えるでしょう。",
+        "kana": "このぎじゅつはみらいをかえるでしょう。",
+        "th": "เทคโนโลยีนี้จะเปลี่ยนอนาคต",
+        "en": "This technology will change the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["未", "来"]
+  },
+  {
+    "id": "n3-time4-kako",
+    "jlptLevel": "N3",
+    "kanji": "過去",
+    "kana": "かこ",
+    "romaji": "kako",
+    "meaningTh": "อดีต / ที่ผ่านมา",
+    "meaningEn": "past",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "past", "history", "memory"],
+    "hamburger": {
+      "word": {
+        "ja": "過去",
+        "kana": "かこ",
+        "th": "อดีต",
+        "en": "past"
+      },
+      "phrase": {
+        "ja": "過去を振り返る",
+        "kana": "かこをふりかえる",
+        "th": "มองย้อนกลับไปในอดีต",
+        "en": "look back on the past"
+      },
+      "simpleSentence": {
+        "ja": "過去のことを忘れましょう。",
+        "kana": "かこのことをわすれましょう。",
+        "th": "มาลืมเรื่องในอดีตกันเถอะ",
+        "en": "Let's forget about the past."
+      },
+      "contextSentence": {
+        "ja": "過去の経験から学ぶことが大切です。",
+        "kana": "かこのけいけんからまなぶことがたいせつです。",
+        "th": "การเรียนรู้จากประสบการณ์ในอดีตเป็นสิ่งสำคัญ",
+        "en": "It is important to learn from past experiences."
+      }
+    },
+    "audioUrl": "かこ",
+    "emoji": "⏪",
+    "source": "generated",
+    "wordEn": "past",
+    "japaneseEquivalent": "過去",
+    "examples": [
+      {
+        "ja": "過去のことを忘れましょう。",
+        "kana": "かこのことをわすれましょう。",
+        "th": "มาลืมเรื่องในอดีตกันเถอะ",
+        "en": "Let's forget about the past.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "過去の経験から学ぶことが大切です。",
+        "kana": "かこのけいけんからまなぶことがたいせつです。",
+        "th": "การเรียนรู้จากประสบการณ์ในอดีตเป็นสิ่งสำคัญ",
+        "en": "It is important to learn from past experiences.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["過", "去"]
+  },
+  {
+    "id": "n3-time4-yotei",
+    "jlptLevel": "N3",
+    "kanji": "予定",
+    "kana": "よてい",
+    "romaji": "yotei",
+    "meaningTh": "แผน / ตาราง / กำหนดการ",
+    "meaningEn": "plan / schedule",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "plan", "schedule", "appointment"],
+    "hamburger": {
+      "word": {
+        "ja": "予定",
+        "kana": "よてい",
+        "th": "แผน / กำหนดการ",
+        "en": "plan / schedule"
+      },
+      "phrase": {
+        "ja": "予定を立てる",
+        "kana": "よていをたてる",
+        "th": "วางแผน",
+        "en": "make a plan"
+      },
+      "simpleSentence": {
+        "ja": "今日の予定はありません。",
+        "kana": "きょうのよていはありません。",
+        "th": "วันนี้ไม่มีแผน",
+        "en": "I have no plans today."
+      },
+      "contextSentence": {
+        "ja": "来週の予定を確認してください。",
+        "kana": "らいしゅうのよていをかくにんしてください。",
+        "th": "กรุณาตรวจสอบแผนสัปดาห์หน้า",
+        "en": "Please check next week's schedule."
+      }
+    },
+    "audioUrl": "よてい",
+    "emoji": "📅",
+    "source": "generated",
+    "wordEn": "plan",
+    "japaneseEquivalent": "予定",
+    "examples": [
+      {
+        "ja": "今日の予定はありません。",
+        "kana": "きょうのよていはありません。",
+        "th": "วันนี้ไม่มีแผน",
+        "en": "I have no plans today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週の予定を確認してください。",
+        "kana": "らいしゅうのよていをかくにんしてください。",
+        "th": "กรุณาตรวจสอบแผนสัปดาห์หน้า",
+        "en": "Please check next week's schedule.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["予", "定"]
+  },
+  {
+    "id": "n3-time4-keikaku",
+    "jlptLevel": "N3",
+    "kanji": "計画",
+    "kana": "けいかく",
+    "romaji": "keikaku",
+    "meaningTh": "แผน / โครงการ / วางแผน",
+    "meaningEn": "plan / project / planning",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "plan", "project", "strategy"],
+    "hamburger": {
+      "word": {
+        "ja": "計画",
+        "kana": "けいかく",
+        "th": "แผน / โครงการ",
+        "en": "plan / project"
+      },
+      "phrase": {
+        "ja": "計画を立てる",
+        "kana": "けいかくをたてる",
+        "th": "วางแผน",
+        "en": "make a plan"
+      },
+      "simpleSentence": {
+        "ja": "旅行の計画を立てています。",
+        "kana": "りょこうのけいかくをたてています。",
+        "th": "ฉันกำลังวางแผนเดินทาง",
+        "en": "I am making travel plans."
+      },
+      "contextSentence": {
+        "ja": "この計画は来月から始まります。",
+        "kana": "このけいかくはらいげつからはじまります。",
+        "th": "แผนนี้จะเริ่มต้นเดือนหน้า",
+        "en": "This plan will start next month."
+      }
+    },
+    "audioUrl": "けいかく",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "plan",
+    "japaneseEquivalent": "計画",
+    "examples": [
+      {
+        "ja": "旅行の計画を立てています。",
+        "kana": "りょこうのけいかくをたてています。",
+        "th": "ฉันกำลังวางแผนเดินทาง",
+        "en": "I am making travel plans.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この計画は来月から始まります。",
+        "kana": "このけいかくはらいげつからはじまります。",
+        "th": "แผนนี้จะเริ่มต้นเดือนหน้า",
+        "en": "This plan will start next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["計", "画"]
+  },
+  {
+    "id": "n3-time4-enki",
+    "jlptLevel": "N3",
+    "kanji": "延期",
+    "kana": "えんき",
+    "romaji": "enki",
+    "meaningTh": "เลื่อน / ถอนหน้า / เลื่อนออกไป",
+    "meaningEn": "postponement / delay",
+    "partOfSpeech": "noun",
+    "category": "time",
+    "tags": ["time", "delay", "postpone", "change"],
+    "hamburger": {
+      "word": {
+        "ja": "延期",
+        "kana": "えんき",
+        "th": "เลื่อนออกไป",
+        "en": "postponement"
+      },
+      "phrase": {
+        "ja": "会議が延期になった",
+        "kana": "かいぎがえんきになった",
+        "th": "การประชุมถูกเลื่อนออกไป",
+        "en": "the meeting was postponed"
+      },
+      "simpleSentence": {
+        "ja": "試合は延期になりました。",
+        "kana": "しあいはえんきになりました。",
+        "th": "การแข่งขันถูกเลื่อนออกไป",
+        "en": "The match was postponed."
+      },
+      "contextSentence": {
+        "ja": "台風の影響でイベントが延期されました。",
+        "kana": "たいふうのえいきょうでイベントがえんきされました。",
+        "th": "งานอีเวนต์ถูกเลื่อนออกไปเนื่องจากพายุไต้ฝุ่น",
+        "en": "The event was postponed due to the typhoon."
+      }
+    },
+    "audioUrl": "えんき",
+    "emoji": "⏸️",
+    "source": "generated",
+    "wordEn": "postponement",
+    "japaneseEquivalent": "延期",
+    "examples": [
+      {
+        "ja": "試合は延期になりました。",
+        "kana": "しあいはえんきになりました。",
+        "th": "การแข่งขันถูกเลื่อนออกไป",
+        "en": "The match was postponed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "台風の影響でイベントが延期されました。",
+        "kana": "たいふうのえいきょうでイベントがえんきされました。",
+        "th": "งานอีเวนต์ถูกเลื่อนออกไปเนื่องจากพายุไต้ฝุ่น",
+        "en": "The event was postponed due to the typhoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["延", "期"]
+  },
+  {
+    "id": "n3-time4-sassoku",
+    "jlptLevel": "N3",
+    "kanji": "早速",
+    "kana": "さっそく",
+    "romaji": "sassoku",
+    "meaningTh": "ทันที / โดยด่วน / ทันทีที่",
+    "meaningEn": "immediately / at once / right away",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": ["time", "immediately", "quickly", "promptly"],
+    "hamburger": {
+      "word": {
+        "ja": "早速",
+        "kana": "さっそく",
+        "th": "ทันที",
+        "en": "immediately"
+      },
+      "phrase": {
+        "ja": "早速始める",
+        "kana": "さっそくはじめる",
+        "th": "เริ่มทันที",
+        "en": "start immediately"
+      },
+      "simpleSentence": {
+        "ja": "早速レポートを書きました。",
+        "kana": "さっそくレポートをかきました。",
+        "th": "ฉันเขียนรายงานทันที",
+        "en": "I wrote the report right away."
+      },
+      "contextSentence": {
+        "ja": "新しい本を買って、早速読み始めました。",
+        "kana": "あたらしいほんをかって、さっそくよみはじめました。",
+        "th": "ซื้อหนังสือเล่มใหม่แล้วก็เริ่มอ่านทันที",
+        "en": "I bought a new book and started reading it right away."
+      }
+    },
+    "audioUrl": "さっそく",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "immediately",
+    "japaneseEquivalent": "早速",
+    "examples": [
+      {
+        "ja": "早速レポートを書きました。",
+        "kana": "さっそくレポートをかきました。",
+        "th": "ฉันเขียนรายงานทันที",
+        "en": "I wrote the report right away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい本を買って、早速読み始めました。",
+        "kana": "あたらしいほんをかって、さっそくよみはじめました。",
+        "th": "ซื้อหนังสือเล่มใหม่แล้วก็เริ่มอ่านทันที",
+        "en": "I bought a new book and started reading it right away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["早", "速"]
+  },
+  {
+    "id": "n3-time4-zuiji",
+    "jlptLevel": "N3",
+    "kanji": "随時",
+    "kana": "ずいじ",
+    "romaji": "zuiji",
+    "meaningTh": "ตามเวลาที่เหมาะสม / ตลอดเวลา / เมื่อใดก็ได้",
+    "meaningEn": "at any time / as needed / whenever",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": ["time", "anytime", "flexible", "as-needed"],
+    "hamburger": {
+      "word": {
+        "ja": "随時",
+        "kana": "ずいじ",
+        "th": "ตามเวลาที่เหมาะสม",
+        "en": "at any time"
+      },
+      "phrase": {
+        "ja": "随時受け付けている",
+        "kana": "ずいじうけつけている",
+        "th": "รับตลอดเวลา",
+        "en": "accepting at any time"
+      },
+      "simpleSentence": {
+        "ja": "質問は随時どうぞ。",
+        "kana": "しつもんはずいじどうぞ。",
+        "th": "ถ้ามีคำถามถามได้ตลอดเวลา",
+        "en": "Questions are welcome at any time."
+      },
+      "contextSentence": {
+        "ja": "このオフィスは随時面談を受け付けています。",
+        "kana": "このオフィスはずいじめんだんをうけつけています。",
+        "th": "ออฟฟิศแห่งนี้รับปรึกษาหารือได้ตลอดเวลา",
+        "en": "This office accepts consultations at any time."
+      }
+    },
+    "audioUrl": "ずいじ",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "at any time",
+    "japaneseEquivalent": "随時",
+    "examples": [
+      {
+        "ja": "質問は随時どうぞ。",
+        "kana": "しつもんはずいじどうぞ。",
+        "th": "ถ้ามีคำถามถามได้ตลอดเวลา",
+        "en": "Questions are welcome at any time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このオフィスは随時面談を受け付けています。",
+        "kana": "このオフィスはずいじめんだんをうけつけています。",
+        "th": "ออฟฟิศแห่งนี้รับปรึกษาหารือได้ตลอดเวลา",
+        "en": "This office accepts consultations at any time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["随", "時"]
+  },
+  {
+    "id": "n3-time4-tsuneni",
+    "jlptLevel": "N3",
+    "kanji": "常に",
+    "kana": "つねに",
+    "romaji": "tsuneni",
+    "meaningTh": "เสมอ / ตลอดเวลา / อยู่เสมอ",
+    "meaningEn": "always / constantly / at all times",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": ["time", "always", "constantly", "frequency"],
+    "hamburger": {
+      "word": {
+        "ja": "常に",
+        "kana": "つねに",
+        "th": "เสมอ / ตลอดเวลา",
+        "en": "always"
+      },
+      "phrase": {
+        "ja": "常に準備しておく",
+        "kana": "つねにじゅんびしておく",
+        "th": "เตรียมพร้อมไว้เสมอ",
+        "en": "always be prepared"
+      },
+      "simpleSentence": {
+        "ja": "彼は常に笑顔です。",
+        "kana": "かれはつねにえがおです。",
+        "th": "เขายิ้มเสมอ",
+        "en": "He is always smiling."
+      },
+      "contextSentence": {
+        "ja": "仕事では常に冷静であることが大切です。",
+        "kana": "しごとではつねにれいせいであることがたいせつです。",
+        "th": "ในการทำงาน การรักษาความสงบเป็นสิ่งสำคัญเสมอ",
+        "en": "It is always important to stay calm at work."
+      }
+    },
+    "audioUrl": "つねに",
+    "emoji": "♾️",
+    "source": "generated",
+    "wordEn": "always",
+    "japaneseEquivalent": "常に",
+    "examples": [
+      {
+        "ja": "彼は常に笑顔です。",
+        "kana": "かれはつねにえがおです。",
+        "th": "เขายิ้มเสมอ",
+        "en": "He is always smiling.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事では常に冷静であることが大切です。",
+        "kana": "しごとではつねにれいせいであることがたいせつです。",
+        "th": "ในการทำงาน การรักษาความสงบเป็นสิ่งสำคัญเสมอ",
+        "en": "It is always important to stay calm at work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["常"]
+  },
+  {
+    "id": "n3-time4-tokidoki",
+    "jlptLevel": "N3",
+    "kanji": "時々",
+    "kana": "ときどき",
+    "romaji": "tokidoki",
+    "meaningTh": "บางครั้ง / ครั้งคราว / เป็นครั้งคราว",
+    "meaningEn": "sometimes / occasionally / from time to time",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": ["time", "sometimes", "occasionally", "frequency"],
+    "hamburger": {
+      "word": {
+        "ja": "時々",
+        "kana": "ときどき",
+        "th": "บางครั้ง",
+        "en": "sometimes"
+      },
+      "phrase": {
+        "ja": "時々映画を見る",
+        "kana": "ときどきえいがをみる",
+        "th": "บางครั้งก็ดูหนัง",
+        "en": "sometimes watch movies"
+      },
+      "simpleSentence": {
+        "ja": "時々雨が降ります。",
+        "kana": "ときどきあめがふります。",
+        "th": "บางครั้งก็ฝนตก",
+        "en": "It sometimes rains."
+      },
+      "contextSentence": {
+        "ja": "時々、昔のことを思い出します。",
+        "kana": "ときどき、むかしのことをおもいだします。",
+        "th": "บางครั้งฉันก็นึกถึงเรื่องเก่าๆ",
+        "en": "Sometimes, I remember the old days."
+      }
+    },
+    "audioUrl": "ときどき",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "sometimes",
+    "japaneseEquivalent": "時々",
+    "examples": [
+      {
+        "ja": "時々雨が降ります。",
+        "kana": "ときどきあめがふります。",
+        "th": "บางครั้งก็ฝนตก",
+        "en": "It sometimes rains.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "時々、昔のことを思い出します。",
+        "kana": "ときどき、むかしのことをおもいだします。",
+        "th": "บางครั้งฉันก็นึกถึงเรื่องเก่าๆ",
+        "en": "Sometimes, I remember the old days.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時"]
+  },
+  {
+    "id": "n3-time4-futatabi",
+    "jlptLevel": "N3",
+    "kanji": "再び",
+    "kana": "ふたたび",
+    "romaji": "futatabi",
+    "meaningTh": "อีกครั้ง / อีกครา / อีก",
+    "meaningEn": "again / once more / a second time",
+    "partOfSpeech": "adverb",
+    "category": "time",
+    "tags": ["time", "again", "repeat", "once-more"],
+    "hamburger": {
+      "word": {
+        "ja": "再び",
+        "kana": "ふたたび",
+        "th": "อีกครั้ง",
+        "en": "again"
+      },
+      "phrase": {
+        "ja": "再び会う",
+        "kana": "ふたたびあう",
+        "th": "พบกันอีกครั้ง",
+        "en": "meet again"
+      },
+      "simpleSentence": {
+        "ja": "彼は再び日本に来ました。",
+        "kana": "かれはふたたびにほんにきました。",
+        "th": "เขามาญี่ปุ่นอีกครั้ง",
+        "en": "He came to Japan again."
+      },
+      "contextSentence": {
+        "ja": "失敗しましたが、再び挑戦します。",
+        "kana": "しっぱいしましたが、ふたたびちょうせんします。",
+        "th": "ผิดพลาดไปแล้ว แต่ฉันจะท้าทายอีกครั้ง",
+        "en": "I failed, but I will try again."
+      }
+    },
+    "audioUrl": "ふたたび",
+    "emoji": "🔁",
+    "source": "generated",
+    "wordEn": "again",
+    "japaneseEquivalent": "再び",
+    "examples": [
+      {
+        "ja": "彼は再び日本に来ました。",
+        "kana": "かれはふたたびにほんにきました。",
+        "th": "เขามาญี่ปุ่นอีกครั้ง",
+        "en": "He came to Japan again.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "失敗しましたが、再び挑戦します。",
+        "kana": "しっぱいしましたが、ふたたびちょうせんします。",
+        "th": "ผิดพลาดไปแล้ว แต่ฉันจะท้าทายอีกครั้ง",
+        "en": "I failed, but I will try again.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["再"]
+  }
+]

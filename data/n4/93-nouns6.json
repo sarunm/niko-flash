@@ -1,0 +1,833 @@
+[
+  {
+    "id": "n4-oto",
+    "jlptLevel": "N4",
+    "kanji": "音",
+    "kana": "おと",
+    "romaji": "oto",
+    "meaningTh": "เสียง",
+    "meaningEn": "sound",
+    "partOfSpeech": "noun",
+    "category": "perception",
+    "tags": [
+      "sense",
+      "nature",
+      "jlpt-n4",
+      "abstract"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "音",
+        "kana": "おと",
+        "th": "เสียง",
+        "en": "sound"
+      },
+      "phrase": {
+        "ja": "音が大きい",
+        "kana": "おとがおおきい",
+        "th": "มีเสียงดัง",
+        "en": "the sound is loud"
+      },
+      "simpleSentence": {
+        "ja": "隣の部屋から音がします。",
+        "kana": "となりのへやからおとがします。",
+        "th": "มีเสียงมาจากห้องข้างๆ",
+        "en": "There is a sound coming from the next room."
+      },
+      "contextSentence": {
+        "ja": "夜になると、虫の音が聞こえます。",
+        "kana": "よるになると、むしのおとがきこえます。",
+        "th": "เมื่อถึงเวลากลางคืนจะได้ยินเสียงแมลง",
+        "en": "When night falls, you can hear the sound of insects."
+      }
+    },
+    "audioUrl": "おと",
+    "emoji": "🔊",
+    "source": "generated",
+    "wordEn": "sound",
+    "japaneseEquivalent": "音",
+    "examples": [
+      {
+        "ja": "隣の部屋から音がします。",
+        "kana": "となりのへやからおとがします。",
+        "th": "มีเสียงมาจากห้องข้างๆ",
+        "en": "There is a sound coming from the next room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜になると、虫の音が聞こえます。",
+        "kana": "よるになると、むしのおとがきこえます。",
+        "th": "เมื่อถึงเวลากลางคืนจะได้ยินเสียงแมลง",
+        "en": "When night falls, you can hear the sound of insects.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "音"
+    ]
+  },
+  {
+    "id": "n4-keshiki",
+    "jlptLevel": "N4",
+    "kanji": "景色",
+    "kana": "けしき",
+    "romaji": "keshiki",
+    "meaningTh": "ทิวทัศน์ / วิว",
+    "meaningEn": "scenery / landscape",
+    "partOfSpeech": "noun",
+    "category": "nature",
+    "tags": [
+      "nature",
+      "travel",
+      "jlpt-n4",
+      "scene"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "景色",
+        "kana": "けしき",
+        "th": "ทิวทัศน์ / วิว",
+        "en": "scenery"
+      },
+      "phrase": {
+        "ja": "景色がきれい",
+        "kana": "けしきがきれい",
+        "th": "ทิวทัศน์สวยงาม",
+        "en": "the scenery is beautiful"
+      },
+      "simpleSentence": {
+        "ja": "この窓から景色が見えます。",
+        "kana": "このまどからけしきがみえます。",
+        "th": "จากหน้าต่างนี้เห็นทิวทัศน์",
+        "en": "You can see the scenery from this window."
+      },
+      "contextSentence": {
+        "ja": "山の上からの景色はとてもきれいでした。",
+        "kana": "やまのうえからのけしきはとてもきれいでした。",
+        "th": "วิวจากบนภูเขาสวยงามมาก",
+        "en": "The scenery from the top of the mountain was very beautiful."
+      }
+    },
+    "audioUrl": "けしき",
+    "emoji": "🏞️",
+    "source": "generated",
+    "wordEn": "scenery / landscape",
+    "japaneseEquivalent": "景色",
+    "examples": [
+      {
+        "ja": "この窓から景色が見えます。",
+        "kana": "このまどからけしきがみえます。",
+        "th": "จากหน้าต่างนี้เห็นทิวทัศน์",
+        "en": "You can see the scenery from this window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "山の上からの景色はとてもきれいでした。",
+        "kana": "やまのうえからのけしきはとてもきれいでした。",
+        "th": "วิวจากบนภูเขาสวยงามมาก",
+        "en": "The scenery from the top of the mountain was very beautiful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "景",
+      "色"
+    ]
+  },
+  {
+    "id": "n4-nioi",
+    "jlptLevel": "N4",
+    "kanji": "匂い",
+    "kana": "におい",
+    "romaji": "nioi",
+    "meaningTh": "กลิ่น",
+    "meaningEn": "smell / scent",
+    "partOfSpeech": "noun",
+    "category": "perception",
+    "tags": [
+      "sense",
+      "food",
+      "jlpt-n4",
+      "abstract"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "匂い",
+        "kana": "におい",
+        "th": "กลิ่น",
+        "en": "smell"
+      },
+      "phrase": {
+        "ja": "花の匂い",
+        "kana": "はなのにおい",
+        "th": "กลิ่นดอกไม้",
+        "en": "the scent of flowers"
+      },
+      "simpleSentence": {
+        "ja": "いい匂いがします。",
+        "kana": "いいにおいがします。",
+        "th": "มีกลิ่นหอม",
+        "en": "It smells good."
+      },
+      "contextSentence": {
+        "ja": "コーヒーの匂いで目が覚めました。",
+        "kana": "コーヒーのにおいでめがさめました。",
+        "th": "กลิ่นกาแฟทำให้ฉันตื่น",
+        "en": "The smell of coffee woke me up."
+      }
+    },
+    "audioUrl": "におい",
+    "emoji": "👃",
+    "source": "generated",
+    "wordEn": "smell / scent",
+    "japaneseEquivalent": "匂い",
+    "examples": [
+      {
+        "ja": "いい匂いがします。",
+        "kana": "いいにおいがします。",
+        "th": "มีกลิ่นหอม",
+        "en": "It smells good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "コーヒーの匂いで目が覚めました。",
+        "kana": "コーヒーのにおいでめがさめました。",
+        "th": "กลิ่นกาแฟทำให้ฉันตื่น",
+        "en": "The smell of coffee woke me up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "匂"
+    ]
+  },
+  {
+    "id": "n4-aji",
+    "jlptLevel": "N4",
+    "kanji": "味",
+    "kana": "あじ",
+    "romaji": "aji",
+    "meaningTh": "รสชาติ",
+    "meaningEn": "taste / flavor",
+    "partOfSpeech": "noun",
+    "category": "perception",
+    "tags": [
+      "sense",
+      "food",
+      "jlpt-n4",
+      "abstract"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "味",
+        "kana": "あじ",
+        "th": "รสชาติ",
+        "en": "taste"
+      },
+      "phrase": {
+        "ja": "味がいい",
+        "kana": "あじがいい",
+        "th": "รสชาติดี",
+        "en": "the taste is good"
+      },
+      "simpleSentence": {
+        "ja": "この料理は味が濃いです。",
+        "kana": "このりょうりはあじがこいです。",
+        "th": "เมนูนี้รสชาติจัด",
+        "en": "This dish has a strong flavor."
+      },
+      "contextSentence": {
+        "ja": "母の手料理の味が思い出せます。",
+        "kana": "ははのてりょうりのあじがおもいだせます。",
+        "th": "นึกถึงรสชาติอาหารที่แม่ทำได้เลย",
+        "en": "I can recall the taste of my mother's cooking."
+      }
+    },
+    "audioUrl": "あじ",
+    "emoji": "👅",
+    "source": "generated",
+    "wordEn": "taste / flavor",
+    "japaneseEquivalent": "味",
+    "examples": [
+      {
+        "ja": "この料理は味が濃いです。",
+        "kana": "このりょうりはあじがこいです。",
+        "th": "เมนูนี้รสชาติจัด",
+        "en": "This dish has a strong flavor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母の手料理の味が思い出せます。",
+        "kana": "ははのてりょうりのあじがおもいだせます。",
+        "th": "นึกถึงรสชาติอาหารที่แม่ทำได้เลย",
+        "en": "I can recall the taste of my mother's cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "味"
+    ]
+  },
+  {
+    "id": "n4-iro",
+    "jlptLevel": "N4",
+    "kanji": "色",
+    "kana": "いろ",
+    "romaji": "iro",
+    "meaningTh": "สี",
+    "meaningEn": "color",
+    "partOfSpeech": "noun",
+    "category": "perception",
+    "tags": [
+      "appearance",
+      "design",
+      "jlpt-n4",
+      "abstract"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "色",
+        "kana": "いろ",
+        "th": "สี",
+        "en": "color"
+      },
+      "phrase": {
+        "ja": "色がきれい",
+        "kana": "いろがきれい",
+        "th": "สีสวย",
+        "en": "the color is beautiful"
+      },
+      "simpleSentence": {
+        "ja": "この色が好きです。",
+        "kana": "このいろがすきです。",
+        "th": "ฉันชอบสีนี้",
+        "en": "I like this color."
+      },
+      "contextSentence": {
+        "ja": "秋になると、木の葉の色が変わります。",
+        "kana": "あきになると、きのはのいろがかわります。",
+        "th": "เมื่อฤดูใบไม้ร่วงมา ใบไม้จะเปลี่ยนสี",
+        "en": "When autumn comes, the color of the leaves changes."
+      }
+    },
+    "audioUrl": "いろ",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "color",
+    "japaneseEquivalent": "色",
+    "examples": [
+      {
+        "ja": "この色が好きです。",
+        "kana": "このいろがすきです。",
+        "th": "ฉันชอบสีนี้",
+        "en": "I like this color.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋になると、木の葉の色が変わります。",
+        "kana": "あきになると、きのはのいろがかわります。",
+        "th": "เมื่อฤดูใบไม้ร่วงมา ใบไม้จะเปลี่ยนสี",
+        "en": "When autumn comes, the color of the leaves changes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "色"
+    ]
+  },
+  {
+    "id": "n4-katachi",
+    "jlptLevel": "N4",
+    "kanji": "形",
+    "kana": "かたち",
+    "romaji": "katachi",
+    "meaningTh": "รูปทรง / รูปร่าง",
+    "meaningEn": "shape / form",
+    "partOfSpeech": "noun",
+    "category": "description",
+    "tags": [
+      "appearance",
+      "object",
+      "jlpt-n4",
+      "geometry"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "形",
+        "kana": "かたち",
+        "th": "รูปทรง / รูปร่าง",
+        "en": "shape"
+      },
+      "phrase": {
+        "ja": "丸い形",
+        "kana": "まるいかたち",
+        "th": "รูปทรงกลม",
+        "en": "round shape"
+      },
+      "simpleSentence": {
+        "ja": "この箱は変な形をしています。",
+        "kana": "このはこはへんなかたちをしています。",
+        "th": "กล่องนี้มีรูปทรงแปลกๆ",
+        "en": "This box has an odd shape."
+      },
+      "contextSentence": {
+        "ja": "雲は時間が経つと形が変わります。",
+        "kana": "くもはじかんがたつとかたちがかわります。",
+        "th": "เมื่อเวลาผ่านไป เมฆจะเปลี่ยนรูปร่าง",
+        "en": "Clouds change shape over time."
+      }
+    },
+    "audioUrl": "かたち",
+    "emoji": "🔶",
+    "source": "generated",
+    "wordEn": "shape / form",
+    "japaneseEquivalent": "形",
+    "examples": [
+      {
+        "ja": "この箱は変な形をしています。",
+        "kana": "このはこはへんなかたちをしています。",
+        "th": "กล่องนี้มีรูปทรงแปลกๆ",
+        "en": "This box has an odd shape.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雲は時間が経つと形が変わります。",
+        "kana": "くもはじかんがたつとかたちがかわります。",
+        "th": "เมื่อเวลาผ่านไป เมฆจะเปลี่ยนรูปร่าง",
+        "en": "Clouds change shape over time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "形"
+    ]
+  },
+  {
+    "id": "n4-ookisa",
+    "jlptLevel": "N4",
+    "kanji": "大きさ",
+    "kana": "おおきさ",
+    "romaji": "ookisa",
+    "meaningTh": "ขนาด",
+    "meaningEn": "size",
+    "partOfSpeech": "noun",
+    "category": "measurement",
+    "tags": [
+      "measurement",
+      "comparison",
+      "jlpt-n4",
+      "physical"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "大きさ",
+        "kana": "おおきさ",
+        "th": "ขนาด",
+        "en": "size"
+      },
+      "phrase": {
+        "ja": "大きさが違う",
+        "kana": "おおきさがちがう",
+        "th": "ขนาดต่างกัน",
+        "en": "the size is different"
+      },
+      "simpleSentence": {
+        "ja": "大きさを教えてください。",
+        "kana": "おおきさをおしえてください。",
+        "th": "บอกขนาดให้หน่อยได้ไหม",
+        "en": "Please tell me the size."
+      },
+      "contextSentence": {
+        "ja": "靴の大きさが合わないので返品しました。",
+        "kana": "くつのおおきさがあわないのでへんぴんしました。",
+        "th": "ขนาดรองเท้าไม่พอดีเลยส่งคืนไปแล้ว",
+        "en": "The shoes didn't fit, so I returned them."
+      }
+    },
+    "audioUrl": "おおきさ",
+    "emoji": "📏",
+    "source": "generated",
+    "wordEn": "size",
+    "japaneseEquivalent": "大きさ",
+    "examples": [
+      {
+        "ja": "大きさを教えてください。",
+        "kana": "おおきさをおしえてください。",
+        "th": "บอกขนาดให้หน่อยได้ไหม",
+        "en": "Please tell me the size.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "靴の大きさが合わないので返品しました。",
+        "kana": "くつのおおきさがあわないのでへんぴんしました。",
+        "th": "ขนาดรองเท้าไม่พอดีเลยส่งคืนไปแล้ว",
+        "en": "The shoes didn't fit, so I returned them.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "大"
+    ]
+  },
+  {
+    "id": "n4-nagasa",
+    "jlptLevel": "N4",
+    "kanji": "長さ",
+    "kana": "ながさ",
+    "romaji": "nagasa",
+    "meaningTh": "ความยาว",
+    "meaningEn": "length",
+    "partOfSpeech": "noun",
+    "category": "measurement",
+    "tags": [
+      "measurement",
+      "comparison",
+      "jlpt-n4",
+      "physical"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "長さ",
+        "kana": "ながさ",
+        "th": "ความยาว",
+        "en": "length"
+      },
+      "phrase": {
+        "ja": "川の長さ",
+        "kana": "かわのながさ",
+        "th": "ความยาวของแม่น้ำ",
+        "en": "the length of the river"
+      },
+      "simpleSentence": {
+        "ja": "このペンは長さが短いです。",
+        "kana": "このぺんはながさがみじかいです。",
+        "th": "ปากกานี้ความยาวสั้น",
+        "en": "This pen is short in length."
+      },
+      "contextSentence": {
+        "ja": "この川の長さは日本で一番です。",
+        "kana": "このかわのながさはにほんでいちばんです。",
+        "th": "แม่น้ำสายนี้ยาวที่สุดในญี่ปุ่น",
+        "en": "This river is the longest in Japan."
+      }
+    },
+    "audioUrl": "ながさ",
+    "emoji": "📐",
+    "source": "generated",
+    "wordEn": "length",
+    "japaneseEquivalent": "長さ",
+    "examples": [
+      {
+        "ja": "このペンは長さが短いです。",
+        "kana": "このぺんはながさがみじかいです。",
+        "th": "ปากกานี้ความยาวสั้น",
+        "en": "This pen is short in length.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この川の長さは日本で一番です。",
+        "kana": "このかわのながさはにほんでいちばんです。",
+        "th": "แม่น้ำสายนี้ยาวที่สุดในญี่ปุ่น",
+        "en": "This river is the longest in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "長"
+    ]
+  },
+  {
+    "id": "n4-omosa",
+    "jlptLevel": "N4",
+    "kanji": "重さ",
+    "kana": "おもさ",
+    "romaji": "omosa",
+    "meaningTh": "น้ำหนัก",
+    "meaningEn": "weight",
+    "partOfSpeech": "noun",
+    "category": "measurement",
+    "tags": [
+      "measurement",
+      "comparison",
+      "jlpt-n4",
+      "physical"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "重さ",
+        "kana": "おもさ",
+        "th": "น้ำหนัก",
+        "en": "weight"
+      },
+      "phrase": {
+        "ja": "重さを量る",
+        "kana": "おもさをはかる",
+        "th": "ชั่งน้ำหนัก",
+        "en": "to measure weight"
+      },
+      "simpleSentence": {
+        "ja": "荷物の重さを確認してください。",
+        "kana": "にもつのおもさをかくにんしてください。",
+        "th": "กรุณาเช็คน้ำหนักกระเป๋าเดินทาง",
+        "en": "Please check the weight of the luggage."
+      },
+      "contextSentence": {
+        "ja": "大きな犬は一匹でもかなりの重さがあります。",
+        "kana": "おおきないぬはいっぴきでもかなりのおもさがあります。",
+        "th": "สุนัขตัวใหญ่แม้แต่ตัวเดียวก็มีน้ำหนักค่อนข้างมาก",
+        "en": "A large dog even alone has considerable weight."
+      }
+    },
+    "audioUrl": "おもさ",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "weight",
+    "japaneseEquivalent": "重さ",
+    "examples": [
+      {
+        "ja": "荷物の重さを確認してください。",
+        "kana": "にもつのおもさをかくにんしてください。",
+        "th": "กรุณาเช็คน้ำหนักกระเป๋าเดินทาง",
+        "en": "Please check the weight of the luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大きな犬は一匹でもかなりの重さがあります。",
+        "kana": "おおきないぬはいっぴきでもかなりのおもさがあります。",
+        "th": "สุนัขตัวใหญ่แม้แต่ตัวเดียวก็มีน้ำหนักค่อนข้างมาก",
+        "en": "A large dog even alone has considerable weight.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "重"
+    ]
+  },
+  {
+    "id": "n4-menseki",
+    "jlptLevel": "N4",
+    "kanji": "面積",
+    "kana": "めんせき",
+    "romaji": "menseki",
+    "meaningTh": "พื้นที่ / เนื้อที่",
+    "meaningEn": "area / surface area",
+    "partOfSpeech": "noun",
+    "category": "measurement",
+    "tags": [
+      "measurement",
+      "math",
+      "jlpt-n4",
+      "geography"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "面積",
+        "kana": "めんせき",
+        "th": "พื้นที่ / เนื้อที่",
+        "en": "area"
+      },
+      "phrase": {
+        "ja": "面積が広い",
+        "kana": "めんせきがひろい",
+        "th": "พื้นที่กว้าง",
+        "en": "the area is wide"
+      },
+      "simpleSentence": {
+        "ja": "日本の面積はタイより小さいです。",
+        "kana": "にほんのめんせきはタイよりちいさいです。",
+        "th": "พื้นที่ของญี่ปุ่นเล็กกว่าไทย",
+        "en": "Japan's area is smaller than Thailand's."
+      },
+      "contextSentence": {
+        "ja": "この公園の面積は約五万平方メートルです。",
+        "kana": "このこうえんのめんせきはやくごうへいメートルです。",
+        "th": "สวนสาธารณะแห่งนี้มีพื้นที่ประมาณห้าหมื่านตารางเมตร",
+        "en": "The area of this park is about fifty thousand square meters."
+      }
+    },
+    "audioUrl": "めんせき",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "area / surface area",
+    "japaneseEquivalent": "面積",
+    "examples": [
+      {
+        "ja": "日本の面積はタイより小さいです。",
+        "kana": "にほんのめんせきはタイよりちいさいです。",
+        "th": "พื้นที่ของญี่ปุ่นเล็กกว่าไทย",
+        "en": "Japan's area is smaller than Thailand's.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この公園の面積は約五万平方メートルです。",
+        "kana": "このこうえんのめんせきはやくごうへいメートルです。",
+        "th": "สวนสาธารณะแห่งนี้มีพื้นที่ประมาณห้าหมื่านตารางเมตร",
+        "en": "The area of this park is about fifty thousand square meters.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "面",
+      "積"
+    ]
+  },
+  {
+    "id": "n4-jinkou",
+    "jlptLevel": "N4",
+    "kanji": "人口",
+    "kana": "じんこう",
+    "romaji": "jinkou",
+    "meaningTh": "ประชากร",
+    "meaningEn": "population",
+    "partOfSpeech": "noun",
+    "category": "society",
+    "tags": [
+      "society",
+      "geography",
+      "jlpt-n4",
+      "statistics"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "人口",
+        "kana": "じんこう",
+        "th": "ประชากร",
+        "en": "population"
+      },
+      "phrase": {
+        "ja": "人口が増える",
+        "kana": "じんこうがふえる",
+        "th": "ประชากรเพิ่มขึ้น",
+        "en": "the population increases"
+      },
+      "simpleSentence": {
+        "ja": "日本の人口は減っています。",
+        "kana": "にほんのじんこうはへっています。",
+        "th": "ประชากรของญี่ปุ่นกำลังลดลง",
+        "en": "Japan's population is decreasing."
+      },
+      "contextSentence": {
+        "ja": "高齢化が進み、村の人口がどんどん減っています。",
+        "kana": "こうれいかがすすみ、むらのじんこうがどんどんへっています。",
+        "th": "เมื่อสังคมสูงวัยขึ้น ประชากรในหมู่บ้านก็ลดลงเรื่อยๆ",
+        "en": "As aging progresses, the village's population keeps decreasing."
+      }
+    },
+    "audioUrl": "じんこう",
+    "emoji": "👥",
+    "source": "generated",
+    "wordEn": "population",
+    "japaneseEquivalent": "人口",
+    "examples": [
+      {
+        "ja": "日本の人口は減っています。",
+        "kana": "にほんのじんこうはへっています。",
+        "th": "ประชากรของญี่ปุ่นกำลังลดลง",
+        "en": "Japan's population is decreasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "高齢化が進み、村の人口がどんどん減っています。",
+        "kana": "こうれいかがすすみ、むらのじんこうがどんどんへっています。",
+        "th": "เมื่อสังคมสูงวัยขึ้น ประชากรในหมู่บ้านก็ลดลงเรื่อยๆ",
+        "en": "As aging progresses, the village's population keeps decreasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "人",
+      "口"
+    ]
+  },
+  {
+    "id": "n4-kazu",
+    "jlptLevel": "N4",
+    "kanji": "数",
+    "kana": "かず",
+    "romaji": "kazu",
+    "meaningTh": "จำนวน",
+    "meaningEn": "number / amount",
+    "partOfSpeech": "noun",
+    "category": "measurement",
+    "tags": [
+      "math",
+      "quantity",
+      "jlpt-n4",
+      "abstract"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "数",
+        "kana": "かず",
+        "th": "จำนวน",
+        "en": "number / amount"
+      },
+      "phrase": {
+        "ja": "数が多い",
+        "kana": "かずをおおい",
+        "th": "จำนวนมาก",
+        "en": "the number is large"
+      },
+      "simpleSentence": {
+        "ja": "日本語を勉強する人の数が増えています。",
+        "kana": "にほんごをべんきょうするひとのかずがふえています。",
+        "th": "จำนวนคนที่เรียนภาษาญี่ปุ่นเพิ่มขึ้น",
+        "en": "The number of people studying Japanese is increasing."
+      },
+      "contextSentence": {
+        "ja": "このレストランはお客さんの数が減っています。",
+        "kana": "このレストランはおきゃくさんのかずがへっています。",
+        "th": "ร้านอาหารนี้มีจำนวนลูกค้าลดลง",
+        "en": "This restaurant has seen a decrease in the number of customers."
+      }
+    },
+    "audioUrl": "かず",
+    "emoji": "#️⃣",
+    "source": "generated",
+    "wordEn": "number / amount",
+    "japaneseEquivalent": "数",
+    "examples": [
+      {
+        "ja": "日本語を勉強する人の数が増えています。",
+        "kana": "にほんごをべんきょうするひとのかずがふえています。",
+        "th": "จำนวนคนที่เรียนภาษาญี่ปุ่นเพิ่มขึ้น",
+        "en": "The number of people studying Japanese is increasing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランはお客さんの数が減っています。",
+        "kana": "このレストランはおきゃくさんのかずがへっています。",
+        "th": "ร้านอาหารนี้มีจำนวนลูกค้าลดลง",
+        "en": "This restaurant has seen a decrease in the number of customers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "数"
+    ]
+  }
+]

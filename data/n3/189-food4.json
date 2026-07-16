@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-food4-gohan",
+    "jlptLevel": "N3",
+    "kanji": "ご飯",
+    "kana": "ごはん",
+    "romaji": "gohan",
+    "meaningTh": "ข้าว / อาหาร",
+    "meaningEn": "rice / meal",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["rice", "meal", "staple"],
+    "hamburger": {
+      "word": {
+        "ja": "ご飯",
+        "kana": "ごはん",
+        "th": "ข้าว / อาหาร",
+        "en": "rice / meal"
+      },
+      "phrase": {
+        "ja": "朝ご飯を食べる",
+        "kana": "あさごはんをたべる",
+        "th": "กินข้าวเช้า",
+        "en": "eat breakfast"
+      },
+      "simpleSentence": {
+        "ja": "毎朝ご飯を食べます。",
+        "kana": "まいあさごはんをたべます。",
+        "th": "ฉันกินข้าวทุกเช้า",
+        "en": "I eat rice every morning."
+      },
+      "contextSentence": {
+        "ja": "日本ではご飯に味噌汁を一緒に食べます。",
+        "kana": "にほんではごはんにみそしるをいっしょにたべます。",
+        "th": "ในญี่ปุ่น คนกินข้าวกับซุปมิโซะด้วยกัน",
+        "en": "In Japan, people eat rice with miso soup together."
+      }
+    },
+    "audioUrl": "ごはん",
+    "emoji": "🍚",
+    "source": "generated",
+    "wordEn": "rice / meal",
+    "japaneseEquivalent": "ご飯",
+    "examples": [
+      {
+        "ja": "毎朝ご飯を食べます。",
+        "kana": "まいあさごはんをたべます。",
+        "th": "ฉันกินข้าวทุกเช้า",
+        "en": "I eat rice every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本ではご飯に味噌汁を一緒に食べます。",
+        "kana": "にほんではごはんにみそしるをいっしょにたべます。",
+        "th": "ในญี่ปุ่น คนกินข้าวกับซุปมิโซะด้วยกัน",
+        "en": "In Japan, people eat rice with miso soup together.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["飯"]
+  },
+  {
+    "id": "n3-food4-pan",
+    "jlptLevel": "N3",
+    "kanji": "パン",
+    "kana": "パン",
+    "romaji": "pan",
+    "meaningTh": "ขนมปัง",
+    "meaningEn": "bread",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["bread", "bakery", "staple"],
+    "hamburger": {
+      "word": {
+        "ja": "パン",
+        "kana": "パン",
+        "th": "ขนมปัง",
+        "en": "bread"
+      },
+      "phrase": {
+        "ja": "パンを焼く",
+        "kana": "パンをやく",
+        "th": "อบขนมปัง",
+        "en": "bake bread"
+      },
+      "simpleSentence": {
+        "ja": "朝ご飯にパンを食べます。",
+        "kana": "あさごはんにパンをたべます。",
+        "th": "ฉันกินขนมปังเวลาเช้า",
+        "en": "I eat bread for breakfast."
+      },
+      "contextSentence": {
+        "ja": "このパン屋のパンはとても柔らかくて美味しいです。",
+        "kana": "このパンやのパンはとてもやわらかくておいしいです。",
+        "th": "ขนมปังร้านนี้นุ่มและอร่อยมาก",
+        "en": "The bread from this bakery is very soft and delicious."
+      }
+    },
+    "audioUrl": "パン",
+    "emoji": "🍞",
+    "source": "generated",
+    "wordEn": "bread",
+    "japaneseEquivalent": "パン",
+    "examples": [
+      {
+        "ja": "朝ご飯にパンを食べます。",
+        "kana": "あさごはんにパンをたべます。",
+        "th": "ฉันกินขนมปังเวลาเช้า",
+        "en": "I eat bread for breakfast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このパン屋のパンはとても柔らかくて美味しいです。",
+        "kana": "このパンやのパンはとてもやわらかくておいしいです。",
+        "th": "ขนมปังร้านนี้นุ่มและอร่อยมาก",
+        "en": "The bread from this bakery is very soft and delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-food4-niku",
+    "jlptLevel": "N3",
+    "kanji": "肉",
+    "kana": "にく",
+    "romaji": "niku",
+    "meaningTh": "เนื้อ",
+    "meaningEn": "meat",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["meat", "protein", "cooking"],
+    "hamburger": {
+      "word": {
+        "ja": "肉",
+        "kana": "にく",
+        "th": "เนื้อ",
+        "en": "meat"
+      },
+      "phrase": {
+        "ja": "肉を焼く",
+        "kana": "にくをやく",
+        "th": "ย่างเนื้อ",
+        "en": "grill meat"
+      },
+      "simpleSentence": {
+        "ja": "私は肉が大好きです。",
+        "kana": "わたしはにくがだいすきです。",
+        "th": "ฉันชอบเนื้อมาก",
+        "en": "I love meat."
+      },
+      "contextSentence": {
+        "ja": "焼き肉に行くときは友達と一緒に行きます。",
+        "kana": "やきにくにいくときはともだちといっしょにいきます。",
+        "th": "เวลาไปกินบาบีคิว ฉันไปกับเพื่อน",
+        "en": "When I go to yakiniku, I go with friends."
+      }
+    },
+    "audioUrl": "にく",
+    "emoji": "🥩",
+    "source": "generated",
+    "wordEn": "meat",
+    "japaneseEquivalent": "肉",
+    "examples": [
+      {
+        "ja": "私は肉が大好きです。",
+        "kana": "わたしはにくがだいすきです。",
+        "th": "ฉันชอบเนื้อมาก",
+        "en": "I love meat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "焼き肉に行くときは友達と一緒に行きます。",
+        "kana": "やきにくにいくときはともだちといっしょにいきます。",
+        "th": "เวลาไปกินบาบีคิว ฉันไปกับเพื่อน",
+        "en": "When I go to yakiniku, I go with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["肉"]
+  },
+  {
+    "id": "n3-food4-sakana",
+    "jlptLevel": "N3",
+    "kanji": "魚",
+    "kana": "さかな",
+    "romaji": "sakana",
+    "meaningTh": "ปลา",
+    "meaningEn": "fish",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["fish", "seafood", "protein"],
+    "hamburger": {
+      "word": {
+        "ja": "魚",
+        "kana": "さかな",
+        "th": "ปลา",
+        "en": "fish"
+      },
+      "phrase": {
+        "ja": "魚を釣る",
+        "kana": "さかなをつる",
+        "th": "ตกปลา",
+        "en": "catch fish"
+      },
+      "simpleSentence": {
+        "ja": "魚は体にいいです。",
+        "kana": "さかなはからだにいいです。",
+        "th": "ปลาดีต่อสุขภาพ",
+        "en": "Fish is good for your health."
+      },
+      "contextSentence": {
+        "ja": "日本では新鮮な魚を刺身で食べます。",
+        "kana": "にほんではしんせんなさかなをさしみでたべます。",
+        "th": "ในญี่ปุ่น คนกินปลาสดๆ เป็นซาชิมิ",
+        "en": "In Japan, people eat fresh fish as sashimi."
+      }
+    },
+    "audioUrl": "さかな",
+    "emoji": "🐟",
+    "source": "generated",
+    "wordEn": "fish",
+    "japaneseEquivalent": "魚",
+    "examples": [
+      {
+        "ja": "魚は体にいいです。",
+        "kana": "さかなはからだにいいです。",
+        "th": "ปลาดีต่อสุขภาพ",
+        "en": "Fish is good for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本では新鮮な魚を刺身で食べます。",
+        "kana": "にほんではしんせんなさかなをさしみでたべます。",
+        "th": "ในญี่ปุ่น คนกินปลาสดๆ เป็นซาชิมิ",
+        "en": "In Japan, people eat fresh fish as sashimi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["魚"]
+  },
+  {
+    "id": "n3-food4-yasai",
+    "jlptLevel": "N3",
+    "kanji": "野菜",
+    "kana": "やさい",
+    "romaji": "yasai",
+    "meaningTh": "ผัก",
+    "meaningEn": "vegetables",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["vegetables", "healthy", "cooking"],
+    "hamburger": {
+      "word": {
+        "ja": "野菜",
+        "kana": "やさい",
+        "th": "ผัก",
+        "en": "vegetables"
+      },
+      "phrase": {
+        "ja": "野菜を切る",
+        "kana": "やさいをきる",
+        "th": "หั่นผัก",
+        "en": "cut vegetables"
+      },
+      "simpleSentence": {
+        "ja": "毎日野菜を食べましょう。",
+        "kana": "まいにちやさいをたべましょう。",
+        "th": "มากินผักกันทุกวันเถอะ",
+        "en": "Let's eat vegetables every day."
+      },
+      "contextSentence": {
+        "ja": "この地域の野菜は新鮮で安いです。",
+        "kana": "このちいきのやさいはしんせんでやすいです。",
+        "th": "ผักในท้องถิ่นนี้สดและราคาถูก",
+        "en": "The vegetables in this area are fresh and cheap."
+      }
+    },
+    "audioUrl": "やさい",
+    "emoji": "🥬",
+    "source": "generated",
+    "wordEn": "vegetables",
+    "japaneseEquivalent": "野菜",
+    "examples": [
+      {
+        "ja": "毎日野菜を食べましょう。",
+        "kana": "まいにちやさいをたべましょう。",
+        "th": "มากินผักกันทุกวันเถอะ",
+        "en": "Let's eat vegetables every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この地域の野菜は新鮮で安いです。",
+        "kana": "このちいきのやさいはしんせんでやすいです。",
+        "th": "ผักในท้องถิ่นนี้สดและราคาถูก",
+        "en": "The vegetables in this area are fresh and cheap.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["野", "菜"]
+  },
+  {
+    "id": "n3-food4-kudamono",
+    "jlptLevel": "N3",
+    "kanji": "果物",
+    "kana": "くだもの",
+    "romaji": "kudamono",
+    "meaningTh": "ผลไม้",
+    "meaningEn": "fruit",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["fruit", "healthy", "snack"],
+    "hamburger": {
+      "word": {
+        "ja": "果物",
+        "kana": "くだもの",
+        "th": "ผลไม้",
+        "en": "fruit"
+      },
+      "phrase": {
+        "ja": "果物を買う",
+        "kana": "くだものをかう",
+        "th": "ซื้อผลไม้",
+        "en": "buy fruit"
+      },
+      "simpleSentence": {
+        "ja": "果物はビタミンが豊富です。",
+        "kana": "くだものはビタミンがほうふです。",
+        "th": "ผลไม้อุดมไปด้วยวิตามิน",
+        "en": "Fruits are rich in vitamins."
+      },
+      "contextSentence": {
+        "ja": "秋は美味しい果物がたくさんあります。",
+        "kana": "あきはおいしいくだものがたくさんあります。",
+        "th": "ฤดูใบไม้ร่มีผลไม้อร่อยๆ มากมาย",
+        "en": "In autumn, there are many delicious fruits."
+      }
+    },
+    "audioUrl": "くだもの",
+    "emoji": "🍎",
+    "source": "generated",
+    "wordEn": "fruit",
+    "japaneseEquivalent": "果物",
+    "examples": [
+      {
+        "ja": "果物はビタミンが豊富です。",
+        "kana": "くだものはビタミンがほうふです。",
+        "th": "ผลไม้อุดมไปด้วยวิตามิน",
+        "en": "Fruits are rich in vitamins.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋は美味しい果物がたくさんあります。",
+        "kana": "あきはおいしいくだものがたくさんあります。",
+        "th": "ฤดูใบไม้ร่มีผลไม้อร่อยๆ มากมาย",
+        "en": "In autumn, there are many delicious fruits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["果", "物"]
+  },
+  {
+    "id": "n3-food4-tamago",
+    "jlptLevel": "N3",
+    "kanji": "卵",
+    "kana": "たまご",
+    "romaji": "tamago",
+    "meaningTh": "ไข่",
+    "meaningEn": "egg",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["egg", "protein", "cooking"],
+    "hamburger": {
+      "word": {
+        "ja": "卵",
+        "kana": "たまご",
+        "th": "ไข่",
+        "en": "egg"
+      },
+      "phrase": {
+        "ja": "卵を割る",
+        "kana": "たまごをわる",
+        "th": "ตอกไข่",
+        "en": "crack an egg"
+      },
+      "simpleSentence": {
+        "ja": "朝ご飯に卵を食べます。",
+        "kana": "あさごはんにたまごをたべます。",
+        "th": "ฉันกินไข่เวลาเช้า",
+        "en": "I eat eggs for breakfast."
+      },
+      "contextSentence": {
+        "ja": "この料理には卵が三つ必要です。",
+        "kana": "このりょうりにはたまごがさんつひつようです。",
+        "th": "เมนูนี้ต้องใช้ไข่สามฟอง",
+        "en": "This dish requires three eggs."
+      }
+    },
+    "audioUrl": "たまご",
+    "emoji": "🥚",
+    "source": "generated",
+    "wordEn": "egg",
+    "japaneseEquivalent": "卵",
+    "examples": [
+      {
+        "ja": "朝ご飯に卵を食べます。",
+        "kana": "あさごはんにたまごをたべます。",
+        "th": "ฉันกินไข่เวลาเช้า",
+        "en": "I eat eggs for breakfast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この料理には卵が三つ必要です。",
+        "kana": "このりょうりにはたまごがさんつひつようです。",
+        "th": "เมนูนี้ต้องใช้ไข่สามฟอง",
+        "en": "This dish requires three eggs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["卵"]
+  },
+  {
+    "id": "n3-food4-gyuunyuu",
+    "jlptLevel": "N3",
+    "kanji": "牛乳",
+    "kana": "ぎゅうにゅう",
+    "romaji": "gyūnyū",
+    "meaningTh": "นม",
+    "meaningEn": "milk",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["milk", "drink", "dairy"],
+    "hamburger": {
+      "word": {
+        "ja": "牛乳",
+        "kana": "ぎゅうにゅう",
+        "th": "นม",
+        "en": "milk"
+      },
+      "phrase": {
+        "ja": "牛乳を飲む",
+        "kana": "ぎゅうにゅうをのむ",
+        "th": "ดื่มนม",
+        "en": "drink milk"
+      },
+      "simpleSentence": {
+        "ja": "毎朝牛乳を飲みます。",
+        "kana": "まいあさぎゅうにゅうをのみます。",
+        "th": "ฉันดื่มนมทุกเช้า",
+        "en": "I drink milk every morning."
+      },
+      "contextSentence": {
+        "ja": "牛乳は骨を強くするのに大切です。",
+        "kana": "ぎゅうにゅうはほねをつよくするのにたいせつです。",
+        "th": "นมสำคัญต่อการทำให้กระดูกแข็งแรง",
+        "en": "Milk is important for making bones strong."
+      }
+    },
+    "audioUrl": "ぎゅうにゅう",
+    "emoji": "🥛",
+    "source": "generated",
+    "wordEn": "milk",
+    "japaneseEquivalent": "牛乳",
+    "examples": [
+      {
+        "ja": "毎朝牛乳を飲みます。",
+        "kana": "まいあさぎゅうにゅうをのみます。",
+        "th": "ฉันดื่มนมทุกเช้า",
+        "en": "I drink milk every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "牛乳は骨を強くするのに大切です。",
+        "kana": "ぎゅうにゅうはほねをつよくするのにたいせつです。",
+        "th": "นมสำคัญต่อการทำให้กระดูกแข็งแรง",
+        "en": "Milk is important for making bones strong.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["牛", "乳"]
+  },
+  {
+    "id": "n3-food4-mizu",
+    "jlptLevel": "N3",
+    "kanji": "水",
+    "kana": "みず",
+    "romaji": "mizu",
+    "meaningTh": "น้ำ",
+    "meaningEn": "water",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["water", "drink", "basic"],
+    "hamburger": {
+      "word": {
+        "ja": "水",
+        "kana": "みず",
+        "th": "น้ำ",
+        "en": "water"
+      },
+      "phrase": {
+        "ja": "水を飲む",
+        "kana": "みずをのむ",
+        "th": "ดื่มน้ำ",
+        "en": "drink water"
+      },
+      "simpleSentence": {
+        "ja": "水は生きるために必要です。",
+        "kana": "みずはいきるためにひつようです。",
+        "th": "น้ำจำเป็นสำหรับการมีชีวิต",
+        "en": "Water is necessary for life."
+      },
+      "contextSentence": {
+        "ja": "運動した後はたくさん水を飲んでください。",
+        "kana": "うんどうしたあとはたくさんみずをのんでください。",
+        "th": "หลังออกกำลังกายแล้ว ดื่มน้ำให้มากๆ นะ",
+        "en": "After exercising, please drink a lot of water."
+      }
+    },
+    "audioUrl": "みず",
+    "emoji": "💧",
+    "source": "generated",
+    "wordEn": "water",
+    "japaneseEquivalent": "水",
+    "examples": [
+      {
+        "ja": "水は生きるために必要です。",
+        "kana": "みずはいきるためにひつようです。",
+        "th": "น้ำจำเป็นสำหรับการมีชีวิต",
+        "en": "Water is necessary for life.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "運動した後はたくさん水を飲んでください。",
+        "kana": "うんどうしたあとはたくさんみずをのんでください。",
+        "th": "หลังออกกำลังกายแล้ว ดื่มน้ำให้มากๆ นะ",
+        "en": "After exercising, please drink a lot of water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["水"]
+  },
+  {
+    "id": "n3-food4-ocha",
+    "jlptLevel": "N3",
+    "kanji": "お茶",
+    "kana": "おちゃ",
+    "romaji": "ocha",
+    "meaningTh": "ชา",
+    "meaningEn": "tea",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["tea", "drink", "japanese"],
+    "hamburger": {
+      "word": {
+        "ja": "お茶",
+        "kana": "おちゃ",
+        "th": "ชา",
+        "en": "tea"
+      },
+      "phrase": {
+        "ja": "お茶を入れる",
+        "kana": "おちゃをいれる",
+        "th": "ชงชา",
+        "en": "make tea"
+      },
+      "simpleSentence": {
+        "ja": "食事の後に飲むお茶は美味しいです。",
+        "kana": "しょくじのあとにのむおちゃはおいしいです。",
+        "th": "ชาที่ดื่มหลังอาหารอร่อยมาก",
+        "en": "Tea drunk after a meal is delicious."
+      },
+      "contextSentence": {
+        "ja": "日本ではお茶を飲む習慣があります。",
+        "kana": "にほんではおちゃをのむしゅうかんがあります。",
+        "th": "ในญี่ปุ่นมีนิสัยการดื่มชา",
+        "en": "In Japan, there is a custom of drinking tea."
+      }
+    },
+    "audioUrl": "おちゃ",
+    "emoji": "🍵",
+    "source": "generated",
+    "wordEn": "tea",
+    "japaneseEquivalent": "お茶",
+    "examples": [
+      {
+        "ja": "食事の後に飲むお茶は美味しいです。",
+        "kana": "しょくじのあとにのむおちゃはおいしいです。",
+        "th": "ชาที่ดื่มหลังอาหารอร่อยมาก",
+        "en": "Tea drunk after a meal is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本ではお茶を飲む習慣があります。",
+        "kana": "にほんではおちゃをのむしゅうかんがあります。",
+        "th": "ในญี่ปุ่นมีนิสัยการดื่มชา",
+        "en": "In Japan, there is a custom of drinking tea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["茶"]
+  },
+  {
+    "id": "n3-food4-juusu",
+    "jlptLevel": "N3",
+    "kanji": "ジュース",
+    "kana": "ジュース",
+    "romaji": "jūsu",
+    "meaningTh": "น้ำผลไม้",
+    "meaningEn": "juice",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["juice", "drink", "fruit"],
+    "hamburger": {
+      "word": {
+        "ja": "ジュース",
+        "kana": "ジュース",
+        "th": "น้ำผลไม้",
+        "en": "juice"
+      },
+      "phrase": {
+        "ja": "ジュースを注文する",
+        "kana": "ジュースをちゅうもんする",
+        "th": "สั่งน้ำผลไม้",
+        "en": "order juice"
+      },
+      "simpleSentence": {
+        "ja": "夏は冷たいジュースが飲みたいです。",
+        "kana": "なつはつめたいジュースがのみたいです。",
+        "th": "ฤดูร้อนอยากดื่มน้ำผลไม้เย็นๆ",
+        "en": "In summer, I want to drink cold juice."
+      },
+      "contextSentence": {
+        "ja": "オレンジジュースはビタミンCが豊富です。",
+        "kana": "オレンジジュースはビタミンCがほうふです。",
+        "th": "น้ำส้มมีวิตามินซีสูง",
+        "en": "Orange juice is rich in vitamin C."
+      }
+    },
+    "audioUrl": "ジュース",
+    "emoji": "🧃",
+    "source": "generated",
+    "wordEn": "juice",
+    "japaneseEquivalent": "ジュース",
+    "examples": [
+      {
+        "ja": "夏は冷たいジュースが飲みたいです。",
+        "kana": "なつはつめたいジュースがのみたいです。",
+        "th": "ฤดูร้อนอยากดื่มน้ำผลไม้เย็นๆ",
+        "en": "In summer, I want to drink cold juice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "オレンジジュースはビタミンCが豊富です。",
+        "kana": "オレンジジュースはビタミンCがほうふです。",
+        "th": "น้ำส้มมีวิตามินซีสูง",
+        "en": "Orange juice is rich in vitamin C.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-food4-biiru",
+    "jlptLevel": "N3",
+    "kanji": "ビール",
+    "kana": "ビール",
+    "romaji": "bīru",
+    "meaningTh": "เบียร์",
+    "meaningEn": "beer",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["beer", "alcohol", "drink"],
+    "hamburger": {
+      "word": {
+        "ja": "ビール",
+        "kana": "ビール",
+        "th": "เบียร์",
+        "en": "beer"
+      },
+      "phrase": {
+        "ja": "ビールを注ぐ",
+        "kana": "ビールをそそぐ",
+        "th": "เทเบียร์",
+        "en": "pour beer"
+      },
+      "simpleSentence": {
+        "ja": "仕事の後にビールを飲みます。",
+        "kana": "しごとのあとにビールをのみます。",
+        "th": "หลังเลิกงานฉันดื่มเบียร์",
+        "en": "I drink beer after work."
+      },
+      "contextSentence": {
+        "ja": "暑い日には冷たいビールが最高です。",
+        "kana": "あついひにはつめたいビールがさいこうです。",
+        "th": "วันที่ร้อนๆ เบียร์เย็นๆ คือที่สุด",
+        "en": "On a hot day, cold beer is the best."
+      }
+    },
+    "audioUrl": "ビール",
+    "emoji": "🍺",
+    "source": "generated",
+    "wordEn": "beer",
+    "japaneseEquivalent": "ビール",
+    "examples": [
+      {
+        "ja": "仕事の後にビールを飲みます。",
+        "kana": "しごとのあとにビールをのみます。",
+        "th": "หลังเลิกงานฉันดื่มเบียร์",
+        "en": "I drink beer after work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "暑い日には冷たいビールが最高です。",
+        "kana": "あついひにはつめたいビールがさいこうです。",
+        "th": "วันที่ร้อนๆ เบียร์เย็นๆ คือที่สุด",
+        "en": "On a hot day, cold beer is the best.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-food4-sushi",
+    "jlptLevel": "N3",
+    "kanji": "寿司",
+    "kana": "すし",
+    "romaji": "sushi",
+    "meaningTh": "ซูชิ",
+    "meaningEn": "sushi",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["sushi", "japanese", "seafood"],
+    "hamburger": {
+      "word": {
+        "ja": "寿司",
+        "kana": "すし",
+        "th": "ซูชิ",
+        "en": "sushi"
+      },
+      "phrase": {
+        "ja": "寿司を握る",
+        "kana": "すしをにぎる",
+        "th": "ห่อซูชิ",
+        "en": "make sushi"
+      },
+      "simpleSentence": {
+        "ja": "週末に寿司を食べに行きます。",
+        "kana": "しゅうまつにすしをたべにいきます。",
+        "th": "สุดสัปดาห์นี้จะไปกินซูชิ",
+        "en": "I'm going to eat sushi this weekend."
+      },
+      "contextSentence": {
+        "ja": "日本に来たら本物の寿司を食べてみてください。",
+        "kana": "にほんにきたらほんもののすしをたべてみてください。",
+        "th": "เมื่อมาญี่ปุ่นแล้ว ลองกินซูชิแท้ดูนะ",
+        "en": "When you come to Japan, please try real sushi."
+      }
+    },
+    "audioUrl": "すし",
+    "emoji": "🍣",
+    "source": "generated",
+    "wordEn": "sushi",
+    "japaneseEquivalent": "寿司",
+    "examples": [
+      {
+        "ja": "週末に寿司を食べに行きます。",
+        "kana": "しゅうまつにすしをたべにいきます。",
+        "th": "สุดสัปดาห์นี้จะไปกินซูชิ",
+        "en": "I'm going to eat sushi this weekend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本に来たら本物の寿司を食べてみてください。",
+        "kana": "にほんにきたらほんもののすしをたべてみてください。",
+        "th": "เมื่อมาญี่ปุ่นแล้ว ลองกินซูชิแท้ดูนะ",
+        "en": "When you come to Japan, please try real sushi.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["寿", "司"]
+  },
+  {
+    "id": "n3-food4-raamen",
+    "jlptLevel": "N3",
+    "kanji": "ラーメン",
+    "kana": "ラーメン",
+    "romaji": "rāmen",
+    "meaningTh": "ราเมน",
+    "meaningEn": "ramen",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["ramen", "noodles", "japanese"],
+    "hamburger": {
+      "word": {
+        "ja": "ラーメン",
+        "kana": "ラーメン",
+        "th": "ราเมน",
+        "en": "ramen"
+      },
+      "phrase": {
+        "ja": "ラーメンをすする",
+        "kana": "ラーメンをすする",
+        "th": "ดูดราเมน",
+        "en": "slurp ramen"
+      },
+      "simpleSentence": {
+        "ja": "冬はラーメンが美味しいです。",
+        "kana": "ふゆはラーメンがおいしいです。",
+        "th": "ฤดูหนาวราเมนอร่อยมาก",
+        "en": "Ramen is delicious in winter."
+      },
+      "contextSentence": {
+        "ja": "この店のラーメンはスープが濃くて人気があります。",
+        "kana": "このみせのラーメンはスープがこくてにんきがあります。",
+        "th": "ราเมนร้านนี้ซุปข้นและเป็นที่นิยม",
+        "en": "The ramen at this shop has a thick soup and is popular."
+      }
+    },
+    "audioUrl": "ラーメン",
+    "emoji": "🍜",
+    "source": "generated",
+    "wordEn": "ramen",
+    "japaneseEquivalent": "ラーメン",
+    "examples": [
+      {
+        "ja": "冬はラーメンが美味しいです。",
+        "kana": "ふゆはラーメンがおいしいです。",
+        "th": "ฤดูหนาวราเมนอร่อยมาก",
+        "en": "Ramen is delicious in winter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この店のラーメンはスープが濃くて人気があります。",
+        "kana": "このみせのラーメンはスープがこくてにんきがあります。",
+        "th": "ราเมนร้านนี้ซุปข้นและเป็นที่นิยม",
+        "en": "The ramen at this shop has a thick soup and is popular.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-food4-karee",
+    "jlptLevel": "N3",
+    "kanji": "カレー",
+    "kana": "カレー",
+    "romaji": "karē",
+    "meaningTh": "แกงกะหรี่",
+    "meaningEn": "curry",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": ["curry", "japanese", "rice"],
+    "hamburger": {
+      "word": {
+        "ja": "カレー",
+        "kana": "カレー",
+        "th": "แกงกะหรี่",
+        "en": "curry"
+      },
+      "phrase": {
+        "ja": "カレーを作る",
+        "kana": "カレーをつくる",
+        "th": "ทำแกงกะหรี่",
+        "en": "make curry"
+      },
+      "simpleSentence": {
+        "ja": "日曜日にカレーを作ります。",
+        "kana": "にちようびにカレーをつくります。",
+        "th": "วันอาทิตย์จะทำแกงกะหรี่",
+        "en": "I make curry on Sundays."
+      },
+      "contextSentence": {
+        "ja": "カレーライスは日本の人気料理の一つです。",
+        "kana": "カレーライスはにほんのにんきりょうりのひとつです。",
+        "th": "ข้าวแกงกะหรี่เป็นหนึ่งในเมนูยอดนิยมของญี่ปุ่น",
+        "en": "Curry rice is one of Japan's popular dishes."
+      }
+    },
+    "audioUrl": "カレー",
+    "emoji": "🍛",
+    "source": "generated",
+    "wordEn": "curry",
+    "japaneseEquivalent": "カレー",
+    "examples": [
+      {
+        "ja": "日曜日にカレーを作ります。",
+        "kana": "にちようびにカレーをつくります。",
+        "th": "วันอาทิตย์จะทำแกงกะหรี่",
+        "en": "I make curry on Sundays.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "カレーライスは日本の人気料理の一つです。",
+        "kana": "カレーライスはにほんのにんきりょうりのひとつです。",
+        "th": "ข้าวแกงกะหรี่เป็นหนึ่งในเมนูยอดนิยมของญี่ปุ่น",
+        "en": "Curry rice is one of Japan's popular dishes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

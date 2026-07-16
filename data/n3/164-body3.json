@@ -1,0 +1,964 @@
+[
+  {
+    "id": "n3-body3-ude",
+    "jlptLevel": "N3",
+    "kanji": "腕",
+    "kana": "うで",
+    "romaji": "ude",
+    "meaningTh": "แขน",
+    "meaningEn": "arm",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-limb", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "腕",
+        "kana": "うで",
+        "th": "แขน",
+        "en": "arm"
+      },
+      "phrase": {
+        "ja": "腕を振る",
+        "kana": "うでをふる",
+        "th": "โบกแขน / แกว่งแขน",
+        "en": "wave one's arm"
+      },
+      "simpleSentence": {
+        "ja": "彼は腕を怪我した。",
+        "kana": "かれはうでをけがした。",
+        "th": "เขาบาดเจ็บที่แขน",
+        "en": "He injured his arm."
+      },
+      "contextSentence": {
+        "ja": "重い荷物を持ち上げたら、腕が痛くなった。",
+        "kana": "おもいにもつをもちあげたら、うでがいたくなった。",
+        "th": "ยกของหนักๆ แล้วแขนเริ่มปวด",
+        "en": "After lifting heavy luggage, my arm started to hurt."
+      }
+    },
+    "audioUrl": "うで",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "arm",
+    "japaneseEquivalent": "腕",
+    "examples": [
+      {
+        "ja": "彼は腕を怪我した。",
+        "kana": "かれはうでをけがした。",
+        "th": "เขาบาดเจ็บที่แขน",
+        "en": "He injured his arm.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "重い荷物を持ち上げたら、腕が痛くなった。",
+        "kana": "おもいにもつをもちあげたら、うでがいたくなった。",
+        "th": "ยกของหนักๆ แล้วแขนเริ่มปวด",
+        "en": "After lifting heavy luggage, my arm started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "腕"
+    ]
+  },
+  {
+    "id": "n3-body3-ashi",
+    "jlptLevel": "N3",
+    "kanji": "足",
+    "kana": "あし",
+    "romaji": "ashi",
+    "meaningTh": "เท้า / ขา",
+    "meaningEn": "foot / leg",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "lower-limb", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "足",
+        "kana": "あし",
+        "th": "เท้า / ขา",
+        "en": "foot / leg"
+      },
+      "phrase": {
+        "ja": "足が遅い",
+        "kana": "あしがおそい",
+        "th": "ช้า / วิ่งไม่เร็ว",
+        "en": "slow-footed"
+      },
+      "simpleSentence": {
+        "ja": "一日中歩いていたので、足がとても疲れた。",
+        "kana": "いちにちじゅうあるいていたので、あしがとてもつかれた。",
+        "th": "เดินมันทั้งวันเลยเท้ามันเหนื่อยมาก",
+        "en": "I walked all day, so my legs are very tired."
+      },
+      "contextSentence": {
+        "ja": "駅まで歩いて行ったら、足がすごく疲れた。",
+        "kana": "えきまであるいていったら、あしがすごくつかれた。",
+        "th": "เดินไปสถานีแล้วเท้ามันเหนื่อยม๊วก",
+        "en": "I walked to the station and my feet got really tired."
+      }
+    },
+    "audioUrl": "あし",
+    "emoji": "🦶",
+    "source": "generated",
+    "wordEn": "foot",
+    "japaneseEquivalent": "足",
+    "examples": [
+      {
+        "ja": "一日中歩いていたので、足がとても疲れた。",
+        "kana": "いちにちじゅうあるいていたので、あしがとてもつかれた。",
+        "th": "เดินมันทั้งวันเลยเท้ามันเหนื่อยมาก",
+        "en": "I walked all day, so my legs are very tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅まで歩いて行ったら、足がすごく疲れた。",
+        "kana": "えきまであるいていったら、あしがすごくつかれた。",
+        "th": "เดินไปสถานีแล้วเท้ามันเหนื่อยม๊วก",
+        "en": "I walked to the station and my feet got really tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "足"
+    ]
+  },
+  {
+    "id": "n3-body3-yubi",
+    "jlptLevel": "N3",
+    "kanji": "指",
+    "kana": "ゆび",
+    "romaji": "yubi",
+    "meaningTh": "นิ้ว",
+    "meaningEn": "finger",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-limb", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "指",
+        "kana": "ゆび",
+        "th": "นิ้ว",
+        "en": "finger"
+      },
+      "phrase": {
+        "ja": "指を指す",
+        "kana": "ゆびをさす",
+        "th": "ช้นิ้วไปที่ / ชี้ไปที่",
+        "en": "point at"
+      },
+      "simpleSentence": {
+        "ja": "指を切ってしまった。",
+        "kana": "ゆびをきってしまった。",
+        "th": "ผมตัดนิ้วเองเลย",
+        "en": "I ended up cutting my finger."
+      },
+      "contextSentence": {
+        "ja": "料理中に指を切ってしまって、絆創膏を貼った。",
+        "kana": "りょうりちゅうにゆびをきってしまって、ばんそうこうをはった。",
+        "th": "ตอนทำอาหารกลีบนิ้วมันหักเลยต้องทาแปะยา",
+        "en": "I cut my finger while cooking and put a bandage on it."
+      }
+    },
+    "audioUrl": "ゆび",
+    "emoji": "👆",
+    "source": "generated",
+    "wordEn": "finger",
+    "japaneseEquivalent": "指",
+    "examples": [
+      {
+        "ja": "指を切ってしまった。",
+        "kana": "ゆびをきってしまった。",
+        "th": "ผมตัดนิ้วเองเลย",
+        "en": "I ended up cutting my finger.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "料理中に指を切ってしまって、絆創膏を貼った。",
+        "kana": "りょうりちゅうにゆびをきってしまって、ばんそうこうをはった。",
+        "th": "ตอนทำอาหารกลีบนิ้วมันหักเลยต้องทาแปะยา",
+        "en": "I cut my finger while cooking and put a bandage on it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "指"
+    ]
+  },
+  {
+    "id": "n3-body3-ashikubi",
+    "jlptLevel": "N3",
+    "kanji": "足首",
+    "kana": "あしくび",
+    "romaji": "ashikubi",
+    "meaningTh": "ข้อเท้า",
+    "meaningEn": "ankle",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "lower-limb", "joint"],
+    "hamburger": {
+      "word": {
+        "ja": "足首",
+        "kana": "あしくび",
+        "th": "ข้อเท้า",
+        "en": "ankle"
+      },
+      "phrase": {
+        "ja": "足首を捻挫する",
+        "kana": "あしくびをねんざする",
+        "th": "เคล็ดข้อเท้า",
+        "en": "sprain one's ankle"
+      },
+      "simpleSentence": {
+        "ja": "足首が腫れている。",
+        "kana": "あしくびがはれている。",
+        "th": "ข้อเท้าบวม",
+        "en": "My ankle is swollen."
+      },
+      "contextSentence": {
+        "ja": "運動中に足首を捻挫して、しばらく歩くのが大変だった。",
+        "kana": "うんどうちゅうにあしくびをねんざして、しばらくあるくのがたいへんだった。",
+        "th": "ตอนออกกำลังกายเคล็ดข้อเท้าเลยเดินไม่ค่อยได้สักพัก",
+        "en": "I sprained my ankle while exercising, and walking was tough for a while."
+      }
+    },
+    "audioUrl": "あしくび",
+    "emoji": "🦵",
+    "source": "generated",
+    "wordEn": "ankle",
+    "japaneseEquivalent": "足首",
+    "examples": [
+      {
+        "ja": "足首が腫れている。",
+        "kana": "あしくびがはれている。",
+        "th": "ข้อเท้าบวม",
+        "en": "My ankle is swollen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "運動中に足首を捻挫して、しばらく歩くのが大変だった。",
+        "kana": "うんどうちゅうにあしくびをねんざして、しばらくあるくのがたいへんだった。",
+        "th": "ตอนออกกำลังกายเคล็ดข้อเท้าเลยเดินไม่ค่อยได้สักพัก",
+        "en": "I sprained my ankle while exercising, and walking was tough for a while.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "足",
+      "首"
+    ]
+  },
+  {
+    "id": "n3-body3-hiza",
+    "jlptLevel": "N3",
+    "kanji": "膝",
+    "kana": "ひざ",
+    "romaji": "hiza",
+    "meaningTh": "หัวเข่า",
+    "meaningEn": "knee",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "lower-limb", "joint"],
+    "hamburger": {
+      "word": {
+        "ja": "膝",
+        "kana": "ひざ",
+        "th": "หัวเข่า",
+        "en": "knee"
+      },
+      "phrase": {
+        "ja": "膝をつく",
+        "kana": "ひざをつく",
+        "th": "คุกเข่า",
+        "en": "kneel down"
+      },
+      "simpleSentence": {
+        "ja": "祖母の膝が痛い。",
+        "kana": "そぼのひざがいたい。",
+        "th": "หัวเข่ายายมันปวด",
+        "en": "My grandmother's knees hurt."
+      },
+      "contextSentence": {
+        "ja": "祖母は膝が悪いので、階段を上がるのが辛いと言っていた。",
+        "kana": "そぼはひざがわるいので、かいだんをあがるのがつらいといっていた。",
+        "th": "ยายบอกว่าหัวเข่าไม่ค่อยดีเลยขึ้นบันไดมันลำบาก",
+        "en": "My grandmother said her knees are bad, so climbing stairs is tough."
+      }
+    },
+    "audioUrl": "ひざ",
+    "emoji": "🦵",
+    "source": "generated",
+    "wordEn": "knee",
+    "japaneseEquivalent": "膝",
+    "examples": [
+      {
+        "ja": "祖母の膝が痛い。",
+        "kana": "そぼのひざがいたい。",
+        "th": "หัวเข่ายายมันปวด",
+        "en": "My grandmother's knees hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "祖母は膝が悪いので、階段を上がるのが辛いと言っていた。",
+        "kana": "そぼはひざがわるいので、かいだんをあがるのがつらいといっていた。",
+        "th": "ยายบอกว่าหัวเข่าไม่ค่อยดีเลยขึ้นบันไดมันลำบาก",
+        "en": "My grandmother said her knees are bad, so climbing stairs is tough.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "膝"
+    ]
+  },
+  {
+    "id": "n3-body3-kata",
+    "jlptLevel": "N3",
+    "kanji": "肩",
+    "kana": "かた",
+    "romaji": "kata",
+    "meaningTh": "ไหล่",
+    "meaningEn": "shoulder",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-body", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "肩",
+        "kana": "かた",
+        "th": "ไหล่",
+        "en": "shoulder"
+      },
+      "phrase": {
+        "ja": "肩が凝る",
+        "kana": "かたがこる",
+        "th": "ไหล่แข็ง / ปวดไหล่",
+        "en": "shoulders get stiff"
+      },
+      "simpleSentence": {
+        "ja": "肩が凝っている。",
+        "kana": "かたがこっている。",
+        "th": "ไหล่มันแข็ง",
+        "en": "My shoulders are stiff."
+      },
+      "contextSentence": {
+        "ja": "デスクワークが長くて、肩が凝ってしまった。",
+        "kana": "デスクワークがながくて、かたがこってしまった。",
+        "th": "นั่งทำงานมันนานเลยไหล่มันแข็ง",
+        "en": "I desk-worked for too long and my shoulders got stiff."
+      }
+    },
+    "audioUrl": "かた",
+    "emoji": "💪",
+    "source": "generated",
+    "wordEn": "shoulder",
+    "japaneseEquivalent": "肩",
+    "examples": [
+      {
+        "ja": "肩が凝っている。",
+        "kana": "かたがこっている。",
+        "th": "ไหล่มันแข็ง",
+        "en": "My shoulders are stiff.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "デスクワークが長くて、肩が凝ってしまった。",
+        "kana": "デスクワークがながくて、かたがこってしまった。",
+        "th": "นั่งทำงานมันนานเลยไหล่มันแข็ง",
+        "en": "I desk-worked for too long and my shoulders got stiff.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "肩"
+    ]
+  },
+  {
+    "id": "n3-body3-senaka",
+    "jlptLevel": "N3",
+    "kanji": "背中",
+    "kana": "せなか",
+    "romaji": "senaka",
+    "meaningTh": "หลัง",
+    "meaningEn": "back",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-body", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "背中",
+        "kana": "せなか",
+        "th": "หลัง",
+        "en": "back"
+      },
+      "phrase": {
+        "ja": "背中を丸める",
+        "kana": "せなかをまるめる",
+        "th": "งอหลัง",
+        "en": "hunch one's back"
+      },
+      "simpleSentence": {
+        "ja": "背中が痛い。",
+        "kana": "せなかがいたい。",
+        "th": "หลังมันปวด",
+        "en": "My back hurts."
+      },
+      "contextSentence": {
+        "ja": "重いものを持ったら、背中が痛くなった。",
+        "kana": "おもいものをもったら、せなかがいたくなった。",
+        "th": "ยกของหนักๆ แล้วหลังเริ่มปวด",
+        "en": "After carrying heavy things, my back started to hurt."
+      }
+    },
+    "audioUrl": "せなか",
+    "emoji": "🧍",
+    "source": "generated",
+    "wordEn": "back",
+    "japaneseEquivalent": "背中",
+    "examples": [
+      {
+        "ja": "背中が痛い。",
+        "kana": "せなかがいたい。",
+        "th": "หลังมันปวด",
+        "en": "My back hurts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "重いものを持ったら、背中が痛くなった。",
+        "kana": "おもいものをもったら、せなかがいたくなった。",
+        "th": "ยกของหนักๆ แล้วหลังเริ่มปวด",
+        "en": "After carrying heavy things, my back started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "背",
+      "中"
+    ]
+  },
+  {
+    "id": "n3-body3-nodo",
+    "jlptLevel": "N3",
+    "kanji": "喉",
+    "kana": "のど",
+    "romaji": "nodo",
+    "meaningTh": "คอ / ลำคอ",
+    "meaningEn": "throat",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head-neck", "internal"],
+    "hamburger": {
+      "word": {
+        "ja": "喉",
+        "kana": "のど",
+        "th": "คอ / ลำคอ",
+        "en": "throat"
+      },
+      "phrase": {
+        "ja": "喉が渇く",
+        "kana": "のどがかわく",
+        "th": "กระหายน้ำ",
+        "en": "get thirsty"
+      },
+      "simpleSentence": {
+        "ja": "喉が渇きました。",
+        "kana": "のどがかわきました。",
+        "th": "กระหายน้ำ",
+        "en": "I'm thirsty."
+      },
+      "contextSentence": {
+        "ja": "運動した後は喉が渇いて、水を飲みたくなる。",
+        "kana": "うんどうしたあとはのどがかわいて、みずをのみたくなる。",
+        "th": "หลังออกกำลังกายมันกระหายน้ำเลยอยากดื่มน้ำ",
+        "en": "After exercising, I get thirsty and want to drink water."
+      }
+    },
+    "audioUrl": "のど",
+    "emoji": "🗣️",
+    "source": "generated",
+    "wordEn": "throat",
+    "japaneseEquivalent": "喉",
+    "examples": [
+      {
+        "ja": "喉が渇きました。",
+        "kana": "のどがかわきました。",
+        "th": "กระหายน้ำ",
+        "en": "I'm thirsty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "運動した後は喉が渇いて、水を飲みたくなる。",
+        "kana": "うんどうしたあとはのどがかわいて、みずをのみたくなる。",
+        "th": "หลังออกกำลังกายมันกระหายน้ำเลยอยากดื่มน้ำ",
+        "en": "After exercising, I get thirsty and want to drink water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "喉"
+    ]
+  },
+  {
+    "id": "n3-body3-me",
+    "jlptLevel": "N3",
+    "kanji": "目",
+    "kana": "め",
+    "romaji": "me",
+    "meaningTh": "ตา",
+    "meaningEn": "eye",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head", "sense-organ"],
+    "hamburger": {
+      "word": {
+        "ja": "目",
+        "kana": "め",
+        "th": "ตา",
+        "en": "eye"
+      },
+      "phrase": {
+        "ja": "目が覚める",
+        "kana": "めがさめる",
+        "th": "ตื่นนอน",
+        "en": "wake up"
+      },
+      "simpleSentence": {
+        "ja": "目が疲れている。",
+        "kana": "めがつかれている。",
+        "th": "ตามันเหนื่อย",
+        "en": "My eyes are tired."
+      },
+      "contextSentence": {
+        "ja": "テレビを見すぎて、目が疲れてしまった。",
+        "kana": "テレビをみすぎて、めがつかれてしまった。",
+        "th": "ดูทีวีมันนานเลยตามันเหนื่อย",
+        "en": "I watched TV too much and my eyes got tired."
+      }
+    },
+    "audioUrl": "め",
+    "emoji": "👁️",
+    "source": "generated",
+    "wordEn": "eye",
+    "japaneseEquivalent": "目",
+    "examples": [
+      {
+        "ja": "目が疲れている。",
+        "kana": "めがつかれている。",
+        "th": "ตามันเหนื่อย",
+        "en": "My eyes are tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "テレビを見すぎて、目が疲れてしまった。",
+        "kana": "テレビをみすぎて、めがつかれてしまった。",
+        "th": "ดูทีวีมันนานเลยตามันเหนื่อย",
+        "en": "I watched TV too much and my eyes got tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "目"
+    ]
+  },
+  {
+    "id": "n3-body3-mimi",
+    "jlptLevel": "N3",
+    "kanji": "耳",
+    "kana": "みみ",
+    "romaji": "mimi",
+    "meaningTh": "หู",
+    "meaningEn": "ear",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head", "sense-organ"],
+    "hamburger": {
+      "word": {
+        "ja": "耳",
+        "kana": "みみ",
+        "th": "หู",
+        "en": "ear"
+      },
+      "phrase": {
+        "ja": "耳を傾ける",
+        "kana": "みみをかたむける",
+        "th": "เงยหูฟัง / ตั้งหูฟัง",
+        "en": "listen attentively"
+      },
+      "simpleSentence": {
+        "ja": "耳が痛い。",
+        "kana": "みみがいたい。",
+        "th": "หูมันปวด",
+        "en": "My ear hurts."
+      },
+      "contextSentence": {
+        "ja": "大きい音を聞いた後で、耳が鳴っていた。",
+        "kana": "おおきいおとをきいたあとで、みみがなっていた。",
+        "th": "หลังจากได้ยินเสียงดังๆ หูมันดัง",
+        "en": "After hearing a loud noise, my ears were ringing."
+      }
+    },
+    "audioUrl": "みみ",
+    "emoji": "👂",
+    "source": "generated",
+    "wordEn": "ear",
+    "japaneseEquivalent": "耳",
+    "examples": [
+      {
+        "ja": "耳が痛い。",
+        "kana": "みみがいたい。",
+        "th": "หูมันปวด",
+        "en": "My ear hurts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大きい音を聞いた後で、耳が鳴っていた。",
+        "kana": "おおきいおとをきいたあとで、みみがなっていた。",
+        "th": "หลังจากได้ยินเสียงดังๆ หูมันดัง",
+        "en": "After hearing a loud noise, my ears were ringing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "耳"
+    ]
+  },
+  {
+    "id": "n3-body3-hana",
+    "jlptLevel": "N3",
+    "kanji": "鼻",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "จมูก",
+    "meaningEn": "nose",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head", "sense-organ"],
+    "hamburger": {
+      "word": {
+        "ja": "鼻",
+        "kana": "はな",
+        "th": "จมูก",
+        "en": "nose"
+      },
+      "phrase": {
+        "ja": "鼻が高い",
+        "kana": "はながたかい",
+        "th": "ภูมิใจมาก",
+        "en": "be proud"
+      },
+      "simpleSentence": {
+        "ja": "鼻水が出ている。",
+        "kana": "はなみずがでている。",
+        "th": "มีน้ำมูก",
+        "en": "I have a runny nose."
+      },
+      "contextSentence": {
+        "ja": "風邪をひいて、鼻が詰まって寝られなかった。",
+        "kana": "かぜをひいて、はながつまってねられなかった。",
+        "th": "เป็นหวัดแล้วคัดจมูกเลยนอนไม่ได้",
+        "en": "I caught a cold and my nose was stuffed, so I couldn't sleep."
+      }
+    },
+    "audioUrl": "はな",
+    "emoji": "👃",
+    "source": "generated",
+    "wordEn": "nose",
+    "japaneseEquivalent": "鼻",
+    "examples": [
+      {
+        "ja": "鼻水が出ている。",
+        "kana": "はなみずがでている。",
+        "th": "มีน้ำมูก",
+        "en": "I have a runny nose.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "風邪をひいて、鼻が詰まって寝られなかった。",
+        "kana": "かぜをひいて、はながつまってねられなかった。",
+        "th": "เป็นหวัดแล้วคัดจมูกเลยนอนไม่ได้",
+        "en": "I caught a cold and my nose was stuffed, so I couldn't sleep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼻"
+    ]
+  },
+  {
+    "id": "n3-body3-kuchi",
+    "jlptLevel": "N3",
+    "kanji": "口",
+    "kana": "くち",
+    "romaji": "kuchi",
+    "meaningTh": "ปาก",
+    "meaningEn": "mouth",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head", "sense-organ"],
+    "hamburger": {
+      "word": {
+        "ja": "口",
+        "kana": "くち",
+        "th": "ปาก",
+        "en": "mouth"
+      },
+      "phrase": {
+        "ja": "口が軽い",
+        "kana": "くちがかるい",
+        "th": "ปากไว / พูดเร็ว",
+        "en": "talkative / loose-lipped"
+      },
+      "simpleSentence": {
+        "ja": "口を開けてください。",
+        "kana": "くちをあけてください。",
+        "th": "กรุณาอ้าปาก",
+        "en": "Please open your mouth."
+      },
+      "contextSentence": {
+        "ja": "歯医者で「口を開けてください」と言われた。",
+        "kana": "はいしゃで「くちをあけてください」といわれた。",
+        "th": "หมานั่งบอกว่าอ้าปาก",
+        "en": "At the dentist, I was told to open my mouth."
+      }
+    },
+    "audioUrl": "くち",
+    "emoji": "👄",
+    "source": "generated",
+    "wordEn": "mouth",
+    "japaneseEquivalent": "口",
+    "examples": [
+      {
+        "ja": "口を開けてください。",
+        "kana": "くちをあけてください。",
+        "th": "กรุณาอ้าปาก",
+        "en": "Please open your mouth.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "歯医者で「口を開けてください」と言われた。",
+        "kana": "はいしゃで「くちをあけてください」といわれた。",
+        "th": "หมานั่งบอกว่าอ้าปาก",
+        "en": "At the dentist, I was told to open my mouth.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "口"
+    ]
+  },
+  {
+    "id": "n3-body3-kubi",
+    "jlptLevel": "N3",
+    "kanji": "首",
+    "kana": "くび",
+    "romaji": "kubi",
+    "meaningTh": "คอ",
+    "meaningEn": "neck",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "head-neck", "physical"],
+    "hamburger": {
+      "word": {
+        "ja": "首",
+        "kana": "くび",
+        "th": "คอ",
+        "en": "neck"
+      },
+      "phrase": {
+        "ja": "首を傾げる",
+        "kana": "くびをかたげる",
+        "th": "เอียงหัว / สงสัย",
+        "en": "tilt one's head / wonder"
+      },
+      "simpleSentence": {
+        "ja": "首が痛い。",
+        "kana": "くびがいたい。",
+        "th": "คอมันปวด",
+        "en": "My neck hurts."
+      },
+      "contextSentence": {
+        "ja": "長い時間パソコンを見ていたら、首が痛くなった。",
+        "kana": "ながいじかんパソコンをみていたら、くびがいたくなった。",
+        "th": "นั่งดูคอมมันนานเลยคอเริ่มปวด",
+        "en": "I looked at the computer for a long time and my neck started to hurt."
+      }
+    },
+    "audioUrl": "くび",
+    "emoji": "🧍",
+    "source": "generated",
+    "wordEn": "neck",
+    "japaneseEquivalent": "首",
+    "examples": [
+      {
+        "ja": "首が痛い。",
+        "kana": "くびがいたい。",
+        "th": "คอมันปวด",
+        "en": "My neck hurts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "長い時間パソコンを見ていたら、首が痛くなった。",
+        "kana": "ながいじかんパソコンをみていたら、くびがいたくなった。",
+        "th": "นั่งดูคอมมันนานเลยคอเริ่มปวด",
+        "en": "I looked at the computer for a long time and my neck started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "首"
+    ]
+  },
+  {
+    "id": "n3-body3-mune",
+    "jlptLevel": "N3",
+    "kanji": "胸",
+    "kana": "むね",
+    "romaji": "mune",
+    "meaningTh": "หน้าอก",
+    "meaningEn": "chest",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-body", "internal"],
+    "hamburger": {
+      "word": {
+        "ja": "胸",
+        "kana": "むね",
+        "th": "หน้าอก",
+        "en": "chest"
+      },
+      "phrase": {
+        "ja": "胸がドキドキする",
+        "kana": "むねがどきどきする",
+        "th": "หัวใจเต้นแรง",
+        "en": "heart pounds"
+      },
+      "simpleSentence": {
+        "ja": "胸が苦しい。",
+        "kana": "むねがくるしい。",
+        "th": "หน้าอกมันอึดอัด",
+        "en": "I feel tightness in my chest."
+      },
+      "contextSentence": {
+        "ja": "緊張すると、胸が苦しくなることがある。",
+        "kana": "きんちょうすると、むねがくるしくなることがある。",
+        "th": "พอประสาทมันก็รู้สึกอึดอัดที่หน้าอกบ้าง",
+        "en": "When I get nervous, my chest sometimes feels tight."
+      }
+    },
+    "audioUrl": "むね",
+    "emoji": "❤️",
+    "source": "generated",
+    "wordEn": "chest",
+    "japaneseEquivalent": "胸",
+    "examples": [
+      {
+        "ja": "胸が苦しい。",
+        "kana": "むねがくるしい。",
+        "th": "หน้าอกมันอึดอัด",
+        "en": "I feel tightness in my chest.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "緊張すると、胸が苦しくなることがある。",
+        "kana": "きんちょうすると、むねがくるしくなることがある。",
+        "th": "พอประสาทมันก็รู้สึกอึดอัดที่หน้าอกบ้าง",
+        "en": "When I get nervous, my chest sometimes feels tight.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "胸"
+    ]
+  },
+  {
+    "id": "n3-body3-hara",
+    "jlptLevel": "N3",
+    "kanji": "腹",
+    "kana": "はら",
+    "romaji": "hara",
+    "meaningTh": "ท้อง",
+    "meaningEn": "stomach / belly",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": ["body", "upper-body", "internal"],
+    "hamburger": {
+      "word": {
+        "ja": "腹",
+        "kana": "はら",
+        "th": "ท้อง",
+        "en": "stomach / belly"
+      },
+      "phrase": {
+        "ja": "腹が減る",
+        "kana": "はらがへる",
+        "th": "หิวข้าว",
+        "en": "get hungry"
+      },
+      "simpleSentence": {
+        "ja": "腹が減った。",
+        "kana": "はらがへった。",
+        "th": "หิวข้าว",
+        "en": "I'm hungry."
+      },
+      "contextSentence": {
+        "ja": "腹が減って、早く帰ってご飯を食べたかった。",
+        "kana": "はらがへって、はやくかえってごはんをたべたかった。",
+        "th": "หิวข้าวเลยอยากกลับบ้านเร็วๆ กินข้าว",
+        "en": "I was hungry, so I wanted to go home early and eat."
+      }
+    },
+    "audioUrl": "はら",
+    "emoji": "👤",
+    "source": "generated",
+    "wordEn": "stomach",
+    "japaneseEquivalent": "腹",
+    "examples": [
+      {
+        "ja": "腹が減った。",
+        "kana": "はらがへった。",
+        "th": "หิวข้าว",
+        "en": "I'm hungry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "腹が減って、早く帰ってご飯を食べたかった。",
+        "kana": "はらがへって、はやくかえってごはんをたべたかった。",
+        "th": "หิวข้าวเลยอยากกลับบ้านเร็วๆ กินข้าว",
+        "en": "I was hungry, so I wanted to go home early and eat.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "腹"
+    ]
+  }
+]

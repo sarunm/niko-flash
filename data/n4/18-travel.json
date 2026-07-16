@@ -1,0 +1,822 @@
+[
+  {
+    "id": "n4-ryokou",
+    "jlptLevel": "N4",
+    "kanji": "旅行",
+    "kana": "りょこう",
+    "romaji": "ryokou",
+    "meaningTh": "การเดินทาง / การท่องเที่ยว",
+    "meaningEn": "travel / trip / journey",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "leisure",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "旅行",
+        "kana": "りょこう",
+        "th": "การเดินทาง / การท่องเที่ยว",
+        "en": "travel / trip"
+      },
+      "phrase": {
+        "ja": "旅行に行く",
+        "kana": "りょこうにいく",
+        "th": "ไปเที่ยว / ไปเดินทาง",
+        "en": "go on a trip"
+      },
+      "simpleSentence": {
+        "ja": "来週、京都へ旅行に行きます。",
+        "kana": "らいしゅう、きょうとへりょこうにいきます。",
+        "th": "สัปดาห์หน้าฉันจะไปเที่ยวเกียวโต",
+        "en": "Next week I will travel to Kyoto."
+      },
+      "contextSentence": {
+        "ja": "夏休みに家族で沖縄へ旅行しました。",
+        "kana": "なつやすみにかぞくでおきなわりょこうをしました。",
+        "th": "ตอนปิดเทิร์นฤดูร้อน ฉันไปเที่ยวโอะกินาวะกับครอบครัว",
+        "en": "During summer vacation, I traveled to Okinawa with my family."
+      }
+    },
+    "audioUrl": "りょこう",
+    "emoji": "🧳",
+    "source": "generated",
+    "wordEn": "travel / trip / journey",
+    "japaneseEquivalent": "旅行",
+    "examples": [
+      {
+        "ja": "来週、京都へ旅行に行きます。",
+        "kana": "らいしゅう、きょうとへりょこうにいきます。",
+        "th": "สัปดาห์หน้าฉันจะไปเที่ยวเกียวโต",
+        "en": "Next week I will travel to Kyoto.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに家族で沖縄へ旅行しました。",
+        "kana": "なつやすみにかぞくでおきなわりょこうをしました。",
+        "th": "ตอนปิดเทิร์นฤดูร้อน ฉันไปเที่ยวโอะกินาวะกับครอบครัว",
+        "en": "During summer vacation, I traveled to Okinawa with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "旅",
+      "行"
+    ]
+  },
+  {
+    "id": "n4-michi",
+    "jlptLevel": "N4",
+    "kanji": "道",
+    "kana": "みち",
+    "romaji": "michi",
+    "meaningTh": "ถนน / ทาง / เส้นทาง",
+    "meaningEn": "road / way / path",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "transport",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "道",
+        "kana": "みち",
+        "th": "ถนน / ทาง / เส้นทาง",
+        "en": "road / way"
+      },
+      "phrase": {
+        "ja": "道を歩く",
+        "kana": "みちをあるく",
+        "th": "เดินบนถนน / เดินตามทาง",
+        "en": "walk along the road"
+      },
+      "simpleSentence": {
+        "ja": "この道をまっすぐ行ってください。",
+        "kana": "このみちをまっすぎいってください。",
+        "th": "กรุณาเดินตรงไปตามถนนนี้",
+        "en": "Please go straight along this road."
+      },
+      "contextSentence": {
+        "ja": "古い地図を見ながら、昔の道を探しました。",
+        "kana": "ふるいちずをみながら、むかしのみちをさがしました。",
+        "th": "ดูแผนที่เก่าๆ และตามหาเส้นทางเก่าๆ",
+        "en": "While looking at an old map, I searched for the old road."
+      }
+    },
+    "audioUrl": "みち",
+    "emoji": "🛤️",
+    "source": "generated",
+    "wordEn": "road / way / path",
+    "japaneseEquivalent": "道",
+    "examples": [
+      {
+        "ja": "この道をまっすぐ行ってください。",
+        "kana": "このみちをまっすぎいってください。",
+        "th": "กรุณาเดินตรงไปตามถนนนี้",
+        "en": "Please go straight along this road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古い地図を見ながら、昔の道を探しました。",
+        "kana": "ふるいちずをみながら、むかしのみちをさがしました。",
+        "th": "ดูแผนที่เก่าๆ และตามหาเส้นทางเก่าๆ",
+        "en": "While looking at an old map, I searched for the old road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "道"
+    ]
+  },
+  {
+    "id": "n4-chizu",
+    "jlptLevel": "N4",
+    "kanji": "地図",
+    "kana": "ちず",
+    "romaji": "chizu",
+    "meaningTh": "แผนที่",
+    "meaningEn": "map",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "tool",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "地図",
+        "kana": "ちず",
+        "th": "แผนที่",
+        "en": "map"
+      },
+      "phrase": {
+        "ja": "地図を見る",
+        "kana": "ちずをみる",
+        "th": "ดูแผนที่",
+        "en": "look at a map"
+      },
+      "simpleSentence": {
+        "ja": "地図を使って場所を探しました。",
+        "kana": "ちずをつかってばしょをさがしました。",
+        "th": "ใช้แผนที่เพื่อหาสถานที่",
+        "en": "I used a map to find the place."
+      },
+      "contextSentence": {
+        "ja": "初めて来た町なので、地図アプリで道を確認しました。",
+        "kana": "はじめてきたまちなので、ちずあぷりでみちをかくにんしました。",
+        "th": "เพิ่งมาถึงเมืองนี้ครั้งแรก เลยใช้แอปแผนที่ตรวจสอบเส้นทาง",
+        "en": "Since it's my first time in this town, I checked the route with a map app."
+      }
+    },
+    "audioUrl": "ちず",
+    "emoji": "🗺️",
+    "source": "generated",
+    "wordEn": "map",
+    "japaneseEquivalent": "地図",
+    "examples": [
+      {
+        "ja": "地図を使って場所を探しました。",
+        "kana": "ちずをつかってばしょをさがしました。",
+        "th": "ใช้แผนที่เพื่อหาสถานที่",
+        "en": "I used a map to find the place.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "初めて来た町なので、地図アプリで道を確認しました。",
+        "kana": "はじめてきたまちなので、ちずあぷりでみちをかくにんしました。",
+        "th": "เพิ่งมาถึงเมืองนี้ครั้งแรก เลยใช้แอปแผนที่ตรวจสอบเส้นทาง",
+        "en": "Since it's my first time in this town, I checked the route with a map app.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "地",
+      "図"
+    ]
+  },
+  {
+    "id": "n4-kankou",
+    "jlptLevel": "N4",
+    "kanji": "観光",
+    "kana": "かんこう",
+    "romaji": "kankou",
+    "meaningTh": "การท่องเที่ยว / การชมวิว",
+    "meaningEn": "sightseeing / tourism",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "leisure",
+      "tourism"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "観光",
+        "kana": "かんこう",
+        "th": "การท่องเที่ยว / การชมวิว",
+        "en": "sightseeing / tourism"
+      },
+      "phrase": {
+        "ja": "観光を楽しむ",
+        "kana": "かんこうをたのしむ",
+        "th": "เพลิดเพลินกับการท่องเที่ยว",
+        "en": "enjoy sightseeing"
+      },
+      "simpleSentence": {
+        "ja": "京都で観光を楽しみました。",
+        "kana": "きょうとでかんこうをたのしみました。",
+        "th": "เพลิดเพลินกับการท่องเที่ยวในเกียวโต",
+        "en": "I enjoyed sightseeing in Kyoto."
+      },
+      "contextSentence": {
+        "ja": "町の観光案内所でおすすめのコースをもらいました。",
+        "kana": "まちのかんこうあんないじょでおすすめのこーすをもらいました。",
+        "th": "ฉันขอคำแนะนำเส้นทางท่องเที่ยวที่ดีจากศูนย์นำเที่ยวในเมือง",
+        "en": "I got a recommended course at the town's tourist information center."
+      }
+    },
+    "audioUrl": "かんこう",
+    "emoji": "🏯",
+    "source": "generated",
+    "wordEn": "sightseeing / tourism",
+    "japaneseEquivalent": "観光",
+    "examples": [
+      {
+        "ja": "京都で観光を楽しみました。",
+        "kana": "きょうとでかんこうをたのしみました。",
+        "th": "เพลิดเพลินกับการท่องเที่ยวในเกียวโต",
+        "en": "I enjoyed sightseeing in Kyoto.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "町の観光案内所でおすすめのコースをもらいました。",
+        "kana": "まちのかんこうあんないじょでおすすめのこーすをもらいました。",
+        "th": "ฉันขอคำแนะนำเส้นทางท่องเที่ยวที่ดีจากศูนย์นำเที่ยวในเมือง",
+        "en": "I got a recommended course at the town's tourist information center.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "観",
+      "光"
+    ]
+  },
+  {
+    "id": "n4-pasupooto",
+    "jlptLevel": "N4",
+    "kanji": "パスポート",
+    "kana": "パスポート",
+    "romaji": "pasupooto",
+    "meaningTh": "หนังสือเดินทาง",
+    "meaningEn": "passport",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "document",
+      "overseas"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "パスポート",
+        "kana": "ぱすぽーと",
+        "th": "หนังสือเดินทาง",
+        "en": "passport"
+      },
+      "phrase": {
+        "ja": "パスポートを提示する",
+        "kana": "ぱすぽーとをていじする",
+        "th": "แสดงหนังสือเดินทาง",
+        "en": "present a passport"
+      },
+      "simpleSentence": {
+        "ja": "空港でパスポートをチェックされました。",
+        "kana": "くうこうですぽーとをちぇっくされました。",
+        "th": "มีการตรวจหนังสือเดินทางที่สนามบิน",
+        "en": "My passport was checked at the airport."
+      },
+      "contextSentence": {
+        "ja": "パスポートの期限が切れそうなので、更新に行きました。",
+        "kana": "ぱすぽーとのきげんがきれそうなので、こうしんにいきました。",
+        "th": "หนังสือเดินทางใกล้หมดอายุ เลยไปต่ออายุ",
+        "en": "My passport is about to expire, so I went to renew it."
+      }
+    },
+    "audioUrl": "パスポート",
+    "emoji": "🛂",
+    "source": "generated",
+    "wordEn": "passport",
+    "japaneseEquivalent": "パスポート",
+    "examples": [
+      {
+        "ja": "空港でパスポートをチェックされました。",
+        "kana": "くうこうですぽーとをちぇっくされました。",
+        "th": "มีการตรวจหนังสือเดินทางที่สนามบิน",
+        "en": "My passport was checked at the airport.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "パスポートの期限が切れそうなので、更新に行きました。",
+        "kana": "ぱすぽーとのきげんがきれそうなので、こうしんにいきました。",
+        "th": "หนังสือเดินทางใกล้หมดอายุ เลยไปต่ออายุ",
+        "en": "My passport is about to expire, so I went to renew it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-hoteru",
+    "jlptLevel": "N4",
+    "kanji": "ホテル",
+    "kana": "ホテル",
+    "romaji": "hoteru",
+    "meaningTh": "โรงแรม",
+    "meaningEn": "hotel",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "accommodation",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ホテル",
+        "kana": "ほてる",
+        "th": "โรงแรม",
+        "en": "hotel"
+      },
+      "phrase": {
+        "ja": "ホテルに泊まる",
+        "kana": "ほてるにとまる",
+        "th": "พักที่โรงแรม",
+        "en": "stay at a hotel"
+      },
+      "simpleSentence": {
+        "ja": "駅の近くのホテルに泊まりました。",
+        "kana": "えきのちかくのほてるにとまりました。",
+        "th": "ฉันพักที่โรงแรมใกล้สถานี",
+        "en": "I stayed at a hotel near the station."
+      },
+      "contextSentence": {
+        "ja": "観光シーズンなので、ホテルが全部予約でいっぱいでした。",
+        "kana": "かんこうしーずんなので、ほてるがぜんぶよやくでいっぱいでした。",
+        "th": "เพราะเป็นฤดูกาลท่องเที่ยว โรงแรมถูกจองเต็มหมดแล้ว",
+        "en": "Since it's the tourist season, all the hotels were fully booked."
+      }
+    },
+    "audioUrl": "ホテル",
+    "emoji": "🏨",
+    "source": "generated",
+    "wordEn": "hotel",
+    "japaneseEquivalent": "ホテル",
+    "examples": [
+      {
+        "ja": "駅の近くのホテルに泊まりました。",
+        "kana": "えきのちかくのほてるにとまりました。",
+        "th": "ฉันพักที่โรงแรมใกล้สถานี",
+        "en": "I stayed at a hotel near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "観光シーズンなので、ホテルが全部予約でいっぱいでした。",
+        "kana": "かんこうしーずんなので、ほてるがぜんぶよやくでいっぱいでした。",
+        "th": "เพราะเป็นฤดูกาลท่องเที่ยว โรงแรมถูกจองเต็มหมดแล้ว",
+        "en": "Since it's the tourist season, all the hotels were fully booked.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-ryokan",
+    "jlptLevel": "N4",
+    "kanji": "旅館",
+    "kana": "りょかん",
+    "romaji": "ryokan",
+    "meaningTh": "โรงแรมญี่ปุ่น / รีสอร์ทญี่ปุ่น",
+    "meaningEn": "Japanese inn / ryokan",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "accommodation",
+      "culture",
+      "traditional"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "旅館",
+        "kana": "りょかん",
+        "th": "โรงแรมญี่ปุ่น / รีสอร์ทญี่ปุ่น",
+        "en": "Japanese inn / ryokan"
+      },
+      "phrase": {
+        "ja": "旅館に泊まる",
+        "kana": "りょかんにとまる",
+        "th": "พักที่โรงแรมญี่ปุ่น",
+        "en": "stay at a Japanese inn"
+      },
+      "simpleSentence": {
+        "ja": "温泉街の旅館で一晩過ごしました。",
+        "kana": "おんせんがいのりょかんでひとばんすごしました。",
+        "th": "ใช้เวลาคืนหนึ่งที่โรงแรมญี่ปุ่นในย่านออนเซ็น",
+        "en": "I spent one night at a Japanese inn in the hot spring town."
+      },
+      "contextSentence": {
+        "ja": "旅館で浴衣を着て、旅館の晩ご飯を楽しみました。",
+        "kana": "りょかんでゆかをきて、りょかんのばんごはんをたのしみました。",
+        "th": "ใส่ยูกะตะที่โรงแรมญี่ปุ่น และเพลิดเพลินกับอาหารเย็นของโรงแรม",
+        "en": "I wore a yukata at the inn and enjoyed the inn's dinner."
+      }
+    },
+    "audioUrl": "りょかん",
+    "emoji": "🏯",
+    "source": "generated",
+    "wordEn": "Japanese inn / ryokan",
+    "japaneseEquivalent": "旅館",
+    "examples": [
+      {
+        "ja": "温泉街の旅館で一晩過ごしました。",
+        "kana": "おんせんがいのりょかんでひとばんすごしました。",
+        "th": "ใช้เวลาคืนหนึ่งที่โรงแรมญี่ปุ่นในย่านออนเซ็น",
+        "en": "I spent one night at a Japanese inn in the hot spring town.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅館で浴衣を着て、旅館の晩ご飯を楽しみました。",
+        "kana": "りょかんでゆかをきて、りょかんのばんごはんをたのしみました。",
+        "th": "ใส่ยูกะตะที่โรงแรมญี่ปุ่น และเพลิดเพลินกับอาหารเย็นของโรงแรม",
+        "en": "I wore a yukata at the inn and enjoyed the inn's dinner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "旅",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-ryokousha",
+    "jlptLevel": "N4",
+    "kanji": "旅行者",
+    "kana": "りょこうしゃ",
+    "romaji": "ryokousha",
+    "meaningTh": "นักเดินทาง / นักท่องเที่ยว",
+    "meaningEn": "traveler / tourist",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "people",
+      "tourism"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "旅行者",
+        "kana": "りょこうしゃ",
+        "th": "นักเดินทาง / นักท่องเที่ยว",
+        "en": "traveler / tourist"
+      },
+      "phrase": {
+        "ja": "旅行者が集まる",
+        "kana": "りょこうしゃがあつまる",
+        "th": "นักเดินทางพบปะกัน",
+        "en": "travelers gather"
+      },
+      "simpleSentence": {
+        "ja": "この寺院は旅行者に人気があります。",
+        "kana": "このじいんはりょこうしゃににんきがあります。",
+        "th": "วัดนี้เป็นที่นิยมในหมู่นักเดินทาง",
+        "en": "This temple is popular among travelers."
+      },
+      "contextSentence": {
+        "ja": "街の広場で旅行者同士で情報を交換しました。",
+        "kana": "まちのひろばでりょこうしゃどうしでじょうほうをこうかんしました。",
+        "th": "แลกเปลี่ยนข้อมูลระหว่างนักเดินทางที่ลานเมือง",
+        "en": "Travelers exchanged information with each other at the town square."
+      }
+    },
+    "audioUrl": "りょこうしゃ",
+    "emoji": "🧑‍✈️",
+    "source": "generated",
+    "wordEn": "traveler / tourist",
+    "japaneseEquivalent": "旅行者",
+    "examples": [
+      {
+        "ja": "この寺院は旅行者に人気があります。",
+        "kana": "このじいんはりょこうしゃににんきがあります。",
+        "th": "วัดนี้เป็นที่นิยมในหมู่นักเดินทาง",
+        "en": "This temple is popular among travelers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "街の広場で旅行者同士で情報を交換しました。",
+        "kana": "まちのひろばでりょこうしゃどうしでじょうほうをこうかんしました。",
+        "th": "แลกเปลี่ยนข้อมูลระหว่างนักเดินทางที่ลานเมือง",
+        "en": "Travelers exchanged information with each other at the town square.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "旅",
+      "行",
+      "者"
+    ]
+  },
+  {
+    "id": "n4-mokutekichi",
+    "jlptLevel": "N4",
+    "kanji": "目的地",
+    "kana": "もくてきち",
+    "romaji": "mokutekichi",
+    "meaningTh": "จุดหมายปลายทาง",
+    "meaningEn": "destination",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "transport",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "目的地",
+        "kana": "もくてきち",
+        "th": "จุดหมายปลายทาง",
+        "en": "destination"
+      },
+      "phrase": {
+        "ja": "目的地に着く",
+        "kana": "もくてきちにつく",
+        "th": "มาถึงจุดหมายปลายทาง",
+        "en": "arrive at the destination"
+      },
+      "simpleSentence": {
+        "ja": "目的地まであと3時間かかります。",
+        "kana": "もくてきちまであとさんじかんかかります。",
+        "th": "อีก 3 ชั่วโมงจะถึงจุดหมายปลายทาง",
+        "en": "It will take 3 more hours to reach the destination."
+      },
+      "contextSentence": {
+        "ja": "目的地に着いたら、まず地図で近くの駅を探しました。",
+        "kana": "もくてきちについたら、まずちずでちかくのえきをさがしました。",
+        "th": "เมื่อมาถึงจุดหมาย ฉันหาสถานีที่ใกล้ที่สุดจากแผนที่ก่อน",
+        "en": "When I arrived at the destination, I first looked for the nearest station on the map."
+      }
+    },
+    "audioUrl": "もくてきち",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "destination",
+    "japaneseEquivalent": "目的地",
+    "examples": [
+      {
+        "ja": "目的地まであと3時間かかります。",
+        "kana": "もくてきちまであとさんじかんかかります。",
+        "th": "อีก 3 ชั่วโมงจะถึงจุดหมายปลายทาง",
+        "en": "It will take 3 more hours to reach the destination.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "目的地に着いたら、まず地図で近くの駅を探しました。",
+        "kana": "もくてきちについたら、まずちずでちかくのえきをさがしました。",
+        "th": "เมื่อมาถึงจุดหมาย ฉันหาสถานีที่ใกล้ที่สุดจากแผนที่ก่อน",
+        "en": "When I arrived at the destination, I first looked for the nearest station on the map.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "目",
+      "的",
+      "地"
+    ]
+  },
+  {
+    "id": "n4-michini-mayou",
+    "jlptLevel": "N4",
+    "kanji": "道に迷う",
+    "kana": "みちにまよう",
+    "romaji": "michini mayou",
+    "meaningTh": "หลงทาง",
+    "meaningEn": "get lost",
+    "partOfSpeech": "verb (u-verb)",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "everyday",
+      "verb"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "道に迷う",
+        "kana": "みちにまよう",
+        "th": "หลงทาง",
+        "en": "get lost"
+      },
+      "phrase": {
+        "ja": "道に迷う",
+        "kana": "みちにまよう",
+        "th": "หลงทาง",
+        "en": "get lost"
+      },
+      "simpleSentence": {
+        "ja": "古い町で道に迷いました。",
+        "kana": "ふるいまちでみちにまよいました。",
+        "th": "ฉันหลงทางในเมืองเก่า",
+        "en": "I got lost in the old town."
+      },
+      "contextSentence": {
+        "ja": "道に迷ったとき、親切な人が道を教えてくれました。",
+        "kana": "みちにまよったとき、しんせつなひとがみちをおしえてくれました。",
+        "th": "ตอนที่หลงทาง มีคนใจดีบอกทางให้",
+        "en": "When I got lost, a kind person showed me the way."
+      }
+    },
+    "audioUrl": "みちにまよう",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "get lost",
+    "japaneseEquivalent": "道に迷う",
+    "examples": [
+      {
+        "ja": "古い町で道に迷いました。",
+        "kana": "ふるいまちでみちにまよいました。",
+        "th": "ฉันหลงทางในเมืองเก่า",
+        "en": "I got lost in the old town.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "道に迷ったとき、親切な人が道を教えてくれました。",
+        "kana": "みちにまよったとき、しんせつなひとがみちをおしえてくれました。",
+        "th": "ตอนที่หลงทาง มีคนใจดีบอกทางให้",
+        "en": "When I got lost, a kind person showed me the way.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "道",
+      "迷"
+    ]
+  },
+  {
+    "id": "n4-nabi",
+    "jlptLevel": "N4",
+    "kanji": "ナビ",
+    "kana": "ナビ",
+    "romaji": "nabi",
+    "meaningTh": "ระบบนำทาง / จีพีเอส",
+    "meaningEn": "navigation / GPS / navi",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "tool",
+      "car",
+      "technology"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ナビ",
+        "kana": "なび",
+        "th": "ระบบนำทาง / จีพีเอส",
+        "en": "navigation / GPS"
+      },
+      "phrase": {
+        "ja": "ナビを使う",
+        "kana": "なびをつかう",
+        "th": "ใช้ระบบนำทาง",
+        "en": "use navigation"
+      },
+      "simpleSentence": {
+        "ja": "車のナビで道を確認しました。",
+        "kana": "くるまのなびでみちをかくにんしました。",
+        "th": "ฉันตรวจสอบเส้นทางด้วยระบบนำทางในรถ",
+        "en": "I checked the route with the car navigation."
+      },
+      "contextSentence": {
+        "ja": "ナビの通りに走ったら、目的地に早く着きました。",
+        "kana": "なびのとおりにはしったら、もくてきちにはやくつきました。",
+        "th": "ขับตามที่ระบบนำทางบอก ก็ถึงจุดหมายเร็วขึ้น",
+        "en": "If I drove as the navigation directed, I arrived at the destination faster."
+      }
+    },
+    "audioUrl": "ナビ",
+    "emoji": "📱",
+    "source": "generated",
+    "wordEn": "navigation / GPS / navi",
+    "japaneseEquivalent": "ナビ",
+    "examples": [
+      {
+        "ja": "車のナビで道を確認しました。",
+        "kana": "くるまのなびでみちをかくにんしました。",
+        "th": "ฉันตรวจสอบเส้นทางด้วยระบบนำทางในรถ",
+        "en": "I checked the route with the car navigation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ナビの通りに走ったら、目的地に早く着きました。",
+        "kana": "なびのとおりにはしったら、もくてきちにはやくつきました。",
+        "th": "ขับตามที่ระบบนำทางบอก ก็ถึงจุดหมายเร็วขึ้น",
+        "en": "If I drove as the navigation directed, I arrived at the destination faster.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-gaido",
+    "jlptLevel": "N4",
+    "kanji": "ガイド",
+    "kana": "ガイド",
+    "romaji": "gaido",
+    "meaningTh": "ไกด์ / คนนำทาง / หนังสือนำเที่ยว",
+    "meaningEn": "guide / guidebook / tour guide",
+    "partOfSpeech": "noun",
+    "category": "travel",
+    "tags": [
+      "travel",
+      "people",
+      "tourism",
+      "tool"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ガイド",
+        "kana": "がいど",
+        "th": "ไกด์ / คนนำทาง / หนังสือนำเที่ยว",
+        "en": "guide / guidebook"
+      },
+      "phrase": {
+        "ja": "ガイドに案内してもらう",
+        "kana": "がいどにあんないしてもらう",
+        "th": "ให้ไกด์นำทาง",
+        "en": "be guided by a guide"
+      },
+      "simpleSentence": {
+        "ja": "ガイドさんが歴史を説明してくれました。",
+        "kana": "がいどさんがれきしをせつめいしてくれました。",
+        "th": "ไกด์อธิบายเรื่องประวัติศาสตร์ให้",
+        "en": "The guide explained the history."
+      },
+      "contextSentence": {
+        "ja": "ガイドブックを読んでから、町を散歩しました。",
+        "kana": "がいどぶっくをよんでから、まちをさんぽしました。",
+        "th": "อ่านหนังสือไกด์ก่อน แล้วเดินเล่นในเมือง",
+        "en": "After reading the guidebook, I walked around the town."
+      }
+    },
+    "audioUrl": "ガイド",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "guide / guidebook / tour guide",
+    "japaneseEquivalent": "ガイド",
+    "examples": [
+      {
+        "ja": "ガイドさんが歴史を説明してくれました。",
+        "kana": "がいどさんがれきしをせつめいしてくれました。",
+        "th": "ไกด์อธิบายเรื่องประวัติศาสตร์ให้",
+        "en": "The guide explained the history.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ガイドブックを読んでから、町を散歩しました。",
+        "kana": "がいどぶっくをよんでから、まちをさんぽしました。",
+        "th": "อ่านหนังสือไกด์ก่อน แล้วเดินเล่นในเมือง",
+        "en": "After reading the guidebook, I walked around the town.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

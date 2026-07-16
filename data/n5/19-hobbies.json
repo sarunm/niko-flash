@@ -1,0 +1,684 @@
+[
+  {
+    "id": "n5-eiga",
+    "jlptLevel": "N5",
+    "kanji": "映画",
+    "kana": "えいが",
+    "romaji": "eiga",
+    "meaningTh": "ภาพยนตร์",
+    "meaningEn": "movie",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "entertainment"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "映画",
+        "kana": "えいが",
+        "th": "ภาพยนตร์",
+        "en": "movie"
+      },
+      "phrase": {
+        "ja": "映画を見る",
+        "kana": "えいがをみる",
+        "th": "ดูหนัง",
+        "en": "watch a movie"
+      },
+      "simpleSentence": {
+        "ja": "私は映画を見ます。",
+        "kana": "わたしはえいがをみます。",
+        "th": "ฉันดูหนัง",
+        "en": "I watch a movie."
+      },
+      "contextSentence": {
+        "ja": "友達と映画を見ました。",
+        "kana": "ともだちとえいがをみました。",
+        "th": "ฉันดูหนังกับเพื่อน",
+        "en": "I watched a movie with a friend."
+      }
+    },
+    "audioUrl": "えいが",
+    "emoji": "🎬",
+    "source": "generated",
+    "wordEn": "movie",
+    "japaneseEquivalent": "映画",
+    "examples": [
+      {
+        "ja": "私は映画を見ます。",
+        "kana": "わたしはえいがをみます。",
+        "th": "ฉันดูหนัง",
+        "en": "I watch a movie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と映画を見ました。",
+        "kana": "ともだちとえいがをみました。",
+        "th": "ฉันดูหนังกับเพื่อน",
+        "en": "I watched a movie with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "映",
+      "画"
+    ]
+  },
+  {
+    "id": "n5-manga",
+    "jlptLevel": "N5",
+    "kanji": "漫画",
+    "kana": "まんが",
+    "romaji": "manga",
+    "meaningTh": "มังงะ / การ์ตูน",
+    "meaningEn": "manga / comic",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "reading"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "漫画",
+        "kana": "まんが",
+        "th": "มังงะ / การ์ตูน",
+        "en": "manga / comic"
+      },
+      "phrase": {
+        "ja": "漫画を読む",
+        "kana": "まんがをよむ",
+        "th": "อ่านมังงะ",
+        "en": "read manga"
+      },
+      "simpleSentence": {
+        "ja": "私は漫画を読みます。",
+        "kana": "わたしはまんがをよみます。",
+        "th": "ฉันอ่านมังงะ",
+        "en": "I read manga."
+      },
+      "contextSentence": {
+        "ja": "家で漫画を読みました。",
+        "kana": "いえでまんがをよみました。",
+        "th": "ฉันอ่านมังงะที่บ้าน",
+        "en": "I read manga at home."
+      }
+    },
+    "audioUrl": "まんが",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "manga / comic",
+    "japaneseEquivalent": "漫画",
+    "examples": [
+      {
+        "ja": "私は漫画を読みます。",
+        "kana": "わたしはまんがをよみます。",
+        "th": "ฉันอ่านมังงะ",
+        "en": "I read manga.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家で漫画を読みました。",
+        "kana": "いえでまんがをよみました。",
+        "th": "ฉันอ่านมังงะที่บ้าน",
+        "en": "I read manga at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "漫",
+      "画"
+    ]
+  },
+  {
+    "id": "n5-ongaku",
+    "jlptLevel": "N5",
+    "kanji": "音楽",
+    "kana": "おんがく",
+    "romaji": "ongaku",
+    "meaningTh": "ดนตรี / เพลง",
+    "meaningEn": "music",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "music"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "音楽",
+        "kana": "おんがく",
+        "th": "ดนตรี / เพลง",
+        "en": "music"
+      },
+      "phrase": {
+        "ja": "音楽を聴く",
+        "kana": "おんがくをきく",
+        "th": "ฟังเพลง",
+        "en": "listen to music"
+      },
+      "simpleSentence": {
+        "ja": "私は音楽を聴きます。",
+        "kana": "わたしはおんがくをききます。",
+        "th": "ฉันฟังเพลง",
+        "en": "I listen to music."
+      },
+      "contextSentence": {
+        "ja": "毎晩、音楽を聴きます。",
+        "kana": "まいばん、おんがくをききます。",
+        "th": "ทุกค่ำคืนฉันฟังเพลง",
+        "en": "Every night, I listen to music."
+      }
+    },
+    "audioUrl": "おんがく",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "music",
+    "japaneseEquivalent": "音楽",
+    "examples": [
+      {
+        "ja": "私は音楽を聴きます。",
+        "kana": "わたしはおんがくをききます。",
+        "th": "ฉันฟังเพลง",
+        "en": "I listen to music.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、音楽を聴きます。",
+        "kana": "まいばん、おんがくをききます。",
+        "th": "ทุกค่ำคืนฉันฟังเพลง",
+        "en": "Every night, I listen to music.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "音",
+      "楽"
+    ]
+  },
+  {
+    "id": "n5-uta",
+    "jlptLevel": "N5",
+    "kanji": "歌",
+    "kana": "うた",
+    "romaji": "uta",
+    "meaningTh": "เพลง / ร้องเพลง",
+    "meaningEn": "song / singing",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "music"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歌",
+        "kana": "うた",
+        "th": "เพลง / ร้องเพลง",
+        "en": "song / singing"
+      },
+      "phrase": {
+        "ja": "歌を歌う",
+        "kana": "うたをうたう",
+        "th": "ร้องเพลง",
+        "en": "sing a song"
+      },
+      "simpleSentence": {
+        "ja": "私は歌を歌います。",
+        "kana": "わたしはうたをうたいます。",
+        "th": "ฉันร้องเพลง",
+        "en": "I sing a song."
+      },
+      "contextSentence": {
+        "ja": "カラオケで歌を歌いました。",
+        "kana": "カラオケでうたをうたいました。",
+        "th": "ฉันร้องเพลงที่คาราโอเกะ",
+        "en": "I sang a song at karaoke."
+      }
+    },
+    "audioUrl": "うた",
+    "emoji": "🎤",
+    "source": "generated",
+    "wordEn": "song / singing",
+    "japaneseEquivalent": "歌",
+    "examples": [
+      {
+        "ja": "私は歌を歌います。",
+        "kana": "わたしはうたをうたいます。",
+        "th": "ฉันร้องเพลง",
+        "en": "I sing a song.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "カラオケで歌を歌いました。",
+        "kana": "カラオケでうたをうたいました。",
+        "th": "ฉันร้องเพลงที่คาราโอเกะ",
+        "en": "I sang a song at karaoke.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歌"
+    ]
+  },
+  {
+    "id": "n5-odoru",
+    "jlptLevel": "N5",
+    "kanji": "踊る",
+    "kana": "おどる",
+    "romaji": "odoru",
+    "meaningTh": "เต้นรำ",
+    "meaningEn": "dance",
+    "partOfSpeech": "verb",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "踊る",
+        "kana": "おどる",
+        "th": "เต้นรำ",
+        "en": "dance"
+      },
+      "phrase": {
+        "ja": "ダンスを踊る",
+        "kana": "ダンスをおどる",
+        "th": "เต้นรำ",
+        "en": "dance"
+      },
+      "simpleSentence": {
+        "ja": "私はよく踊ります。",
+        "kana": "わたしはよくおどります。",
+        "th": "ฉันเต้นรำบ่อย",
+        "en": "I dance often."
+      },
+      "contextSentence": {
+        "ja": "パーティーで踊りました。",
+        "kana": "パーティーでおどりました。",
+        "th": "ฉันเต้นรำที่งานปาร์ตี้",
+        "en": "I danced at the party."
+      }
+    },
+    "audioUrl": "おどる",
+    "emoji": "💃",
+    "source": "generated",
+    "wordEn": "dance",
+    "japaneseEquivalent": "踊る",
+    "examples": [
+      {
+        "ja": "私はよく踊ります。",
+        "kana": "わたしはよくおどります。",
+        "th": "ฉันเต้นรำบ่อย",
+        "en": "I dance often.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "パーティーで踊りました。",
+        "kana": "パーティーでおどりました。",
+        "th": "ฉันเต้นรำที่งานปาร์ตี้",
+        "en": "I danced at the party.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "踊"
+    ]
+  },
+  {
+    "id": "n5-ryokou",
+    "jlptLevel": "N5",
+    "kanji": "旅行",
+    "kana": "りょこう",
+    "romaji": "ryokou",
+    "meaningTh": "การเดินทาง / ท่องเที่ยว",
+    "meaningEn": "travel / trip",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "travel"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "旅行",
+        "kana": "りょこう",
+        "th": "การเดินทาง / ท่องเที่ยว",
+        "en": "travel / trip"
+      },
+      "phrase": {
+        "ja": "旅行に行く",
+        "kana": "りょこうにいく",
+        "th": "ไปท่องเที่ยว",
+        "en": "go on a trip"
+      },
+      "simpleSentence": {
+        "ja": "私は旅行に行きます。",
+        "kana": "わたしはりょこうにいきます。",
+        "th": "ฉันไปท่องเที่ยว",
+        "en": "I go on a trip."
+      },
+      "contextSentence": {
+        "ja": "来月、日本へ旅行に行きます。",
+        "kana": "らいげつ、にほんへりょこうにいきます。",
+        "th": "เดือนหน้าฉันจะไปท่องเที่ยวญี่ปุ่น",
+        "en": "Next month, I will travel to Japan."
+      }
+    },
+    "audioUrl": "りょこう",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "travel / trip",
+    "japaneseEquivalent": "旅行",
+    "examples": [
+      {
+        "ja": "私は旅行に行きます。",
+        "kana": "わたしはりょこうにいきます。",
+        "th": "ฉันไปท่องเที่ยว",
+        "en": "I go on a trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、日本へ旅行に行きます。",
+        "kana": "らいげつ、にほんへりょこうにいきます。",
+        "th": "เดือนหน้าฉันจะไปท่องเที่ยวญี่ปุ่น",
+        "en": "Next month, I will travel to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "旅",
+      "行"
+    ]
+  },
+  {
+    "id": "n5-shashin",
+    "jlptLevel": "N5",
+    "kanji": "写真",
+    "kana": "しゃしん",
+    "romaji": "shashin",
+    "meaningTh": "รูปถ่าย / การถ่ายรูป",
+    "meaningEn": "photograph / photography",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "art"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "写真",
+        "kana": "しゃしん",
+        "th": "รูปถ่าย / การถ่ายรูป",
+        "en": "photograph / photography"
+      },
+      "phrase": {
+        "ja": "写真を撮る",
+        "kana": "しゃしんをとる",
+        "th": "ถ่ายรูป",
+        "en": "take a photo"
+      },
+      "simpleSentence": {
+        "ja": "私は写真を撮ります。",
+        "kana": "わたしはしゃしんをとります。",
+        "th": "ฉันถ่ายรูป",
+        "en": "I take photos."
+      },
+      "contextSentence": {
+        "ja": "友達と写真を撮りました。",
+        "kana": "ともだちとしゃしんをとりました。",
+        "th": "ฉันถ่ายรูปกับเพื่อน",
+        "en": "I took photos with a friend."
+      }
+    },
+    "audioUrl": "しゃしん",
+    "emoji": "📷",
+    "source": "generated",
+    "wordEn": "photograph / photography",
+    "japaneseEquivalent": "写真",
+    "examples": [
+      {
+        "ja": "私は写真を撮ります。",
+        "kana": "わたしはしゃしんをとります。",
+        "th": "ฉันถ่ายรูป",
+        "en": "I take photos.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と写真を撮りました。",
+        "kana": "ともだちとしゃしんをとりました。",
+        "th": "ฉันถ่ายรูปกับเพื่อน",
+        "en": "I took photos with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "写",
+      "真"
+    ]
+  },
+  {
+    "id": "n5-game",
+    "jlptLevel": "N5",
+    "kanji": "ゲーム",
+    "kana": "ゲーム",
+    "romaji": "geemu",
+    "meaningTh": "เกม",
+    "meaningEn": "game",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "entertainment"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ゲーム",
+        "kana": "ゲーム",
+        "th": "เกม",
+        "en": "game"
+      },
+      "phrase": {
+        "ja": "ゲームをする",
+        "kana": "ゲームをする",
+        "th": "เล่นเกม",
+        "en": "play a game"
+      },
+      "simpleSentence": {
+        "ja": "私はゲームをします。",
+        "kana": "わたしはゲームをします。",
+        "th": "ฉันเล่นเกม",
+        "en": "I play games."
+      },
+      "contextSentence": {
+        "ja": "友達とゲームをしました。",
+        "kana": "ともだちとゲームをしました。",
+        "th": "ฉันเล่นเกมกับเพื่อน",
+        "en": "I played games with a friend."
+      }
+    },
+    "audioUrl": "ゲーム",
+    "emoji": "🎮",
+    "source": "generated",
+    "wordEn": "game",
+    "japaneseEquivalent": "ゲーム",
+    "examples": [
+      {
+        "ja": "私はゲームをします。",
+        "kana": "わたしはゲームをします。",
+        "th": "ฉันเล่นเกม",
+        "en": "I play games.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達とゲームをしました。",
+        "kana": "ともだちとゲームをしました。",
+        "th": "ฉันเล่นเกมกับเพื่อน",
+        "en": "I played games with a friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-sports",
+    "jlptLevel": "N5",
+    "kanji": "スポーツ",
+    "kana": "スポーツ",
+    "romaji": "supootsu",
+    "meaningTh": "กีฬา",
+    "meaningEn": "sports",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "exercise"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "スポーツ",
+        "kana": "スポーツ",
+        "th": "กีฬา",
+        "en": "sports"
+      },
+      "phrase": {
+        "ja": "スポーツをする",
+        "kana": "スポーツをする",
+        "th": "เล่นกีฬา",
+        "en": "play sports"
+      },
+      "simpleSentence": {
+        "ja": "私はスポーツをします。",
+        "kana": "わたしはスポーツをします。",
+        "th": "ฉันเล่นกีฬา",
+        "en": "I play sports."
+      },
+      "contextSentence": {
+        "ja": "日曜日にスポーツをします。",
+        "kana": "にちようびにスポーツをします。",
+        "th": "วันอาทิตย์ฉันเล่นกีฬา",
+        "en": "On Sundays, I play sports."
+      }
+    },
+    "audioUrl": "スポーツ",
+    "emoji": "⚽",
+    "source": "generated",
+    "wordEn": "sports",
+    "japaneseEquivalent": "スポーツ",
+    "examples": [
+      {
+        "ja": "私はスポーツをします。",
+        "kana": "わたしはスポーツをします。",
+        "th": "ฉันเล่นกีฬา",
+        "en": "I play sports.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日にスポーツをします。",
+        "kana": "にちようびにスポーツをします。",
+        "th": "วันอาทิตย์ฉันเล่นกีฬา",
+        "en": "On Sundays, I play sports.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n5-dokusho",
+    "jlptLevel": "N5",
+    "kanji": "読書",
+    "kana": "どくしょ",
+    "romaji": "dokusho",
+    "meaningTh": "การอ่านหนังสือ",
+    "meaningEn": "reading (books)",
+    "partOfSpeech": "noun",
+    "category": "hobbies",
+    "tags": [
+      "hobby",
+      "leisure",
+      "reading"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "読書",
+        "kana": "どくしょ",
+        "th": "การอ่านหนังสือ",
+        "en": "reading (books)"
+      },
+      "phrase": {
+        "ja": "読書をする",
+        "kana": "どくしょをする",
+        "th": "อ่านหนังสือ",
+        "en": "read books"
+      },
+      "simpleSentence": {
+        "ja": "私は読書をします。",
+        "kana": "わたしはどくしょをします。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read books."
+      },
+      "contextSentence": {
+        "ja": "毎日、読書をします。",
+        "kana": "まいにち、どくしょをします。",
+        "th": "ทุกวันฉันอ่านหนังสือ",
+        "en": "Every day, I read books."
+      }
+    },
+    "audioUrl": "どくしょ",
+    "emoji": "🎣",
+    "source": "generated",
+    "wordEn": "reading (books)",
+    "japaneseEquivalent": "読書",
+    "examples": [
+      {
+        "ja": "私は読書をします。",
+        "kana": "わたしはどくしょをします。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read books.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、読書をします。",
+        "kana": "まいにち、どくしょをします。",
+        "th": "ทุกวันฉันอ่านหนังสือ",
+        "en": "Every day, I read books.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "読",
+      "書"
+    ]
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "id": "n4-tadashii",
+    "jlptLevel": "N4",
+    "kanji": "正しい",
+    "kana": "ただしい",
+    "romaji": "tadashii",
+    "meaningTh": "ถูกต้อง / แม่นยำ",
+    "meaningEn": "correct / accurate",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "i-adjective",
+      "description",
+      "level-n4",
+      "accuracy"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "正しい",
+        "kana": "ただしい",
+        "th": "ถูกต้อง / แม่นยำ",
+        "en": "correct / accurate"
+      },
+      "phrase": {
+        "ja": "正しい答え",
+        "kana": "ただしいこたえ",
+        "th": "คำตอบที่ถูกต้อง",
+        "en": "the correct answer"
+      },
+      "simpleSentence": {
+        "ja": "この答えは正しいです。",
+        "kana": "このこたえはただしいです。",
+        "th": "คำตอบนี้ถูกต้อง",
+        "en": "This answer is correct."
+      },
+      "contextSentence": {
+        "ja": "先生の説明がとても正しかったので、よく分かりました。",
+        "kana": "せんせいのせつめいがとてもただしかったので、よくわかりました。",
+        "th": "คำอธิบายของครูถูกต้องมาก ฉันจึงเข้าใจดี",
+        "en": "The teacher's explanation was very accurate, so I understood well."
+      }
+    },
+    "audioUrl": "ただしい",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "correct / accurate",
+    "japaneseEquivalent": "正しい",
+    "examples": [
+      {
+        "ja": "この答えは正しいです。",
+        "kana": "このこたえはただしいです。",
+        "th": "คำตอบนี้ถูกต้อง",
+        "en": "This answer is correct.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生の説明がとても正しかったので、よく分かりました。",
+        "kana": "せんせいのせつめいがとてもただしかったので、よくわかりました。",
+        "th": "คำอธิบายของครูถูกต้องมาก ฉันจึงเข้าใจดี",
+        "en": "The teacher's explanation was very accurate, so I understood well.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "正"
+    ]
+  },
+  {
+    "id": "n4-chigau",
+    "jlptLevel": "N4",
+    "kanji": "違う",
+    "kana": "ちがう",
+    "romaji": "chigau",
+    "meaningTh": "ต่าง / ผิด",
+    "meaningEn": "different / wrong",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "i-adjective",
+      "description",
+      "level-n4",
+      "difference",
+      "accuracy"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "違う",
+        "kana": "ちがう",
+        "th": "ต่าง / ผิด",
+        "en": "different / wrong"
+      },
+      "phrase": {
+        "ja": "違う意見",
+        "kana": "ちがういけん",
+        "th": "ความคิดเห็นที่ต่าง",
+        "en": "a different opinion"
+      },
+      "simpleSentence": {
+        "ja": "この答えは違います。",
+        "kana": "このこたえはちがいます。",
+        "th": "คำตอบนี้ผิด",
+        "en": "This answer is wrong."
+      },
+      "contextSentence": {
+        "ja": "私の意见は彼と少し违っています。",
+        "kana": "わたしのいけんはかれとすこしちがっています。",
+        "th": "ความคิดเห็นของฉันต่างจากเขานิดหน่อย",
+        "en": "My opinion is slightly different from his."
+      }
+    },
+    "audioUrl": "ちがう",
+    "emoji": "❌",
+    "source": "generated",
+    "wordEn": "different / wrong",
+    "japaneseEquivalent": "違う",
+    "examples": [
+      {
+        "ja": "この答えは違います。",
+        "kana": "このこたえはちがいます。",
+        "th": "คำตอบนี้ผิด",
+        "en": "This answer is wrong.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私の意见は彼と少し违っています。",
+        "kana": "わたしのいけんはかれとすこしちがっています。",
+        "th": "ความคิดเห็นของฉันต่างจากเขานิดหน่อย",
+        "en": "My opinion is slightly different from his.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "違"
+    ]
+  },
+  {
+    "id": "n4-onaji",
+    "jlptLevel": "N4",
+    "kanji": "同じ",
+    "kana": "おなじ",
+    "romaji": "onaji",
+    "meaningTh": "เดียวกัน",
+    "meaningEn": "same",
+    "partOfSpeech": "na-adjective",
+    "category": "description",
+    "tags": [
+      "na-adjective",
+      "description",
+      "level-n4",
+      "comparison"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "同じ",
+        "kana": "おなじ",
+        "th": "เดียวกัน",
+        "en": "same"
+      },
+      "phrase": {
+        "ja": "同じ学校",
+        "kana": "おなじがっこう",
+        "th": "โรงเรียนเดียวกัน",
+        "en": "the same school"
+      },
+      "simpleSentence": {
+        "ja": "私たちは同じ学校です。",
+        "kana": "わたしたちはおなじがっこうです。",
+        "th": "เราไปโรงเรียนเดียวกัน",
+        "en": "We go to the same school."
+      },
+      "contextSentence": {
+        "ja": "私の趣味は友達と同じです。",
+        "kana": "わたしのしゅみはともだちとおなじです。",
+        "th": "งานอดิเรกของฉันเดียวกับเพื่อน",
+        "en": "My hobby is the same as my friend's."
+      }
+    },
+    "audioUrl": "おなじ",
+    "emoji": "🟰",
+    "source": "generated",
+    "wordEn": "same",
+    "japaneseEquivalent": "同じ",
+    "examples": [
+      {
+        "ja": "私たちは同じ学校です。",
+        "kana": "わたしたちはおなじがっこうです。",
+        "th": "เราไปโรงเรียนเดียวกัน",
+        "en": "We go to the same school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私の趣味は友達と同じです。",
+        "kana": "わたしのしゅみはともだちとおなじです。",
+        "th": "งานอดิเรกของฉันเดียวกับเพื่อน",
+        "en": "My hobby is the same as my friend's.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "同"
+    ]
+  },
+  {
+    "id": "n4-fukou",
+    "jlptLevel": "N4",
+    "kanji": "不幸",
+    "kana": "ふこう",
+    "romaji": "fukou",
+    "meaningTh": "ไม่มีความสุข / โชคร้าย",
+    "meaningEn": "unhappy / unlucky / unfortunate",
+    "partOfSpeech": "na-adjective",
+    "category": "emotion",
+    "tags": [
+      "na-adjective",
+      "emotion",
+      "level-n4",
+      "state"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "不幸",
+        "kana": "ふこう",
+        "th": "ไม่มีความสุข / โชคร้าย",
+        "en": "unhappy / unlucky"
+      },
+      "phrase": {
+        "ja": "不幸な人",
+        "kana": "ふこうなひと",
+        "th": "คนโชคร้าย",
+        "en": "an unfortunate person"
+      },
+      "simpleSentence": {
+        "ja": "彼は不幸です。",
+        "kana": "かれはふこうです。",
+        "th": "เขาโชคร้าย",
+        "en": "He is unhappy."
+      },
+      "contextSentence": {
+        "ja": "不幸なことがあっても、諦めないでください。",
+        "kana": "ふこうなことがあっても、あきらめないでください。",
+        "th": "แม้จะเกิดเรื่องไม่ดี ก็อย่ายอมแพ้",
+        "en": "Even if something unfortunate happens, don't give up."
+      }
+    },
+    "audioUrl": "ふこう",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "unhappy / unlucky / unfortunate",
+    "japaneseEquivalent": "不幸",
+    "examples": [
+      {
+        "ja": "彼は不幸です。",
+        "kana": "かれはふこうです。",
+        "th": "เขาโชคร้าย",
+        "en": "He is unhappy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "不幸なことがあっても、諦めないでください。",
+        "kana": "ふこうなことがあっても、あきらめないでください。",
+        "th": "แม้จะเกิดเรื่องไม่ดี ก็อย่ายอมแพ้",
+        "en": "Even if something unfortunate happens, don't give up.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "不",
+      "幸"
+    ]
+  }
+]

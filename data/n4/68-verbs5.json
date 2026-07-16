@@ -1,0 +1,828 @@
+[
+  {
+    "id": "n4-atsumeru",
+    "jlptLevel": "N4",
+    "kanji": "集める",
+    "kana": "あつめる",
+    "romaji": "atsumeru",
+    "meaningTh": "เก็บ / รวบรวม",
+    "meaningEn": "collect / gather (something)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "everyday",
+      "collection"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "集める",
+        "kana": "あつめる",
+        "th": "เก็บ / รวบรวม",
+        "en": "collect / gather"
+      },
+      "phrase": {
+        "ja": "切手を集める",
+        "kana": "きってをあつめる",
+        "th": "เก็บแสตมป์",
+        "en": "collect stamps"
+      },
+      "simpleSentence": {
+        "ja": "私は切手を集めます。",
+        "kana": "わたしはきってをあつめます。",
+        "th": "ฉันเก็บแสตมป์",
+        "en": "I collect stamps."
+      },
+      "contextSentence": {
+        "ja": "妹はシールを集めるのが好きです。",
+        "kana": "いもうとはシールをあつめるのがすきです。",
+        "th": "น้องสาวชอบเก็บสติกเกอร์",
+        "en": "My younger sister likes collecting stickers."
+      }
+    },
+    "audioUrl": "あつめる",
+    "emoji": "🗂️",
+    "source": "generated",
+    "wordEn": "collect / gather (something)",
+    "japaneseEquivalent": "集める",
+    "examples": [
+      {
+        "ja": "私は切手を集めます。",
+        "kana": "わたしはきってをあつめます。",
+        "th": "ฉันเก็บแสตมป์",
+        "en": "I collect stamps.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "妹はシールを集めるのが好きです。",
+        "kana": "いもうとはシールをあつめるのがすきです。",
+        "th": "น้องสาวชอบเก็บสติกเกอร์",
+        "en": "My younger sister likes collecting stickers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "集"
+    ]
+  },
+  {
+    "id": "n4-yokogiru",
+    "jlptLevel": "N4",
+    "kanji": "横切る",
+    "kana": "よこぎる",
+    "romaji": "yokogiru",
+    "meaningTh": "ข้าม (ทาง / ถนน)",
+    "meaningEn": "cross (a road / street)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "transitive",
+      "everyday",
+      "safety"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "横切る",
+        "kana": "よこぎる",
+        "th": "ข้าม",
+        "en": "cross"
+      },
+      "phrase": {
+        "ja": "道を横切る",
+        "kana": "みちをよこぎる",
+        "th": "ข้ามถนน",
+        "en": "cross the road"
+      },
+      "simpleSentence": {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวข้ามถนน",
+        "en": "A cat crossed the road."
+      },
+      "contextSentence": {
+        "ja": "子供は信号を見て道を横切ります。",
+        "kana": "こどもはしんごうをみてみちをよこぎります。",
+        "th": "เด็กข้ามถนนดูไฟจราจร",
+        "en": "Children cross the road while watching the traffic lights."
+      }
+    },
+    "audioUrl": "よこぎる",
+    "emoji": "🚸",
+    "source": "generated",
+    "wordEn": "cross (a road / street)",
+    "japaneseEquivalent": "横切る",
+    "examples": [
+      {
+        "ja": "猫が道を横切りました。",
+        "kana": "ねこがみちをよこぎりました。",
+        "th": "แมวข้ามถนน",
+        "en": "A cat crossed the road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供は信号を見て道を横切ります。",
+        "kana": "こどもはしんごうをみてみちをよこぎります。",
+        "th": "เด็กข้ามถนนดูไฟจราจร",
+        "en": "Children cross the road while watching the traffic lights.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "横",
+      "切"
+    ]
+  },
+  {
+    "id": "n4-yameru",
+    "jlptLevel": "N4",
+    "kanji": "やめる",
+    "kana": "やめる",
+    "romaji": "yameru",
+    "meaningTh": "เลิก / หยุด",
+    "meaningEn": "quit / stop (doing something)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "lifestyle",
+      "change"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "やめる",
+        "kana": "やめる",
+        "th": "เลิก / หยุด",
+        "en": "quit / stop"
+      },
+      "phrase": {
+        "ja": "タバコをやめる",
+        "kana": "タバコをやめる",
+        "th": "เลิกบุหรี่",
+        "en": "quit smoking"
+      },
+      "simpleSentence": {
+        "ja": "父はタバコをやめました。",
+        "kana": "ちちはタバコをやめました。",
+        "th": "พ่อเลิกบุหรี่แล้ว",
+        "en": "My father quit smoking."
+      },
+      "contextSentence": {
+        "ja": "健康のために、お酒をやめました。",
+        "kana": "けんこうのために、おさけをやめました。",
+        "th": "เพื่อสุขภาพ ฉันเลิกดื่มสุระ",
+        "en": "For my health, I quit drinking."
+      }
+    },
+    "audioUrl": "やめる",
+    "emoji": "🚭",
+    "source": "generated",
+    "wordEn": "quit / stop (doing something)",
+    "japaneseEquivalent": "やめる",
+    "examples": [
+      {
+        "ja": "父はタバコをやめました。",
+        "kana": "ちちはタバコをやめました。",
+        "th": "พ่อเลิกบุหรี่แล้ว",
+        "en": "My father quit smoking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のために、お酒をやめました。",
+        "kana": "けんこうのために、おさけをやめました。",
+        "th": "เพื่อสุขภาพ ฉันเลิกดื่มสุระ",
+        "en": "For my health, I quit drinking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-naosu",
+    "jlptLevel": "N4",
+    "kanji": "直す",
+    "kana": "なおす",
+    "romaji": "naosu",
+    "meaningTh": "ซ่อม / แก้ไข",
+    "meaningEn": "repair / fix / correct",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "repair",
+      "correction"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "直す",
+        "kana": "なおす",
+        "th": "ซ่อม / แก้ไข",
+        "en": "repair / fix"
+      },
+      "phrase": {
+        "ja": "時計を直す",
+        "kana": "とけいをなおす",
+        "th": "ซ่อมนาฬิกา",
+        "en": "repair a watch"
+      },
+      "simpleSentence": {
+        "ja": "友達が時計を直しました。",
+        "kana": "ともだちがとけいをなおしました。",
+        "th": "เพื่อนซ่อมนาฬิกา",
+        "en": "My friend repaired the watch."
+      },
+      "contextSentence": {
+        "ja": "古いパソコンを直すのに、お金がかかりました。",
+        "kana": "ふるいパソコンをなおすのに、おかねがかかりました。",
+        "th": "ซ่อมคอมพิวเตอร์เก่าต้องใช้เงิน",
+        "en": "It cost money to repair the old computer."
+      }
+    },
+    "audioUrl": "なおす",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "repair / fix / correct",
+    "japaneseEquivalent": "直す",
+    "examples": [
+      {
+        "ja": "友達が時計を直しました。",
+        "kana": "ともだちがとけいをなおしました。",
+        "th": "เพื่อนซ่อมนาฬิกา",
+        "en": "My friend repaired the watch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古いパソコンを直すのに、お金がかかりました。",
+        "kana": "ふるいパソコンをなおすのに、おかねがかかりました。",
+        "th": "ซ่อมคอมพิวเตอร์เก่าต้องใช้เงิน",
+        "en": "It cost money to repair the old computer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "直"
+    ]
+  },
+  {
+    "id": "n4-naoru",
+    "jlptLevel": "N4",
+    "kanji": "治る",
+    "kana": "なおる",
+    "romaji": "naoru",
+    "meaningTh": "หาย (ป่วย) / ดีขึ้น",
+    "meaningEn": "recover / be cured (intransitive)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "health",
+      "intransitive",
+      "change",
+      "recovery"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "治る",
+        "kana": "なおる",
+        "th": "หาย (ป่วย)",
+        "en": "recover / be cured"
+      },
+      "phrase": {
+        "ja": "風邪が治る",
+        "kana": "かぜがなおる",
+        "th": "หายหวัด / หายเรื้อน",
+        "en": "recover from a cold"
+      },
+      "simpleSentence": {
+        "ja": "風邪がやっと治りました。",
+        "kana": "かぜがやっとなおりました。",
+        "th": "หายหวัดแล้วที่สุด",
+        "en": "My cold finally got better."
+      },
+      "contextSentence": {
+        "ja": "薬を飲んだので、早く治りました。",
+        "kana": "くすりをのんだので、はやくなおりました。",
+        "th": "กินยาเลยหายเร็วขึ้น",
+        "en": "I took medicine so I recovered quickly."
+      }
+    },
+    "audioUrl": "なおる",
+    "emoji": "💊",
+    "source": "generated",
+    "wordEn": "recover / be cured (intransitive)",
+    "japaneseEquivalent": "治る",
+    "examples": [
+      {
+        "ja": "風邪がやっと治りました。",
+        "kana": "かぜがやっとなおりました。",
+        "th": "หายหวัดแล้วที่สุด",
+        "en": "My cold finally got better.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "薬を飲んだので、早く治りました。",
+        "kana": "くすりをのんだので、はやくなおりました。",
+        "th": "กินยาเลยหายเร็วขึ้น",
+        "en": "I took medicine so I recovered quickly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "治"
+    ]
+  },
+  {
+    "id": "n4-atsumaru",
+    "jlptLevel": "N4",
+    "kanji": "集まる",
+    "kana": "あつまる",
+    "romaji": "atsumaru",
+    "meaningTh": "รวมตัวกัน / ประชุมกัน",
+    "meaningEn": "gather / assemble (intransitive)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "intransitive",
+      "gathering",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "集まる",
+        "kana": "あつまる",
+        "th": "รวมตัวกัน",
+        "en": "gather / assemble"
+      },
+      "phrase": {
+        "ja": "駅前に集まる",
+        "kana": "えきまえにあつまる",
+        "th": "รวมตัวกันหน้าสถานี",
+        "en": "gather in front of the station"
+      },
+      "simpleSentence": {
+        "ja": "みんなが駅前に集まっています。",
+        "kana": "みんながえきまえにあつまっています。",
+        "th": "ทุกคนรวมตัวกันหน้าสถานี",
+        "en": "Everyone is gathering in front of the station."
+      },
+      "contextSentence": {
+        "ja": "休みの日は、よく友達が家に集まります。",
+        "kana": "やすみのひは、よくともだちがいえにあつまります。",
+        "th": "วันหยุดมักมีเพื่อนมารวมตัวกันที่บ้าน",
+        "en": "On days off, friends often gather at my house."
+      }
+    },
+    "audioUrl": "あつまる",
+    "emoji": "👥",
+    "source": "generated",
+    "wordEn": "gather / assemble (intransitive)",
+    "japaneseEquivalent": "集まる",
+    "examples": [
+      {
+        "ja": "みんなが駅前に集まっています。",
+        "kana": "みんながえきまえにあつまっています。",
+        "th": "ทุกคนรวมตัวกันหน้าสถานี",
+        "en": "Everyone is gathering in front of the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "休みの日は、よく友達が家に集まります。",
+        "kana": "やすみのひは、よくともだちがいえにあつまります。",
+        "th": "วันหยุดมักมีเพื่อนมารวมตัวกันที่บ้าน",
+        "en": "On days off, friends often gather at my house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "集"
+    ]
+  },
+  {
+    "id": "n4-sanka",
+    "jlptLevel": "N4",
+    "kanji": "参加する",
+    "kana": "さんかする",
+    "romaji": "sanka suru",
+    "meaningTh": "เข้าร่วม",
+    "meaningEn": "participate / join (an event)",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "event",
+      "social",
+      "intransitive"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "参加する",
+        "kana": "さんかする",
+        "th": "เข้าร่วม",
+        "en": "participate"
+      },
+      "phrase": {
+        "ja": "パーティーに参加する",
+        "kana": "パーティーにさんかする",
+        "th": "เข้าร่วมงานปาร์ตี้",
+        "en": "participate in a party"
+      },
+      "simpleSentence": {
+        "ja": "来週、イベントに参加します。",
+        "kana": "らいしゅう、イベントにさんかします。",
+        "th": "สัปดาห์หน้าฉันจะเข้าร่วมงาน",
+        "en": "Next week, I will participate in the event."
+      },
+      "contextSentence": {
+        "ja": "日本人の友達と一緒にお祭りに参加しました。",
+        "kana": "にほんじんのともだちといっしょにおまつりにさんかしました。",
+        "th": "เข้าร่วมเทศกาลกับเพื่อนชาวญี่ปุ่น",
+        "en": "I participated in a festival with my Japanese friend."
+      }
+    },
+    "audioUrl": "さんかする",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "participate / join (an event)",
+    "japaneseEquivalent": "参加する",
+    "examples": [
+      {
+        "ja": "来週、イベントに参加します。",
+        "kana": "らいしゅう、イベントにさんかします。",
+        "th": "สัปดาห์หน้าฉันจะเข้าร่วมงาน",
+        "en": "Next week, I will participate in the event.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本人の友達と一緒にお祭りに参加しました。",
+        "kana": "にほんじんのともだちといっしょにおまつりにさんかしました。",
+        "th": "เข้าร่วมเทศกาลกับเพื่อนชาวญี่ปุ่น",
+        "en": "I participated in a festival with my Japanese friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "参",
+      "加"
+    ]
+  },
+  {
+    "id": "n4-kuraberu",
+    "jlptLevel": "N4",
+    "kanji": "比べる",
+    "kana": "くらべる",
+    "romaji": "kuraberu",
+    "meaningTh": "เปรียบเทียบ",
+    "meaningEn": "compare (A with B)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "thinking",
+      "decision"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "比べる",
+        "kana": "くらべる",
+        "th": "เปรียบเทียบ",
+        "en": "compare"
+      },
+      "phrase": {
+        "ja": "値段を比べる",
+        "kana": "ねだんをくらべる",
+        "th": "เปรียบเทียบราคา",
+        "en": "compare prices"
+      },
+      "simpleSentence": {
+        "ja": "店の値段を比べました。",
+        "kana": "みせのねだんをくらべました。",
+        "th": "ฉันเปรียบเทียบราคาที่ร้านต่างๆ",
+        "en": "I compared prices at different stores."
+      },
+      "contextSentence": {
+        "ja": "ネットで値段を比べてから買いました。",
+        "kana": "ネットでねだんをくらべてからかいました。",
+        "th": "ฉันเปรียบเทียบราคาออนไลน์แล้วจึงซื้อ",
+        "en": "I compared prices online before buying it."
+      }
+    },
+    "audioUrl": "くらべる",
+    "emoji": "⚖️",
+    "source": "generated",
+    "wordEn": "compare (A with B)",
+    "japaneseEquivalent": "比べる",
+    "examples": [
+      {
+        "ja": "店の値段を比べました。",
+        "kana": "みせのねだんをくらべました。",
+        "th": "ฉันเปรียบเทียบราคาที่ร้านต่างๆ",
+        "en": "I compared prices at different stores.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ネットで値段を比べてから買いました。",
+        "kana": "ネットでねだんをくらべてからかいました。",
+        "th": "ฉันเปรียบเทียบราคาออนไลน์แล้วจึงซื้อ",
+        "en": "I compared prices online before buying it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "比"
+    ]
+  },
+  {
+    "id": "n4-haru",
+    "jlptLevel": "N4",
+    "kanji": "貼る",
+    "kana": "はる",
+    "romaji": "haru",
+    "meaningTh": "ติด / แปะ",
+    "meaningEn": "paste / stick / put up",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "craft",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "貼る",
+        "kana": "はる",
+        "th": "ติด / แปะ",
+        "en": "paste / stick"
+      },
+      "phrase": {
+        "ja": "切手を貼る",
+        "kana": "きってをはる",
+        "th": "ติดแสตมป์",
+        "en": "put a stamp on"
+      },
+      "simpleSentence": {
+        "ja": "封筒に切手を貼りました。",
+        "kana": "ふうとうにきってをはりました。",
+        "th": "ติดแสตมป์ที่ซองจดหมาย",
+        "en": "I put a stamp on the envelope."
+      },
+      "contextSentence": {
+        "ja": "壁に好きな歌手のポスターを貼りました。",
+        "kana": "かべにすきなかしゅのポスターをはりました。",
+        "th": "ติดโปสเตอร์รักกับศิลปินที่ชอบที่ผนัง",
+        "en": "I put up a poster of my favorite singer on the wall."
+      }
+    },
+    "audioUrl": "はる",
+    "emoji": "📌",
+    "source": "generated",
+    "wordEn": "paste / stick / put up",
+    "japaneseEquivalent": "貼る",
+    "examples": [
+      {
+        "ja": "封筒に切手を貼りました。",
+        "kana": "ふうとうにきってをはりました。",
+        "th": "ติดแสตมป์ที่ซองจดหมาย",
+        "en": "I put a stamp on the envelope.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "壁に好きな歌手のポスターを貼りました。",
+        "kana": "かべにすきなかしゅのポスターをはりました。",
+        "th": "ติดโปสเตอร์รักกับศิลปินที่ชอบที่ผนัง",
+        "en": "I put up a poster of my favorite singer on the wall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "貼"
+    ]
+  },
+  {
+    "id": "n4-katsu",
+    "jlptLevel": "N4",
+    "kanji": "勝つ",
+    "kana": "かつ",
+    "romaji": "katsu",
+    "meaningTh": "ชนะ",
+    "meaningEn": "win / beat (a game)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "intransitive",
+      "competition",
+      "sports"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "勝つ",
+        "kana": "かつ",
+        "th": "ชนะ",
+        "en": "win"
+      },
+      "phrase": {
+        "ja": "試合に勝つ",
+        "kana": "しあいにかつ",
+        "th": "ชนะการแข่งขัน",
+        "en": "win a match"
+      },
+      "simpleSentence": {
+        "ja": "私のチームが試合に勝ちました。",
+        "kana": "わたしのチームがしあいにかった。",
+        "th": "ทีมของฉันชนะการแข่งขัน",
+        "en": "My team won the match."
+      },
+      "contextSentence": {
+        "ja": "毎日練習して、大会で勝ちました。",
+        "kana": "まいにちれんしゅうして、たいかいであった。",
+        "th": "ฝึกทุกวันแล้วจนชนะในการแข่งขัน",
+        "en": "I practiced every day and won the tournament."
+      }
+    },
+    "audioUrl": "かつ",
+    "emoji": "🏆",
+    "source": "generated",
+    "wordEn": "win / beat (a game)",
+    "japaneseEquivalent": "勝つ",
+    "examples": [
+      {
+        "ja": "私のチームが試合に勝ちました。",
+        "kana": "わたしのチームがしあいにかった。",
+        "th": "ทีมของฉันชนะการแข่งขัน",
+        "en": "My team won the match.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日練習して、大会で勝ちました。",
+        "kana": "まいにちれんしゅうして、たいかいであった。",
+        "th": "ฝึกทุกวันแล้วจนชนะในการแข่งขัน",
+        "en": "I practiced every day and won the tournament.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "勝"
+    ]
+  },
+  {
+    "id": "n4-makeru",
+    "jlptLevel": "N4",
+    "kanji": "負ける",
+    "kana": "まける",
+    "romaji": "makeru",
+    "meaningTh": "แพ้",
+    "meaningEn": "lose (a game)",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "intransitive",
+      "competition",
+      "sports"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "負ける",
+        "kana": "まける",
+        "th": "แพ้",
+        "en": "lose"
+      },
+      "phrase": {
+        "ja": "試合に負ける",
+        "kana": "しあいにまける",
+        "th": "แพ้การแข่งขัน",
+        "en": "lose a match"
+      },
+      "simpleSentence": {
+        "ja": "私のチームが試合に負けました。",
+        "kana": "わたしのチームがしあいにまけました。",
+        "th": "ทีมของฉันแพ้การแข่งขัน",
+        "en": "My team lost the match."
+      },
+      "contextSentence": {
+        "ja": "相手が強かったので、負けてしまいました。",
+        "kana": "あいてがつよかったので、まけてしまいました。",
+        "th": "คู่แข่งแข็งแกร่งจึงแพ้",
+        "en": "The opponent was strong, so we lost."
+      }
+    },
+    "audioUrl": "まける",
+    "emoji": "😞",
+    "source": "generated",
+    "wordEn": "lose (a game)",
+    "japaneseEquivalent": "負ける",
+    "examples": [
+      {
+        "ja": "私のチームが試合に負けました。",
+        "kana": "わたしのチームがしあいにまけました。",
+        "th": "ทีมของฉันแพ้การแข่งขัน",
+        "en": "My team lost the match.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "相手が強かったので、負けてしまいました。",
+        "kana": "あいてがつよかったので、まけてしまいました。",
+        "th": "คู่แข่งแข็งแกร่งจึงแพ้",
+        "en": "The opponent was strong, so we lost.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "負"
+    ]
+  },
+  {
+    "id": "n4-shimau",
+    "jlptLevel": "N4",
+    "kanji": "しまう",
+    "kana": "しまう",
+    "romaji": "shimau",
+    "meaningTh": "เก็บ (ของ) / จัดเก็บ",
+    "meaningEn": "put away / store (something)",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "transitive",
+      "home",
+      "organization"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "しまう",
+        "kana": "しまう",
+        "th": "เก็บ (ของ)",
+        "en": "put away"
+      },
+      "phrase": {
+        "ja": "本をしまう",
+        "kana": "ほんをしまう",
+        "th": "เก็บหนังสือ",
+        "en": "put away books"
+      },
+      "simpleSentence": {
+        "ja": "子供がおもちゃをしまいました。",
+        "kana": "こどもがおもちゃをしまいました。",
+        "th": "เด็กเก็บของเล่นแล้ว",
+        "en": "The child put away the toys."
+      },
+      "contextSentence": {
+        "ja": "夜、部屋を片付けてから本をしまいます。",
+        "kana": "よる、へやをかたづけてからほんをしまいます。",
+        "th": "ตอนกลางคืนเก็บห้องเรียบร้อยแล้วก็เก็บหนังสือ",
+        "en": "At night, I tidy up my room and then put away my books."
+      }
+    },
+    "audioUrl": "しまう",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "put away / store (something)",
+    "japaneseEquivalent": "しまう",
+    "examples": [
+      {
+        "ja": "子供がおもちゃをしまいました。",
+        "kana": "こどもがおもちゃをしまいました。",
+        "th": "เด็กเก็บของเล่นแล้ว",
+        "en": "The child put away the toys.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、部屋を片付けてから本をしまいます。",
+        "kana": "よる、へやをかたづけてからほんをしまいます。",
+        "th": "ตอนกลางคืนเก็บห้องเรียบร้อยแล้วก็เก็บหนังสือ",
+        "en": "At night, I tidy up my room and then put away my books.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

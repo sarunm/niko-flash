@@ -1,0 +1,807 @@
+[
+  {
+    "id": "n4-ryoushin",
+    "jlptLevel": "N4",
+    "kanji": "両親",
+    "kana": "りょうしん",
+    "romaji": "ryoushin",
+    "meaningTh": "พ่อแม่",
+    "meaningEn": "parents",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "両親",
+        "kana": "りょうしん",
+        "th": "พ่อแม่",
+        "en": "parents"
+      },
+      "phrase": {
+        "ja": "両親に会う",
+        "kana": "りょうしんにあう",
+        "th": "พบพ่อแม่",
+        "en": "meet parents"
+      },
+      "simpleSentence": {
+        "ja": "両親は田舎に住んでいます。",
+        "kana": "りょうしんはいなかにすんでいます。",
+        "th": "พ่อแม่อาศัยอยู่ในชนบท",
+        "en": "My parents live in the countryside."
+      },
+      "contextSentence": {
+        "ja": "来月、国に帰って両親に会うつもりです。",
+        "kana": "らいげつ、くににかえってりょうしんにあうつもりです。",
+        "th": "เดือนหน้าฉันจะกลับประเทศเพื่อไปพบพ่อแม่",
+        "en": "Next month, I plan to return to my country to meet my parents."
+      }
+    },
+    "audioUrl": "りょうしん",
+    "emoji": "👨‍👩‍👧‍👦",
+    "source": "generated",
+    "wordEn": "parents",
+    "japaneseEquivalent": "両親",
+    "examples": [
+      {
+        "ja": "両親は田舎に住んでいます。",
+        "kana": "りょうしんはいなかにすんでいます。",
+        "th": "พ่อแม่อาศัยอยู่ในชนบท",
+        "en": "My parents live in the countryside.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、国に帰って両親に会うつもりです。",
+        "kana": "らいげつ、くににかえってりょうしんにあうつもりです。",
+        "th": "เดือนหน้าฉันจะกลับประเทศเพื่อไปพบพ่อแม่",
+        "en": "Next month, I plan to return to my country to meet my parents.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "両",
+      "親"
+    ]
+  },
+  {
+    "id": "n4-chichioya",
+    "jlptLevel": "N4",
+    "kanji": "父親",
+    "kana": "ちちおや",
+    "romaji": "chichioya",
+    "meaningTh": "พ่อ",
+    "meaningEn": "father",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "父親",
+        "kana": "ちちおや",
+        "th": "พ่อ",
+        "en": "father"
+      },
+      "phrase": {
+        "ja": "父親の仕事",
+        "kana": "ちちおやのしごと",
+        "th": "งานของพ่อ",
+        "en": "father's job"
+      },
+      "simpleSentence": {
+        "ja": "父親は会社員です。",
+        "kana": "ちちおやはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee."
+      },
+      "contextSentence": {
+        "ja": "父親は毎晩、新聞を読んでから寝ます。",
+        "kana": "ちちおやはまいばん、しんぶんをよんでからねます。",
+        "th": "พ่ออ่านหนังสือพิมพ์ทุกคืนก่อนนอน",
+        "en": "My father reads the newspaper every night before going to bed."
+      }
+    },
+    "audioUrl": "ちちおや",
+    "emoji": "👨",
+    "source": "generated",
+    "wordEn": "father",
+    "japaneseEquivalent": "父親",
+    "examples": [
+      {
+        "ja": "父親は会社員です。",
+        "kana": "ちちおやはかいしゃいんです。",
+        "th": "พ่อเป็นพนักงานบริษัท",
+        "en": "My father is a company employee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "父親は毎晩、新聞を読んでから寝ます。",
+        "kana": "ちちおやはまいばん、しんぶんをよんでからねます。",
+        "th": "พ่ออ่านหนังสือพิมพ์ทุกคืนก่อนนอน",
+        "en": "My father reads the newspaper every night before going to bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "父",
+      "親"
+    ]
+  },
+  {
+    "id": "n4-hahaoya",
+    "jlptLevel": "N4",
+    "kanji": "母親",
+    "kana": "ははおや",
+    "romaji": "hahaoya",
+    "meaningTh": "แม่",
+    "meaningEn": "mother",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "母親",
+        "kana": "ははおや",
+        "th": "แม่",
+        "en": "mother"
+      },
+      "phrase": {
+        "ja": "母親の料理",
+        "kana": "ははおやのりょうり",
+        "th": "อาหารที่แม่ทำ",
+        "en": "mother's cooking"
+      },
+      "simpleSentence": {
+        "ja": "母親は優しい人です。",
+        "kana": "ははおやはやさしいひとです。",
+        "th": "แม่เป็นคนใจดี",
+        "en": "My mother is a kind person."
+      },
+      "contextSentence": {
+        "ja": "母親は毎朝、家族のために弁当を作ってくれます。",
+        "kana": "ははおやはまいあさ、かぞくのためにべんとうをつくってくれます。",
+        "th": "แม่ทำข้าวกล่องให้ครอบครัวทุกเช้า",
+        "en": "My mother makes lunch for the family every morning."
+      }
+    },
+    "audioUrl": "ははおや",
+    "emoji": "👩",
+    "source": "generated",
+    "wordEn": "mother",
+    "japaneseEquivalent": "母親",
+    "examples": [
+      {
+        "ja": "母親は優しい人です。",
+        "kana": "ははおやはやさしいひとです。",
+        "th": "แม่เป็นคนใจดี",
+        "en": "My mother is a kind person.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母親は毎朝、家族のために弁当を作ってくれます。",
+        "kana": "ははおやはまいあさ、かぞくのためにべんとうをつくってくれます。",
+        "th": "แม่ทำข้าวกล่องให้ครอบครัวทุกเช้า",
+        "en": "My mother makes lunch for the family every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "母",
+      "親"
+    ]
+  },
+  {
+    "id": "n4-mago",
+    "jlptLevel": "N4",
+    "kanji": "孫",
+    "kana": "まご",
+    "romaji": "mago",
+    "meaningTh": "หลาน",
+    "meaningEn": "grandchild",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "孫",
+        "kana": "まご",
+        "th": "หลาน",
+        "en": "grandchild"
+      },
+      "phrase": {
+        "ja": "孫が生まれる",
+        "kana": "まごがうまれる",
+        "th": "หลานเกิด",
+        "en": "a grandchild is born"
+      },
+      "simpleSentence": {
+        "ja": "祖父は孫が大好きです。",
+        "kana": "そふはまごがだいすきです。",
+        "th": "คุณตาชอบหลานมาก",
+        "en": "My grandfather loves his grandchildren."
+      },
+      "contextSentence": {
+        "ja": "お正月に孫が集まって、とてもにぎやかでした。",
+        "kana": "おしょうがつにまごがあつまって、とてもにぎやかでした。",
+        "th": "ตอนปีใหม่หลานๆ มารวมตัวกัน สนุกสนานมาก",
+        "en": "During New Year, the grandchildren gathered and it was very lively."
+      }
+    },
+    "audioUrl": "まご",
+    "emoji": "👶",
+    "source": "generated",
+    "wordEn": "grandchild",
+    "japaneseEquivalent": "孫",
+    "examples": [
+      {
+        "ja": "祖父は孫が大好きです。",
+        "kana": "そふはまごがだいすきです。",
+        "th": "คุณตาชอบหลานมาก",
+        "en": "My grandfather loves his grandchildren.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "お正月に孫が集まって、とてもにぎやかでした。",
+        "kana": "おしょうがつにまごがあつまって、とてもにぎやかでした。",
+        "th": "ตอนปีใหม่หลานๆ มารวมตัวกัน สนุกสนานมาก",
+        "en": "During New Year, the grandchildren gathered and it was very lively.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "孫"
+    ]
+  },
+  {
+    "id": "n4-oji",
+    "jlptLevel": "N4",
+    "kanji": "おじ",
+    "kana": "おじ",
+    "romaji": "oji",
+    "meaningTh": "ลุง",
+    "meaningEn": "uncle",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "おじ",
+        "kana": "おじ",
+        "th": "ลุง",
+        "en": "uncle"
+      },
+      "phrase": {
+        "ja": "おじに会う",
+        "kana": "おじにあう",
+        "th": "พบลุง",
+        "en": "meet uncle"
+      },
+      "simpleSentence": {
+        "ja": "おじは来月日本から来ます。",
+        "kana": "おじはらいげつにほんからきます。",
+        "th": "ลุงจะมาจากญี่ปุ่นเดือนหน้า",
+        "en": "My uncle will come from Japan next month."
+      },
+      "contextSentence": {
+        "ja": "おじが空港まで迎えに来てくれたので、とても助かりました。",
+        "kana": "おじがくうこうまでむかえにきてくれたので、とてもたすかりました。",
+        "th": "ลุงมารับที่สนามบินให้ ช่วยได้มากเลย",
+        "en": "My uncle came to pick me up at the airport, which was very helpful."
+      }
+    },
+    "audioUrl": "おじ",
+    "emoji": "🧑",
+    "source": "generated",
+    "wordEn": "uncle",
+    "japaneseEquivalent": "おじ",
+    "examples": [
+      {
+        "ja": "おじは来月日本から来ます。",
+        "kana": "おじはらいげつにほんからきます。",
+        "th": "ลุงจะมาจากญี่ปุ่นเดือนหน้า",
+        "en": "My uncle will come from Japan next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おじが空港まで迎えに来てくれたので、とても助かりました。",
+        "kana": "おじがくうこうまでむかえにきてくれたので、とてもたすかりました。",
+        "th": "ลุงมารับที่สนามบินให้ ช่วยได้มากเลย",
+        "en": "My uncle came to pick me up at the airport, which was very helpful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-oba",
+    "jlptLevel": "N4",
+    "kanji": "おば",
+    "kana": "おば",
+    "romaji": "oba",
+    "meaningTh": "ป้า",
+    "meaningEn": "aunt",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "おば",
+        "kana": "おば",
+        "th": "ป้า",
+        "en": "aunt"
+      },
+      "phrase": {
+        "ja": "おばの家にあそびに行く",
+        "kana": "おばのいえにあそびにいく",
+        "th": "ไปเล่นบ้านป้า",
+        "en": "go to visit aunt's house"
+      },
+      "simpleSentence": {
+        "ja": "おばは銀行で働いています。",
+        "kana": "おばはぎんこうではたらいています。",
+        "th": "ป้าทำงานที่ธนาคาร",
+        "en": "My aunt works at a bank."
+      },
+      "contextSentence": {
+        "ja": "おばが作るお菓子はとてもおいしいです。",
+        "kana": "おばがつくるおかしはとてもおいしいです。",
+        "th": "ขนมที่ป้าทำอร่อยมาก",
+        "en": "The sweets my aunt makes are very delicious."
+      }
+    },
+    "audioUrl": "おば",
+    "emoji": "👩",
+    "source": "generated",
+    "wordEn": "aunt",
+    "japaneseEquivalent": "おば",
+    "examples": [
+      {
+        "ja": "おばは銀行で働いています。",
+        "kana": "おばはぎんこうではたらいています。",
+        "th": "ป้าทำงานที่ธนาคาร",
+        "en": "My aunt works at a bank.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "おばが作るお菓子はとてもおいしいです。",
+        "kana": "おばがつくるおかしはとてもおいしいです。",
+        "th": "ขนมที่ป้าทำอร่อยมาก",
+        "en": "The sweets my aunt makes are very delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-itoko",
+    "jlptLevel": "N4",
+    "kanji": "いとこ",
+    "kana": "いとこ",
+    "romaji": "itoko",
+    "meaningTh": "ลูกพี่ลูกน้อง",
+    "meaningEn": "cousin",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "いとこ",
+        "kana": "いとこ",
+        "th": "ลูกพี่ลูกน้อง",
+        "en": "cousin"
+      },
+      "phrase": {
+        "ja": "いとこと遊ぶ",
+        "kana": "いとことあそぶ",
+        "th": "เล่นกับลูกพี่ลูกน้อง",
+        "en": "play with cousin"
+      },
+      "simpleSentence": {
+        "ja": "いとこは東京に住んでいます。",
+        "kana": "いとことはうきょうにすんでいます。",
+        "th": "ลูกพี่ลูกน้องอาศัยอยู่โตเกียว",
+        "en": "My cousin lives in Tokyo."
+      },
+      "contextSentence": {
+        "ja": "去年の夏休みにいとこに会いました。",
+        "kana": "きょねんのなつやすみにいとこにあいました。",
+        "th": "ฤดูร้อนปีที่แล้วฉันไปพบลูกพี่ลูกน้อง",
+        "en": "Last summer vacation, I met my cousin."
+      }
+    },
+    "audioUrl": "いとこ",
+    "emoji": "🧒",
+    "source": "generated",
+    "wordEn": "cousin",
+    "japaneseEquivalent": "いとこ",
+    "examples": [
+      {
+        "ja": "いとこは東京に住んでいます。",
+        "kana": "いとことはうきょうにすんでいます。",
+        "th": "ลูกพี่ลูกน้องอาศัยอยู่โตเกียว",
+        "en": "My cousin lives in Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "去年の夏休みにいとこに会いました。",
+        "kana": "きょねんのなつやすみにいとこにあいました。",
+        "th": "ฤดูร้อนปีที่แล้วฉันไปพบลูกพี่ลูกน้อง",
+        "en": "Last summer vacation, I met my cousin.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-sofu",
+    "jlptLevel": "N4",
+    "kanji": "祖父",
+    "kana": "そふ",
+    "romaji": "sofu",
+    "meaningTh": "ปู่",
+    "meaningEn": "grandfather",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "祖父",
+        "kana": "そふ",
+        "th": "ปู่",
+        "en": "grandfather"
+      },
+      "phrase": {
+        "ja": "祖父に聞く",
+        "kana": "そふにきく",
+        "th": "ถามคุณปู่",
+        "en": "ask grandfather"
+      },
+      "simpleSentence": {
+        "ja": "祖父は80歳ですが、まだ元気です。",
+        "kana": "そふははちじゅうさいですが、まだげんきです。",
+        "th": "คุณปู่อายุ 80 ปีแต่ยังแข็งแรง",
+        "en": "My grandfather is 80 years old but still healthy."
+      },
+      "contextSentence": {
+        "ja": "祖父は毎朝公園を散歩してから、ニュースを見ます。",
+        "kana": "そふはまいあさこうえんをさんぽしてから、にゅーすをみます。",
+        "th": "คุณปู่เดินเล่นที่สวนสาธารณะทุกเช้าแล้วดูข่าว",
+        "en": "My grandfather walks in the park every morning and then watches the news."
+      }
+    },
+    "audioUrl": "そふ",
+    "emoji": "👴",
+    "source": "generated",
+    "wordEn": "grandfather",
+    "japaneseEquivalent": "祖父",
+    "examples": [
+      {
+        "ja": "祖父は80歳ですが、まだ元気です。",
+        "kana": "そふははちじゅうさいですが、まだげんきです。",
+        "th": "คุณปู่อายุ 80 ปีแต่ยังแข็งแรง",
+        "en": "My grandfather is 80 years old but still healthy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "祖父は毎朝公園を散歩してから、ニュースを見ます。",
+        "kana": "そふはまいあさこうえんをさんぽしてから、にゅーすをみます。",
+        "th": "คุณปู่เดินเล่นที่สวนสาธารณะทุกเช้าแล้วดูข่าว",
+        "en": "My grandfather walks in the park every morning and then watches the news.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "祖",
+      "父"
+    ]
+  },
+  {
+    "id": "n4-sobo",
+    "jlptLevel": "N4",
+    "kanji": "祖母",
+    "kana": "そぼ",
+    "romaji": "sobo",
+    "meaningTh": "ย่า",
+    "meaningEn": "grandmother",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "祖母",
+        "kana": "そぼ",
+        "th": "ย่า",
+        "en": "grandmother"
+      },
+      "phrase": {
+        "ja": "祖母の家",
+        "kana": "そぼのいえ",
+        "th": "บ้านคุณย่า",
+        "en": "grandmother's house"
+      },
+      "simpleSentence": {
+        "ja": "祖母は75歳です。",
+        "kana": "そぼはななじゅうごさいです。",
+        "th": "คุณย่าอายุ 75 ปี",
+        "en": "My grandmother is 75 years old."
+      },
+      "contextSentence": {
+        "ja": "祖母は昔ながらの料理を作るのが上手です。",
+        "kana": "そぼはむかしながりのりょうりをつくるのがじょうずです。",
+        "th": "คุณย่าทำอาหารแบบดั้งเดิมเก่ง",
+        "en": "My grandmother is good at making traditional food."
+      }
+    },
+    "audioUrl": "そぼ",
+    "emoji": "👵",
+    "source": "generated",
+    "wordEn": "grandmother",
+    "japaneseEquivalent": "祖母",
+    "examples": [
+      {
+        "ja": "祖母は75歳です。",
+        "kana": "そぼはななじゅうごさいです。",
+        "th": "คุณย่าอายุ 75 ปี",
+        "en": "My grandmother is 75 years old.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "祖母は昔ながらの料理を作るのが上手です。",
+        "kana": "そぼはむかしながりのりょうりをつくるのがじょうずです。",
+        "th": "คุณย่าทำอาหารแบบดั้งเดิมเก่ง",
+        "en": "My grandmother is good at making traditional food.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "祖",
+      "母"
+    ]
+  },
+  {
+    "id": "n4-kodomo",
+    "jlptLevel": "N4",
+    "kanji": "子供",
+    "kana": "こども",
+    "romaji": "kodomo",
+    "meaningTh": "เด็ก",
+    "meaningEn": "child",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "子供",
+        "kana": "こども",
+        "th": "เด็ก",
+        "en": "child"
+      },
+      "phrase": {
+        "ja": "子供が遊ぶ",
+        "kana": "こどもがあそぶ",
+        "th": "เด็กเล่น",
+        "en": "child plays"
+      },
+      "simpleSentence": {
+        "ja": "公園で子供が遊んでいます。",
+        "kana": "こうえんでこどもがあそんでいます。",
+        "th": "เด็กกำลังเล่นอยู่ที่สวนสาธารณะ",
+        "en": "Children are playing in the park."
+      },
+      "contextSentence": {
+        "ja": "子供の頃、私は毎日川で泳いでいました。",
+        "kana": "こどものころ、わたしはまいにちかわでおよいでいました。",
+        "th": "ตอนเด็กๆ ฉันว่ายน้ำในแม่น้ำทุกวัน",
+        "en": "When I was a child, I swam in the river every day."
+      }
+    },
+    "audioUrl": "こども",
+    "emoji": "🧒",
+    "source": "generated",
+    "wordEn": "child",
+    "japaneseEquivalent": "子供",
+    "examples": [
+      {
+        "ja": "公園で子供が遊んでいます。",
+        "kana": "こうえんでこどもがあそんでいます。",
+        "th": "เด็กกำลังเล่นอยู่ที่สวนสาธารณะ",
+        "en": "Children are playing in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の頃、私は毎日川で泳いでいました。",
+        "kana": "こどものころ、わたしはまいにちかわでおよいでいました。",
+        "th": "ตอนเด็กๆ ฉันว่ายน้ำในแม่น้ำทุกวัน",
+        "en": "When I was a child, I swam in the river every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "子",
+      "供"
+    ]
+  },
+  {
+    "id": "n4-musuko",
+    "jlptLevel": "N4",
+    "kanji": "息子",
+    "kana": "むすこ",
+    "romaji": "musuko",
+    "meaningTh": "ลูกชาย",
+    "meaningEn": "son",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "息子",
+        "kana": "むすこ",
+        "th": "ลูกชาย",
+        "en": "son"
+      },
+      "phrase": {
+        "ja": "息子を育てる",
+        "kana": "むすこをそだてる",
+        "th": "เลี้ยงลูกชาย",
+        "en": "raise a son"
+      },
+      "simpleSentence": {
+        "ja": "息子は来年小学校に入ります。",
+        "kana": "むすとはらいねんしょうがっこうにはいります。",
+        "th": "ลูกชายจะเข้าโรงเรียนประถมปีหน้า",
+        "en": "My son will enter elementary school next year."
+      },
+      "contextSentence": {
+        "ja": "息子は将来、医者になりたいと言っています。",
+        "kana": "むすとはしょうらい、いしゃになりたいといっています。",
+        "th": "ลูกชายบอกว่าอยากเป็นหมอในอนาคต",
+        "en": "My son says he wants to become a doctor in the future."
+      }
+    },
+    "audioUrl": "むすこ",
+    "emoji": "👦",
+    "source": "generated",
+    "wordEn": "son",
+    "japaneseEquivalent": "息子",
+    "examples": [
+      {
+        "ja": "息子は来年小学校に入ります。",
+        "kana": "むすとはらいねんしょうがっこうにはいります。",
+        "th": "ลูกชายจะเข้าโรงเรียนประถมปีหน้า",
+        "en": "My son will enter elementary school next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "息子は将来、医者になりたいと言っています。",
+        "kana": "むすとはしょうらい、いしゃになりたいといっています。",
+        "th": "ลูกชายบอกว่าอยากเป็นหมอในอนาคต",
+        "en": "My son says he wants to become a doctor in the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "息",
+      "子"
+    ]
+  },
+  {
+    "id": "n4-musume",
+    "jlptLevel": "N4",
+    "kanji": "娘",
+    "kana": "むすめ",
+    "romaji": "musume",
+    "meaningTh": "ลูกสาว",
+    "meaningEn": "daughter",
+    "partOfSpeech": "noun",
+    "category": "family",
+    "tags": [
+      "everyday",
+      "people"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "娘",
+        "kana": "むすめ",
+        "th": "ลูกสาว",
+        "en": "daughter"
+      },
+      "phrase": {
+        "ja": "娘が結婚する",
+        "kana": "むすめがけっこんする",
+        "th": "ลูกสาวแต่งงาน",
+        "en": "daughter gets married"
+      },
+      "simpleSentence": {
+        "ja": "娘は大学生です。",
+        "kana": "むすめはだいがくせいです。",
+        "th": "ลูกสาวเป็นนักศึกษามหาวิทยาลัย",
+        "en": "My daughter is a university student."
+      },
+      "contextSentence": {
+        "ja": "娘は来年、アメリカに留学する予定です。",
+        "kana": "むすめはらいねん、あめりかにりゅうがくするよていです。",
+        "th": "ลูกสาวมีแผนจะไปเรียนต่างประเทศที่อเมริกาปีหน้า",
+        "en": "My daughter plans to study abroad in America next year."
+      }
+    },
+    "audioUrl": "むすめ",
+    "emoji": "👧",
+    "source": "generated",
+    "wordEn": "daughter",
+    "japaneseEquivalent": "娘",
+    "examples": [
+      {
+        "ja": "娘は大学生です。",
+        "kana": "むすめはだいがくせいです。",
+        "th": "ลูกสาวเป็นนักศึกษามหาวิทยาลัย",
+        "en": "My daughter is a university student.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "娘は来年、アメリカに留学する予定です。",
+        "kana": "むすめはらいねん、あめりかにりゅうがくするよていです。",
+        "th": "ลูกสาวมีแผนจะไปเรียนต่างประเทศที่อเมริกาปีหน้า",
+        "en": "My daughter plans to study abroad in America next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "娘"
+    ]
+  }
+]

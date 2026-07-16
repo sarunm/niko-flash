@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "n4-sentaku",
+    "jlptLevel": "N4",
+    "kanji": "洗濯",
+    "kana": "せんたく",
+    "romaji": "sentaku",
+    "meaningTh": "ซักผ้า",
+    "meaningEn": "laundry / washing",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "housework",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "洗濯",
+        "kana": "せんたく",
+        "th": "ซักผ้า",
+        "en": "laundry"
+      },
+      "phrase": {
+        "ja": "洗濯をする",
+        "kana": "せんたくをする",
+        "th": "ซักผ้า",
+        "en": "do laundry"
+      },
+      "simpleSentence": {
+        "ja": "毎日、洗濯をしています。",
+        "kana": "まいにち、せんたくをしています。",
+        "th": "ฉันซักผ้าทุกวัน",
+        "en": "I do laundry every day."
+      },
+      "contextSentence": {
+        "ja": "日曜日は部屋の掃除と洗濯をします。",
+        "kana": "にちようびはへやのそうじとせんたくをします。",
+        "th": "วันอาทิตย์ฉันทำความสะอาดห้องและซักผ้า",
+        "en": "On Sundays, I clean my room and do laundry."
+      }
+    },
+    "audioUrl": "せんたく",
+    "emoji": "👕",
+    "source": "generated",
+    "wordEn": "laundry / washing",
+    "japaneseEquivalent": "洗濯",
+    "examples": [
+      {
+        "ja": "毎日、洗濯をしています。",
+        "kana": "まいにち、せんたくをしています。",
+        "th": "ฉันซักผ้าทุกวัน",
+        "en": "I do laundry every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日は部屋の掃除と洗濯をします。",
+        "kana": "にちようびはへやのそうじとせんたくをします。",
+        "th": "วันอาทิตย์ฉันทำความสะอาดห้องและซักผ้า",
+        "en": "On Sundays, I clean my room and do laundry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "洗",
+      "濯"
+    ]
+  },
+  {
+    "id": "n4-souji",
+    "jlptLevel": "N4",
+    "kanji": "掃除",
+    "kana": "そうじ",
+    "romaji": "souji",
+    "meaningTh": "ทำความสะอาด",
+    "meaningEn": "cleaning",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "housework",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "掃除",
+        "kana": "そうじ",
+        "th": "ทำความสะอาด",
+        "en": "cleaning"
+      },
+      "phrase": {
+        "ja": "部屋を掃除する",
+        "kana": "へやをそうじする",
+        "th": "ทำความสะอาดห้อง",
+        "en": "clean the room"
+      },
+      "simpleSentence": {
+        "ja": "毎朝、部屋を掃除しています。",
+        "kana": "まいあさ、へやをそうじしています。",
+        "th": "ทุกเช้าฉันทำความสะอาดห้อง",
+        "en": "I clean my room every morning."
+      },
+      "contextSentence": {
+        "ja": "来週から部屋をきれいに掃除しましょう。",
+        "kana": "らいしゅうからへやをきれいにそうじしましょう。",
+        "th": "ตั้งแต่สัปดาห์หน้าเป็นต้นไป เรามาทำความสะอาดห้องให้สะอาดกันเถอะ",
+        "en": "Let's clean the room nicely from next week."
+      }
+    },
+    "audioUrl": "そうじ",
+    "emoji": "🧹",
+    "source": "generated",
+    "wordEn": "cleaning",
+    "japaneseEquivalent": "掃除",
+    "examples": [
+      {
+        "ja": "毎朝、部屋を掃除しています。",
+        "kana": "まいあさ、へやをそうじしています。",
+        "th": "ทุกเช้าฉันทำความสะอาดห้อง",
+        "en": "I clean my room every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来週から部屋をきれいに掃除しましょう。",
+        "kana": "らいしゅうからへやをきれいにそうじしましょう。",
+        "th": "ตั้งแต่สัปดาห์หน้าเป็นต้นไป เรามาทำความสะอาดห้องให้สะอาดกันเถอะ",
+        "en": "Let's clean the room nicely from next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "掃",
+      "除"
+    ]
+  },
+  {
+    "id": "n4-arau",
+    "jlptLevel": "N4",
+    "kanji": "洗う",
+    "kana": "あらう",
+    "romaji": "arau",
+    "meaningTh": "ล้าง / ถู / ซัก",
+    "meaningEn": "wash",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "housework",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "洗う",
+        "kana": "あらう",
+        "th": "ล้าง / ซัก",
+        "en": "wash"
+      },
+      "phrase": {
+        "ja": "皿を洗う",
+        "kana": "さらをあらう",
+        "th": "ล้างจาน",
+        "en": "wash dishes"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、私が皿を洗っています。",
+        "kana": "まいばん、わたしがさらをあらっています。",
+        "th": "ทุกคืนฉันล้างจาน",
+        "en": "I wash dishes every evening."
+      },
+      "contextSentence": {
+        "ja": "食事の後で、お父さんが皿を洗ってくださいました。",
+        "kana": "しょくじのあとで、おとうさんがさらをあらってくださいました。",
+        "th": "หลังกินข้าวพ่อได้ล้างจานให้",
+        "en": "After the meal, my father washed the dishes for us."
+      }
+    },
+    "audioUrl": "あらう",
+    "emoji": "🍽️",
+    "source": "generated",
+    "wordEn": "wash",
+    "japaneseEquivalent": "洗う",
+    "examples": [
+      {
+        "ja": "毎晩、私が皿を洗っています。",
+        "kana": "まいばん、わたしがさらをあらっています。",
+        "th": "ทุกคืนฉันล้างจาน",
+        "en": "I wash dishes every evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "食事の後で、お父さんが皿を洗ってくださいました。",
+        "kana": "しょくじのあとで、おとうさんがさらをあらってくださいました。",
+        "th": "หลังกินข้าวพ่อได้ล้างจานให้",
+        "en": "After the meal, my father washed the dishes for us.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "洗"
+    ]
+  },
+  {
+    "id": "n4-ryouri",
+    "jlptLevel": "N4",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryouri",
+    "meaningTh": "ทำอาหาร / อาหาร",
+    "meaningEn": "cooking / cuisine",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "food",
+      "housework"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "料理",
+        "kana": "りょうり",
+        "th": "ทำอาหาร / อาหาร",
+        "en": "cooking / cuisine"
+      },
+      "phrase": {
+        "ja": "料理を作る",
+        "kana": "りょうりをつくる",
+        "th": "ทำอาหาร",
+        "en": "cook a meal"
+      },
+      "simpleSentence": {
+        "ja": "母は料理がとても上手です。",
+        "kana": "はははりょうりがとてもじょうずです。",
+        "th": "แม่ทำอาหารเก่งมาก",
+        "en": "My mother is very good at cooking."
+      },
+      "contextSentence": {
+        "ja": "日曜日は友達に日本料理を作ってあげました。",
+        "kana": "にちようびはともだちににほんりょうりをつくってあげました。",
+        "th": "วันอาทิตย์ฉันทำอาหารญี่ปุ่นให้เพื่อนกิน",
+        "en": "On Sunday, I cooked Japanese food for my friend."
+      }
+    },
+    "audioUrl": "りょうり",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "cooking / cuisine",
+    "japaneseEquivalent": "料理",
+    "examples": [
+      {
+        "ja": "母は料理がとても上手です。",
+        "kana": "はははりょうりがとてもじょうずです。",
+        "th": "แม่ทำอาหารเก่งมาก",
+        "en": "My mother is very good at cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日曜日は友達に日本料理を作ってあげました。",
+        "kana": "にちようびはともだちににほんりょうりをつくってあげました。",
+        "th": "วันอาทิตย์ฉันทำอาหารญี่ปุ่นให้เพื่อนกิน",
+        "en": "On Sunday, I cooked Japanese food for my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "料",
+      "理"
+    ]
+  },
+  {
+    "id": "n4-tsukuru",
+    "jlptLevel": "N4",
+    "kanji": "作る",
+    "kana": "つくる",
+    "romaji": "tsukuru",
+    "meaningTh": "ทำ / ผลิต / สร้าง",
+    "meaningEn": "make / produce / create",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "作る",
+        "kana": "つくる",
+        "th": "ทำ / สร้าง",
+        "en": "make / create"
+      },
+      "phrase": {
+        "ja": "ケーキを作る",
+        "kana": "けーきをつくる",
+        "th": "ทำเค้ก",
+        "en": "make a cake"
+      },
+      "simpleSentence": {
+        "ja": "妹はクッキーを作っています。",
+        "kana": "いもうとはくっきーをつくっています。",
+        "th": "น้องสาวกำลังทำคุกกี้",
+        "en": "My younger sister is making cookies."
+      },
+      "contextSentence": {
+        "ja": "誕生日に友達がケーキを作ってくれました。",
+        "kana": "たんじょうびにともだちがけーきをつくってくれました。",
+        "th": "วันเกิด เพื่อนได้ทำเค้กให้ฉัน",
+        "en": "On my birthday, my friend made a cake for me."
+      }
+    },
+    "audioUrl": "つくる",
+    "emoji": "🎂",
+    "source": "generated",
+    "wordEn": "make / produce / create",
+    "japaneseEquivalent": "作る",
+    "examples": [
+      {
+        "ja": "妹はクッキーを作っています。",
+        "kana": "いもうとはくっきーをつくっています。",
+        "th": "น้องสาวกำลังทำคุกกี้",
+        "en": "My younger sister is making cookies.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "誕生日に友達がケーキを作ってくれました。",
+        "kana": "たんじょうびにともだちがけーきをつくってくれました。",
+        "th": "วันเกิด เพื่อนได้ทำเค้กให้ฉัน",
+        "en": "On my birthday, my friend made a cake for me.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "作"
+    ]
+  },
+  {
+    "id": "n4-naraberu",
+    "jlptLevel": "N4",
+    "kanji": "並べる",
+    "kana": "ならべる",
+    "romaji": "naraberu",
+    "meaningTh": "จัดเรียง / วางเรียง",
+    "meaningEn": "line up / arrange",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "並べる",
+        "kana": "ならべる",
+        "th": "จัดเรียง",
+        "en": "line up / arrange"
+      },
+      "phrase": {
+        "ja": "本を並べる",
+        "kana": "ほんをならべる",
+        "th": "จัดเรียงหนังสือ",
+        "en": "arrange books"
+      },
+      "simpleSentence": {
+        "ja": "本棚に本を並べてください。",
+        "kana": "ほんだなにほんをならべてください。",
+        "th": "จัดเรียงหนังสือบนชั้นวางให้หน่อย",
+        "en": "Please arrange the books on the shelf."
+      },
+      "contextSentence": {
+        "ja": "子どもたちが写真を見ながら昔のアルバムを並べていました。",
+        "kana": "こどもたちがしゃしんをみながらむかしのあるばむをならべていました。",
+        "th": "เด็กๆ กำลังจัดเรียงอัลบั้มเก่าๆ ไปพร้อมๆ กับดูรูปถ่าย",
+        "en": "The children were arranging old albums while looking at photos."
+      }
+    },
+    "audioUrl": "ならべる",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "line up / arrange",
+    "japaneseEquivalent": "並べる",
+    "examples": [
+      {
+        "ja": "本棚に本を並べてください。",
+        "kana": "ほんだなにほんをならべてください。",
+        "th": "จัดเรียงหนังสือบนชั้นวางให้หน่อย",
+        "en": "Please arrange the books on the shelf.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子どもたちが写真を見ながら昔のアルバムを並べていました。",
+        "kana": "こどもたちがしゃしんをみながらむかしのあるばむをならべていました。",
+        "th": "เด็กๆ กำลังจัดเรียงอัลบั้มเก่าๆ ไปพร้อมๆ กับดูรูปถ่าย",
+        "en": "The children were arranging old albums while looking at photos.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "並"
+    ]
+  },
+  {
+    "id": "n4-katazukeru",
+    "jlptLevel": "N4",
+    "kanji": "片付ける",
+    "kana": "かたづける",
+    "romaji": "katazukeru",
+    "meaningTh": "จัดการ / เก็บให้เรียบร้อย",
+    "meaningEn": "tidy up / put away",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "housework",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "片付ける",
+        "kana": "かたづける",
+        "th": "จัดการ / เก็บให้เรียบร้อย",
+        "en": "tidy up / put away"
+      },
+      "phrase": {
+        "ja": "部屋を片付ける",
+        "kana": "へやをかたづける",
+        "th": "จัดการห้องให้เรียบร้อย",
+        "en": "tidy up the room"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、おもちゃを片付けています。",
+        "kana": "まいばん、おもちゃをかたづけています。",
+        "th": "ทุกคืนฉันเก็บของเล่นเรียบร้อย",
+        "en": "I put away the toys every evening."
+      },
+      "contextSentence": {
+        "ja": "食事の後で、お母さんが台所を片付けてくれました。",
+        "kana": "しょくじのあとで、おかあさんがだいどころをかたづけてくれました。",
+        "th": "หลังกินข้าว แม่ได้จัดการห้องครัวให้เรียบร้อย",
+        "en": "After the meal, my mother tidied up the kitchen for us."
+      }
+    },
+    "audioUrl": "かたづける",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "tidy up / put away",
+    "japaneseEquivalent": "片付ける",
+    "examples": [
+      {
+        "ja": "毎晩、おもちゃを片付けています。",
+        "kana": "まいばん、おもちゃをかたづけています。",
+        "th": "ทุกคืนฉันเก็บของเล่นเรียบร้อย",
+        "en": "I put away the toys every evening.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "食事の後で、お母さんが台所を片付けてくれました。",
+        "kana": "しょくじのあとで、おかあさんがだいどころをかたづけてくれました。",
+        "th": "หลังกินข้าว แม่ได้จัดการห้องครัวให้เรียบร้อย",
+        "en": "After the meal, my mother tidied up the kitchen for us.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "片",
+      "付"
+    ]
+  },
+  {
+    "id": "n4-kawakasu",
+    "jlptLevel": "N4",
+    "kanji": "乾かす",
+    "kana": "かわかす",
+    "romaji": "kawakasu",
+    "meaningTh": "ทำให้แห้ง / ตาก",
+    "meaningEn": "dry",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "housework",
+      "laundry"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "乾かす",
+        "kana": "かわかす",
+        "th": "ทำให้แห้ง / ตาก",
+        "en": "dry"
+      },
+      "phrase": {
+        "ja": "洗濯物を乾かす",
+        "kana": "せんたくものをかわかす",
+        "th": "ตากผ้า",
+        "en": "dry the laundry"
+      },
+      "simpleSentence": {
+        "ja": "ベランダで洗濯物を乾かしています。",
+        "kana": "べらんでせんたくものをかわかしています。",
+        "th": "ฉันกำลังตากผ้าที่ระเบียง",
+        "en": "I am drying the laundry on the balcony."
+      },
+      "contextSentence": {
+        "ja": "雨の日は部屋の中で洗濯物を乾かすことが多いです。",
+        "kana": "あめのひはへやのなかでせんたくものをかわかすことがおおいです。",
+        "th": "วันที่ฝนตกมักจะตากผ้าในบ้านบ่อยครั้ง",
+        "en": "On rainy days, I often dry the laundry inside the room."
+      }
+    },
+    "audioUrl": "かわかす",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "dry",
+    "japaneseEquivalent": "乾かす",
+    "examples": [
+      {
+        "ja": "ベランダで洗濯物を乾かしています。",
+        "kana": "べらんでせんたくものをかわかしています。",
+        "th": "ฉันกำลังตากผ้าที่ระเบียง",
+        "en": "I am drying the laundry on the balcony.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日は部屋の中で洗濯物を乾かすことが多いです。",
+        "kana": "あめのひはへやのなかでせんたくものをかわかすことがおおいです。",
+        "th": "วันที่ฝนตกมักจะตากผ้าในบ้านบ่อยครั้ง",
+        "en": "On rainy days, I often dry the laundry inside the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "乾"
+    ]
+  },
+  {
+    "id": "n4-junbi",
+    "jlptLevel": "N4",
+    "kanji": "準備",
+    "kana": "じゅんび",
+    "romaji": "junbi",
+    "meaningTh": "เตรียมตัว / การเตรียมการ",
+    "meaningEn": "preparation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "life",
+      "planning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "準備",
+        "kana": "じゅんび",
+        "th": "เตรียมตัว / เตรียมการ",
+        "en": "preparation"
+      },
+      "phrase": {
+        "ja": "旅行の準備をする",
+        "kana": "りょこうのじゅんびをする",
+        "th": "เตรียมตัวไปเที่ยว",
+        "en": "prepare for a trip"
+      },
+      "simpleSentence": {
+        "ja": "来週の旅行の準備をしています。",
+        "kana": "らいしゅうのりょこうのじゅんびをしています。",
+        "th": "ฉันกำลังเตรียมตัวสำหรับการเดินทางสัปดาห์หน้า",
+        "en": "I am preparing for next week's trip."
+      },
+      "contextSentence": {
+        "ja": "試験の準備はもう終わりましたか。",
+        "kana": "しけんのじゅんびはもうおわりましたか。",
+        "th": "เตรียมตัวสอบเสร็จหรือยัง",
+        "en": "Have you finished preparing for the exam?"
+      }
+    },
+    "audioUrl": "じゅんび",
+    "emoji": "🎒",
+    "source": "generated",
+    "wordEn": "preparation",
+    "japaneseEquivalent": "準備",
+    "examples": [
+      {
+        "ja": "来週の旅行の準備をしています。",
+        "kana": "らいしゅうのりょこうのじゅんびをしています。",
+        "th": "ฉันกำลังเตรียมตัวสำหรับการเดินทางสัปดาห์หน้า",
+        "en": "I am preparing for next week's trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験の準備はもう終わりましたか。",
+        "kana": "しけんのじゅんびはもうおわりましたか。",
+        "th": "เตรียมตัวสอบเสร็จหรือยัง",
+        "en": "Have you finished preparing for the exam?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "準",
+      "備"
+    ]
+  },
+  {
+    "id": "n4-keikaku",
+    "jlptLevel": "N4",
+    "kanji": "計画",
+    "kana": "けいかく",
+    "romaji": "keikaku",
+    "meaningTh": "แผน / การวางแผน",
+    "meaningEn": "plan",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "life",
+      "planning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "計画",
+        "kana": "けいかく",
+        "th": "แผน / วางแผน",
+        "en": "plan"
+      },
+      "phrase": {
+        "ja": "旅行の計画を立てる",
+        "kana": "りょこうのけいかくをたてる",
+        "th": "วางแผนการเดินทาง",
+        "en": "make a travel plan"
+      },
+      "simpleSentence": {
+        "ja": "夏休みの計画を立てています。",
+        "kana": "なつやすみのけいかくをたてています。",
+        "th": "ฉันกำลังวางแผนวันหมดภูมิหน้า",
+        "en": "I am making a plan for summer vacation."
+      },
+      "contextSentence": {
+        "ja": "友達と一緒に年末旅行の計画を立てました。",
+        "kana": "ともだちといっしょにねんまつりょこうのけいかくをたてました。",
+        "th": "ฉันวางแผนการเดินทางปลายปีกับเพื่อน",
+        "en": "I made a plan for the year-end trip with my friend."
+      }
+    },
+    "audioUrl": "けいかく",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "plan",
+    "japaneseEquivalent": "計画",
+    "examples": [
+      {
+        "ja": "夏休みの計画を立てています。",
+        "kana": "なつやすみのけいかくをたてています。",
+        "th": "ฉันกำลังวางแผนวันหมดภูมิหน้า",
+        "en": "I am making a plan for summer vacation.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と一緒に年末旅行の計画を立てました。",
+        "kana": "ともだちといっしょにねんまつりょこうのけいかくをたてました。",
+        "th": "ฉันวางแผนการเดินทางปลายปีกับเพื่อน",
+        "en": "I made a plan for the year-end trip with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "計",
+      "画"
+    ]
+  },
+  {
+    "id": "n4-yoyaku",
+    "jlptLevel": "N4",
+    "kanji": "予約",
+    "kana": "よやく",
+    "romaji": "yoyaku",
+    "meaningTh": "จอง / การจอง",
+    "meaningEn": "reservation / booking",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "life",
+      "service"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "予約",
+        "kana": "よやく",
+        "th": "จอง",
+        "en": "reservation"
+      },
+      "phrase": {
+        "ja": "レストランを予約する",
+        "kana": "れすとらんをよやくする",
+        "th": "จองร้านอาหาร",
+        "en": "make a restaurant reservation"
+      },
+      "simpleSentence": {
+        "ja": "明日のレストランの予約をしました。",
+        "kana": "あしたのれすとらんのよやくをしました。",
+        "th": "ฉันจองร้านอาหารสำหรับพรุ่งนี้แล้ว",
+        "en": "I made a restaurant reservation for tomorrow."
+      },
+      "contextSentence": {
+        "ja": "友達とレストランの予約を変更しました。",
+        "kana": "ともだちとれすとらんのよやくをへんこうしました。",
+        "th": "ฉันเปลี่ยนการจองร้านอาหารกับเพื่อนแล้ว",
+        "en": "I changed the restaurant reservation with my friend."
+      }
+    },
+    "audioUrl": "よやく",
+    "emoji": "📞",
+    "source": "generated",
+    "wordEn": "reservation / booking",
+    "japaneseEquivalent": "予約",
+    "examples": [
+      {
+        "ja": "明日のレストランの予約をしました。",
+        "kana": "あしたのれすとらんのよやくをしました。",
+        "th": "ฉันจองร้านอาหารสำหรับพรุ่งนี้แล้ว",
+        "en": "I made a restaurant reservation for tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達とレストランの予約を変更しました。",
+        "kana": "ともだちとれすとらんのよやくをへんこうしました。",
+        "th": "ฉันเปลี่ยนการจองร้านอาหารกับเพื่อนแล้ว",
+        "en": "I changed the restaurant reservation with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "予",
+      "約"
+    ]
+  },
+  {
+    "id": "n4-chuumon",
+    "jlptLevel": "N4",
+    "kanji": "注文",
+    "kana": "ちゅうもん",
+    "romaji": "chuumon",
+    "meaningTh": "สั่ง / การสั่งซื้อ",
+    "meaningEn": "order",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "shopping",
+      "food"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "注文",
+        "kana": "ちゅうもん",
+        "th": "สั่ง / สั่งซื้อ",
+        "en": "order"
+      },
+      "phrase": {
+        "ja": "ピザを注文する",
+        "kana": "ぴざをちゅうもんする",
+        "th": "สั่งพิซซ่า",
+        "en": "order pizza"
+      },
+      "simpleSentence": {
+        "ja": "昼ごはんにうどんを注文しました。",
+        "kana": "ひるごはんにうどんをちゅうもんしました。",
+        "th": "ฉันสั่งอุด้องเป็นอาหารกลางวัน",
+        "en": "I ordered udon for lunch."
+      },
+      "contextSentence": {
+        "ja": "このレストランでは、いつもカレーを注文しています。",
+        "kana": "このれすとらんでは、いつもかれーをちゅうもんしています。",
+        "th": "ที่ร้านนี้ฉันมักสังแกรีทุกครั้ง",
+        "en": "At this restaurant, I always order curry."
+      }
+    },
+    "audioUrl": "ちゅうもん",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "order",
+    "japaneseEquivalent": "注文",
+    "examples": [
+      {
+        "ja": "昼ごはんにうどんを注文しました。",
+        "kana": "ひるごはんにうどんをちゅうもんしました。",
+        "th": "ฉันสั่งอุด้องเป็นอาหารกลางวัน",
+        "en": "I ordered udon for lunch.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランでは、いつもカレーを注文しています。",
+        "kana": "このれすとらんでは、いつもかれーをちゅうもんしています。",
+        "th": "ที่ร้านนี้ฉันมักสังแกรีทุกครั้ง",
+        "en": "At this restaurant, I always order curry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "注",
+      "文"
+    ]
+  },
+  {
+    "id": "n4-todoku",
+    "jlptLevel": "N4",
+    "kanji": "届く",
+    "kana": "とどく",
+    "romaji": "todoku",
+    "meaningTh": "มาถึง / จัดส่งถึง",
+    "meaningEn": "arrive / be delivered",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "service",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "届く",
+        "kana": "とどく",
+        "th": "มาถึง (สินค้า)",
+        "en": "arrive / be delivered"
+      },
+      "phrase": {
+        "ja": "荷物が届く",
+        "kana": "にもつがとどく",
+        "th": "พัสดุมาถึง",
+        "en": "a package arrives"
+      },
+      "simpleSentence": {
+        "ja": "昨日、注文した本が届きました。",
+        "kana": "きのう、ちゅうもんしたほんがとどきました。",
+        "th": "เมื่อวานหนังสือที่สั่งได้มาถึงแล้ว",
+        "en": "The book I ordered yesterday arrived."
+      },
+      "contextSentence": {
+        "ja": "インターネットで買った服はまだ届いていません。",
+        "kana": "いんたーねっとでかったふくはまだとどいていません。",
+        "th": "เสื้อผ้าที่ซื้อผ่านอินเทอร์เน็ตยังไม่มาถึงเลย",
+        "en": "The clothes I bought online haven't arrived yet."
+      }
+    },
+    "audioUrl": "とどく",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "arrive / be delivered",
+    "japaneseEquivalent": "届く",
+    "examples": [
+      {
+        "ja": "昨日、注文した本が届きました。",
+        "kana": "きのう、ちゅうもんしたほんがとどきました。",
+        "th": "เมื่อวานหนังสือที่สั่งได้มาถึงแล้ว",
+        "en": "The book I ordered yesterday arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "インターネットで買った服はまだ届いていません。",
+        "kana": "いんたーねっとでかったふくはまだとどいていません。",
+        "th": "เสื้อผ้าที่ซื้อผ่านอินเทอร์เน็ตยังไม่มาถึงเลย",
+        "en": "The clothes I bought online haven't arrived yet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "届"
+    ]
+  },
+  {
+    "id": "n4-akeru",
+    "jlptLevel": "N4",
+    "kanji": "開ける",
+    "kana": "あける",
+    "romaji": "akeru",
+    "meaningTh": "เปิด (ประตู, หน้าต่าง)",
+    "meaningEn": "open",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "home",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "開ける",
+        "kana": "あける",
+        "th": "เปิด",
+        "en": "open"
+      },
+      "phrase": {
+        "ja": "窓を開ける",
+        "kana": "まどをあける",
+        "th": "เปิดหน้าต่าง",
+        "en": "open the window"
+      },
+      "simpleSentence": {
+        "ja": "暑いので、窓を開けてください。",
+        "kana": "あついので、まどをあけてください。",
+        "th": "ร้อนมาก ช่วยเปิดหน้าต่างหน่อย",
+        "en": "It's hot, so please open the window."
+      },
+      "contextSentence": {
+        "ja": "朝、部屋の窓を開けて、新しい空気を入れます。",
+        "kana": "あさ、へやのまどをあけて、あたらしいくうきをいれます。",
+        "th": "ตอนเช้าเปิดหน้าต่างห้องเพื่อเปลี่ยนอากาศใหม่",
+        "en": "In the morning, I open the room window to let in fresh air."
+      }
+    },
+    "audioUrl": "あける",
+    "emoji": "🪟",
+    "source": "generated",
+    "wordEn": "open",
+    "japaneseEquivalent": "開ける",
+    "examples": [
+      {
+        "ja": "暑いので、窓を開けてください。",
+        "kana": "あついので、まどをあけてください。",
+        "th": "ร้อนมาก ช่วยเปิดหน้าต่างหน่อย",
+        "en": "It's hot, so please open the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、部屋の窓を開けて、新しい空気を入れます。",
+        "kana": "あさ、へやのまどをあけて、あたらしいくうきをいれます。",
+        "th": "ตอนเช้าเปิดหน้าต่างห้องเพื่อเปลี่ยนอากาศใหม่",
+        "en": "In the morning, I open the room window to let in fresh air.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "開"
+    ]
+  },
+  {
+    "id": "n4-shimeru",
+    "jlptLevel": "N4",
+    "kanji": "閉める",
+    "kana": "しめる",
+    "romaji": "shimeru",
+    "meaningTh": "ปิด (ประตู, หน้าต่าง)",
+    "meaningEn": "close / shut",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "home",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "閉める",
+        "kana": "しめる",
+        "th": "ปิด",
+        "en": "close / shut"
+      },
+      "phrase": {
+        "ja": "ドアを閉める",
+        "kana": "どあをしめる",
+        "th": "ปิดประตู",
+        "en": "close the door"
+      },
+      "simpleSentence": {
+        "ja": "出かける前に、ドアを閉めてください。",
+        "kana": "でかけるまえに、どあをしめてください。",
+        "th": "ก่อนออกไปช่วยปิดประตูด้วย",
+        "en": "Please close the door before going out."
+      },
+      "contextSentence": {
+        "ja": "寝る前に、必ず窓を閉めます。",
+        "kana": "ねるまえに、かならずまどをしめます。",
+        "th": "ก่อนนอนฉันจะปิดหน้าต่างให้เรียบร้อยทุกครั้ง",
+        "en": "Before sleeping, I always close the windows."
+      }
+    },
+    "audioUrl": "しめる",
+    "emoji": "🚪",
+    "source": "generated",
+    "wordEn": "close / shut",
+    "japaneseEquivalent": "閉める",
+    "examples": [
+      {
+        "ja": "出かける前に、ドアを閉めてください。",
+        "kana": "でかけるまえに、どあをしめてください。",
+        "th": "ก่อนออกไปช่วยปิดประตูด้วย",
+        "en": "Please close the door before going out.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寝る前に、必ず窓を閉めます。",
+        "kana": "ねるまえに、かならずまどをしめます。",
+        "th": "ก่อนนอนฉันจะปิดหน้าต่างให้เรียบร้อยทุกครั้ง",
+        "en": "Before sleeping, I always close the windows.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "閉"
+    ]
+  },
+  {
+    "id": "n4-tsukeru",
+    "jlptLevel": "N4",
+    "kanji": "つける",
+    "kana": "つける",
+    "romaji": "tsukeru",
+    "meaningTh": "เปิด (ไฟ, เครื่องใช้)",
+    "meaningEn": "turn on / switch on",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "home",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "つける",
+        "kana": "つける",
+        "th": "เปิด (ไฟ, เครื่องใช้ไฟฟ้า)",
+        "en": "turn on"
+      },
+      "phrase": {
+        "ja": "電気をつける",
+        "kana": "でんきをつける",
+        "th": "เปิดไฟ",
+        "en": "turn on the light"
+      },
+      "simpleSentence": {
+        "ja": "部屋に入ったら、電気をつけました。",
+        "kana": "へやにはいったら、でんきをつけました。",
+        "th": "พอเข้าไปในห้องก็เปิดไฟ",
+        "en": "When I entered the room, I turned on the light."
+      },
+      "contextSentence": {
+        "ja": "夜、家に帰ったら、まず電気をつけてください。",
+        "kana": "よる、いえにかえったら、まずでんきをつけてください。",
+        "th": "ตอนกลาบบ้านตอนกลางคืน ให้เปิดไฟก่อนเป็นอันดับแรก",
+        "en": "When you return home at night, please turn on the light first."
+      }
+    },
+    "audioUrl": "つける",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "turn on / switch on",
+    "japaneseEquivalent": "つける",
+    "examples": [
+      {
+        "ja": "部屋に入ったら、電気をつけました。",
+        "kana": "へやにはいったら、でんきをつけました。",
+        "th": "พอเข้าไปในห้องก็เปิดไฟ",
+        "en": "When I entered the room, I turned on the light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、家に帰ったら、まず電気をつけてください。",
+        "kana": "よる、いえにかえったら、まずでんきをつけてください。",
+        "th": "ตอนกลาบบ้านตอนกลางคืน ให้เปิดไฟก่อนเป็นอันดับแรก",
+        "en": "When you return home at night, please turn on the light first.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-kesu",
+    "jlptLevel": "N4",
+    "kanji": "消す",
+    "kana": "けす",
+    "romaji": "kesu",
+    "meaningTh": "ปิด (ไฟ) / ลบ",
+    "meaningEn": "turn off / erase",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "home",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "消す",
+        "kana": "けす",
+        "th": "ปิด (ไฟ) / ลบ",
+        "en": "turn off / erase"
+      },
+      "phrase": {
+        "ja": "電気を消す",
+        "kana": "でんきをけす",
+        "th": "ปิดไฟ",
+        "en": "turn off the light"
+      },
+      "simpleSentence": {
+        "ja": "寝る前に、電気を消してください。",
+        "kana": "ねるまえに、でんきをけしてください。",
+        "th": "ก่อนนอนช่วยปิดไฟด้วย",
+        "en": "Please turn off the light before sleeping."
+      },
+      "contextSentence": {
+        "ja": "部屋を出るときは、必ず電気を消しましょう。",
+        "kana": "へやをでるときは、かならずでんきをけしましょう。",
+        "th": "เวลาออกจากห้อง ขอร้องให้ปิดไฟทุกครั้ง",
+        "en": "When leaving the room, let's always turn off the light."
+      }
+    },
+    "audioUrl": "けす",
+    "emoji": "🌑",
+    "source": "generated",
+    "wordEn": "turn off / erase",
+    "japaneseEquivalent": "消す",
+    "examples": [
+      {
+        "ja": "寝る前に、電気を消してください。",
+        "kana": "ねるまえに、でんきをけしてください。",
+        "th": "ก่อนนอนช่วยปิดไฟด้วย",
+        "en": "Please turn off the light before sleeping.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋を出るときは、必ず電気を消しましょう。",
+        "kana": "へやをでるときは、かならずでんきをけしましょう。",
+        "th": "เวลาออกจากห้อง ขอร้องให้ปิดไฟทุกครั้ง",
+        "en": "When leaving the room, let's always turn off the light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "消"
+    ]
+  },
+  {
+    "id": "n4-erabu",
+    "jlptLevel": "N4",
+    "kanji": "選ぶ",
+    "kana": "えらぶ",
+    "romaji": "erabu",
+    "meaningTh": "เลือก",
+    "meaningEn": "choose / select",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "shopping"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "選ぶ",
+        "kana": "えらぶ",
+        "th": "เลือก",
+        "en": "choose / select"
+      },
+      "phrase": {
+        "ja": "服を選ぶ",
+        "kana": "ふくをえらぶ",
+        "th": "เลือกเสื้อผ้า",
+        "en": "choose clothes"
+      },
+      "simpleSentence": {
+        "ja": "プレゼントを選んでいます。",
+        "kana": "ぷれぜんとをえらんでいます。",
+        "th": "ฉันกำลังเลือกของขวัญ",
+        "en": "I am choosing a gift."
+      },
+      "contextSentence": {
+        "ja": "友達の誕生日プレゼントを選ぶのは大変でした。",
+        "kana": "ともだちのたんじょうびぷれぜんとをえらぶのはたいへんでした。",
+        "th": "เลือกของขวัญวันเกิดเพื่อนเป็นเรื่องยาก",
+        "en": "Choosing a birthday present for my friend was difficult."
+      }
+    },
+    "audioUrl": "えらぶ",
+    "emoji": "🎁",
+    "source": "generated",
+    "wordEn": "choose / select",
+    "japaneseEquivalent": "選ぶ",
+    "examples": [
+      {
+        "ja": "プレゼントを選んでいます。",
+        "kana": "ぷれぜんとをえらんでいます。",
+        "th": "ฉันกำลังเลือกของขวัญ",
+        "en": "I am choosing a gift.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達の誕生日プレゼントを選ぶのは大変でした。",
+        "kana": "ともだちのたんじょうびぷれぜんとをえらぶのはたいへんでした。",
+        "th": "เลือกของขวัญวันเกิดเพื่อนเป็นเรื่องยาก",
+        "en": "Choosing a birthday present for my friend was difficult.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "選"
+    ]
+  },
+  {
+    "id": "n4-kimeru",
+    "jlptLevel": "N4",
+    "kanji": "決める",
+    "kana": "きめる",
+    "romaji": "kimeru",
+    "meaningTh": "ตัดสินใจ / กำหนด / เลือก",
+    "meaningEn": "decide / determine",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "planning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "決める",
+        "kana": "きめる",
+        "th": "ตัดสินใจ / กำหนด",
+        "en": "decide"
+      },
+      "phrase": {
+        "ja": "予定を決める",
+        "kana": "よていをきめる",
+        "th": "กำหนดแผน / ตัดสินใจเรื่องกำหนดการ",
+        "en": "decide a schedule"
+      },
+      "simpleSentence": {
+        "ja": "旅行の日を決めました。",
+        "kana": "りょこうのひをきめました。",
+        "th": "ฉันตัดสินใจวันเดินทางแล้ว",
+        "en": "I decided the date of the trip."
+      },
+      "contextSentence": {
+        "ja": "ディナーのレストランは友達が決めてくれました。",
+        "kana": "だいなーのれすとらんはともだちがきめてくれました。",
+        "th": "ร้านอาหารสำหรับงานเตรียมอาหารเย็น เพื่อนเป็นคนตัดสินใจให้",
+        "en": "My friend decided the restaurant for dinner."
+      }
+    },
+    "audioUrl": "きめる",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "decide / determine",
+    "japaneseEquivalent": "決める",
+    "examples": [
+      {
+        "ja": "旅行の日を決めました。",
+        "kana": "りょこうのひをきめました。",
+        "th": "ฉันตัดสินใจวันเดินทางแล้ว",
+        "en": "I decided the date of the trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ディナーのレストランは友達が決めてくれました。",
+        "kana": "だいなーのれすとらんはともだちがきめてくれました。",
+        "th": "ร้านอาหารสำหรับงานเตรียมอาหารเย็น เพื่อนเป็นคนตัดสินใจให้",
+        "en": "My friend decided the restaurant for dinner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "決"
+    ]
+  },
+  {
+    "id": "n4-kaeru",
+    "jlptLevel": "N4",
+    "kanji": "変える",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "เปลี่ยน / เปลี่ยนแปลง",
+    "meaningEn": "change",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "planning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "変える",
+        "kana": "かえる",
+        "th": "เปลี่ยน",
+        "en": "change"
+      },
+      "phrase": {
+        "ja": "予定を変える",
+        "kana": "よていをかえる",
+        "th": "เปลี่ยนแผน",
+        "en": "change a plan"
+      },
+      "simpleSentence": {
+        "ja": "会議の時間を変えました。",
+        "kana": "かいぎのじかんをかえました。",
+        "th": "ฉันเปลี่ยนเวลาประชุมแล้ว",
+        "en": "I changed the meeting time."
+      },
+      "contextSentence": {
+        "ja": "急用ができたので、明日の予定を変えなければなりません。",
+        "kana": "きゅうようができたので、あしたのよていをかえなければなりません。",
+        "th": "เพราีะมีเรื่องด่วน ฉันจำเป็นต้องเปลี่ยนแผนวันพรุ่งนี้",
+        "en": "I have something urgent, so I must change tomorrow's plan."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "change",
+    "japaneseEquivalent": "変える",
+    "examples": [
+      {
+        "ja": "会議の時間を変えました。",
+        "kana": "かいぎのじかんをかえました。",
+        "th": "ฉันเปลี่ยนเวลาประชุมแล้ว",
+        "en": "I changed the meeting time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "急用ができたので、明日の予定を変えなければなりません。",
+        "kana": "きゅうようができたので、あしたのよていをかえなければなりません。",
+        "th": "เพราีะมีเรื่องด่วน ฉันจำเป็นต้องเปลี่ยนแผนวันพรุ่งนี้",
+        "en": "I have something urgent, so I must change tomorrow's plan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "変"
+    ]
+  }
+]

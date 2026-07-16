@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-culture3-bunka",
+    "jlptLevel": "N3",
+    "kanji": "文化",
+    "kana": "ぶんか",
+    "romaji": "bunka",
+    "meaningTh": "วัฒนธรรม",
+    "meaningEn": "culture",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["society", "tradition", "lifestyle"],
+    "hamburger": {
+      "word": {
+        "ja": "文化",
+        "kana": "ぶんか",
+        "th": "วัฒนธรรม",
+        "en": "culture"
+      },
+      "phrase": {
+        "ja": "日本の文化",
+        "kana": "にほんのぶんか",
+        "th": "วัฒนธรรมญี่ปุ่น",
+        "en": "Japanese culture"
+      },
+      "simpleSentence": {
+        "ja": "私は日本の文化に興味があります。",
+        "kana": "わたしはにほんのぶんかにきょうみがあります。",
+        "th": "ฉันสนใจวัฒนธรรมญี่ปุ่น",
+        "en": "I am interested in Japanese culture."
+      },
+      "contextSentence": {
+        "ja": "日本の文化には面白い習慣がたくさんあります。",
+        "kana": "にほんのぶんかにはおもしろいしゅうかんがたくさんあります。",
+        "th": "วัฒนธรรมญี่ปุ่นมีนิสัยที่น่าสนใจมากมาย",
+        "en": "Japanese culture has many interesting customs."
+      }
+    },
+    "audioUrl": "ぶんか",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "culture",
+    "japaneseEquivalent": "文化",
+    "examples": [
+      {
+        "ja": "私は日本の文化に興味があります。",
+        "kana": "わたしはにほんのぶんかにきょうみがあります。",
+        "th": "ฉันสนใจวัฒนธรรมญี่ปุ่น",
+        "en": "I am interested in Japanese culture.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本の文化には面白い習慣がたくさんあります。",
+        "kana": "にほんのぶんかにはおもしろいしゅうかんがたくさんあります。",
+        "th": "วัฒนธรรมญี่ปุ่นมีนิสัยที่น่าสนใจมากมาย",
+        "en": "Japanese culture has many interesting customs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["文", "化"]
+  },
+  {
+    "id": "n3-culture3-dentou",
+    "jlptLevel": "N3",
+    "kanji": "伝統",
+    "kana": "でんとう",
+    "romaji": "dentō",
+    "meaningTh": "ประเพณี / ขนบธรรมเนียม",
+    "meaningEn": "tradition",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["society", "history", "custom"],
+    "hamburger": {
+      "word": {
+        "ja": "伝統",
+        "kana": "でんとう",
+        "th": "ประเพณี / ขนบธรรมเนียม",
+        "en": "tradition"
+      },
+      "phrase": {
+        "ja": "伝統を守る",
+        "kana": "でんとうをまもる",
+        "th": "รักษาประเพณี",
+        "en": "to protect tradition"
+      },
+      "simpleSentence": {
+        "ja": "日本には古い伝統がたくさんあります。",
+        "kana": "にほんにはふるいでんとうがたくさんあります。",
+        "th": "ญี่ปุ่นมีประเพณีเก่าแก่มากมาย",
+        "en": "Japan has many old traditions."
+      },
+      "contextSentence": {
+        "ja": "この祭りは大切な伝統として続いています。",
+        "kana": "このまつりはたいせつなどんとうとしてつづいています。",
+        "th": "เทศกาลนี้ดำเนินต่อเนื่องเป็นประเพณีที่สำคัญ",
+        "en": "This festival continues as an important tradition."
+      }
+    },
+    "audioUrl": "でんとう",
+    "emoji": "🏮",
+    "source": "generated",
+    "wordEn": "tradition",
+    "japaneseEquivalent": "伝統",
+    "examples": [
+      {
+        "ja": "日本には古い伝統がたくさんあります。",
+        "kana": "にほんにはふるいでんとうがたくさんあります。",
+        "th": "ญี่ปุ่นมีประเพณีเก่าแก่มากมาย",
+        "en": "Japan has many old traditions.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この祭りは大切な伝統として続いています。",
+        "kana": "このまつりはたいせつなどんとうとしてつづいています。",
+        "th": "เทศกาลนี้ดำเนินต่อเนื่องเป็นประเพณีที่สำคัญ",
+        "en": "This festival continues as an important tradition.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["伝", "統"]
+  },
+  {
+    "id": "n3-culture3-rekishi",
+    "jlptLevel": "N3",
+    "kanji": "歴史",
+    "kana": "れきし",
+    "romaji": "rekishi",
+    "meaningTh": "ประวัติศาสตร์",
+    "meaningEn": "history",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["society", "education", "past"],
+    "hamburger": {
+      "word": {
+        "ja": "歴史",
+        "kana": "れきし",
+        "th": "ประวัติศาสตร์",
+        "en": "history"
+      },
+      "phrase": {
+        "ja": "歴史を学ぶ",
+        "kana": "れきしをまなぶ",
+        "th": "เรียนประวัติศาสตร์",
+        "en": "to study history"
+      },
+      "simpleSentence": {
+        "ja": "私は歴史の授業が好きです。",
+        "kana": "わたしはれきしのじゅぎょうがすきです。",
+        "th": "ฉันชอบวิชาประวัติศาสตร์",
+        "en": "I like history class."
+      },
+      "contextSentence": {
+        "ja": "この町は長い歴史を持つ古い街です。",
+        "kana": "このまちはながいれきしをもつふるいまちです。",
+        "th": "เมืองนี้เป็นเมืองเก่าที่มีประวัติศาสตร์ยาวนาน",
+        "en": "This town is an old city with a long history."
+      }
+    },
+    "audioUrl": "れきし",
+    "emoji": "📜",
+    "source": "generated",
+    "wordEn": "history",
+    "japaneseEquivalent": "歴史",
+    "examples": [
+      {
+        "ja": "私は歴史の授業が好きです。",
+        "kana": "わたしはれきしのじゅぎょうがすきです。",
+        "th": "ฉันชอบวิชาประวัติศาสตร์",
+        "en": "I like history class.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この町は長い歴史を持つ古い街です。",
+        "kana": "このまちはながいれきしをもつふるいまちです。",
+        "th": "เมืองนี้เป็นเมืองเก่าที่มีประวัติศาสตร์ยาวนาน",
+        "en": "This town is an old city with a long history.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["歴", "史"]
+  },
+  {
+    "id": "n3-culture3-bungaku",
+    "jlptLevel": "N3",
+    "kanji": "文学",
+    "kana": "ぶんがく",
+    "romaji": "bungaku",
+    "meaningTh": "วรรณกรรม",
+    "meaningEn": "literature",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["education", "art", "books"],
+    "hamburger": {
+      "word": {
+        "ja": "文学",
+        "kana": "ぶんがく",
+        "th": "วรรณกรรม",
+        "en": "literature"
+      },
+      "phrase": {
+        "ja": "日本文学を読む",
+        "kana": "にほんぶんがくをよむ",
+        "th": "อ่านวรรณกรรมญี่ปุ่น",
+        "en": "to read Japanese literature"
+      },
+      "simpleSentence": {
+        "ja": "私は大学で日本文学を勉強しました。",
+        "kana": "わたしはだいがくでにほんぶんがくをべんきょうしました。",
+        "th": "ฉันเรียนวรรณกรรมญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I studied Japanese literature at university."
+      },
+      "contextSentence": {
+        "ja": "日本文学には有名な作家がたくさんいます。",
+        "kana": "にほんぶんがくにはゆうめいなさっかがたくさんいます。",
+        "th": "วรรณกรรมญี่ปุ่นมีนักเขียนที่มีชื่อเสียงมากมาย",
+        "en": "Japanese literature has many famous authors."
+      }
+    },
+    "audioUrl": "ぶんがく",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "literature",
+    "japaneseEquivalent": "文学",
+    "examples": [
+      {
+        "ja": "私は大学で日本文学を勉強しました。",
+        "kana": "わたしはだいがくでにほんぶんがくをべんきょうしました。",
+        "th": "ฉันเรียนวรรณกรรมญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I studied Japanese literature at university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本文学には有名な作家がたくさんいます。",
+        "kana": "にほんぶんがくにはゆうめいなさっかがたくさんいます。",
+        "th": "วรรณกรรมญี่ปุ่นมีนักเขียนที่มีชื่อเสียงมากมาย",
+        "en": "Japanese literature has many famous authors.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["文", "学"]
+  },
+  {
+    "id": "n3-culture3-bijutsu",
+    "jlptLevel": "N3",
+    "kanji": "美術",
+    "kana": "びじゅつ",
+    "romaji": "bijutsu",
+    "meaningTh": "ศิลปะ",
+    "meaningEn": "fine arts",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["art", "museum", "beauty"],
+    "hamburger": {
+      "word": {
+        "ja": "美術",
+        "kana": "びじゅつ",
+        "th": "ศิลปะ",
+        "en": "fine arts"
+      },
+      "phrase": {
+        "ja": "美術館に行く",
+        "kana": "びじゅつかんにいく",
+        "th": "ไปพิพิธภัณฑ์ศิลปะ",
+        "en": "to go to an art museum"
+      },
+      "simpleSentence": {
+        "ja": "私は週末によく美術館に行きます。",
+        "kana": "わたしはしゅうまつによくびじゅつかんにいきます。",
+        "th": "ฉันมักไปพิพิธภัณฑ์ศิลปะบ่อยๆ ในช่วงสุดสัปดาห์",
+        "en": "I often go to art museums on weekends."
+      },
+      "contextSentence": {
+        "ja": "この美術館には素晴らしい作品が展示してあります。",
+        "kana": "このびじゅつかんにはすばらしいさくひんがしてんしてあります。",
+        "th": "พิพิธภัณฑ์นี้จัดแสดงผลงานที่ยอดเยี่ยม",
+        "en": "This art museum exhibits wonderful works."
+      }
+    },
+    "audioUrl": "びじゅつ",
+    "emoji": "🎨",
+    "source": "generated",
+    "wordEn": "fine arts",
+    "japaneseEquivalent": "美術",
+    "examples": [
+      {
+        "ja": "私は週末によく美術館に行きます。",
+        "kana": "わたしはしゅうまつによくびじゅつかんにいきます。",
+        "th": "ฉันมักไปพิพิธภัณฑ์ศิลปะบ่อยๆ ในช่วงสุดสัปดาห์",
+        "en": "I often go to art museums on weekends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この美術館には素晴らしい作品が展示してあります。",
+        "kana": "このびじゅつかんにはすばらしいさくひんがしてんしてあります。",
+        "th": "พิพิธภัณฑ์นี้จัดแสดงผลงานที่ยอดเยี่ยม",
+        "en": "This art museum exhibits wonderful works.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["美", "術"]
+  },
+  {
+    "id": "n3-culture3-ongaku",
+    "jlptLevel": "N3",
+    "kanji": "音楽",
+    "kana": "おんがく",
+    "romaji": "ongaku",
+    "meaningTh": "ดนตรี",
+    "meaningEn": "music",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["art", "entertainment", "hobby"],
+    "hamburger": {
+      "word": {
+        "ja": "音楽",
+        "kana": "おんがく",
+        "th": "ดนตรี",
+        "en": "music"
+      },
+      "phrase": {
+        "ja": "音楽を聴く",
+        "kana": "おんがくをきく",
+        "th": "ฟังเพลง",
+        "en": "to listen to music"
+      },
+      "simpleSentence": {
+        "ja": "私は寝る前に音楽を聴きます。",
+        "kana": "わたしはねるまえにおんがくをききます。",
+        "th": "ฉันฟังเพลงก่อนนอน",
+        "en": "I listen to music before bed."
+      },
+      "contextSentence": {
+        "ja": "通勤電車の中で音楽を聴くのが日課です。",
+        "kana": "つうきんでんしゃのなかでおんがくをきくのがにっかです。",
+        "th": "การฟังเพลงระหว่างนั่งรถไฟเป็นกิจวัตรประจำวัน",
+        "en": "Listening to music on my commute train is a daily routine."
+      }
+    },
+    "audioUrl": "おんがく",
+    "emoji": "🎵",
+    "source": "generated",
+    "wordEn": "music",
+    "japaneseEquivalent": "音楽",
+    "examples": [
+      {
+        "ja": "私は寝る前に音楽を聴きます。",
+        "kana": "わたしはねるまえにおんがくをききます。",
+        "th": "ฉันฟังเพลงก่อนนอน",
+        "en": "I listen to music before bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "通勤電車の中で音楽を聴くのが日課です。",
+        "kana": "つうきんでんしゃのなかでおんがくをきくのがにっかです。",
+        "th": "การฟังเพลงระหว่างนั่งรถไฟเป็นกิจวัตรประจำวัน",
+        "en": "Listening to music on my commute train is a daily routine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["音", "楽"]
+  },
+  {
+    "id": "n3-culture3-eiga",
+    "jlptLevel": "N3",
+    "kanji": "映画",
+    "kana": "えいが",
+    "romaji": "eiga",
+    "meaningTh": "ภาพยนตร์",
+    "meaningEn": "movie",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["entertainment", "media", "hobby"],
+    "hamburger": {
+      "word": {
+        "ja": "映画",
+        "kana": "えいが",
+        "th": "ภาพยนตร์",
+        "en": "movie"
+      },
+      "phrase": {
+        "ja": "映画を見に行く",
+        "kana": "えいがをみにいく",
+        "th": "ไปดูหนัง",
+        "en": "to go see a movie"
+      },
+      "simpleSentence": {
+        "ja": "昨日、友達と映画を見ました。",
+        "kana": "きのう、ともだちとえいがをみました。",
+        "th": "เมื่อวานไปดูหนังกับเพื่อน",
+        "en": "I watched a movie with my friend yesterday."
+      },
+      "contextSentence": {
+        "ja": "今週公開される映画がとても楽しみです。",
+        "kana": "こんしゅうかいされるえいががとてもたのしみです。",
+        "th": "รอคอยหนังที่จะเข้าฉายสัปดาห์นี้มาก",
+        "en": "I am really looking forward to the movie releasing this week."
+      }
+    },
+    "audioUrl": "えいが",
+    "emoji": "🎬",
+    "source": "generated",
+    "wordEn": "movie",
+    "japaneseEquivalent": "映画",
+    "examples": [
+      {
+        "ja": "昨日、友達と映画を見ました。",
+        "kana": "きのう、ともだちとえいがをみました。",
+        "th": "เมื่อวานไปดูหนังกับเพื่อน",
+        "en": "I watched a movie with my friend yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今週公開される映画がとても楽しみです。",
+        "kana": "こんしゅうかいされるえいががとてもたのしみです。",
+        "th": "รอคอยหนังที่จะเข้าฉายสัปดาห์นี้มาก",
+        "en": "I am really looking forward to the movie releasing this week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["映", "画"]
+  },
+  {
+    "id": "n3-culture3-shashin",
+    "jlptLevel": "N3",
+    "kanji": "写真",
+    "kana": "しゃしん",
+    "romaji": "shashin",
+    "meaningTh": "รูปถ่าย",
+    "meaningEn": "photograph",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["art", "media", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "写真",
+        "kana": "しゃしん",
+        "th": "รูปถ่าย",
+        "en": "photograph"
+      },
+      "phrase": {
+        "ja": "写真を撮る",
+        "kana": "しゃしんをとる",
+        "th": "ถ่ายรูป",
+        "en": "to take a photograph"
+      },
+      "simpleSentence": {
+        "ja": "旅行の時にたくさん写真を撮りました。",
+        "kana": "りょこうのときにたくさんしゃしんをとりました。",
+        "th": "ตอนไปเที่ยวถ่ายรูปไปเยอะมาก",
+        "en": "I took many photos when I traveled."
+      },
+      "contextSentence": {
+        "ja": "この写真は日本にいた時に撮ったものです。",
+        "kana": "このしゃしんはにほんにいたときにとったものです。",
+        "th": "รูปนี้เป็นรูปที่ถ่ายตอนอยู่ญี่ปุ่น",
+        "en": "This is a photo I took when I was in Japan."
+      }
+    },
+    "audioUrl": "しゃしん",
+    "emoji": "📷",
+    "source": "generated",
+    "wordEn": "photograph",
+    "japaneseEquivalent": "写真",
+    "examples": [
+      {
+        "ja": "旅行の時にたくさん写真を撮りました。",
+        "kana": "りょこうのときにたくさんしゃしんをとりました。",
+        "th": "ตอนไปเที่ยวถ่ายรูปไปเยอะมาก",
+        "en": "I took many photos when I traveled.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この写真は日本にいた時に撮ったものです。",
+        "kana": "このしゃしんはにほんにいたときにとったものです。",
+        "th": "รูปนี้เป็นรูปที่ถ่ายตอนอยู่ญี่ปุ่น",
+        "en": "This is a photo I took when I was in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["写", "真"]
+  },
+  {
+    "id": "n3-culture3-ryouri",
+    "jlptLevel": "N3",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryōri",
+    "meaningTh": "การทำอาหาร / เมนูอาหาร",
+    "meaningEn": "cooking / dish",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["food", "daily", "hobby"],
+    "hamburger": {
+      "word": {
+        "ja": "料理",
+        "kana": "りょうり",
+        "th": "การทำอาหาร / เมนูอาหาร",
+        "en": "cooking / dish"
+      },
+      "phrase": {
+        "ja": "料理を作る",
+        "kana": "りょうりをつくる",
+        "th": "ทำอาหาร",
+        "en": "to cook"
+      },
+      "simpleSentence": {
+        "ja": "私は毎晩夕食の料理を作ります。",
+        "kana": "わたしはまいばんゆうしょくのりょうりをつくります。",
+        "th": "ฉันทำอาหารเย็นทุกคืน",
+        "en": "I cook dinner every night."
+      },
+      "contextSentence": {
+        "ja": "母の料理はいつも温かくて美味しいです。",
+        "kana": "ははのりょうりはいつもあたたかくておいしいです。",
+        "th": "อาหารของแม่อบอุ่นและอร่อยเสมอ",
+        "en": "My mother's cooking is always warm and delicious."
+      }
+    },
+    "audioUrl": "りょうり",
+    "emoji": "🍳",
+    "source": "generated",
+    "wordEn": "cooking",
+    "japaneseEquivalent": "料理",
+    "examples": [
+      {
+        "ja": "私は毎晩夕食の料理を作ります。",
+        "kana": "わたしはまいばんゆうしょくのりょうりをつくります。",
+        "th": "ฉันทำอาหารเย็นทุกคืน",
+        "en": "I cook dinner every night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母の料理はいつも温かくて美味しいです。",
+        "kana": "ははのりょうりはいつもあたたかくておいしいです。",
+        "th": "อาหารของแม่อบอุ่นและอร่อยเสมอ",
+        "en": "My mother's cooking is always warm and delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["料", "理"]
+  },
+  {
+    "id": "n3-culture3-fasshon",
+    "jlptLevel": "N3",
+    "kanji": "ファッション",
+    "kana": "ファッション",
+    "romaji": "fasshon",
+    "meaningTh": "แฟชั่น",
+    "meaningEn": "fashion",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["lifestyle", "daily", "trend"],
+    "hamburger": {
+      "word": {
+        "ja": "ファッション",
+        "kana": "ファッション",
+        "th": "แฟชั่น",
+        "en": "fashion"
+      },
+      "phrase": {
+        "ja": "ファッションに気をつける",
+        "kana": "ファッションにきをつける",
+        "th": "ใส่ใจเรื่องแฟชั่น",
+        "en": "to care about fashion"
+      },
+      "simpleSentence": {
+        "ja": "彼女はファッションにとても詳しいです。",
+        "kana": "かのじょはファッションにとくわしいです。",
+        "th": "เธอรู้เรื่องแฟชั่นดีมาก",
+        "en": "She knows a lot about fashion."
+      },
+      "contextSentence": {
+        "ja": "渋谷は若者のファッションの中心地です。",
+        "kana": "しぶやわかものファッションのちゅうしんちです。",
+        "th": "ชิบุย่าเป็นศูนย์กลางแฟชั่นของคนรุ่นใหม่",
+        "en": "Shibuya is the center of youth fashion."
+      }
+    },
+    "audioUrl": "ファッション",
+    "emoji": "👗",
+    "source": "generated",
+    "wordEn": "fashion",
+    "japaneseEquivalent": "ファッション",
+    "examples": [
+      {
+        "ja": "彼女はファッションにとても詳しいです。",
+        "kana": "かのじょはファッションにとくわしいです。",
+        "th": "เธอรู้เรื่องแฟชั่นดีมาก",
+        "en": "She knows a lot about fashion.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "渋谷は若者のファッションの中心地です。",
+        "kana": "しぶやわかものファッションのちゅうしんちです。",
+        "th": "ชิบุย่าเป็นศูนย์กลางแฟชั่นของคนรุ่นใหม่",
+        "en": "Shibuya is the center of youth fashion.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": null
+  },
+  {
+    "id": "n3-culture3-anime",
+    "jlptLevel": "N3",
+    "kanji": "アニメ",
+    "kana": "アニメ",
+    "romaji": "anime",
+    "meaningTh": "อะนิเมะ",
+    "meaningEn": "anime",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["entertainment", "media", "hobby"],
+    "hamburger": {
+      "word": {
+        "ja": "アニメ",
+        "kana": "アニメ",
+        "th": "อะนิเมะ",
+        "en": "anime"
+      },
+      "phrase": {
+        "ja": "アニメを見る",
+        "kana": "アニメをみる",
+        "th": "ดูอนิเมะ",
+        "en": "to watch anime"
+      },
+      "simpleSentence": {
+        "ja": "私は子供の頃からアニメが好きです。",
+        "kana": "わたしはこどものころからアニメがすきです。",
+        "th": "ฉันชอบอนิเมะตั้งแต่เด็ก",
+        "en": "I have liked anime since I was a child."
+      },
+      "contextSentence": {
+        "ja": "日本のアニメは世界中で幅広い世代に楽しまれています。",
+        "kana": "にほんのアニメはせかいじゅうではばひろいせたにたのしまれています。",
+        "th": "อนิเมะญี่ปุ่นได้รับความเพลิดเพลินจากทุกช่วงวัยทั่วโลก",
+        "en": "Japanese anime is enjoyed by a wide range of generations worldwide."
+      }
+    },
+    "audioUrl": "アニメ",
+    "emoji": "📺",
+    "source": "generated",
+    "wordEn": "anime",
+    "japaneseEquivalent": "アニメ",
+    "examples": [
+      {
+        "ja": "私は子供の頃からアニメが好きです。",
+        "kana": "わたしはこどものころからアニメがすきです。",
+        "th": "ฉันชอบอนิเมะตั้งแต่เด็ก",
+        "en": "I have liked anime since I was a child.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本のアニメは世界中で幅広い世代に楽しまれています。",
+        "kana": "にほんのアニメはせかいじゅうではばひろいせたにたのしまれています。",
+        "th": "อนิเมะญี่ปุ่นได้รับความเพลิดเพลินจากทุกช่วงวัยทั่วโลก",
+        "en": "Japanese anime is enjoyed by a wide range of generations worldwide.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": null
+  },
+  {
+    "id": "n3-culture3-manga",
+    "jlptLevel": "N3",
+    "kanji": "マンガ",
+    "kana": "マンガ",
+    "romaji": "manga",
+    "meaningTh": "มังงะ",
+    "meaningEn": "manga",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["entertainment", "media", "books"],
+    "hamburger": {
+      "word": {
+        "ja": "マンガ",
+        "kana": "マンガ",
+        "th": "มังงะ",
+        "en": "manga"
+      },
+      "phrase": {
+        "ja": "マンガを読む",
+        "kana": "マンガをよむ",
+        "th": "อ่านมังงะ",
+        "en": "to read manga"
+      },
+      "simpleSentence": {
+        "ja": "電車の中でマンガを読むのが好きです。",
+        "kana": "でんしゃのなかでマンガをよむのがすきです。",
+        "th": "ฉันชอบอ่านมังงะในรถไฟ",
+        "en": "I like reading manga on the train."
+      },
+      "contextSentence": {
+        "ja": "日本のマンガは多種多様なジャンルがあります。",
+        "kana": "にほんのマンガはたしゅたようなしゃんるがあります。",
+        "th": "มังงะญี่ปุ่นมีหลากหลายประเภท",
+        "en": "Japanese manga has a wide variety of genres."
+      }
+    },
+    "audioUrl": "マンガ",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "manga",
+    "japaneseEquivalent": "マンガ",
+    "examples": [
+      {
+        "ja": "電車の中でマンガを読むのが好きです。",
+        "kana": "でんしゃのなかでマンガをよむのがすきです。",
+        "th": "ฉันชอบอ่านมังงะในรถไฟ",
+        "en": "I like reading manga on the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本のマンガは多種多様なジャンルがあります。",
+        "kana": "にほんのマンガはたしゅたようなしゃんるがあります。",
+        "th": "มังงะญี่ปุ่นมีหลากหลายประเภท",
+        "en": "Japanese manga has a wide variety of genres.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": null
+  },
+  {
+    "id": "n3-culture3-game",
+    "jlptLevel": "N3",
+    "kanji": "ゲーム",
+    "kana": "ゲーム",
+    "romaji": "gēmu",
+    "meaningTh": "เกม",
+    "meaningEn": "game",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["entertainment", "hobby", "technology"],
+    "hamburger": {
+      "word": {
+        "ja": "ゲーム",
+        "kana": "ゲーム",
+        "th": "เกม",
+        "en": "game"
+      },
+      "phrase": {
+        "ja": "ゲームをする",
+        "kana": "ゲームをする",
+        "th": "เล่นเกม",
+        "en": "to play a game"
+      },
+      "simpleSentence": {
+        "ja": "休みの日は家でゲームをすることが多いです。",
+        "kana": "ひまの日はいえでゲームをすることがおおいです。",
+        "th": "วันหยุดมักจะเล่นเกมที่บ้านบ่อยๆ",
+        "en": "On my days off, I often play games at home."
+      },
+      "contextSentence": {
+        "ja": "友達とオンラインでゲームをするのが楽しいです。",
+        "kana": "ともだちとおんらいんでゲームをするのがたのしいです。",
+        "th": "สนุกดีที่ได้เล่นเกมออนไลน์กับเพื่อน",
+        "en": "It's fun to play games online with friends."
+      }
+    },
+    "audioUrl": "ゲーム",
+    "emoji": "🎮",
+    "source": "generated",
+    "wordEn": "game",
+    "japaneseEquivalent": "ゲーム",
+    "examples": [
+      {
+        "ja": "休みの日は家でゲームをすることが多いです。",
+        "kana": "ひまの日はいえでゲームをすることがおおいです。",
+        "th": "วันหยุดมักจะเล่นเกมที่บ้านบ่อยๆ",
+        "en": "On my days off, I often play games at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達とオンラインでゲームをするのが楽しいです。",
+        "kana": "ともだちとおんらいんでゲームをするのがたのしいです。",
+        "th": "สนุกดีที่ได้เล่นเกมออนไลน์กับเพื่อน",
+        "en": "It's fun to play games online with friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": null
+  },
+  {
+    "id": "n3-culture3-sports",
+    "jlptLevel": "N3",
+    "kanji": "スポーツ",
+    "kana": "スポーツ",
+    "romaji": "supōtsu",
+    "meaningTh": "กีฬา",
+    "meaningEn": "sports",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["health", "hobby", "competition"],
+    "hamburger": {
+      "word": {
+        "ja": "スポーツ",
+        "kana": "スポーツ",
+        "th": "กีฬา",
+        "en": "sports"
+      },
+      "phrase": {
+        "ja": "スポーツをする",
+        "kana": "スポーツをする",
+        "th": "เล่นกีฬา",
+        "en": "to play sports"
+      },
+      "simpleSentence": {
+        "ja": "私は毎朝ジョギングをするのが習慣です。",
+        "kana": "わたしはまいあさジョギングをするのがしゅうかんです。",
+        "th": "วิ่งจ็อกกิ้งทุกเช้าเป็นนิสัยของฉัน",
+        "en": "Jogging every morning is my habit."
+      },
+      "contextSentence": {
+        "ja": "スポーツをすることでストレスが軽減されます。",
+        "kana": "スポーツをすることでストレスがけんしょうされます。",
+        "th": "การเล่นกีฬาช่วยลดความเครียดได้",
+        "en": "Playing sports helps reduce stress."
+      }
+    },
+    "audioUrl": "スポーツ",
+    "emoji": "⚽",
+    "source": "generated",
+    "wordEn": "sports",
+    "japaneseEquivalent": "スポーツ",
+    "examples": [
+      {
+        "ja": "私は毎朝ジョギングをするのが習慣です。",
+        "kana": "わたしはまいあさジョギングをするのがしゅうかんです。",
+        "th": "วิ่งจ็อกกิ้งทุกเช้าเป็นนิสัยของฉัน",
+        "en": "Jogging every morning is my habit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スポーツをすることでストレスが軽減されます。",
+        "kana": "スポーツをすることでストレスがけんしょうされます。",
+        "th": "การเล่นกีฬาช่วยลดความเครียดได้",
+        "en": "Playing sports helps reduce stress.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": null
+  },
+  {
+    "id": "n3-culture3-ryokou",
+    "jlptLevel": "N3",
+    "kanji": "旅行",
+    "kana": "りょこう",
+    "romaji": "ryokō",
+    "meaningTh": "การเดินทาง",
+    "meaningEn": "travel",
+    "partOfSpeech": "noun",
+    "category": "culture",
+    "tags": ["hobby", "leisure", "experience"],
+    "hamburger": {
+      "word": {
+        "ja": "旅行",
+        "kana": "りょこう",
+        "th": "การเดินทาง",
+        "en": "travel"
+      },
+      "phrase": {
+        "ja": "旅行の計画を立てる",
+        "kana": "りょこうのけいかくをたてる",
+        "th": "วางแผนการเดินทาง",
+        "en": "to plan a trip"
+      },
+      "simpleSentence": {
+        "ja": "来月、沖縄へ旅行に行く予定です。",
+        "kana": "らいげつ、おきなわへりょこうにいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปเที่ยว๩ะนาวะ",
+        "en": "I plan to travel to Okinawa next month."
+      },
+      "contextSentence": {
+        "ja": "旅行の前にホテルと切符を予約しておきました。",
+        "kana": "りょこうのまえにホテルときっぷをやくしておきました。",
+        "th": "ก่อนไปเที่ยวจองโรงแรมและตั๋วไว้แล้ว",
+        "en": "I booked the hotel and tickets before the trip."
+      }
+    },
+    "audioUrl": "りょこう",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "travel",
+    "japaneseEquivalent": "旅行",
+    "examples": [
+      {
+        "ja": "来月、沖縄へ旅行に行く予定です。",
+        "kana": "らいげつ、おきなわへりょこうにいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปเที่ยว๩ะนาวะ",
+        "en": "I plan to travel to Okinawa next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "旅行の前にホテルと切符を予約しておきました。",
+        "kana": "りょこうのまえにホテルときっぷをやくしておきました。",
+        "th": "ก่อนไปเที่ยวจองโรงแรมและตั๋วไว้แล้ว",
+        "en": "I booked the hotel and tickets before the trip.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["旅", "行"]
+  }
+]

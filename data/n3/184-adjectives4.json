@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-adjectives4-ookii",
+    "jlptLevel": "N3",
+    "kanji": "大きい",
+    "kana": "おおきい",
+    "romaji": "ookii",
+    "meaningTh": "ใหญ่",
+    "meaningEn": "big / large",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "size", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "大きい",
+        "kana": "おおきい",
+        "th": "ใหญ่",
+        "en": "big"
+      },
+      "phrase": {
+        "ja": "大きい家",
+        "kana": "おおきいいえ",
+        "th": "บ้านหลังใหญ่",
+        "en": "a big house"
+      },
+      "simpleSentence": {
+        "ja": "この部屋は大きいです。",
+        "kana": "このへやはおおきいです。",
+        "th": "ห้องนี้ใหญ่",
+        "en": "This room is big."
+      },
+      "contextSentence": {
+        "ja": "大きい犬が公園を走っていました。",
+        "kana": "おおきいいぬがこうえんをはしっていました。",
+        "th": "สุนัขตัวใหญ่วิ่งอยู่ในสวนสาธารณะ",
+        "en": "A big dog was running in the park."
+      }
+    },
+    "audioUrl": "おおきい",
+    "emoji": "🐘",
+    "source": "generated",
+    "wordEn": "big / large",
+    "japaneseEquivalent": "大きい",
+    "examples": [
+      {
+        "ja": "この学校はとても大きくて、生徒が二千人います。",
+        "kana": "このがっこうはとてもおおきくて、せいとがにせんにんいます。",
+        "th": "โรงเรียนแห่งนี้ใหญ่มาก มีนักเรียนสองพันคน",
+        "en": "This school is very big and has two thousand students.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "引っ越したら、もっと大きい部屋に住みたいです。",
+        "kana": "ひっこしたら、もっとおおきいへやにすみたいです。",
+        "th": "ถ้าย้ายบ้านแล้ว อยากอยู่ในห้องที่ใหญ่กว่านี้",
+        "en": "When I move, I want to live in a bigger room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["大"]
+  },
+  {
+    "id": "n3-adjectives4-chiisai",
+    "jlptLevel": "N3",
+    "kanji": "小さい",
+    "kana": "ちいさい",
+    "romaji": "chiisai",
+    "meaningTh": "เล็ก",
+    "meaningEn": "small / little",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "size", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "小さい",
+        "kana": "ちいさい",
+        "th": "เล็ก",
+        "en": "small"
+      },
+      "phrase": {
+        "ja": "小さい声",
+        "kana": "ちいさいこえ",
+        "th": "เสียงเล็ก",
+        "en": "a small voice"
+      },
+      "simpleSentence": {
+        "ja": "このかばんは小さいです。",
+        "kana": "このかばんはちいさいです。",
+        "th": "กระเป๋านี้เล็ก",
+        "en": "This bag is small."
+      },
+      "contextSentence": {
+        "ja": "小さい頃、田舎に住んでいました。",
+        "kana": "ちいさいころ、いなかにすんでいました。",
+        "th": "ตอนเด็กๆ ฉันอยู่ที่ชนบท",
+        "en": "When I was little, I lived in the countryside."
+      }
+    },
+    "audioUrl": "ちいさい",
+    "emoji": "🐣",
+    "source": "generated",
+    "wordEn": "small / little",
+    "japaneseEquivalent": "小さい",
+    "examples": [
+      {
+        "ja": "この町は小さいですが、とてもにぎやかです。",
+        "kana": "このまちはちいさいですが、とてもにぎやかです。",
+        "th": "เมืองนี้เล็กแต่มีชีวิตชีวามาก",
+        "en": "This town is small but very lively.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "字が小すぎて、読めませんでした。",
+        "kana": "じがちいすぎよ、よめませんでした。",
+        "th": "ตัวอักษรเล็กเกินไป อ่านไม่ออก",
+        "en": "The letters were too small, I couldn't read them.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["小"]
+  },
+  {
+    "id": "n3-adjectives4-atarashii",
+    "jlptLevel": "N3",
+    "kanji": "新しい",
+    "kana": "あたらしい",
+    "romaji": "atarashii",
+    "meaningTh": "ใหม่",
+    "meaningEn": "new",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "description", "state"],
+    "hamburger": {
+      "word": {
+        "ja": "新しい",
+        "kana": "あたらしい",
+        "th": "ใหม่",
+        "en": "new"
+      },
+      "phrase": {
+        "ja": "新しい友達",
+        "kana": "あたらしいともだち",
+        "th": "เพื่อนใหม่",
+        "en": "a new friend"
+      },
+      "simpleSentence": {
+        "ja": "この本は新しいです。",
+        "kana": "このほんはあたらしいです。",
+        "th": "หนังสือเล่มนี้ใหม่",
+        "en": "This book is new."
+      },
+      "contextSentence": {
+        "ja": "新しい仕事を始めて、毎日が楽しいです。",
+        "kana": "あたらしいしごとをはじめて、まいにちがたのしいです。",
+        "th": "เริ่มงานใหม่แล้ว ทุกวันสนุกมาก",
+        "en": "I started a new job and every day is fun."
+      }
+    },
+    "audioUrl": "あたらしい",
+    "emoji": "✨",
+    "source": "generated",
+    "wordEn": "new",
+    "japaneseEquivalent": "新しい",
+    "examples": [
+      {
+        "ja": "駅の近くに新しいショッピングモールができました。",
+        "kana": "えきのちかくにあたらしいしょっぴんぐもーるができました。",
+        "th": "มีห้างสรรพสินค้าใหม่เปิดขึ้นใกล้สถานี",
+        "en": "A new shopping mall was built near the station.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スマホを買い換えて、新しいのがとても使いやすいです。",
+        "kana": "すまほをかいかえて、あたらしいのがとてもつかいやすいです。",
+        "th": "เปลี่ยนมือถือใหม่แล้ว ใช้งานง่ายมาก",
+        "en": "I replaced my smartphone and the new one is very easy to use.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["新"]
+  },
+  {
+    "id": "n3-adjectives4-furui",
+    "jlptLevel": "N3",
+    "kanji": "古い",
+    "kana": "ふるい",
+    "romaji": "furui",
+    "meaningTh": "เก่า / เก่าแก่",
+    "meaningEn": "old",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "description", "state"],
+    "hamburger": {
+      "word": {
+        "ja": "古い",
+        "kana": "ふるい",
+        "th": "เก่า",
+        "en": "old"
+      },
+      "phrase": {
+        "ja": "古い写真",
+        "kana": "ふるいしゃしん",
+        "th": "รูปถ่ายเก่า",
+        "en": "an old photo"
+      },
+      "simpleSentence": {
+        "ja": "この建物は古いです。",
+        "kana": "このたてものはふるいです。",
+        "th": "อาคารนี้เก่าแก่",
+        "en": "This building is old."
+      },
+      "contextSentence": {
+        "ja": "古い友達から久しぶりに連絡がありました。",
+        "kana": "ふるいともだちからひさしぶりにれんらくがありました。",
+        "th": "มีเพื่อนเก่าติดต่อมาหลังจากนานมาก",
+        "en": "I heard from an old friend for the first time in a long while."
+      }
+    },
+    "audioUrl": "ふるい",
+    "emoji": "🏚️",
+    "source": "generated",
+    "wordEn": "old",
+    "japaneseEquivalent": "古い",
+    "examples": [
+      {
+        "ja": "この神社はとても古くて、歴史を感じます。",
+        "kana": "このじんじはとてもふるくて、れきしをかんじます。",
+        "th": "ศาลเจ้าแห่งนี้เก่าแก่มาก รู้สึกได้ถึงประวัติศาสตร์",
+        "en": "This shrine is very old and you can feel the history.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "古いパソコンが壊れたので、買い替えなければなりません。",
+        "kana": "ふるいぱそこんがこわれたので、かいかえなければなりません。",
+        "th": "คอมพิวเตอร์เก่าพังแล้ว ต้องซื้อเครื่องใหม่",
+        "en": "My old computer broke, so I have to buy a new one.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["古"]
+  },
+  {
+    "id": "n3-adjectives4-takai",
+    "jlptLevel": "N3",
+    "kanji": "高い",
+    "kana": "たかい",
+    "romaji": "takai",
+    "meaningTh": "สูง / แพง",
+    "meaningEn": "tall / high / expensive",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "price", "size", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "高い",
+        "kana": "たかい",
+        "th": "สูง / แพง",
+        "en": "tall / expensive"
+      },
+      "phrase": {
+        "ja": "高いビル",
+        "kana": "たかいびる",
+        "th": "ตึกสูง",
+        "en": "a tall building"
+      },
+      "simpleSentence": {
+        "ja": "この山は高いです。",
+        "kana": "このやまはたかいです。",
+        "th": "ภูเขานี้สูง",
+        "en": "This mountain is tall."
+      },
+      "contextSentence": {
+        "ja": "東京は家賃が高いので、生活が大変です。",
+        "kana": "とうきょうはやちんがたかいので、せいかつがたいへんです。",
+        "th": "โตเกียวค่าเช้าบ้านแพง ชีวิตค่อนข้างลำบาก",
+        "en": "Rent in Tokyo is expensive, so life is tough."
+      }
+    },
+    "audioUrl": "たかい",
+    "emoji": "🏔️",
+    "source": "generated",
+    "wordEn": "tall / high / expensive",
+    "japaneseEquivalent": "高い",
+    "examples": [
+      {
+        "ja": "このレストランは美味しいですが、少し高いです。",
+        "kana": "このれすとるんはおいしいですが、すこしたかいです。",
+        "th": "ร้านอาหารนี้อร่อยแต่ราคาค่อนข้างแพง",
+        "en": "This restaurant is delicious but a bit expensive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼は背が高いので、バスケットボールが得意です。",
+        "kana": "かれはせがたかいので、ばすけっとぼーりがとくいです。",
+        "th": "เขาสูงเพราะงั้นเก่งบาสเกตบอล",
+        "en": "He is tall, so he is good at basketball.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["高"]
+  },
+  {
+    "id": "n3-adjectives4-yasui",
+    "jlptLevel": "N3",
+    "kanji": "安い",
+    "kana": "やすい",
+    "romaji": "yasui",
+    "meaningTh": "ถูก",
+    "meaningEn": "cheap / inexpensive",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "price", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "安い",
+        "kana": "やすい",
+        "th": "ถูก",
+        "en": "cheap"
+      },
+      "phrase": {
+        "ja": "安いスーパー",
+        "kana": "やすいすーぱー",
+        "th": "ซูเปอร์มาร์เก็ตราคาถูก",
+        "en": "a cheap supermarket"
+      },
+      "simpleSentence": {
+        "ja": "この靴は安いです。",
+        "kana": "このくつはやすいです。",
+        "th": "รองเท้าคู่นี้ถูก",
+        "en": "These shoes are cheap."
+      },
+      "contextSentence": {
+        "ja": "安くて美味しいレストランを知っていますか。",
+        "kana": "やすくておいしいれすとらんをしっていますか。",
+        "th": "รู้จักร้านอาหารที่ถูกและอร่อยไหม",
+        "en": "Do you know a restaurant that is cheap and delicious?"
+      }
+    },
+    "audioUrl": "やすい",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "cheap / inexpensive",
+    "japaneseEquivalent": "安い",
+    "examples": [
+      {
+        "ja": "セールで安くて可愛い服が買えました。",
+        "kana": "せーるでやすくてかわいいふくがかえました。",
+        "th": "ซื้อเสื้อผ้าน่ารักราคาถูกได้ตอนลดราคา",
+        "en": "I was able to buy cheap clothes on sale.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この店はいつも安いので、よく来ます。",
+        "kana": "このみせはいつもやすいので、よくきます。",
+        "th": "ร้านนี้ราคาถูกเสมอ ฉันจึงมาบ่อย",
+        "en": "This shop is always cheap, so I come often.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["安"]
+  },
+  {
+    "id": "n3-adjectives4-ooi",
+    "jlptLevel": "N3",
+    "kanji": "多い",
+    "kana": "おおい",
+    "romaji": "ooi",
+    "meaningTh": "มาก / หลาย",
+    "meaningEn": "many / much / a lot",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "quantity", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "多い",
+        "kana": "おおい",
+        "th": "มาก / หลาย",
+        "en": "many / a lot"
+      },
+      "phrase": {
+        "ja": "人が多い",
+        "kana": "ひとがおおい",
+        "th": "คนเยอะ",
+        "en": "many people"
+      },
+      "simpleSentence": {
+        "ja": "この町は車が多いです。",
+        "kana": "このまちはくるまがおおいです。",
+        "th": "เมืองนี้รถเยอะ",
+        "en": "There are many cars in this town."
+      },
+      "contextSentence": {
+        "ja": "最近は雨の日が多くて、嫌になります。",
+        "kana": "さいきんはあめのひがおおくて、いやになります。",
+        "th": "ช่วงนี้ฝนตกบ่อย น่ารำคาญ",
+        "en": "Lately there are many rainy days and it's annoying."
+      }
+    },
+    "audioUrl": "おおい",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "many / much / a lot",
+    "japaneseEquivalent": "多い",
+    "examples": [
+      {
+        "ja": "この大学は留学生が多いことで有名です。",
+        "kana": "このだいがくりゅうがくせいがおおいことでゆうめいです。",
+        "th": "มหาวิทยาลัยแห่งนี้มีชื่อเสียงเรื่องนักศึกษาต่างชาติเยอะ",
+        "en": "This university is famous for having many international students.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事が多くて、休む時間がありません。",
+        "kana": "しごとがおおくて、やすむじかんがありません。",
+        "th": "งานเยอะมาก ไม่มีเวลาพักผ่อน",
+        "en": "I have so much work, I have no time to rest.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["多"]
+  },
+  {
+    "id": "n3-adjectives4-sukunai",
+    "jlptLevel": "N3",
+    "kanji": "少ない",
+    "kana": "すくない",
+    "romaji": "sukunai",
+    "meaningTh": "น้อย",
+    "meaningEn": "few / little / not many",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "quantity", "description"],
+    "hamburger": {
+      "word": {
+        "ja": "少ない",
+        "kana": "すくない",
+        "th": "น้อย",
+        "en": "few / little"
+      },
+      "phrase": {
+        "ja": "時間が少ない",
+        "kana": "じかんがすくない",
+        "th": "เวลาน้อย",
+        "en": "little time"
+      },
+      "simpleSentence": {
+        "ja": "この店の店員は少ないです。",
+        "kana": "このみせのてんいんはすくないです。",
+        "th": "ร้านนี้พนักงานน้อย",
+        "en": "This shop has few staff."
+      },
+      "contextSentence": {
+        "ja": "今年は雪が少なくて、スキーができませんでした。",
+        "kana": "ことしはゆきがすくなくて、すきーができませんでした。",
+        "th": "ปีนี้หิมะตกน้อย เล่นสกีไม่ได้เลย",
+        "en": "There was little snow this year, so we couldn't ski."
+      }
+    },
+    "audioUrl": "すくない",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "few / little / not many",
+    "japaneseEquivalent": "少ない",
+    "examples": [
+      {
+        "ja": "この辺りは人が少なくて、静かでいいです。",
+        "kana": "このあたりはひとがすくなくて、しずかでいいです。",
+        "th": "บริเวณนี้คนน้อย เงียบสงบดี",
+        "en": "There are few people around here, it's quiet and nice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語を話す機会が少ないので、なかなか上手になりません。",
+        "kana": "にほんごをはなすかいがいがすくないので、なかなかじょうずになりません。",
+        "th": "โอกาสพูดภาษาญี่ปุ่นน้อย เลยเก่งขึ้นยาก",
+        "en": "I have few chances to speak Japanese, so I can't get better easily.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["少"]
+  },
+  {
+    "id": "n3-adjectives4-ii",
+    "jlptLevel": "N3",
+    "kanji": "良い",
+    "kana": "よい",
+    "romaji": "yoi",
+    "meaningTh": "ดี",
+    "meaningEn": "good / fine",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "description", "evaluation"],
+    "hamburger": {
+      "word": {
+        "ja": "良い",
+        "kana": "よい",
+        "th": "ดี",
+        "en": "good"
+      },
+      "phrase": {
+        "ja": "良い天気",
+        "kana": "よいてんき",
+        "th": "อากาศดี",
+        "en": "good weather"
+      },
+      "simpleSentence": {
+        "ja": "今日は天気がいいです。",
+        "kana": "きょうはてんきがいいです。",
+        "th": "วันนี้อากาศดี",
+        "en": "The weather is good today."
+      },
+      "contextSentence": {
+        "ja": "いいアイデアがあるんですが、聞いてもらえますか。",
+        "kana": "いいあいであるんですが、きいてもらえますか。",
+        "th": "ฉันมีไอเดียดีๆ อยู่ ฟังให้หน่อยได้ไหม",
+        "en": "I have a good idea, could you listen to it?"
+      }
+    },
+    "audioUrl": "よい",
+    "emoji": "👍",
+    "source": "generated",
+    "wordEn": "good / fine",
+    "japaneseEquivalent": "良い",
+    "examples": [
+      {
+        "ja": "この映画はとてもよかったので、友達にも勧めました。",
+        "kana": "このえいがはとてもよかったので、ともだちにもすすめました。",
+        "th": "หนังเรื่องนี้ดีมาก ฉันเลยแนะนำให้เพื่อนดูด้วย",
+        "en": "This movie was very good, so I recommended it to my friends too.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のために、いい習慣をつけたいと思っています。",
+        "kana": "けんこうのために、いいしゅうかんをつけたいとおもっています。",
+        "th": "เพื่อสุขภาพ อยากสร้างนิสัยที่ดี",
+        "en": "For my health, I want to build good habits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["良"]
+  },
+  {
+    "id": "n3-adjectives4-warui",
+    "jlptLevel": "N3",
+    "kanji": "悪い",
+    "kana": "わるい",
+    "romaji": "warui",
+    "meaningTh": "ไม่ดี / แย่ / ชั่วร้าย",
+    "meaningEn": "bad / evil / wrong",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "description", "evaluation"],
+    "hamburger": {
+      "word": {
+        "ja": "悪い",
+        "kana": "わるい",
+        "th": "ไม่ดี / แย่",
+        "en": "bad"
+      },
+      "phrase": {
+        "ja": "悪い天気",
+        "kana": "わるいてんき",
+        "th": "อากาศไม่ดี",
+        "en": "bad weather"
+      },
+      "simpleSentence": {
+        "ja": "今日の天気は悪いです。",
+        "kana": "きょうのてんきはわるいです。",
+        "th": "วันนี้อากาศไม่ดี",
+        "en": "The weather is bad today."
+      },
+      "contextSentence": {
+        "ja": "約束の時間に遅れて、悪いことをしました。",
+        "kana": "やくそくのじかんにおくれて、わるいことをしました。",
+        "th": "มาสายนัด ทำตัวไม่ดีเลย",
+        "en": "I was late for our appointment, which was bad of me."
+      }
+    },
+    "audioUrl": "わるい",
+    "emoji": "👎",
+    "source": "generated",
+    "wordEn": "bad / evil / wrong",
+    "japaneseEquivalent": "悪い",
+    "examples": [
+      {
+        "ja": "ニュースばかり見ていると、気分が悪くなります。",
+        "kana": "にゅーすばかりみていると、きぶんがわるくなります。",
+        "th": "ดูข่ายอย่างเดียวทำให้อารมณ์ไม่ดี",
+        "en": "If I only watch the news, I start to feel bad.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "そんなに無理をしたら、体に悪いですよ。",
+        "kana": "そんなにむりをしたら、たいにわるいですよ。",
+        "th": "ถ้าหักโหมขนาดนั้น ไม่ดีต่อร่างกายนะ",
+        "en": "If you push yourself too hard, it's bad for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["悪"]
+  },
+  {
+    "id": "n3-adjectives4-atsui",
+    "jlptLevel": "N3",
+    "kanji": "暑い",
+    "kana": "あつい",
+    "romaji": "atsui",
+    "meaningTh": "ร้อน (อากาศ)",
+    "meaningEn": "hot (weather)",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "weather", "temperature"],
+    "hamburger": {
+      "word": {
+        "ja": "暑い",
+        "kana": "あつい",
+        "th": "ร้อน",
+        "en": "hot"
+      },
+      "phrase": {
+        "ja": "暑い日",
+        "kana": "あついひ",
+        "th": "วันที่ร้อน",
+        "en": "a hot day"
+      },
+      "simpleSentence": {
+        "ja": "今日は暑いですね。",
+        "kana": "きょうはあついですね。",
+        "th": "วันนี้ร้อนจังเลย",
+        "en": "It's hot today, isn't it?"
+      },
+      "contextSentence": {
+        "ja": "夏は暑いので、エアコンがないと眠れません。",
+        "kana": "なつはあついので、えあこんがないとねむれません。",
+        "th": "ฤดูร้อนมันร้อน ไม่มีแอร์นอนไม่หลับ",
+        "en": "Summer is hot, so I can't sleep without air conditioning."
+      }
+    },
+    "audioUrl": "あつい",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "hot (weather)",
+    "japaneseEquivalent": "暑い",
+    "examples": [
+      {
+        "ja": "今年の夏は例年より暑い日が続いています。",
+        "kana": "ことしのなつはれいねんよりあついひがつづいています。",
+        "th": "ฤดูร้อนปีนี้ร้อนกว่าทุกปีต่อเนื่องมาตลอด",
+        "en": "This summer, hotter days than usual continue.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "暑い日は水分をしっかり取ることが大切です。",
+        "kana": "あついひはすいぶんをしっかりとることがたいせつです。",
+        "th": "วันที่ร้อน การดื่มน้ำให้เพียงพอเป็นเรื่องสำคัญ",
+        "en": "On hot days, it's important to drink enough water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["暑"]
+  },
+  {
+    "id": "n3-adjectives4-samui",
+    "jlptLevel": "N3",
+    "kanji": "寒い",
+    "kana": "さむい",
+    "romaji": "samui",
+    "meaningTh": "หนาว (อากาศ)",
+    "meaningEn": "cold (weather)",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "weather", "temperature"],
+    "hamburger": {
+      "word": {
+        "ja": "寒い",
+        "kana": "さむい",
+        "th": "หนาว",
+        "en": "cold"
+      },
+      "phrase": {
+        "ja": "寒い朝",
+        "kana": "さむいあさ",
+        "th": "เช้าที่หนาว",
+        "en": "a cold morning"
+      },
+      "simpleSentence": {
+        "ja": "今日は寒いですね。",
+        "kana": "きょうはさむいですね。",
+        "th": "วันนี้หนาวจังเลย",
+        "en": "It's cold today, isn't it?"
+      },
+      "contextSentence": {
+        "ja": "冬の朝は寒いので、布団から出るのが大変です。",
+        "kana": "ふゆのあさはさむいので、ふとんからでるのがたいへんです。",
+        "th": "เช้าฤดูหนาวมันหนาว ลุกจากผ้าห่มยากมาก",
+        "en": "Winter mornings are cold, so getting out of bed is hard."
+      }
+    },
+    "audioUrl": "さむい",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "cold (weather)",
+    "japaneseEquivalent": "寒い",
+    "examples": [
+      {
+        "ja": "北海道は東京より寒いことが多いです。",
+        "kana": "ほっかいどうはとうきょうよりさむいことがおおいです。",
+        "th": "ฮอกไกโดมักจะหนาวกว่าโตเกียว",
+        "en": "Hokkaido is often colder than Tokyo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寒い日は温かいスープが飲みたくなります。",
+        "kana": "さむいひはあたたかいすーぷのみたくなります。",
+        "th": "วันที่หนาว อยากดื่มซุปอุ่นๆ",
+        "en": "On cold days, I want to drink warm soup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["寒"]
+  },
+  {
+    "id": "n3-adjectives4-isogashii",
+    "jlptLevel": "N3",
+    "kanji": "忙しい",
+    "kana": "いそがしい",
+    "romaji": "isogashii",
+    "meaningTh": "ยุ่ง / ตรากตรำ",
+    "meaningEn": "busy",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "state", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "忙しい",
+        "kana": "いそがしい",
+        "th": "ยุ่ง",
+        "en": "busy"
+      },
+      "phrase": {
+        "ja": "忙しい毎日",
+        "kana": "いそがしいまいにち",
+        "th": "ทุกวันที่ยุ่งวุ่นวาย",
+        "en": "busy everyday life"
+      },
+      "simpleSentence": {
+        "ja": "今週はとても忙しいです。",
+        "kana": "こんしゅうはとてもいそがしいです。",
+        "th": "สัปดาห์นี้ยุ่งมาก",
+        "en": "I am very busy this week."
+      },
+      "contextSentence": {
+        "ja": "仕事が忙しくて、なかなか友達に会えません。",
+        "kana": "しごとがいそがしくて、なかなかともだちにあえません。",
+        "th": "งานยุ่งมาก ไม่ค่อยได้เจอเพื่อน",
+        "en": "I'm so busy with work that I can hardly see my friends."
+      }
+    },
+    "audioUrl": "いそがしい",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "busy",
+    "japaneseEquivalent": "忙しい",
+    "examples": [
+      {
+        "ja": "期末試験の前は、みんなとても忙しそうです。",
+        "kana": "きまつしけんのまえは、みんなとてもいそがしそうです。",
+        "th": "ก่อนสอบปลายภาค ทุกคนดูยุ่งมาก",
+        "en": "Before final exams, everyone looks very busy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "忙しい時こそ、しっかり食事を取るようにしています。",
+        "kana": "いそがしいときこそ、しっかりしょくじをとるようにしています。",
+        "th": "ตอนที่ยุ่ง ยิ่งต้องพยายามกินข้าวให้เรียบร้อย",
+        "en": "Especially when I'm busy, I try to eat properly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["忙"]
+  },
+  {
+    "id": "n3-adjectives4-tanoshii",
+    "jlptLevel": "N3",
+    "kanji": "楽しい",
+    "kana": "たのしい",
+    "romaji": "tanoshii",
+    "meaningTh": "สนุก / เพลิดเพลิน",
+    "meaningEn": "fun / enjoyable",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "emotion", "experience"],
+    "hamburger": {
+      "word": {
+        "ja": "楽しい",
+        "kana": "たのしい",
+        "th": "สนุก",
+        "en": "fun"
+      },
+      "phrase": {
+        "ja": "楽しい旅行",
+        "kana": "たのしいりょこう",
+        "th": "การเดินทางที่สนุก",
+        "en": "a fun trip"
+      },
+      "simpleSentence": {
+        "ja": "このゲームは楽しいです。",
+        "kana": "このげーむはたのしいです。",
+        "th": "เกมนี้สนุก",
+        "en": "This game is fun."
+      },
+      "contextSentence": {
+        "ja": "日本に来てから、毎日が楽しくて仕方がありません。",
+        "kana": "にほんにきてから、まいにちがたのしくてしかたがありません。",
+        "th": "ตั้งแต่มาถึงญี่ปุ่น ทุกวันสนุกจนทำอะไรไม่ถูก",
+        "en": "Since coming to Japan, every day is so fun I can't help it."
+      }
+    },
+    "audioUrl": "たのしい",
+    "emoji": "🎉",
+    "source": "generated",
+    "wordEn": "fun / enjoyable",
+    "japaneseEquivalent": "楽しい",
+    "examples": [
+      {
+        "ja": "友達と一緒にカラオケに行って、とても楽しかったです。",
+        "kana": "ともだちといっしょにらおけいって、とてもたのしかったです。",
+        "th": "ไปคาราโอเกะกับเพื่อน สนุกมาก",
+        "en": "I went to karaoke with friends and it was a lot of fun.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事が終わった後のビールは格別に楽しいです。",
+        "kana": "しごとがおわったあとのびーるはかくべつにたのしいです。",
+        "th": "เบียร์หลังเลิกงานมันสนุกเป็นพิเศษ",
+        "en": "Beer after work is exceptionally enjoyable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["楽"]
+  },
+  {
+    "id": "n3-adjectives4-muzukashii",
+    "jlptLevel": "N3",
+    "kanji": "難しい",
+    "kana": "むずかしい",
+    "romaji": "muzukashii",
+    "meaningTh": "ยาก / ยากลำบาก",
+    "meaningEn": "difficult / hard",
+    "partOfSpeech": "i-adjective",
+    "category": "adjectives",
+    "tags": ["i-adjective", "description", "difficulty"],
+    "hamburger": {
+      "word": {
+        "ja": "難しい",
+        "kana": "むずかしい",
+        "th": "ยาก",
+        "en": "difficult"
+      },
+      "phrase": {
+        "ja": "難しい問題",
+        "kana": "むずかしいもんだい",
+        "th": "ปัญหาที่ยาก",
+        "en": "a difficult problem"
+      },
+      "simpleSentence": {
+        "ja": "この問題は難しいです。",
+        "kana": "このもんだいはむずかしいです。",
+        "th": "คำถามนี้ยาก",
+        "en": "This question is difficult."
+      },
+      "contextSentence": {
+        "ja": "日本語の敬語は難しくて、なかなか覚えられません。",
+        "kana": "にほんごのけいごはむずかしくて、なかなかおぼえられません。",
+        "th": "คำสุภาพภาษาญี่ปุ่นมันยาก จำไม่ค่อยได้",
+        "en": "Japanese honorifics are difficult and I can't remember them easily."
+      }
+    },
+    "audioUrl": "むずかしい",
+    "emoji": "🧠",
+    "source": "generated",
+    "wordEn": "difficult / hard",
+    "japaneseEquivalent": "難しい",
+    "examples": [
+      {
+        "ja": "この本は言葉が難しくて、何度も読み返しました。",
+        "kana": "このほんはことばがむずかしくて、なんどもよみかえしました。",
+        "th": "หนังสือเล่มนี้ใช้คำยาก อ่านซ้ำหลายรอบ",
+        "en": "This book uses difficult words, so I read it over several times.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "難しい決断をしなければならない時、一人で考えることも大切です。",
+        "kana": "むずかしいけつだんをしなければならないとき、ひとりでかんがえることもたいせつです。",
+        "th": "ตอนที่ต้องตัดสินใจยากๆ การคิดคนเดียวก็เป็นเรื่องสำคัญเหมือนกัน",
+        "en": "When you have to make a difficult decision, thinking alone is also important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["難"]
+  }
+]

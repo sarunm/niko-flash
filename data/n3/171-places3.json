@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "n3-kokunai-171",
+    "jlptLevel": "N3",
+    "kanji": "国内",
+    "kana": "こくない",
+    "romaji": "kokunai",
+    "meaningTh": "ภายในประเทศ",
+    "meaningEn": "domestic / within the country",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "domestic"],
+    "hamburger": {
+      "word": {
+        "ja": "国内",
+        "kana": "こくない",
+        "th": "ภายในประเทศ",
+        "en": "domestic / within the country"
+      },
+      "phrase": {
+        "ja": "国内旅行",
+        "kana": "こくないりょこう",
+        "th": "เที่ยวในประเทศ",
+        "en": "domestic travel"
+      },
+      "simpleSentence": {
+        "ja": "国内旅行が好きです。",
+        "kana": "こくないりょこうがすきです。",
+        "th": "ฉันชอบเที่ยวในประเทศ",
+        "en": "I like domestic travel."
+      },
+      "contextSentence": {
+        "ja": "この商品は国内で生産されています。",
+        "kana": "このしょうひんはこくないでさんせいされています。",
+        "th": "สินค้านี้ผลิตในประเทศ",
+        "en": "This product is produced domestically."
+      }
+    },
+    "audioUrl": "こくない",
+    "emoji": "🗾",
+    "source": "generated",
+    "wordEn": "domestic / within the country",
+    "japaneseEquivalent": "国内",
+    "examples": [
+      {
+        "ja": "国内旅行が好きです。",
+        "kana": "こくないりょこうがすきです。",
+        "th": "ฉันชอบเที่ยวในประเทศ",
+        "en": "I like domestic travel.",
+        "vocabularyBreakdown": [
+          { "word": "国内", "reading": "こくない", "meaning": "domestic / within the country" },
+          { "word": "旅行", "reading": "りょこう", "meaning": "travel" },
+          { "word": "好き", "reading": "すき", "meaning": "like" }
+        ],
+        "grammarNotes": "が marks the object of liking; 好きです means 'like'"
+      },
+      {
+        "ja": "この商品は国内で生産されています。",
+        "kana": "このしょうひんはこくないでさんせいされています。",
+        "th": "สินค้านี้ผลิตในประเทศ",
+        "en": "This product is produced domestically.",
+        "vocabularyBreakdown": [
+          { "word": "商品", "reading": "しょうひん", "meaning": "product / goods" },
+          { "word": "国内", "reading": "こくない", "meaning": "within the country" },
+          { "word": "生産", "reading": "さんせい", "meaning": "production" }
+        ],
+        "grammarNotes": "で marks the location of action; passive + ている form"
+      }
+    ],
+    "kanjiRefs": ["国", "内"]
+  },
+  {
+    "id": "n3-kaigai-171",
+    "jlptLevel": "N3",
+    "kanji": "海外",
+    "kana": "かいがい",
+    "romaji": "kaigai",
+    "meaningTh": "ต่างประเทศ",
+    "meaningEn": "overseas / abroad",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "foreign", "travel"],
+    "hamburger": {
+      "word": {
+        "ja": "海外",
+        "kana": "かいがい",
+        "th": "ต่างประเทศ",
+        "en": "overseas / abroad"
+      },
+      "phrase": {
+        "ja": "海外旅行",
+        "kana": "かいがいりょこう",
+        "th": "เที่ยวต่างประเทศ",
+        "en": "overseas travel"
+      },
+      "simpleSentence": {
+        "ja": "海外旅行に行きたいです。",
+        "kana": "かいがいりょこうにいきたいです。",
+        "th": "อยากไปเที่ยวต่างประเทศ",
+        "en": "I want to go abroad."
+      },
+      "contextSentence": {
+        "ja": "彼は毎年海外に出張しています。",
+        "kana": "かれはまいとしかいがいにしゅっちょうしています。",
+        "th": "เขาออกไปงานต่างประเทศทุกปี",
+        "en": "He goes on overseas business trips every year."
+      }
+    },
+    "audioUrl": "かいがい",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "overseas / abroad",
+    "japaneseEquivalent": "海外",
+    "examples": [
+      {
+        "ja": "海外旅行に行きたいです。",
+        "kana": "かいがいりょこうにいきたいです。",
+        "th": "อยากไปเที่ยวต่างประเทศ",
+        "en": "I want to go abroad.",
+        "vocabularyBreakdown": [
+          { "word": "海外", "reading": "かいがい", "meaning": "overseas" },
+          { "word": "旅行", "reading": "りょこう", "meaning": "travel" },
+          { "word": "行きたい", "reading": "いきたい", "meaning": "want to go" }
+        ],
+        "grammarNotes": "に marks direction of movement; 行きたい is たい-form of 行く"
+      },
+      {
+        "ja": "彼は毎年海外に出張しています。",
+        "kana": "かれはまいとしかいがいにしゅっちょうしています。",
+        "th": "เขาออกไปงานต่างประเทศทุกปี",
+        "en": "He goes on overseas business trips every year.",
+        "vocabularyBreakdown": [
+          { "word": "毎年", "reading": "まいとし", "meaning": "every year" },
+          { "word": "海外", "reading": "かいがい", "meaning": "overseas" },
+          { "word": "出張", "reading": "しゅっちょう", "meaning": "business trip" }
+        ],
+        "grammarNotes": "に marks destination; ている indicates repeated habitual action"
+      }
+    ],
+    "kanjiRefs": ["海", "外"]
+  },
+  {
+    "id": "n3-chiiki-171",
+    "jlptLevel": "N3",
+    "kanji": "地域",
+    "kana": "ちいき",
+    "romaji": "chiiki",
+    "meaningTh": "พื้นที่ / ภูมิภาค",
+    "meaningEn": "region / area / district",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "community"],
+    "hamburger": {
+      "word": {
+        "ja": "地域",
+        "kana": "ちいき",
+        "th": "พื้นที่ / ภูมิภาค",
+        "en": "region / area / district"
+      },
+      "phrase": {
+        "ja": "この地域",
+        "kana": "このちいき",
+        "th": "พื้นที่นี้",
+        "en": "this region"
+      },
+      "simpleSentence": {
+        "ja": "この地域は便利です。",
+        "kana": "このちいきはべんりです。",
+        "th": "พื้นที่นี้สะดวกมาก",
+        "en": "This area is convenient."
+      },
+      "contextSentence": {
+        "ja": "地域の人々はとても優しいです。",
+        "kana": "ちいきのひとびとはとてもやさしいです。",
+        "th": "คนในพื้นที่นี้ใจดีมาก",
+        "en": "The people in this area are very kind."
+      }
+    },
+    "audioUrl": "ちいき",
+    "emoji": "📍",
+    "source": "generated",
+    "wordEn": "region / area / district",
+    "japaneseEquivalent": "地域",
+    "examples": [
+      {
+        "ja": "この地域は便利です。",
+        "kana": "このちいきはべんりです。",
+        "th": "พื้นที่นี้สะดวกมาก",
+        "en": "This area is convenient.",
+        "vocabularyBreakdown": [
+          { "word": "地域", "reading": "ちいき", "meaning": "region / area" },
+          { "word": "便利", "reading": "べんり", "meaning": "convenient" }
+        ],
+        "grammarNotes": "は marks the topic; 便利です is a na-adjective + です"
+      },
+      {
+        "ja": "地域の人々はとても優しいです。",
+        "kana": "ちいきのひとびとはとてもやさしいです。",
+        "th": "คนในพื้นที่นี้ใจดีมาก",
+        "en": "The people in this area are very kind.",
+        "vocabularyBreakdown": [
+          { "word": "地域", "reading": "ちいき", "meaning": "region / area" },
+          { "word": "人々", "reading": "ひとびと", "meaning": "people" },
+          { "word": "優しい", "reading": "やさしい", "meaning": "kind" }
+        ],
+        "grammarNotes": "の links the area to the people; とても means 'very'"
+      }
+    ],
+    "kanjiRefs": ["地", "域"]
+  },
+  {
+    "id": "n3-ken-171",
+    "jlptLevel": "N3",
+    "kanji": "県",
+    "kana": "けん",
+    "romaji": "ken",
+    "meaningTh": "จังหวัด",
+    "meaningEn": "prefecture",
+    "partOfSpeech": "noun / suffix",
+    "category": "places",
+    "tags": ["geography", "location", "administrative"],
+    "hamburger": {
+      "word": {
+        "ja": "県",
+        "kana": "けん",
+        "th": "จังหวัด",
+        "en": "prefecture"
+      },
+      "phrase": {
+        "ja": "福岡県",
+        "kana": "ふくおかけん",
+        "th": "จังหวัดฟุโกะโอกะ",
+        "en": "Fukuoka Prefecture"
+      },
+      "simpleSentence": {
+        "ja": "福岡県に行ったことがあります。",
+        "kana": "ふくおかけんにいったことがあります。",
+        "th": "เคยไปจังหวัดฟุโกะโอกะ",
+        "en": "I have been to Fukuoka Prefecture."
+      },
+      "contextSentence": {
+        "ja": "日本には四十七の県があります。",
+        "kana": "にほんにはよんじゅうななのけんがあります。",
+        "th": "ญี่ปุ่นมีสี่สิบเจ็ดจังหวัด",
+        "en": "Japan has forty-seven prefectures."
+      }
+    },
+    "audioUrl": "けん",
+    "emoji": "🏛️",
+    "source": "generated",
+    "wordEn": "prefecture",
+    "japaneseEquivalent": "縣",
+    "examples": [
+      {
+        "ja": "福岡県に行ったことがあります。",
+        "kana": "ふくおかけんにいったことがあります。",
+        "th": "เคยไปจังหวัดฟุโกะโอกะ",
+        "en": "I have been to Fukuoka Prefecture.",
+        "vocabularyBreakdown": [
+          { "word": "福岡県", "reading": "ふくおかけん", "meaning": "Fukuoka Prefecture" },
+          { "word": "行った", "reading": "いった", "meaning": "went" }
+        ],
+        "grammarNotes": "〜たことがあります expresses past experience"
+      },
+      {
+        "ja": "日本には四十七の県があります。",
+        "kana": "にほんにはよんじゅうななのけんがあります。",
+        "th": "ญี่ปุ่นมีสี่สิบเจ็ดจังหวัด",
+        "en": "Japan has forty-seven prefectures.",
+        "vocabularyBreakdown": [
+          { "word": "四十七", "reading": "よんじゅうなな", "meaning": "forty-seven" },
+          { "word": "県", "reading": "けん", "meaning": "prefecture" },
+          { "word": "あります", "reading": "あります", "meaning": "exist (inanimate)" }
+        ],
+        "grammarNotes": "に marks location of existence; あります for inanimate objects"
+      }
+    ],
+    "kanjiRefs": ["県"]
+  },
+  {
+    "id": "n3-shi-171",
+    "jlptLevel": "N3",
+    "kanji": "市",
+    "kana": "し",
+    "romaji": "shi",
+    "meaningTh": "เมือง",
+    "meaningEn": "city",
+    "partOfSpeech": "noun / suffix",
+    "category": "places",
+    "tags": ["geography", "location", "administrative", "city"],
+    "hamburger": {
+      "word": {
+        "ja": "市",
+        "kana": "し",
+        "th": "เมือง",
+        "en": "city"
+      },
+      "phrase": {
+        "ja": "市役所",
+        "kana": "しやくしょ",
+        "th": "ที่ทำการเมือง",
+        "en": "city hall"
+      },
+      "simpleSentence": {
+        "ja": "市役所はあそこです。",
+        "kana": "しやくしょはあそこです。",
+        "th": "ที่ทำการเมืองอยู่ตรงนั้น",
+        "en": "The city hall is over there."
+      },
+      "contextSentence": {
+        "ja": "この市は人口が増えています。",
+        "kana": "このしはじんこうがふえています。",
+        "th": "เมืองนี้มีประชากรเพิ่มขึ้น",
+        "en": "The population of this city is increasing."
+      }
+    },
+    "audioUrl": "し",
+    "emoji": "🏙️",
+    "source": "generated",
+    "wordEn": "city",
+    "japaneseEquivalent": "市",
+    "examples": [
+      {
+        "ja": "市役所はあそこです。",
+        "kana": "しやくしょはあそこです。",
+        "th": "ที่ทำการเมืองอยู่ตรงนั้น",
+        "en": "The city hall is over there.",
+        "vocabularyBreakdown": [
+          { "word": "市役所", "reading": "しやくしょ", "meaning": "city hall" },
+          { "word": "あそこ", "reading": "あそこ", "meaning": "over there" }
+        ],
+        "grammarNotes": "は marks topic; あそこ means 'over there'"
+      },
+      {
+        "ja": "この市は人口が増えています。",
+        "kana": "このしはじんこうがふえています。",
+        "th": "เมืองนี้มีประชากรเพิ่มขึ้น",
+        "en": "The population of this city is increasing.",
+        "vocabularyBreakdown": [
+          { "word": "市", "reading": "し", "meaning": "city" },
+          { "word": "人口", "reading": "じんこう", "meaning": "population" },
+          { "word": "増えています", "reading": "ふえています", "meaning": "is increasing" }
+        ],
+        "grammarNotes": "が marks the subject; 増えている = ている form of 増える"
+      }
+    ],
+    "kanjiRefs": ["市"]
+  },
+  {
+    "id": "n3-ku-171",
+    "jlptLevel": "N3",
+    "kanji": "区",
+    "kana": "く",
+    "romaji": "ku",
+    "meaningTh": "เขต",
+    "meaningEn": "ward / district",
+    "partOfSpeech": "noun / suffix",
+    "category": "places",
+    "tags": ["geography", "location", "administrative", "urban"],
+    "hamburger": {
+      "word": {
+        "ja": "区",
+        "kana": "く",
+        "th": "เขต",
+        "en": "ward / district"
+      },
+      "phrase": {
+        "ja": "渋谷区",
+        "kana": "しぶやく",
+        "th": "เขตชิบุยะ",
+        "en": "Shibuya Ward"
+      },
+      "simpleSentence": {
+        "ja": "渋谷区に住んでいます。",
+        "kana": "しぶやくにすんでいます。",
+        "th": "ฉันอยู่เขตชิบุยะ",
+        "en": "I live in Shibuya Ward."
+      },
+      "contextSentence": {
+        "ja": "東京には二十三の区があります。",
+        "kana": "とうきょうにはにじゅうさんのくがあります。",
+        "th": "โตเกียวมียี่สิบสามเขต",
+        "en": "Tokyo has twenty-three wards."
+      }
+    },
+    "audioUrl": "く",
+    "emoji": "🏘️",
+    "source": "generated",
+    "wordEn": "ward / district",
+    "japaneseEquivalent": "區",
+    "examples": [
+      {
+        "ja": "渋谷区に住んでいます。",
+        "kana": "しぶやくにすんでいます。",
+        "th": "ฉันอยู่เขตชิบุยะ",
+        "en": "I live in Shibuya Ward.",
+        "vocabularyBreakdown": [
+          { "word": "渋谷区", "reading": "しぶやく", "meaning": "Shibuya Ward" },
+          { "word": "住んで", "reading": "すんで", "meaning": "live" }
+        ],
+        "grammarNotes": "に marks location of residence; ている implies ongoing state"
+      },
+      {
+        "ja": "東京には二十三の区があります。",
+        "kana": "とうきょうにはにじゅうさんのくがあります。",
+        "th": "โตเกียวมียี่สิบสามเขต",
+        "en": "Tokyo has twenty-three wards.",
+        "vocabularyBreakdown": [
+          { "word": "東京", "reading": "とうきょう", "meaning": "Tokyo" },
+          { "word": "二十三", "reading": "にじゅうさん", "meaning": "twenty-three" },
+          { "word": "区", "reading": "く", "meaning": "ward" }
+        ],
+        "grammarNotes": "に marks location; あります for inanimate objects"
+      }
+    ],
+    "kanjiRefs": ["区"]
+  },
+  {
+    "id": "n3-machi-171",
+    "jlptLevel": "N3",
+    "kanji": "町",
+    "kana": "まち",
+    "romaji": "machi",
+    "meaningTh": "เมืองเล็ก / ตำบล",
+    "meaningEn": "town",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "community", "town"],
+    "hamburger": {
+      "word": {
+        "ja": "町",
+        "kana": "まち",
+        "th": "เมืองเล็ก / ตำบล",
+        "en": "town"
+      },
+      "phrase": {
+        "ja": "町の中心",
+        "kana": "まちのちゅうしん",
+        "th": "ใจกลางเมือง",
+        "en": "the center of town"
+      },
+      "simpleSentence": {
+        "ja": "この町は静かです。",
+        "kana": "このまちはしずかです。",
+        "th": "เมืองนี้เงียบสงบ",
+        "en": "This town is quiet."
+      },
+      "contextSentence": {
+        "ja": "町の祭りはとても有名です。",
+        "kana": "まちのおまつりはとてもゆうめいです。",
+        "th": "เทศกาลของเมืองนี้มีชื่อเสียงมาก",
+        "en": "The town festival is very famous."
+      }
+    },
+    "audioUrl": "まち",
+    "emoji": "🏘️",
+    "source": "generated",
+    "wordEn": "town",
+    "japaneseEquivalent": "町",
+    "examples": [
+      {
+        "ja": "この町は静かです。",
+        "kana": "このまちはしずかです。",
+        "th": "เมืองนี้เงียบสงบ",
+        "en": "This town is quiet.",
+        "vocabularyBreakdown": [
+          { "word": "町", "reading": "まち", "meaning": "town" },
+          { "word": "静か", "reading": "しずか", "meaning": "quiet" }
+        ],
+        "grammarNotes": "は marks topic; 静か is a na-adjective"
+      },
+      {
+        "ja": "町の祭りはとても有名です。",
+        "kana": "まちのおまつりはとてもゆうめいです。",
+        "th": "เทศกาลของเมืองนี้มีชื่อเสียงมาก",
+        "en": "The town festival is very famous.",
+        "vocabularyBreakdown": [
+          { "word": "町", "reading": "まち", "meaning": "town" },
+          { "word": "祭り", "reading": "おまつり", "meaning": "festival" },
+          { "word": "有名", "reading": "ゆうめい", "meaning": "famous" }
+        ],
+        "grammarNotes": "の indicates possession; とても means 'very'"
+      }
+    ],
+    "kanjiRefs": ["町"]
+  },
+  {
+    "id": "n3-mura-171",
+    "jlptLevel": "N3",
+    "kanji": "村",
+    "kana": "むら",
+    "romaji": "mura",
+    "meaningTh": "หมู่บ้าน",
+    "meaningEn": "village",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "rural", "village"],
+    "hamburger": {
+      "word": {
+        "ja": "村",
+        "kana": "むら",
+        "th": "หมู่บ้าน",
+        "en": "village"
+      },
+      "phrase": {
+        "ja": "小さな村",
+        "kana": "ちいさなむら",
+        "th": "หมู่บ้านเล็กๆ",
+        "en": "a small village"
+      },
+      "simpleSentence": {
+        "ja": "田舎に村があります。",
+        "kana": "いなかにむらがあります。",
+        "th": "มีหมู่บ้านในชนบท",
+        "en": "There is a village in the countryside."
+      },
+      "contextSentence": {
+        "ja": "その村は山の中にあります。",
+        "kana": "そのむらはやまのなかにあります。",
+        "th": "หมู่บ้านนั้นอยู่ตรงกลางภูเขา",
+        "en": "That village is in the mountains."
+      }
+    },
+    "audioUrl": "むら",
+    "emoji": "🏡",
+    "source": "generated",
+    "wordEn": "village",
+    "japaneseEquivalent": "村",
+    "examples": [
+      {
+        "ja": "田舎に村があります。",
+        "kana": "いなかにむらがあります。",
+        "th": "มีหมู่บ้านในชนบท",
+        "en": "There is a village in the countryside.",
+        "vocabularyBreakdown": [
+          { "word": "田舎", "reading": "いなか", "meaning": "countryside" },
+          { "word": "村", "reading": "むら", "meaning": "village" }
+        ],
+        "grammarNotes": "に marks location of existence; あります for inanimate objects"
+      },
+      {
+        "ja": "その村は山の中にあります。",
+        "kana": "そのむらはやまのなかにあります。",
+        "th": "หมู่บ้านนั้นอยู่ตรงกลางภูเขา",
+        "en": "That village is in the mountains.",
+        "vocabularyBreakdown": [
+          { "word": "村", "reading": "むら", "meaning": "village" },
+          { "word": "山", "reading": "やま", "meaning": "mountain" },
+          { "word": "中", "reading": "なか", "meaning": "inside / middle" }
+        ],
+        "grammarNotes": "の中 means 'inside of'; に marks location"
+      }
+    ],
+    "kanjiRefs": ["村"]
+  },
+  {
+    "id": "n3-ekimae-171",
+    "jlptLevel": "N3",
+    "kanji": "駅前",
+    "kana": "えきまえ",
+    "romaji": "ekimae",
+    "meaningTh": "หน้าสถานี",
+    "meaningEn": "in front of the station",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["location", "urban", "transportation"],
+    "hamburger": {
+      "word": {
+        "ja": "駅前",
+        "kana": "えきまえ",
+        "th": "หน้าสถานี",
+        "en": "in front of the station"
+      },
+      "phrase": {
+        "ja": "駅前の喫茶店",
+        "kana": "えきまえのきっさてん",
+        "th": "ร้านกาแฟหน้าสถานี",
+        "en": "the cafe in front of the station"
+      },
+      "simpleSentence": {
+        "ja": "駅前に新しいビルができました。",
+        "kana": "えきまえにあたらしいビルができました。",
+        "th": "มีตึกใหม่สร้างเสร็จหน้าสถานี",
+        "en": "A new building was built in front of the station."
+      },
+      "contextSentence": {
+        "ja": "駅前にはいつも人がたくさんいます。",
+        "kana": "えきまえにはいつもひとがたくさんいます。",
+        "th": "หน้าสถานีมีคนเยอะมากเสมอ",
+        "en": "There are always many people in front of the station."
+      }
+    },
+    "audioUrl": "えきまえ",
+    "emoji": "🚉",
+    "source": "generated",
+    "wordEn": "in front of the station",
+    "japaneseEquivalent": "駅前",
+    "examples": [
+      {
+        "ja": "駅前に新しいビルができました。",
+        "kana": "えきまえにあたらしいビルができました。",
+        "th": "มีตึกใหม่สร้างเสร็จหน้าสถานี",
+        "en": "A new building was built in front of the station.",
+        "vocabularyBreakdown": [
+          { "word": "駅前", "reading": "えきまえ", "meaning": "in front of the station" },
+          { "word": "新しい", "reading": "あたらしい", "meaning": "new" },
+          { "word": "ビル", "reading": "ビル", "meaning": "building" }
+        ],
+        "grammarNotes": "に marks location; できました is the completed-action form of できる"
+      },
+      {
+        "ja": "駅前にはいつも人がたくさんいます。",
+        "kana": "えきまえにはいつもひとがたくさんいます。",
+        "th": "หน้าสถานีมีคนเยอะมากเสมอ",
+        "en": "There are always many people in front of the station.",
+        "vocabularyBreakdown": [
+          { "word": "駅前", "reading": "えきまえ", "meaning": "in front of the station" },
+          { "word": "人", "reading": "ひと", "meaning": "people" },
+          { "word": "たくさん", "reading": "たくさん", "meaning": "many / a lot" }
+        ],
+        "grammarNotes": "には emphasizes the location; います is the animate-existence verb"
+      }
+    ],
+    "kanjiRefs": ["駅", "前"]
+  },
+  {
+    "id": "n3-kogai-171",
+    "jlptLevel": "N3",
+    "kanji": "郊外",
+    "kana": "こうがい",
+    "romaji": "kogai",
+    "meaningTh": "ชานเมือง",
+    "meaningEn": "suburbs / outskirts",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "residential", "urban"],
+    "hamburger": {
+      "word": {
+        "ja": "郊外",
+        "kana": "こうがい",
+        "th": "ชานเมือง",
+        "en": "suburbs / outskirts"
+      },
+      "phrase": {
+        "ja": "東京の郊外",
+        "kana": "とうきょうのこうがい",
+        "th": "ชานเมืองโตเกียว",
+        "en": "suburbs of Tokyo"
+      },
+      "simpleSentence": {
+        "ja": "郊外に家を買いました。",
+        "kana": "こうがいにいえをかいました。",
+        "th": "ซื้อบ้านในชานเมือง",
+        "en": "I bought a house in the suburbs."
+      },
+      "contextSentence": {
+        "ja": "郊外は静かで住みやすいです。",
+        "kana": "こうがいはしずかですみやすいです。",
+        "th": "ชานเมืองเงียบและอาศัยง่าย",
+        "en": "The suburbs are quiet and easy to live in."
+      }
+    },
+    "audioUrl": "こうがい",
+    "emoji": "🏡",
+    "source": "generated",
+    "wordEn": "suburbs / outskirts",
+    "japaneseEquivalent": "郊外",
+    "examples": [
+      {
+        "ja": "郊外に家を買いました。",
+        "kana": "こうがいにいえをかいました。",
+        "th": "ซื้อบ้านในชานเมือง",
+        "en": "I bought a house in the suburbs.",
+        "vocabularyBreakdown": [
+          { "word": "郊外", "reading": "こうがい", "meaning": "suburbs" },
+          { "word": "家", "reading": "いえ", "meaning": "house" },
+          { "word": "買いました", "reading": "かいました", "meaning": "bought" }
+        ],
+        "grammarNotes": "に marks location of action; を marks the direct object"
+      },
+      {
+        "ja": "郊外は静かで住みやすいです。",
+        "kana": "こうがいはしずかですみやすいです。",
+        "th": "ชานเมืองเงียบและอาศัยง่าย",
+        "en": "The suburbs are quiet and easy to live in.",
+        "vocabularyBreakdown": [
+          { "word": "郊外", "reading": "こうがい", "meaning": "suburbs" },
+          { "word": "静か", "reading": "しずか", "meaning": "quiet" },
+          { "word": "住みやすい", "reading": "すみやすい", "meaning": "easy to live in" }
+        ],
+        "grammarNotes": "で connects na-adjectives; 〜やすい means 'easy to do'"
+      }
+    ],
+    "kanjiRefs": ["郊", "外"]
+  },
+  {
+    "id": "n3-chushin-171",
+    "jlptLevel": "N3",
+    "kanji": "中心",
+    "kana": "ちゅうしん",
+    "romaji": "chushin",
+    "meaningTh": "ใจกลาง / ศูนย์กลาง",
+    "meaningEn": "center / heart / core",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["location", "urban", "center"],
+    "hamburger": {
+      "word": {
+        "ja": "中心",
+        "kana": "ちゅうしん",
+        "th": "ใจกลาง / ศูนย์กลาง",
+        "en": "center / heart / core"
+      },
+      "phrase": {
+        "ja": "町の中心",
+        "kana": "まちのちゅうしん",
+        "th": "ใจกลางเมือง",
+        "en": "center of town"
+      },
+      "simpleSentence": {
+        "ja": "駅は町の中心にあります。",
+        "kana": "えきはまちのちゅうしんにあります。",
+        "th": "สถานีอยู่ตรงใจกลางเมือง",
+        "en": "The station is in the center of town."
+      },
+      "contextSentence": {
+        "ja": "彼はグループの中心人物です。",
+        "kana": "かれはグループのちゅうしんじんぶつです。",
+        "th": "เขาเป็นคนสำคัญของกลุ่ม",
+        "en": "He is the central figure of the group."
+      }
+    },
+    "audioUrl": "ちゅうしん",
+    "emoji": "🎯",
+    "source": "generated",
+    "wordEn": "center / heart / core",
+    "japaneseEquivalent": "中心",
+    "examples": [
+      {
+        "ja": "駅は町の中心にあります。",
+        "kana": "えきはまちのちゅうしんにあります。",
+        "th": "สถานีอยู่ตรงใจกลางเมือง",
+        "en": "The station is in the center of town.",
+        "vocabularyBreakdown": [
+          { "word": "駅", "reading": "えき", "meaning": "station" },
+          { "word": "中心", "reading": "ちゅうしん", "meaning": "center" },
+          { "word": "あります", "reading": "あります", "meaning": "exist (inanimate)" }
+        ],
+        "grammarNotes": "の links town to center; に marks location of existence"
+      },
+      {
+        "ja": "彼はグループの中心人物です。",
+        "kana": "かれはグループのちゅうしんじんぶつです。",
+        "th": "เขาเป็นคนสำคัญของกลุ่ม",
+        "en": "He is the central figure of the group.",
+        "vocabularyBreakdown": [
+          { "word": "彼", "reading": "かれ", "meaning": "he" },
+          { "word": "中心", "reading": "ちゅうしん", "meaning": "central" },
+          { "word": "人物", "reading": "じんぶつ", "meaning": "figure / character" }
+        ],
+        "grammarNotes": "の links group to central figure; 中心 here is metaphorical"
+      }
+    ],
+    "kanjiRefs": ["中", "心"]
+  },
+  {
+    "id": "n3-shuhen-171",
+    "jlptLevel": "N3",
+    "kanji": "周辺",
+    "kana": "しゅうへん",
+    "romaji": "shuhen",
+    "meaningTh": "บริเวณโดยรอบ",
+    "meaningEn": "surroundings / area around / vicinity",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["location", "geography", "vicinity"],
+    "hamburger": {
+      "word": {
+        "ja": "周辺",
+        "kana": "しゅうへん",
+        "th": "บริเวณโดยรอบ",
+        "en": "surroundings / area around / vicinity"
+      },
+      "phrase": {
+        "ja": "駅の周辺",
+        "kana": "えきのしゅうへん",
+        "th": "รอบๆ สถานี",
+        "en": "around the station"
+      },
+      "simpleSentence": {
+        "ja": "駅の周辺にはたくさん店があります。",
+        "kana": "えきのしゅうへんにはたくさんみせがあります。",
+        "th": "รอบๆ สถานีมีร้านเยอะมาก",
+        "en": "There are many shops around the station."
+      },
+      "contextSentence": {
+        "ja": "この周辺は夜になると静かになります。",
+        "kana": "このしゅうへんはよるになるとしずかになります。",
+        "th": "บริเวณนี้ตอนกลางคืนจะเงียบลง",
+        "en": "This area gets quiet at night."
+      }
+    },
+    "audioUrl": "しゅうへん",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "surroundings / area around / vicinity",
+    "japaneseEquivalent": "週邊",
+    "examples": [
+      {
+        "ja": "駅の周辺にはたくさん店があります。",
+        "kana": "えきのしゅうへんにはたくさんみせがあります。",
+        "th": "รอบๆ สถานีมีร้านเยอะมาก",
+        "en": "There are many shops around the station.",
+        "vocabularyBreakdown": [
+          { "word": "駅", "reading": "えき", "meaning": "station" },
+          { "word": "周辺", "reading": "しゅうへん", "meaning": "surroundings" },
+          { "word": "店", "reading": "みせ", "meaning": "shop / store" }
+        ],
+        "grammarNotes": "の links station to surroundings; には emphasizes location"
+      },
+      {
+        "ja": "この周辺は夜になると静かになります。",
+        "kana": "このしゅうへんはよるになるとしずかになります。",
+        "th": "บริเวณนี้ตอนกลางคืนจะเงียบลง",
+        "en": "This area gets quiet at night.",
+        "vocabularyBreakdown": [
+          { "word": "周辺", "reading": "しゅうへん", "meaning": "area / surroundings" },
+          { "word": "夜", "reading": "よる", "meaning": "night" },
+          { "word": "静か", "reading": "しずか", "meaning": "quiet" }
+        ],
+        "grammarNotes": "〜と means 'when'; 〜になります describes a change of state"
+      }
+    ],
+    "kanjiRefs": ["周", "辺"]
+  },
+  {
+    "id": "n3-hokubu-171",
+    "jlptLevel": "N3",
+    "kanji": "北部",
+    "kana": "ほくぶ",
+    "romaji": "hokubu",
+    "meaningTh": "ตอนเหนือ / ภาคเหนือ",
+    "meaningEn": "northern part",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "direction"],
+    "hamburger": {
+      "word": {
+        "ja": "北部",
+        "kana": "ほくぶ",
+        "th": "ตอนเหนือ / ภาคเหนือ",
+        "en": "northern part"
+      },
+      "phrase": {
+        "ja": "北海道の北部",
+        "kana": "ほっかいどうのほくぶ",
+        "th": "ตอนเหนือของฮอกไกโด",
+        "en": "northern Hokkaido"
+      },
+      "simpleSentence": {
+        "ja": "日本の北部は寒いです。",
+        "kana": "にほんのほくぶはさむいです。",
+        "th": "ตอนเหนือของญี่ปุ่นหนาว",
+        "en": "The northern part of Japan is cold."
+      },
+      "contextSentence": {
+        "ja": "北部では雪がたくさん降ります。",
+        "kana": "ほくぶではゆきがたくさんふります。",
+        "th": "ทางตอนเหนือหิมะตกเยอะมาก",
+        "en": "In the north, there is a lot of snow."
+      }
+    },
+    "audioUrl": "ほくぶ",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "northern part",
+    "japaneseEquivalent": "北部",
+    "examples": [
+      {
+        "ja": "日本の北部は寒いです。",
+        "kana": "にほんのほくぶはさむいです。",
+        "th": "ตอนเหนือของญี่ปุ่นหนาว",
+        "en": "The northern part of Japan is cold.",
+        "vocabularyBreakdown": [
+          { "word": "日本", "reading": "にほん", "meaning": "Japan" },
+          { "word": "北部", "reading": "ほくぶ", "meaning": "northern part" },
+          { "word": "寒い", "reading": "さむい", "meaning": "cold (weather)" }
+        ],
+        "grammarNotes": "の links Japan to its north; 寒い is an i-adjective for cold weather"
+      },
+      {
+        "ja": "北部では雪がたくさん降ります。",
+        "kana": "ほくぶではゆきがたくさんふります。",
+        "th": "ทางตอนเหนือหิมะตกเยอะมาก",
+        "en": "In the north, there is a lot of snow.",
+        "vocabularyBreakdown": [
+          { "word": "北部", "reading": "ほくぶ", "meaning": "northern part" },
+          { "word": "雪", "reading": "ゆき", "meaning": "snow" },
+          { "word": "降ります", "reading": "ふります", "meaning": "fall (snow/rain)" }
+        ],
+        "grammarNotes": "では marks the broad location; が marks the subject of snowing"
+      }
+    ],
+    "kanjiRefs": ["北", "部"]
+  },
+  {
+    "id": "n3-nanbu-171",
+    "jlptLevel": "N3",
+    "kanji": "南部",
+    "kana": "なんぶ",
+    "romaji": "nanbu",
+    "meaningTh": "ตอนใต้ / ภาคใต้",
+    "meaningEn": "southern part",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "direction"],
+    "hamburger": {
+      "word": {
+        "ja": "南部",
+        "kana": "なんぶ",
+        "th": "ตอนใต้ / ภาคใต้",
+        "en": "southern part"
+      },
+      "phrase": {
+        "ja": "九州の南部",
+        "kana": "きゅうしゅうのなんぶ",
+        "th": "ตอนใต้ของคิวชู",
+        "en": "southern Kyushu"
+      },
+      "simpleSentence": {
+        "ja": "日本の南部は暖かいです。",
+        "kana": "にほんのなんぶはあたたかいです。",
+        "th": "ตอนใต้ของญี่ปุ่นอบอุ่น",
+        "en": "The southern part of Japan is warm."
+      },
+      "contextSentence": {
+        "ja": "南部は台風の被害を受けやすいです。",
+        "kana": "なんぶはたいふうのひがいをうけやすいです。",
+        "th": "ทางตอนใต้ได้รับความเสียหายจากพายุไตฝู่ง่าย",
+        "en": "The south is susceptible to typhoon damage."
+      }
+    },
+    "audioUrl": "なんぶ",
+    "emoji": "🌴",
+    "source": "generated",
+    "wordEn": "southern part",
+    "japaneseEquivalent": "南部",
+    "examples": [
+      {
+        "ja": "日本の南部は暖かいです。",
+        "kana": "にほんのなんぶはあたたかいです。",
+        "th": "ตอนใต้ของญี่ปุ่นอบอุ่น",
+        "en": "The southern part of Japan is warm.",
+        "vocabularyBreakdown": [
+          { "word": "日本", "reading": "にほん", "meaning": "Japan" },
+          { "word": "南部", "reading": "なんぶ", "meaning": "southern part" },
+          { "word": "暖かい", "reading": "あたたかい", "meaning": "warm" }
+        ],
+        "grammarNotes": "の links Japan to its south; 暖かい is an i-adjective for warm weather"
+      },
+      {
+        "ja": "南部は台風の被害を受けやすいです。",
+        "kana": "なんぶはたいふうのひがいをうけやすいです。",
+        "th": "ทางตอนใต้ได้รับความเสียหายจากพายุไตฝู่ง่าย",
+        "en": "The south is susceptible to typhoon damage.",
+        "vocabularyBreakdown": [
+          { "word": "南部", "reading": "なんぶ", "meaning": "southern part" },
+          { "word": "台風", "reading": "たいふう", "meaning": "typhoon" },
+          { "word": "被害", "reading": "ひがい", "meaning": "damage" }
+        ],
+        "grammarNotes": "を marks the object of 受ける; 〜やすい means 'easy to happen / prone to'"
+      }
+    ],
+    "kanjiRefs": ["南", "部"]
+  },
+  {
+    "id": "n3-tobu-171",
+    "jlptLevel": "N3",
+    "kanji": "東部",
+    "kana": "とうぶ",
+    "romaji": "tobu",
+    "meaningTh": "ตอนตะวันออก / ภาคตะวันออก",
+    "meaningEn": "eastern part",
+    "partOfSpeech": "noun",
+    "category": "places",
+    "tags": ["geography", "location", "direction"],
+    "hamburger": {
+      "word": {
+        "ja": "東部",
+        "kana": "とうぶ",
+        "th": "ตอนตะวันออก / ภาคตะวันออก",
+        "en": "eastern part"
+      },
+      "phrase": {
+        "ja": "関東の東部",
+        "kana": "かんとうのとうぶ",
+        "th": "ตะวันออกของคันโต",
+        "en": "eastern Kanto"
+      },
+      "simpleSentence": {
+        "ja": "日本の東部には大きい都市が多いです。",
+        "kana": "にほんのとうぶにはおおきいとしがおおいです。",
+        "th": "ตะวันออกของญี่ปุ่นมีเมืองใหญ่เยอะมาก",
+        "en": "The eastern part of Japan has many big cities."
+      },
+      "contextSentence": {
+        "ja": "この地域の東部は山が多いです。",
+        "kana": "このちいきのとうぶはやまがおおいです。",
+        "th": "ทางตะวันออกของพื้นที่นี้มีภูเขาเยอะมาก",
+        "en": "The eastern part of this region has many mountains."
+      }
+    },
+    "audioUrl": "とうぶ",
+    "emoji": "🌅",
+    "source": "generated",
+    "wordEn": "eastern part",
+    "japaneseEquivalent": "東部",
+    "examples": [
+      {
+        "ja": "日本の東部には大きい都市が多いです。",
+        "kana": "にほんのとうぶにはおおきいとしがおおいです。",
+        "th": "ตะวันออกของญี่ปุ่นมีเมืองใหญ่เยอะมาก",
+        "en": "The eastern part of Japan has many big cities.",
+        "vocabularyBreakdown": [
+          { "word": "日本", "reading": "にほん", "meaning": "Japan" },
+          { "word": "東部", "reading": "とうぶ", "meaning": "eastern part" },
+          { "word": "都市", "reading": "とし", "meaning": "city / urban area" }
+        ],
+        "grammarNotes": "の links Japan to its east; には emphasizes location"
+      },
+      {
+        "ja": "この地域の東部は山が多いです。",
+        "kana": "このちいきのとうぶはやまがおおいです。",
+        "th": "ทางตะวันออกของพื้นที่นี้มีภูเขาเยอะมาก",
+        "en": "The eastern part of this region has many mountains.",
+        "vocabularyBreakdown": [
+          { "word": "地域", "reading": "ちいき", "meaning": "region" },
+          { "word": "東部", "reading": "とうぶ", "meaning": "eastern part" },
+          { "word": "山", "reading": "やま", "meaning": "mountain" }
+        ],
+        "grammarNotes": "の links region to its east; が marks the subject of 多い"
+      }
+    ],
+    "kanjiRefs": ["東", "部"]
+  }
+]

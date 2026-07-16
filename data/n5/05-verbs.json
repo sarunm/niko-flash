@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "n5-iku",
+    "jlptLevel": "N5",
+    "kanji": "行く",
+    "kana": "いく",
+    "romaji": "iku",
+    "meaningTh": "ไป",
+    "meaningEn": "go",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "行く",
+        "kana": "いく",
+        "th": "ไป",
+        "en": "go"
+      },
+      "phrase": {
+        "ja": "学校へ行く",
+        "kana": "がっこうへいく",
+        "th": "ไปโรงเรียน",
+        "en": "go to school"
+      },
+      "simpleSentence": {
+        "ja": "私は学校へ行きます。",
+        "kana": "わたしはがっこうへいきます。",
+        "th": "ฉันไปโรงเรียน",
+        "en": "I go to school."
+      },
+      "contextSentence": {
+        "ja": "毎日、友達と学校へ行きます。",
+        "kana": "まいにち、ともだちとがっこうへいきます。",
+        "th": "ทุกวันฉันไปโรงเรียนกับเพื่อน",
+        "en": "Every day, I go to school with my friends."
+      }
+    },
+    "audioUrl": "いく",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "go",
+    "japaneseEquivalent": "行く",
+    "examples": [
+      {
+        "ja": "私は学校へ行きます。",
+        "kana": "わたしはがっこうへいきます。",
+        "th": "ฉันไปโรงเรียน",
+        "en": "I go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、友達と学校へ行きます。",
+        "kana": "まいにち、ともだちとがっこうへいきます。",
+        "th": "ทุกวันฉันไปโรงเรียนกับเพื่อน",
+        "en": "Every day, I go to school with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "行"
+    ]
+  },
+  {
+    "id": "n5-kuru",
+    "jlptLevel": "N5",
+    "kanji": "来る",
+    "kana": "くる",
+    "romaji": "kuru",
+    "meaningTh": "มา",
+    "meaningEn": "come",
+    "partOfSpeech": "irregular",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "来る",
+        "kana": "くる",
+        "th": "มา",
+        "en": "come"
+      },
+      "phrase": {
+        "ja": "日本へ来る",
+        "kana": "にほんへくる",
+        "th": "มาญี่ปุ่น",
+        "en": "come to Japan"
+      },
+      "simpleSentence": {
+        "ja": "私は日本へ来ました。",
+        "kana": "わたしはにほんへきました。",
+        "th": "ฉันมาญี่ปุ่นแล้ว",
+        "en": "I came to Japan."
+      },
+      "contextSentence": {
+        "ja": "友達が日本へ来ます。",
+        "kana": "ともだちがにほんへきます。",
+        "th": "เพื่อนจะมาญี่ปุ่น",
+        "en": "My friend will come to Japan."
+      }
+    },
+    "audioUrl": "くる",
+    "emoji": "↩️",
+    "source": "generated",
+    "wordEn": "come",
+    "japaneseEquivalent": "来る",
+    "examples": [
+      {
+        "ja": "私は日本へ来ました。",
+        "kana": "わたしはにほんへきました。",
+        "th": "ฉันมาญี่ปุ่นแล้ว",
+        "en": "I came to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が日本へ来ます。",
+        "kana": "ともだちがにほんへきます。",
+        "th": "เพื่อนจะมาญี่ปุ่น",
+        "en": "My friend will come to Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "来"
+    ]
+  },
+  {
+    "id": "n5-kaeru",
+    "jlptLevel": "N5",
+    "kanji": "帰る",
+    "kana": "かえる",
+    "romaji": "kaeru",
+    "meaningTh": "กลับ",
+    "meaningEn": "return",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "帰る",
+        "kana": "かえる",
+        "th": "กลับ",
+        "en": "return"
+      },
+      "phrase": {
+        "ja": "家へ帰る",
+        "kana": "いえへかえる",
+        "th": "กลับบ้าน",
+        "en": "return home"
+      },
+      "simpleSentence": {
+        "ja": "私は家へ帰ります。",
+        "kana": "わたしはいえへかえります。",
+        "th": "ฉันกลับบ้าน",
+        "en": "I return home."
+      },
+      "contextSentence": {
+        "ja": "6時に家へ帰ります。",
+        "kana": "ろくじにいえへかえります。",
+        "th": "ฉันกลับบ้านเวลา 6 โมง",
+        "en": "I return home at 6 o'clock."
+      }
+    },
+    "audioUrl": "かえる",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "return",
+    "japaneseEquivalent": "帰る",
+    "examples": [
+      {
+        "ja": "私は家へ帰ります。",
+        "kana": "わたしはいえへかえります。",
+        "th": "ฉันกลับบ้าน",
+        "en": "I return home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "6時に家へ帰ります。",
+        "kana": "ろくじにいえへかえります。",
+        "th": "ฉันกลับบ้านเวลา 6 โมง",
+        "en": "I return home at 6 o'clock.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "帰"
+    ]
+  },
+  {
+    "id": "n5-aruku",
+    "jlptLevel": "N5",
+    "kanji": "歩く",
+    "kana": "あるく",
+    "romaji": "aruku",
+    "meaningTh": "เดิน",
+    "meaningEn": "walk",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歩く",
+        "kana": "あるく",
+        "th": "เดิน",
+        "en": "walk"
+      },
+      "phrase": {
+        "ja": "道を歩く",
+        "kana": "みちをあるく",
+        "th": "เดินตามถนน",
+        "en": "walk along the road"
+      },
+      "simpleSentence": {
+        "ja": "私は道を歩きます。",
+        "kana": "わたしはみちをあるきます。",
+        "th": "ฉันเดินตามถนน",
+        "en": "I walk along the road."
+      },
+      "contextSentence": {
+        "ja": "公園を歩きます。",
+        "kana": "こうえんをあるきます。",
+        "th": "ฉันเดินอยู่ในสวนสาธารณะ",
+        "en": "I walk in the park."
+      }
+    },
+    "audioUrl": "あるく",
+    "emoji": "🚶",
+    "source": "generated",
+    "wordEn": "walk",
+    "japaneseEquivalent": "歩く",
+    "examples": [
+      {
+        "ja": "私は道を歩きます。",
+        "kana": "わたしはみちをあるきます。",
+        "th": "ฉันเดินตามถนน",
+        "en": "I walk along the road.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "公園を歩きます。",
+        "kana": "こうえんをあるきます。",
+        "th": "ฉันเดินอยู่ในสวนสาธารณะ",
+        "en": "I walk in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歩"
+    ]
+  },
+  {
+    "id": "n5-hashiru",
+    "jlptLevel": "N5",
+    "kanji": "走る",
+    "kana": "はしる",
+    "romaji": "hashiru",
+    "meaningTh": "วิ่ง",
+    "meaningEn": "run",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "movement",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "走る",
+        "kana": "はしる",
+        "th": "วิ่ง",
+        "en": "run"
+      },
+      "phrase": {
+        "ja": "公園を走る",
+        "kana": "こうえんをはしる",
+        "th": "วิ่งในสวนสาธารณะ",
+        "en": "run in the park"
+      },
+      "simpleSentence": {
+        "ja": "私は公園を走ります。",
+        "kana": "わたしはこうえんをはしります。",
+        "th": "ฉันวิ่งในสวนสาธารณะ",
+        "en": "I run in the park."
+      },
+      "contextSentence": {
+        "ja": "毎朝、公園を走ります。",
+        "kana": "まいあさ、こうえんをはしります。",
+        "th": "ทุกเช้าฉันวิ่งในสวนสาธารณะ",
+        "en": "Every morning, I run in the park."
+      }
+    },
+    "audioUrl": "はしる",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "run",
+    "japaneseEquivalent": "走る",
+    "examples": [
+      {
+        "ja": "私は公園を走ります。",
+        "kana": "わたしはこうえんをはしります。",
+        "th": "ฉันวิ่งในสวนสาธารณะ",
+        "en": "I run in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、公園を走ります。",
+        "kana": "まいあさ、こうえんをはしります。",
+        "th": "ทุกเช้าฉันวิ่งในสวนสาธารณะ",
+        "en": "Every morning, I run in the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "走"
+    ]
+  },
+  {
+    "id": "n5-miru",
+    "jlptLevel": "N5",
+    "kanji": "見る",
+    "kana": "みる",
+    "romaji": "miru",
+    "meaningTh": "ดู",
+    "meaningEn": "see/watch",
+    "partOfSpeech": "ru-verb",
+    "category": "verbs",
+    "tags": [
+      "sense",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "見る",
+        "kana": "みる",
+        "th": "ดู",
+        "en": "see/watch"
+      },
+      "phrase": {
+        "ja": "テレビを見る",
+        "kana": "てれびをみる",
+        "th": "ดูทีวี",
+        "en": "watch TV"
+      },
+      "simpleSentence": {
+        "ja": "私はテレビを見ます。",
+        "kana": "わたしはてれびをみます。",
+        "th": "ฉันดูทีวี",
+        "en": "I watch TV."
+      },
+      "contextSentence": {
+        "ja": "毎晩、テレビを見ます。",
+        "kana": "まいばん、てれびをみます。",
+        "th": "ทุกคืนฉันดูทีวี",
+        "en": "Every night, I watch TV."
+      }
+    },
+    "audioUrl": "みる",
+    "emoji": "👁️",
+    "source": "generated",
+    "wordEn": "see/watch",
+    "japaneseEquivalent": "見る",
+    "examples": [
+      {
+        "ja": "私はテレビを見ます。",
+        "kana": "わたしはてれびをみます。",
+        "th": "ฉันดูทีวี",
+        "en": "I watch TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、テレビを見ます。",
+        "kana": "まいばん、てれびをみます。",
+        "th": "ทุกคืนฉันดูทีวี",
+        "en": "Every night, I watch TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "見"
+    ]
+  },
+  {
+    "id": "n5-kiku",
+    "jlptLevel": "N5",
+    "kanji": "聞く",
+    "kana": "きく",
+    "romaji": "kiku",
+    "meaningTh": "ฟัง / ถาม",
+    "meaningEn": "listen/ask",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "sense",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "聞く",
+        "kana": "きく",
+        "th": "ฟัง / ถาม",
+        "en": "listen/ask"
+      },
+      "phrase": {
+        "ja": "音楽を聞く",
+        "kana": "おんがくをきく",
+        "th": "ฟังเพลง",
+        "en": "listen to music"
+      },
+      "simpleSentence": {
+        "ja": "私は音楽を聞きます。",
+        "kana": "わたしはおんがくをききます。",
+        "th": "ฉันฟังเพลง",
+        "en": "I listen to music."
+      },
+      "contextSentence": {
+        "ja": "電車で音楽を聞きます。",
+        "kana": "でんしゃでおんがくをききます。",
+        "th": "ฉันฟังเพลงบนรถไฟ",
+        "en": "I listen to music on the train."
+      }
+    },
+    "audioUrl": "きく",
+    "emoji": "👂",
+    "source": "generated",
+    "wordEn": "listen/ask",
+    "japaneseEquivalent": "聞く",
+    "examples": [
+      {
+        "ja": "私は音楽を聞きます。",
+        "kana": "わたしはおんがくをききます。",
+        "th": "ฉันฟังเพลง",
+        "en": "I listen to music.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車で音楽を聞きます。",
+        "kana": "でんしゃでおんがくをききます。",
+        "th": "ฉันฟังเพลงบนรถไฟ",
+        "en": "I listen to music on the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "聞"
+    ]
+  },
+  {
+    "id": "n5-hanasu",
+    "jlptLevel": "N5",
+    "kanji": "話す",
+    "kana": "はなす",
+    "romaji": "hanasu",
+    "meaningTh": "พูด",
+    "meaningEn": "speak",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "communication",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "話す",
+        "kana": "はなす",
+        "th": "พูด",
+        "en": "speak"
+      },
+      "phrase": {
+        "ja": "日本語を話す",
+        "kana": "にほんごをはなす",
+        "th": "พูดภาษาญี่ปุ่น",
+        "en": "speak Japanese"
+      },
+      "simpleSentence": {
+        "ja": "私は日本語を話します。",
+        "kana": "わたしはにほんごをはなします。",
+        "th": "ฉันพูดภาษาญี่ปุ่น",
+        "en": "I speak Japanese."
+      },
+      "contextSentence": {
+        "ja": "友達と日本語で話します。",
+        "kana": "ともだちとにほんごではなします。",
+        "th": "ฉันพูดภาษาญี่ปุ่นกับเพื่อน",
+        "en": "I speak Japanese with my friends."
+      }
+    },
+    "audioUrl": "はなす",
+    "emoji": "💬",
+    "source": "generated",
+    "wordEn": "speak",
+    "japaneseEquivalent": "話す",
+    "examples": [
+      {
+        "ja": "私は日本語を話します。",
+        "kana": "わたしはにほんごをはなします。",
+        "th": "ฉันพูดภาษาญี่ปุ่น",
+        "en": "I speak Japanese.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と日本語で話します。",
+        "kana": "ともだちとにほんごではなします。",
+        "th": "ฉันพูดภาษาญี่ปุ่นกับเพื่อน",
+        "en": "I speak Japanese with my friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "話"
+    ]
+  },
+  {
+    "id": "n5-yomu",
+    "jlptLevel": "N5",
+    "kanji": "読む",
+    "kana": "よむ",
+    "romaji": "yomu",
+    "meaningTh": "อ่าน",
+    "meaningEn": "read",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "study",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "読む",
+        "kana": "よむ",
+        "th": "อ่าน",
+        "en": "read"
+      },
+      "phrase": {
+        "ja": "本を読む",
+        "kana": "ほんをよむ",
+        "th": "อ่านหนังสือ",
+        "en": "read a book"
+      },
+      "simpleSentence": {
+        "ja": "私は本を読みます。",
+        "kana": "わたしはほんをよみます。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read a book."
+      },
+      "contextSentence": {
+        "ja": "毎晩、本を読みます。",
+        "kana": "まいばん、ほんをよみます。",
+        "th": "ทุกคืนฉันอ่านหนังสือ",
+        "en": "Every night, I read a book."
+      }
+    },
+    "audioUrl": "よむ",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "read",
+    "japaneseEquivalent": "読む",
+    "examples": [
+      {
+        "ja": "私は本を読みます。",
+        "kana": "わたしはほんをよみます。",
+        "th": "ฉันอ่านหนังสือ",
+        "en": "I read a book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、本を読みます。",
+        "kana": "まいばん、ほんをよみます。",
+        "th": "ทุกคืนฉันอ่านหนังสือ",
+        "en": "Every night, I read a book.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "読"
+    ]
+  },
+  {
+    "id": "n5-kaku",
+    "jlptLevel": "N5",
+    "kanji": "書く",
+    "kana": "かく",
+    "romaji": "kaku",
+    "meaningTh": "เขียน",
+    "meaningEn": "write",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "study",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "書く",
+        "kana": "かく",
+        "th": "เขียน",
+        "en": "write"
+      },
+      "phrase": {
+        "ja": "手紙を書く",
+        "kana": "てがみをかく",
+        "th": "เขียนจดหมาย",
+        "en": "write a letter"
+      },
+      "simpleSentence": {
+        "ja": "私は手紙を書きます。",
+        "kana": "わたしはてがみをかきます。",
+        "th": "ฉันเขียนจดหมาย",
+        "en": "I write a letter."
+      },
+      "contextSentence": {
+        "ja": "友達に手紙を書きます。",
+        "kana": "ともだちにてがみをかきます。",
+        "th": "ฉันเขียนจดหมายถึงเพื่อน",
+        "en": "I write a letter to my friend."
+      }
+    },
+    "audioUrl": "かく",
+    "emoji": "✍️",
+    "source": "generated",
+    "wordEn": "write",
+    "japaneseEquivalent": "書く",
+    "examples": [
+      {
+        "ja": "私は手紙を書きます。",
+        "kana": "わたしはてがみをかきます。",
+        "th": "ฉันเขียนจดหมาย",
+        "en": "I write a letter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達に手紙を書きます。",
+        "kana": "ともだちにてがみをかきます。",
+        "th": "ฉันเขียนจดหมายถึงเพื่อน",
+        "en": "I write a letter to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "書"
+    ]
+  },
+  {
+    "id": "n5-kau",
+    "jlptLevel": "N5",
+    "kanji": "買う",
+    "kana": "かう",
+    "romaji": "kau",
+    "meaningTh": "ซื้อ",
+    "meaningEn": "buy",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "shopping",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "買う",
+        "kana": "かう",
+        "th": "ซื้อ",
+        "en": "buy"
+      },
+      "phrase": {
+        "ja": "りんごを買う",
+        "kana": "りんごをかう",
+        "th": "ซื้อแอปเปิ้ล",
+        "en": "buy an apple"
+      },
+      "simpleSentence": {
+        "ja": "私はりんごを買いました。",
+        "kana": "わたしはりんごをかいました。",
+        "th": "ฉันซื้อแอปเปิ้ล",
+        "en": "I bought an apple."
+      },
+      "contextSentence": {
+        "ja": "スーパーでりんごを買います。",
+        "kana": "すーぱーでりんごをかいます。",
+        "th": "ฉันซื้อแอปเปิ้ลที่ซูเปอร์มาร์เก็ต",
+        "en": "I buy apples at the supermarket."
+      }
+    },
+    "audioUrl": "かう",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "buy",
+    "japaneseEquivalent": "買う",
+    "examples": [
+      {
+        "ja": "私はりんごを買いました。",
+        "kana": "わたしはりんごをかいました。",
+        "th": "ฉันซื้อแอปเปิ้ล",
+        "en": "I bought an apple.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "スーパーでりんごを買います。",
+        "kana": "すーぱーでりんごをかいます。",
+        "th": "ฉันซื้อแอปเปิ้ลที่ซูเปอร์มาร์เก็ต",
+        "en": "I buy apples at the supermarket.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "買"
+    ]
+  },
+  {
+    "id": "n5-tsukuru",
+    "jlptLevel": "N5",
+    "kanji": "作る",
+    "kana": "つくる",
+    "romaji": "tsukuru",
+    "meaningTh": "ทำ",
+    "meaningEn": "make",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "food",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "作る",
+        "kana": "つくる",
+        "th": "ทำ",
+        "en": "make"
+      },
+      "phrase": {
+        "ja": "料理を作る",
+        "kana": "りょうりをつくる",
+        "th": "ทำอาหาร",
+        "en": "make food/cook"
+      },
+      "simpleSentence": {
+        "ja": "私は料理を作ります。",
+        "kana": "わたしはりょうりをつくります。",
+        "th": "ฉันทำอาหาร",
+        "en": "I cook."
+      },
+      "contextSentence": {
+        "ja": "毎晩、料理を作ります。",
+        "kana": "まいばん、りょうりをつくります。",
+        "th": "ทุกคืนฉันทำอาหาร",
+        "en": "Every night, I cook."
+      }
+    },
+    "audioUrl": "つくる",
+    "emoji": "🔨",
+    "source": "generated",
+    "wordEn": "make",
+    "japaneseEquivalent": "作る",
+    "examples": [
+      {
+        "ja": "私は料理を作ります。",
+        "kana": "わたしはりょうりをつくります。",
+        "th": "ฉันทำอาหาร",
+        "en": "I cook.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎晩、料理を作ります。",
+        "kana": "まいばん、りょうりをつくります。",
+        "th": "ทุกคืนฉันทำอาหาร",
+        "en": "Every night, I cook.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "作"
+    ]
+  },
+  {
+    "id": "n5-tsukau",
+    "jlptLevel": "N5",
+    "kanji": "使う",
+    "kana": "つかう",
+    "romaji": "tsukau",
+    "meaningTh": "ใช้",
+    "meaningEn": "use",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "everyday",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "使う",
+        "kana": "つかう",
+        "th": "ใช้",
+        "en": "use"
+      },
+      "phrase": {
+        "ja": "電車を使う",
+        "kana": "でんしゃをつかう",
+        "th": "ใช้รถไฟ",
+        "en": "use the train"
+      },
+      "simpleSentence": {
+        "ja": "私は電車を使います。",
+        "kana": "わたしはでんしゃをつかいます。",
+        "th": "ฉันใช้รถไฟ",
+        "en": "I use the train."
+      },
+      "contextSentence": {
+        "ja": "毎日、電車を使います。",
+        "kana": "まいにち、でんしゃをつかいます。",
+        "th": "ทุกวันฉันใช้รถไฟ",
+        "en": "Every day, I use the train."
+      }
+    },
+    "audioUrl": "つかう",
+    "emoji": "🔧",
+    "source": "generated",
+    "wordEn": "use",
+    "japaneseEquivalent": "使う",
+    "examples": [
+      {
+        "ja": "私は電車を使います。",
+        "kana": "わたしはでんしゃをつかいます。",
+        "th": "ฉันใช้รถไฟ",
+        "en": "I use the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、電車を使います。",
+        "kana": "まいにち、でんしゃをつかいます。",
+        "th": "ทุกวันฉันใช้รถไฟ",
+        "en": "Every day, I use the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "使"
+    ]
+  },
+  {
+    "id": "n5-motsu",
+    "jlptLevel": "N5",
+    "kanji": "持つ",
+    "kana": "もつ",
+    "romaji": "motsu",
+    "meaningTh": "ถือ / มี",
+    "meaningEn": "hold/have",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "everyday",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "持つ",
+        "kana": "もつ",
+        "th": "ถือ / มี",
+        "en": "hold/have"
+      },
+      "phrase": {
+        "ja": "かばんを持つ",
+        "kana": "かばんをもつ",
+        "th": "ถือกระเป๋า",
+        "en": "hold a bag"
+      },
+      "simpleSentence": {
+        "ja": "私はかばんを持ちます。",
+        "kana": "わたしはかばんをもちます。",
+        "th": "ฉันถือกระเป๋า",
+        "en": "I hold a bag."
+      },
+      "contextSentence": {
+        "ja": "いつもかばんを持ちます。",
+        "kana": "いつもかばんをもちます。",
+        "th": "ฉันถือกระเป๋าเสมอ",
+        "en": "I always carry a bag."
+      }
+    },
+    "audioUrl": "もつ",
+    "emoji": "🤲",
+    "source": "generated",
+    "wordEn": "hold/have",
+    "japaneseEquivalent": "持つ",
+    "examples": [
+      {
+        "ja": "私はかばんを持ちます。",
+        "kana": "わたしはかばんをもちます。",
+        "th": "ฉันถือกระเป๋า",
+        "en": "I hold a bag.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "いつもかばんを持ちます。",
+        "kana": "いつもかばんをもちます。",
+        "th": "ฉันถือกระเป๋าเสมอ",
+        "en": "I always carry a bag.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "持"
+    ]
+  },
+  {
+    "id": "n5-shiru",
+    "jlptLevel": "N5",
+    "kanji": "知る",
+    "kana": "しる",
+    "romaji": "shiru",
+    "meaningTh": "รู้ / รู้จัก",
+    "meaningEn": "know",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "mental",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "知る",
+        "kana": "しる",
+        "th": "รู้ / รู้จัก",
+        "en": "know"
+      },
+      "phrase": {
+        "ja": "名前を知る",
+        "kana": "なまえをしる",
+        "th": "รู้จักชื่อ",
+        "en": "know a name"
+      },
+      "simpleSentence": {
+        "ja": "私はその人を知っています。",
+        "kana": "わたしはそのひとをしっています。",
+        "th": "ฉันรู้จักคนคนนั้น",
+        "en": "I know that person."
+      },
+      "contextSentence": {
+        "ja": "その場所を知っていますか？",
+        "kana": "そのばしょをしっていますか？",
+        "th": "คุณรู้จักสถานที่นั้นไหม？",
+        "en": "Do you know that place?"
+      }
+    },
+    "audioUrl": "しる",
+    "emoji": "🧠",
+    "source": "generated",
+    "wordEn": "know",
+    "japaneseEquivalent": "知る",
+    "examples": [
+      {
+        "ja": "私はその人を知っています。",
+        "kana": "わたしはそのひとをしっています。",
+        "th": "ฉันรู้จักคนคนนั้น",
+        "en": "I know that person.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "その場所を知っていますか？",
+        "kana": "そのばしょをしっていますか？",
+        "th": "คุณรู้จักสถานที่นั้นไหม？",
+        "en": "Do you know that place?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "知"
+    ]
+  }
+]

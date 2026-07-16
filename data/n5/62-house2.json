@@ -1,0 +1,680 @@
+[
+  {
+    "id": "n5-futon",
+    "jlptLevel": "N5",
+    "kanji": "布団",
+    "kana": "ふとん",
+    "romaji": "futon",
+    "meaningTh": "ฟุตอน",
+    "meaningEn": "futon (Japanese mattress)",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture",
+      "sleep"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "布団",
+        "kana": "ふとん",
+        "th": "ฟุตอน",
+        "en": "futon"
+      },
+      "phrase": {
+        "ja": "布団に入る",
+        "kana": "ふとんにはいる",
+        "th": "เข้านอนบนฟุตอน",
+        "en": "get into the futon"
+      },
+      "simpleSentence": {
+        "ja": "布団は大きいです。",
+        "kana": "ふとんはおおきいです。",
+        "th": "ฟุตอนใหญ่",
+        "en": "The futon is big."
+      },
+      "contextSentence": {
+        "ja": "夜、布団で寝ます。",
+        "kana": "よる、ふとんでねます。",
+        "th": "ตอนกลางคืนฉันนอนบนฟุตอน",
+        "en": "At night, I sleep in a futon."
+      }
+    },
+    "audioUrl": "ふとん",
+    "emoji": "🛏️",
+    "source": "generated",
+    "wordEn": "futon (Japanese mattress)",
+    "japaneseEquivalent": "布団",
+    "examples": [
+      {
+        "ja": "布団は大きいです。",
+        "kana": "ふとんはおおきいです。",
+        "th": "ฟุตอนใหญ่",
+        "en": "The futon is big.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、布団で寝ます。",
+        "kana": "よる、ふとんでねます。",
+        "th": "ตอนกลางคืนฉันนอนบนฟุตอน",
+        "en": "At night, I sleep in a futon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "布",
+      "団"
+    ]
+  },
+  {
+    "id": "n5-tatami",
+    "jlptLevel": "N5",
+    "kanji": "畳",
+    "kana": "たたみ",
+    "romaji": "tatami",
+    "meaningTh": "ทาตะมิ",
+    "meaningEn": "tatami mat",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "rooms",
+      "traditional"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "畳",
+        "kana": "たたみ",
+        "th": "ทาตะมิ",
+        "en": "tatami mat"
+      },
+      "phrase": {
+        "ja": "畳の部屋",
+        "kana": "たたみのへや",
+        "th": "ห้องทาตะมิ",
+        "en": "tatami room"
+      },
+      "simpleSentence": {
+        "ja": "この部屋は畳です。",
+        "kana": "このへやはたたみです。",
+        "th": "ห้องนี้เป็นทาตะมิ",
+        "en": "This room is a tatami room."
+      },
+      "contextSentence": {
+        "ja": "家に畳の部屋があります。",
+        "kana": "いえにたたみのへやがあります。",
+        "th": "บ้านมีห้องทาตะมิ",
+        "en": "There is a tatami room in the house."
+      }
+    },
+    "audioUrl": "たたみ",
+    "emoji": "🟫",
+    "source": "generated",
+    "wordEn": "tatami mat",
+    "japaneseEquivalent": "畳",
+    "examples": [
+      {
+        "ja": "この部屋は畳です。",
+        "kana": "このへやはたたみです。",
+        "th": "ห้องนี้เป็นทาตะมิ",
+        "en": "This room is a tatami room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家に畳の部屋があります。",
+        "kana": "いえにたたみのへやがあります。",
+        "th": "บ้านมีห้องทาตะมิ",
+        "en": "There is a tatami room in the house.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "畳"
+    ]
+  },
+  {
+    "id": "n5-shoji",
+    "jlptLevel": "N5",
+    "kanji": "障子",
+    "kana": "しょうじ",
+    "romaji": "shōji",
+    "meaningTh": "โชจิ",
+    "meaningEn": "shoji screen / paper sliding door",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "rooms",
+      "traditional"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "障子",
+        "kana": "しょうじ",
+        "th": "โชจิ",
+        "en": "shoji screen"
+      },
+      "phrase": {
+        "ja": "障子を開ける",
+        "kana": "しょうじをあける",
+        "th": "เปิดโชจิ",
+        "en": "open the shoji"
+      },
+      "simpleSentence": {
+        "ja": "障子は白いです。",
+        "kana": "しょうじはしろいです。",
+        "th": "โชจิสีขาว",
+        "en": "The shoji is white."
+      },
+      "contextSentence": {
+        "ja": "部屋に障子があります。",
+        "kana": "へやにしょうじがあります。",
+        "th": "ในห้องมีโชจิ",
+        "en": "There is a shoji in the room."
+      }
+    },
+    "audioUrl": "しょうじ",
+    "emoji": "🚪",
+    "source": "generated",
+    "wordEn": "shoji screen / paper sliding door",
+    "japaneseEquivalent": "障子",
+    "examples": [
+      {
+        "ja": "障子は白いです。",
+        "kana": "しょうじはしろいです。",
+        "th": "โชจิสีขาว",
+        "en": "The shoji is white.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋に障子があります。",
+        "kana": "へやにしょうじがあります。",
+        "th": "ในห้องมีโชจิ",
+        "en": "There is a shoji in the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "障",
+      "子"
+    ]
+  },
+  {
+    "id": "n5-mayu",
+    "jlptLevel": "N5",
+    "kanji": "眉",
+    "kana": "まゆ",
+    "romaji": "mayu",
+    "meaningTh": "คิ้ว",
+    "meaningEn": "eyebrow",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "body"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "眉",
+        "kana": "まゆ",
+        "th": "คิ้ว",
+        "en": "eyebrow"
+      },
+      "phrase": {
+        "ja": "眉が長い",
+        "kana": "まゆがながい",
+        "th": "คิ้วยาว",
+        "en": "long eyebrows"
+      },
+      "simpleSentence": {
+        "ja": "眉は黒いです。",
+        "kana": "まゆはくろいです。",
+        "th": "คิ้วสีดำ",
+        "en": "The eyebrows are black."
+      },
+      "contextSentence": {
+        "ja": "鏡で眉を見ます。",
+        "kana": "かがみでまゆをみます。",
+        "th": "ฉันมองคิ้วในกระจก",
+        "en": "I look at my eyebrows in the mirror."
+      }
+    },
+    "audioUrl": "まゆ",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "eyebrow",
+    "japaneseEquivalent": "眉",
+    "examples": [
+      {
+        "ja": "眉は黒いです。",
+        "kana": "まゆはくろいです。",
+        "th": "คิ้วสีดำ",
+        "en": "The eyebrows are black.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "鏡で眉を見ます。",
+        "kana": "かがみでまゆをみます。",
+        "th": "ฉันมองคิ้วในกระจก",
+        "en": "I look at my eyebrows in the mirror.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "眉"
+    ]
+  },
+  {
+    "id": "n5-makura",
+    "jlptLevel": "N5",
+    "kanji": "枕",
+    "kana": "まくら",
+    "romaji": "makura",
+    "meaningTh": "หมอน",
+    "meaningEn": "pillow",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture",
+      "sleep"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "枕",
+        "kana": "まくら",
+        "th": "หมอน",
+        "en": "pillow"
+      },
+      "phrase": {
+        "ja": "枕で寝る",
+        "kana": "まくらでねる",
+        "th": "นอนบนหมอน",
+        "en": "sleep on a pillow"
+      },
+      "simpleSentence": {
+        "ja": "枕は大きいです。",
+        "kana": "まくらはおおきいです。",
+        "th": "หมอนใหญ่",
+        "en": "The pillow is big."
+      },
+      "contextSentence": {
+        "ja": "ベッドに枕があります。",
+        "kana": "ベッドにまくらがあります。",
+        "th": "บนเตียงมีหมอน",
+        "en": "There is a pillow on the bed."
+      }
+    },
+    "audioUrl": "まくら",
+    "emoji": "🛏️",
+    "source": "generated",
+    "wordEn": "pillow",
+    "japaneseEquivalent": "枕",
+    "examples": [
+      {
+        "ja": "枕は大きいです。",
+        "kana": "まくらはおおきいです。",
+        "th": "หมอนใหญ่",
+        "en": "The pillow is big.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ベッドに枕があります。",
+        "kana": "ベッドにまくらがあります。",
+        "th": "บนเตียงมีหมอน",
+        "en": "There is a pillow on the bed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "枕"
+    ]
+  },
+  {
+    "id": "n5-kagami",
+    "jlptLevel": "N5",
+    "kanji": "鏡",
+    "kana": "かがみ",
+    "romaji": "kagami",
+    "meaningTh": "กระจก",
+    "meaningEn": "mirror",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "furniture"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鏡",
+        "kana": "かがみ",
+        "th": "กระจก",
+        "en": "mirror"
+      },
+      "phrase": {
+        "ja": "鏡を見る",
+        "kana": "かがみをみる",
+        "th": "มองกระจก",
+        "en": "look in the mirror"
+      },
+      "simpleSentence": {
+        "ja": "鏡はきれいです。",
+        "kana": "かがみはきれいです。",
+        "th": "กระจกสวย",
+        "en": "The mirror is pretty."
+      },
+      "contextSentence": {
+        "ja": "部屋に鏡があります。",
+        "kana": "へやにかがみがあります。",
+        "th": "ในห้องมีกระจก",
+        "en": "There is a mirror in the room."
+      }
+    },
+    "audioUrl": "かがみ",
+    "emoji": "🪞",
+    "source": "generated",
+    "wordEn": "mirror",
+    "japaneseEquivalent": "鏡",
+    "examples": [
+      {
+        "ja": "鏡はきれいです。",
+        "kana": "かがみはきれいです。",
+        "th": "กระจกสวย",
+        "en": "The mirror is pretty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "部屋に鏡があります。",
+        "kana": "へやにかがみがあります。",
+        "th": "ในห้องมีกระจก",
+        "en": "There is a mirror in the room.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鏡"
+    ]
+  },
+  {
+    "id": "n5-kasa",
+    "jlptLevel": "N5",
+    "kanji": "傘",
+    "kana": "かさ",
+    "romaji": "kasa",
+    "meaningTh": "ร่ม",
+    "meaningEn": "umbrella",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "outdoor",
+      "weather"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "傘",
+        "kana": "かさ",
+        "th": "ร่ม",
+        "en": "umbrella"
+      },
+      "phrase": {
+        "ja": "傘をさす",
+        "kana": "かさをさす",
+        "th": "คั่มร่ม",
+        "en": "open an umbrella"
+      },
+      "simpleSentence": {
+        "ja": "傘は赤いです。",
+        "kana": "かさはあかいです。",
+        "th": "ร่มสีแดง",
+        "en": "The umbrella is red."
+      },
+      "contextSentence": {
+        "ja": "雨の日、傘をさします。",
+        "kana": "あめのひ、かさをさします。",
+        "th": "วันที่ฝนตกฉันคั่มร่ม",
+        "en": "On rainy days, I open an umbrella."
+      }
+    },
+    "audioUrl": "かさ",
+    "emoji": "☂️",
+    "source": "generated",
+    "wordEn": "umbrella",
+    "japaneseEquivalent": "傘",
+    "examples": [
+      {
+        "ja": "傘は赤いです。",
+        "kana": "かさはあかいです。",
+        "th": "ร่มสีแดง",
+        "en": "The umbrella is red.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日、傘をさします。",
+        "kana": "あめのひ、かさをさします。",
+        "th": "วันที่ฝนตกฉันคั่มร่ม",
+        "en": "On rainy days, I open an umbrella.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "傘"
+    ]
+  },
+  {
+    "id": "n5-kagi",
+    "jlptLevel": "N5",
+    "kanji": "鍵",
+    "kana": "かぎ",
+    "romaji": "kagi",
+    "meaningTh": "กุญแจ / ล็อก",
+    "meaningEn": "key / lock",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "security"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鍵",
+        "kana": "かぎ",
+        "th": "กุญแจ",
+        "en": "key"
+      },
+      "phrase": {
+        "ja": "鍵をかける",
+        "kana": "かぎをかける",
+        "th": "ล็อกกุญแจ",
+        "en": "lock the door"
+      },
+      "simpleSentence": {
+        "ja": "鍵は小さいです。",
+        "kana": "かぎはちいさいです。",
+        "th": "กุญแจเล็ก",
+        "en": "The key is small."
+      },
+      "contextSentence": {
+        "ja": "ドアに鍵をかけます。",
+        "kana": "ドアにかぎをかけます。",
+        "th": "ฉันล็อกประตู",
+        "en": "I lock the door."
+      }
+    },
+    "audioUrl": "かぎ",
+    "emoji": "🔑",
+    "source": "generated",
+    "wordEn": "key / lock",
+    "japaneseEquivalent": "鍵",
+    "examples": [
+      {
+        "ja": "鍵は小さいです。",
+        "kana": "かぎはちいさいです。",
+        "th": "กุญแจเล็ก",
+        "en": "The key is small.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ドアに鍵をかけます。",
+        "kana": "ドアにかぎをかけます。",
+        "th": "ฉันล็อกประตู",
+        "en": "I lock the door.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鍵"
+    ]
+  },
+  {
+    "id": "n5-denki",
+    "jlptLevel": "N5",
+    "kanji": "電気",
+    "kana": "でんき",
+    "romaji": "denki",
+    "meaningTh": "ไฟฟ้า / ไฟ",
+    "meaningEn": "electricity / light",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "electronics",
+      "utilities"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "電気",
+        "kana": "でんき",
+        "th": "ไฟฟ้า",
+        "en": "electricity"
+      },
+      "phrase": {
+        "ja": "電気を消す",
+        "kana": "でんきをけす",
+        "th": "ดับไฟ",
+        "en": "turn off the light"
+      },
+      "simpleSentence": {
+        "ja": "電気は明るいです。",
+        "kana": "でんきはあかるいです。",
+        "th": "ไฟสว่าง",
+        "en": "The light is bright."
+      },
+      "contextSentence": {
+        "ja": "夜、電気を消します。",
+        "kana": "よる、でんきをけします。",
+        "th": "ตอนกลางคืนฉันดับไฟ",
+        "en": "At night, I turn off the light."
+      }
+    },
+    "audioUrl": "でんき",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "electricity / light",
+    "japaneseEquivalent": "電気",
+    "examples": [
+      {
+        "ja": "電気は明るいです。",
+        "kana": "でんきはあかるいです。",
+        "th": "ไฟสว่าง",
+        "en": "The light is bright.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、電気を消します。",
+        "kana": "よる、でんきをけします。",
+        "th": "ตอนกลางคืนฉันดับไฟ",
+        "en": "At night, I turn off the light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "電",
+      "気"
+    ]
+  },
+  {
+    "id": "n5-gasu",
+    "jlptLevel": "N5",
+    "kanji": "ガス",
+    "kana": "ガス",
+    "romaji": "gasu",
+    "meaningTh": "แก๊ส",
+    "meaningEn": "gas",
+    "partOfSpeech": "noun",
+    "category": "house",
+    "tags": [
+      "household",
+      "utilities",
+      "kitchen"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "ガス",
+        "kana": "ガス",
+        "th": "แก๊ส",
+        "en": "gas"
+      },
+      "phrase": {
+        "ja": "ガスを使う",
+        "kana": "ガスをつかう",
+        "th": "ใช้แก๊ส",
+        "en": "use gas"
+      },
+      "simpleSentence": {
+        "ja": "台所にガスがあります。",
+        "kana": "だいどころにガスがあります。",
+        "th": "ในครัวมีแก๊ส",
+        "en": "There is gas in the kitchen."
+      },
+      "contextSentence": {
+        "ja": "料理にガスを使います。",
+        "kana": "りょうりにガスをつかいます。",
+        "th": "ทำอาหารใช้แก๊ส",
+        "en": "I use gas for cooking."
+      }
+    },
+    "audioUrl": "ガス",
+    "emoji": "🔥",
+    "source": "generated",
+    "wordEn": "gas",
+    "japaneseEquivalent": "ガス",
+    "examples": [
+      {
+        "ja": "台所にガスがあります。",
+        "kana": "だいどころにガスがあります。",
+        "th": "ในครัวมีแก๊ส",
+        "en": "There is gas in the kitchen.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "料理にガスを使います。",
+        "kana": "りょうりにガスをつかいます。",
+        "th": "ทำอาหารใช้แก๊ส",
+        "en": "I use gas for cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

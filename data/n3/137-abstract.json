@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-abstract8-01",
+    "jlptLevel": "N3",
+    "kanji": "概念",
+    "kana": "がいねん",
+    "romaji": "gainen",
+    "meaningTh": "แนวคิด / คอนเซ็ปต์",
+    "meaningEn": "concept",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "idea", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "概念",
+        "kana": "がいねん",
+        "th": "แนวคิด / คอนเซ็ปต์",
+        "en": "concept"
+      },
+      "phrase": {
+        "ja": "概念を理解する",
+        "kana": "がいねんをりかいする",
+        "th": "เข้าใจแนวคิด",
+        "en": "understand a concept"
+      },
+      "simpleSentence": {
+        "ja": "この概念は難しいです。",
+        "kana": "このがいねんはむずかしいです。",
+        "th": "แนวคิดนี้ยาก",
+        "en": "This concept is difficult."
+      },
+      "contextSentence": {
+        "ja": "新しい概念を学ぶには時間がかかります。",
+        "kana": "あたらしいがいねんをまなぶにはじかんがかかります。",
+        "th": "การเรียนรู้แนวคิดใหม่ต้องใช้เวลา",
+        "en": "It takes time to learn a new concept."
+      }
+    },
+    "audioUrl": "がいねん",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "concept",
+    "japaneseEquivalent": "概念",
+    "examples": [
+      {
+        "ja": "自由という概念は人によって違います。",
+        "kana": "じゆうというがいねんはひとによってちがいます。",
+        "th": "แนวคิดเรื่องเสรีภาพแตกต่างกันไปในแต่ละคน",
+        "en": "The concept of freedom differs from person to person.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この授業では重要な概念を学びます。",
+        "kana": "このじゅぎょうではじゅうようながいねんをまなびます。",
+        "th": "ในชั้นเรียนนี้ เราเรียนรู้แนวคิดที่สำคัญ",
+        "en": "In this class, we learn important concepts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["概", "念"]
+  },
+  {
+    "id": "n3-abstract8-02",
+    "jlptLevel": "N3",
+    "kanji": "考え",
+    "kana": "かんがえ",
+    "romaji": "kangae",
+    "meaningTh": "ความคิด / ความเห็น",
+    "meaningEn": "thought / opinion",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "idea", "mind", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "考え",
+        "kana": "かんがえ",
+        "th": "ความคิด / ความเห็น",
+        "en": "thought / opinion"
+      },
+      "phrase": {
+        "ja": "考えを持つ",
+        "kana": "かんがえをもつ",
+        "th": "มีความคิด",
+        "en": "have a thought"
+      },
+      "simpleSentence": {
+        "ja": "あなたの考えを教えてください。",
+        "kana": "あなたのかんがえをおしえてください。",
+        "th": "บอกความคิดของคุณให้ฉันฟังหน่อย",
+        "en": "Please tell me your thought."
+      },
+      "contextSentence": {
+        "ja": "彼の考えはとても深いです。",
+        "kana": "かれのかんがえはとてもふかいです。",
+        "th": "ความคิดของเขาลึกซึ้งมาก",
+        "en": "His thoughts are very deep."
+      }
+    },
+    "audioUrl": "かんがえ",
+    "emoji": "🧠",
+    "source": "generated",
+    "wordEn": "thought",
+    "japaneseEquivalent": "考え",
+    "examples": [
+      {
+        "ja": "私たちは同じ考えを持っています。",
+        "kana": "わたしたちはおなじかんがえをもっています。",
+        "th": "พวกเรามีความคิดเหมือนกัน",
+        "en": "We have the same thought.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "考えを変えることが大切です。",
+        "kana": "かんがえをかえることがたいせつです。",
+        "th": "การเปลี่ยนความคิดเป็นสิ่งสำคัญ",
+        "en": "It is important to change your mind.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["考"]
+  },
+  {
+    "id": "n3-abstract8-03",
+    "jlptLevel": "N3",
+    "kanji": "理解",
+    "kana": "りかい",
+    "romaji": "rikai",
+    "meaningTh": "ความเข้าใจ",
+    "meaningEn": "understanding",
+    "partOfSpeech": "noun, suru-verb",
+    "category": "abstract",
+    "tags": ["abstract", "comprehension", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "理解",
+        "kana": "りかい",
+        "th": "ความเข้าใจ",
+        "en": "understanding"
+      },
+      "phrase": {
+        "ja": "理解する",
+        "kana": "りかいする",
+        "th": "เข้าใจ",
+        "en": "understand"
+      },
+      "simpleSentence": {
+        "ja": "私はあなたの気持ちを理解します。",
+        "kana": "わたしはあなたのきもちをりかいします。",
+        "th": "ฉันเข้าใจความรู้สึกของคุณ",
+        "en": "I understand your feelings."
+      },
+      "contextSentence": {
+        "ja": "理解が深い人ほど寛容です。",
+        "kana": "りかいがふかいひとかくだかいようです。",
+        "th": "คนที่เข้าใจลึกซึ้งมักใจกว้าง",
+        "en": "The deeper the understanding, the more tolerant a person is."
+      }
+    },
+    "audioUrl": "りかい",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "understanding",
+    "japaneseEquivalent": "理解",
+    "examples": [
+      {
+        "ja": "この問題の理解には時間がかかりました。",
+        "kana": "このもんだいのりかいにはじかんがかかりました。",
+        "th": "ใช้เวลาพอสมควรจึงจะเข้าใจปัญหานี้",
+        "en": "It took time to understand this problem.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生は学生の理解を助けてくれます。",
+        "kana": "せんせいはがくせいのりかいをたすけてくれます。",
+        "th": "ครูช่วยให้นักเรียนเข้าใจ",
+        "en": "The teacher helps students understand.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["理", "解"]
+  },
+  {
+    "id": "n3-abstract8-04",
+    "jlptLevel": "N3",
+    "kanji": "知識",
+    "kana": "ちしき",
+    "romaji": "chishiki",
+    "meaningTh": "ความรู้ / ความรู้ความเข้าใจ",
+    "meaningEn": "knowledge",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "learning", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "知識",
+        "kana": "ちしき",
+        "th": "ความรู้",
+        "en": "knowledge"
+      },
+      "phrase": {
+        "ja": "知識を得る",
+        "kana": "ちしきをえる",
+        "th": "ได้ความรู้",
+        "en": "gain knowledge"
+      },
+      "simpleSentence": {
+        "ja": "彼は知識が豊富です。",
+        "kana": "かれはちしきがほうふです。",
+        "th": "เขามีความรู้มากมาย",
+        "en": "He has abundant knowledge."
+      },
+      "contextSentence": {
+        "ja": "知識は本からだけでなく、経験からも得られます。",
+        "kana": "ちしきはほんからだけでなく、けいけんからもえられます。",
+        "th": "ความรู้ได้มาไม่เฉพาะจากหนังสือ แต่ยังมาจากประสบการณ์",
+        "en": "Knowledge comes not only from books but also from experience."
+      }
+    },
+    "audioUrl": "ちしき",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "knowledge",
+    "japaneseEquivalent": "知識",
+    "examples": [
+      {
+        "ja": "知識を深勉强は大切です。",
+        "kana": "ちしきをふっきょうゅうはだいじです。",
+        "th": "การเรียนรู้เพิ่มเติมเพื่อพัฒนาความรู้เป็นสิ่งสำคัญ",
+        "en": "Studying to deepen your knowledge is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "科学の知識が必要です。",
+        "kana": "かがくのちしきがひつようです。",
+        "th": "จำเป็นต้องมีความรู้ด้านวิทยาศาสตร์",
+        "en": "Scientific knowledge is necessary.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["知", "識"]
+  },
+  {
+    "id": "n3-abstract8-05",
+    "jlptLevel": "N3",
+    "kanji": "経験",
+    "kana": "けいけん",
+    "romaji": "keiken",
+    "meaningTh": "ประสบการณ์ / ผ่านมาแล้ว",
+    "meaningEn": "experience",
+    "partOfSpeech": "noun, suru-verb",
+    "category": "abstract",
+    "tags": ["abstract", "life", "learning", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "経験",
+        "kana": "けいけん",
+        "th": "ประสบการณ์",
+        "en": "experience"
+      },
+      "phrase": {
+        "ja": "経験がある",
+        "kana": "けいけんがある",
+        "th": "มีประสบการณ์",
+        "en": "have experience"
+      },
+      "simpleSentence": {
+        "ja": "私は日本で働いた経験があります。",
+        "kana": "わたしはにほんではたらいたけいけんがあります。",
+        "th": "ฉันมีประสบการณ์ทำงานที่ญี่ปุ่น",
+        "en": "I have experience working in Japan."
+      },
+      "contextSentence": {
+        "ja": "経験は人生の宝物です。",
+        "kana": "けいけんはじんせいのたからものです。",
+        "th": "ประสบการณ์คือสมบัติของชีวิต",
+        "en": "Experience is the treasure of life."
+      }
+    },
+    "audioUrl": "けいけん",
+    "emoji": "🌟",
+    "source": "generated",
+    "wordEn": "experience",
+    "japaneseEquivalent": "経験",
+    "examples": [
+      {
+        "ja": "失敗から多くのことを経験しました。",
+        "kana": "しっぱいからおおくのことをけいけんしました。",
+        "th": "ฉันเรียนรู้หลายอย่างจากความล้มเหลว",
+        "en": "I learned many things from failure.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい経験は人を成長させます。",
+        "kana": "あたらしいけいけんはひとをせいちょうさせます。",
+        "th": "ประสบการณ์ใหม่ทำให้คนเติบโต",
+        "en": "New experiences help people grow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["経", "験"]
+  },
+  {
+    "id": "n3-abstract8-06",
+    "jlptLevel": "N3",
+    "kanji": "価値",
+    "kana": "かち",
+    "romaji": "kachi",
+    "meaningTh": "คุณค่า / มูลค่า",
+    "meaningEn": "value",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "worth", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "価値",
+        "kana": "かち",
+        "th": "คุณค่า / มูลค่า",
+        "en": "value / worth"
+      },
+      "phrase": {
+        "ja": "価値がある",
+        "kana": "かちがある",
+        "th": "มีคุณค่า",
+        "en": "have value / be valuable"
+      },
+      "simpleSentence": {
+        "ja": "この絵は高い価値があります。",
+        "kana": "このえはたかいかちがあります。",
+        "th": "ภาพวาดนี้มีมูลค่าสูง",
+        "en": "This painting has high value."
+      },
+      "contextSentence": {
+        "ja": "友情にはお金では買えない価値があります。",
+        "kana": "ゆうじょうにかねではかえないかちがあります。",
+        "th": "มิตรภาพมีคุณค่าที่ไม่สามารถซื้อด้วยเงินได้",
+        "en": "Friendship has value that money cannot buy."
+      }
+    },
+    "audioUrl": "かち",
+    "emoji": "💎",
+    "source": "generated",
+    "wordEn": "value",
+    "japaneseEquivalent": "価値",
+    "examples": [
+      {
+        "ja": "時間はとても大きな価値があります。",
+        "kana": "じかんはとてもおおきなかちがあります。",
+        "th": "เวลามีคุณค่ามหาศาล",
+        "en": "Time has a very great value.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この経験は人生に価値をもたらします。",
+        "kana": "このけいけんはじんせいにかちをもたらします。",
+        "th": "ประสบการณ์นี้นำคุณค่ามาสู่ชีวิต",
+        "en": "This experience brings value to life.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["価", "値"]
+  },
+  {
+    "id": "n3-abstract8-07",
+    "jlptLevel": "N3",
+    "kanji": "目的",
+    "kana": "もくてき",
+    "romaji": "mokuteki",
+    "meaningTh": "จุดประสงค์ / วัตถุประสงค์",
+    "meaningEn": "purpose / aim",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "aim", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "目的",
+        "kana": "もくてき",
+        "th": "จุดประสงค์",
+        "en": "purpose / aim"
+      },
+      "phrase": {
+        "ja": "目的を果たす",
+        "kana": "もくてきをはたす",
+        "th": "บรรลุจุดประสงค์",
+        "en": "achieve one's purpose"
+      },
+      "simpleSentence": {
+        "ja": "留学の目的は何ですか。",
+        "kana": "りゅうがくのもくてきはなんですか。",
+        "th": "จุดประสงค์ในการเรียนต่างประเทศคืออะไร",
+        "en": "What is the purpose of studying abroad?"
+      },
+      "contextSentence": {
+        "ja": "旅行の目的は、リラックスすることです。",
+        "kana": "りょこうのもくてきは、りらっくすすることです。",
+        "th": "จุดประสงค์ของการเดินทางคือการผ่อนคลาย",
+        "en": "The purpose of traveling is to relax."
+      }
+    },
+    "audioUrl": "もくてき",
+    "emoji": "🎯",
+    "source": "generated",
+    "wordEn": "purpose",
+    "japaneseEquivalent": "目的",
+    "examples": [
+      {
+        "ja": "人によって目的が違います。",
+        "kana": "ひとによってもくてきがちがいます。",
+        "th": "แต่ละคนมีจุดประสงค์ต่างกัน",
+        "en": "People have different purposes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ビジネス会議の目的は、新商品を決めることです。",
+        "kana": "びじねすかいぎのもくてきは、しょうひんをきめることです。",
+        "th": "จุดประสงค์ของการประชุมธุรกิจคือการตัดสินใจเรื่องสินค้าใหม่",
+        "en": "The purpose of the business meeting is to decide on the new product.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["目", "的"]
+  },
+  {
+    "id": "n3-abstract8-08",
+    "jlptLevel": "N3",
+    "kanji": "目標",
+    "kana": "もくひょう",
+    "romaji": "mokuhyou",
+    "meaningTh": "เป้าหมาย",
+    "meaningEn": "goal / objective",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "aim", "target", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "目標",
+        "kana": "もくひょう",
+        "th": "เป้าหมาย",
+        "en": "goal / objective"
+      },
+      "phrase": {
+        "ja": "目標を設定する",
+        "kana": "もくひょうをせっていする",
+        "th": "กำหนดเป้าหมาย",
+        "en": "set a goal"
+      },
+      "simpleSentence": {
+        "ja": "月の目標を決めました。",
+        "kana": "つきのもくひょうをきめました。",
+        "th": "ฉันกำหนดเป้าหมายประจำเดือนแล้ว",
+        "en": "I set a monthly goal."
+      },
+      "contextSentence": {
+        "ja": "目標を達成するために毎日努力します。",
+        "kana": "もくひょうをたっせいするためにまいにちどりょくします。",
+        "th": "ฉันพยายามทุกวันเพื่อให้ถึงเป้าหมาย",
+        "en": "I make an effort every day to achieve my goal."
+      }
+    },
+    "audioUrl": "もくひょう",
+    "emoji": "🏁",
+    "source": "generated",
+    "wordEn": "goal",
+    "japaneseEquivalent": "目標",
+    "examples": [
+      {
+        "ja": "目標を達成するのは簡単ではありません。",
+        "kana": "もくひょうをたっせいするのはかんたんではありません。",
+        "th": "การทำเป้าหมายให้สำเร็จไม่ใช่เรื่องง่าย",
+        "en": "Achieving a goal is not easy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "チームで同じ目標に向かって進みます。",
+        "kana": "ちーむでおなじもくひょうにむかすすみます。",
+        "th": "ทีมก้าวไปข้างหน้าสู่เป้าหมายเดียวกัน",
+        "en": "The team moves forward toward the same goal.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["目", "標"]
+  },
+  {
+    "id": "n3-abstract8-09",
+    "jlptLevel": "N3",
+    "kanji": "結果",
+    "kana": "けっか",
+    "romaji": "kekka",
+    "meaningTh": "ผล / ผลลัพธ์",
+    "meaningEn": "result / outcome",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "outcome", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "結果",
+        "kana": "けっか",
+        "th": "ผล / ผลลัพธ์",
+        "en": "result / outcome"
+      },
+      "phrase": {
+        "ja": "結果を報告する",
+        "kana": "けっかをほうこくする",
+        "th": "รายงานผล",
+        "en": "report the results"
+      },
+      "simpleSentence": {
+        "ja": "試験の結果を知りたいです。",
+        "kana": "しけんのけっかをしりたいです。",
+        "th": "อยากรู้ผลการสอบ",
+        "en": "I want to know the exam results."
+      },
+      "contextSentence": {
+        "ja": "努力すれば、きっと良い結果が待っています。",
+        "kana": "どりょくすれば、きっとよいけっかがまっています。",
+        "th": "ถ้าพยายาม ผลดีๆ จะรอคุณอยู่แน่นอน",
+        "en": "If you work hard, good results are surely waiting."
+      }
+    },
+    "audioUrl": "けっか",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "result",
+    "japaneseEquivalent": "結果",
+    "examples": [
+      {
+        "ja": "結果はまだ出ていません。",
+        "kana": "けっかはまだでていません。",
+        "th": "ยังไม่มีผลออกมา",
+        "en": "The results are not out yet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "何事も原因があって結果があります。",
+        "kana": "なにこともげんいんがあってけっかがあります。",
+        "th": "ทุกอย่างมีสาเหตุและผลลัพธ์",
+        "en": "Everything has a cause and a result.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["結", "果"]
+  },
+  {
+    "id": "n3-abstract8-10",
+    "jlptLevel": "N3",
+    "kanji": "原因",
+    "kana": "げんいん",
+    "romaji": "genin",
+    "meaningTh": "สาเหตุ / ต้นตอ",
+    "meaningEn": "cause",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "reason", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "原因",
+        "kana": "げんいん",
+        "th": "สาเหตุ / ต้นตอ",
+        "en": "cause"
+      },
+      "phrase": {
+        "ja": "原因を調べる",
+        "kana": "げんいんをしらべる",
+        "th": "ตรวจสอบสาเหตุ",
+        "en": "investigate the cause"
+      },
+      "simpleSentence": {
+        "ja": "事故の原因を調べています。",
+        "kana": "じこのげんいんをしらべています。",
+        "th": "กำลังตรวจสอบสาเหตุของอุบัติเหตุ",
+        "en": "We are investigating the cause of the accident."
+      },
+      "contextSentence": {
+        "ja": "問題の原因を知らないと、解決できません。",
+        "kana": "もんだいのげんいんをしらないと、かいけつできません。",
+        "th": "ถ้าไม่รู้สาเหตุของปัญหา ก็ไม่สามารถแก้ไขได้",
+        "en": "If you don't know the cause of the problem, you cannot solve it."
+      }
+    },
+    "audioUrl": "げんいん",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "cause",
+    "japaneseEquivalent": "原因",
+    "examples": [
+      {
+        "ja": "病気の原因ははっきりしていません。",
+        "kana": "びょうきのげんいんははっきりしていません。",
+        "th": "สาเหตุของโรคยังไม่ชัดเจน",
+        "en": "The cause of the disease is not clear.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "原因がわかれば、対策を立てられます。",
+        "kana": "げんいんがわかれば、たいさくをたてられます。",
+        "th": "ถ้ารู้สาเหตุ ก็สามารถวางแผนรับมือได้",
+        "en": "If you know the cause, you can take countermeasures.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["原", "因"]
+  },
+  {
+    "id": "n3-abstract8-11",
+    "jlptLevel": "N3",
+    "kanji": "影響",
+    "kana": "えいきょう",
+    "romaji": "eikyou",
+    "meaningTh": "อิทธิพล / ผลกระทบ",
+    "meaningEn": "influence / effect",
+    "partOfSpeech": "noun, suru-verb",
+    "category": "abstract",
+    "tags": ["abstract", "impact", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "影響",
+        "kana": "えいきょう",
+        "th": "อิทธิพล / ผลกระทบ",
+        "en": "influence / effect"
+      },
+      "phrase": {
+        "ja": "影響を与える",
+        "kana": "えいきょうをあたえる",
+        "th": "สร้างอิทธิพล / มีผลกระทบ",
+        "en": "have an influence (on)"
+      },
+      "simpleSentence": {
+        "ja": "そのニュースは大きい影響があります。",
+        "kana": "そのにゅーすはおおきいえいきょうがあります。",
+        "th": "ข่าวนั้นมีอิทธิพลมาก",
+        "en": "That news has a big influence."
+      },
+      "contextSentence": {
+        "ja": "天気は作物に大きな影響を与えます。",
+        "kana": "てんきはさくもつにおおきなえいきょうをあたえます。",
+        "th": "อากาศมีอิทธิพลต่อพืชผลเป็นอย่างมาก",
+        "en": "The weather has a great influence on crops."
+      }
+    },
+    "audioUrl": "えいきょう",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "influence",
+    "japaneseEquivalent": "影響",
+    "examples": [
+      {
+        "ja": "インターネットは生活に大きな影響を与えました。",
+        "kana": "いんたーねっとはせいかつにおおきなえいきょうをあたえました。",
+        "th": "อินเทอร์เน็ตมีอิทธิพลต่อชีวิตเป็นอย่างมาก",
+        "en": "The internet has had a great influence on our lives.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友だちの影響で、本を読むようになりました。",
+        "kana": "ともだちのえいきょうで、ほんをよむようになりました。",
+        "th": "อิทธิพลจากเพื่อนทำให้เริ่มอ่านหนังสือ",
+        "en": "Thanks to my friend's influence, I started reading books.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["影", "響"]
+  },
+  {
+    "id": "n3-abstract8-12",
+    "jlptLevel": "N3",
+    "kanji": "効果",
+    "kana": "こうか",
+    "romaji": "kouka",
+    "meaningTh": "ผล / ประสิทธิภาพ / เอฟเฟกต์",
+    "meaningEn": "effect / effectiveness",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "impact", "result", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "効果",
+        "kana": "こうか",
+        "th": "ผล / ประสิทธิภาพ",
+        "en": "effect / effectiveness"
+      },
+      "phrase": {
+        "ja": "効果がある",
+        "kana": "こうかがある",
+        "th": "มีผล / ได้ผล",
+        "en": "be effective / have an effect"
+      },
+      "simpleSentence": {
+        "ja": "この薬はとても効果があります。",
+        "kana": "このくすりはとてもこうかがあります。",
+        "th": "ยานี้มีผลดีมาก",
+        "en": "This medicine is very effective."
+      },
+      "contextSentence": {
+        "ja": "運動はストレスの対策に効果があります。",
+        "kana": "うんどうはすとれすのたいさくにこうかがあります。",
+        "th": "การออกกำลังกายมีผลในการรับมือกับความเครียด",
+        "en": "Exercise is effective for dealing with stress."
+      }
+    },
+    "audioUrl": "こうか",
+    "emoji": "✨",
+    "source": "generated",
+    "wordEn": "effect",
+    "japaneseEquivalent": "効果",
+    "examples": [
+      {
+        "ja": "この勉強方は効果的です。",
+        "kana": "このべんきょうかたはこうかてきです。",
+        "th": "วิธีเรียนนี้ให้ผลดี",
+        "en": "This study method is effective.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "音楽を聴くと、リラックスする効果があります。",
+        "kana": "おんがくをきくと、りらっくするこうかがあります。",
+        "th": "การฟังเพลงมีผลช่วยให้ผ่อนคลาย",
+        "en": "Listening to music has the effect of helping you relax.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["効", "果"]
+  },
+  {
+    "id": "n3-abstract8-13",
+    "jlptLevel": "N3",
+    "kanji": "利益",
+    "kana": "りえき",
+    "romaji": "rieki",
+    "meaningTh": "กำไร / ผลประโยชน์",
+    "meaningEn": "profit / benefit",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "business", "gain", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "利益",
+        "kana": "りえき",
+        "th": "กำไร / ผลประโยชน์",
+        "en": "profit / benefit"
+      },
+      "phrase": {
+        "ja": "利益を得る",
+        "kana": "りえきをえる",
+        "th": "ได้กำไร / ได้ผลประโยชน์",
+        "en": "make a profit / gain benefit"
+      },
+      "simpleSentence": {
+        "ja": "この事業は大きな利益があります。",
+        "kana": "このじぎょうはおおきなりえきがあります。",
+        "th": "ธุรกิจนี้มีกำไรมหาศาล",
+        "en": "This business has a large profit."
+      },
+      "contextSentence": {
+        "ja": "健康にはヨガが利益をもたらします。",
+        "kana": "けんこうにはよががりえきをもたらします。",
+        "th": "โยคะนำผลประโยชน์มาสู่สุขภาพ",
+        "en": "Yoga brings benefits to your health."
+      }
+    },
+    "audioUrl": "りえき",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "profit",
+    "japaneseEquivalent": "利益",
+    "examples": [
+      {
+        "ja": "会社の利益が昨年より増えました。",
+        "kana": "かいしゃのりえきがさくねんよりふえました。",
+        "th": "กำไรของบริษัทเพิ่มขึ้นจากปีที่แล้ว",
+        "en": "The company's profits increased from last year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この契約は双方に利益があります。",
+        "kana": "このけいやくはそうほうにりえきがあります。",
+        "th": "สัญญานี้ให้ผลประโยชน์กับทั้งสองฝ่าย",
+        "en": "This contract benefits both parties.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["利", "益"]
+  },
+  {
+    "id": "n3-abstract8-14",
+    "jlptLevel": "N3",
+    "kanji": "損失",
+    "kana": "そんしつ",
+    "romaji": "sonshitsu",
+    "meaningTh": "ความเสียหาย / การสูญเสีย / ขาดทุน",
+    "meaningEn": "loss / damage",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "damage", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "損失",
+        "kana": "そんしつ",
+        "th": "ความเสียหาย / การสูญเสีย",
+        "en": "loss / damage"
+      },
+      "phrase": {
+        "ja": "損失を受ける",
+        "kana": "そんしつをうける",
+        "th": "ได้รับความเสียหาย",
+        "en": "suffer a loss"
+      },
+      "simpleSentence": {
+        "ja": "台風で大きな損失が出ました。",
+        "kana": "たいふうでおおきなそんしつがでました。",
+        "th": "เกิดความเสียหายขนาดใหญ่จากพายุไต้ฝุ่น",
+        "en": "There was great damage from the typhoon."
+      },
+      "contextSentence": {
+        "ja": "損失を防ぐために保険に入りました。",
+        "kana": "そんしつをふせぐためにほけんにはいりました。",
+        "th": "อาประกันเพื่อป้องกันความเสียหาย",
+        "en": "I got insurance to prevent losses."
+      }
+    },
+    "audioUrl": "そんしつ",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "loss",
+    "japaneseEquivalent": "損失",
+    "examples": [
+      {
+        "ja": "地震による損失はとても大きかったです。",
+        "kana": "じしんによるそんしつはとてもおおきかったです。",
+        "th": "ความเสียหายจากแผ่นดินไหวนั้นมหาศาลมาก",
+        "en": "The loss from the earthquake was enormous.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "時間は大きな損失です。もったいないです。",
+        "kana": "じかんはおおきなそんしつです。もったいないです。",
+        "th": "เวลาที่เสียไปเป็นความเสียหายมหาศาล มันน่าเสียดายมาก",
+        "en": "Wasted time is a great loss. It is such a waste.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["損", "失"]
+  },
+  {
+    "id": "n3-abstract8-15",
+    "jlptLevel": "N3",
+    "kanji": "可能性",
+    "kana": "かのうせい",
+    "romaji": "kanousei",
+    "meaningTh": "ความเป็นไปได้ / ความเป็นไปได้ที่จะ",
+    "meaningEn": "possibility / potential",
+    "partOfSpeech": "noun",
+    "category": "abstract",
+    "tags": ["abstract", "potential", "n3"],
+    "hamburger": {
+      "word": {
+        "ja": "可能性",
+        "kana": "かのうせい",
+        "th": "ความเป็นไปได้",
+        "en": "possibility / potential"
+      },
+      "phrase": {
+        "ja": "可能性がある",
+        "kana": "かのうせいがある",
+        "th": "มีความเป็นไปได้",
+        "en": "there is a possibility"
+      },
+      "simpleSentence": {
+        "ja": "この計画には可能性があります。",
+        "kana": "このけいかくにはかのうせいがあります。",
+        "th": "แผนนี้มีความเป็นไปได้",
+        "en": "This plan has potential."
+      },
+      "contextSentence": {
+        "ja": "将来は無限の可能性を秘めています。",
+        "kana": "しょうらいはむげんのかのうせいをひめています。",
+        "th": "อนาคตมีความเป็นไปได้ที่ไม่มีที่สิ้นสุด",
+        "en": "The future holds infinite possibilities."
+      }
+    },
+    "audioUrl": "かのうせい",
+    "emoji": "🔮",
+    "source": "generated",
+    "wordEn": "possibility",
+    "japaneseEquivalent": "可能性",
+    "examples": [
+      {
+        "ja": "若いうちは多くの可能性があります。",
+        "kana": "わかいうちにおおくのかのうせいがあります。",
+        "th": "ในวัยเยาว์มีความเป็นไปได้มากมาย",
+        "en": "When you are young, there are many possibilities.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼女は可能性にあふれています。",
+        "kana": "かのじょはのかのうせいにあふれています。",
+        "th": "เธอเต็มไปด้วยความเป็นไปได้",
+        "en": "She is full of possibilities.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["可", "能", "性"]
+  }
+]

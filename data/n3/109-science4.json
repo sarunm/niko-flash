@@ -1,0 +1,977 @@
+[
+  {
+    "id": "n3-science4-kagaku-science",
+    "jlptLevel": "N3",
+    "kanji": "科学",
+    "kana": "かがく",
+    "romaji": "kagaku",
+    "meaningTh": "วิทยาศาสตร์",
+    "meaningEn": "science",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "study", "research"],
+    "hamburger": {
+      "word": {
+        "ja": "科学",
+        "kana": "かがく",
+        "th": "วิทยาศาสตร์",
+        "en": "science"
+      },
+      "phrase": {
+        "ja": "科学の進歩",
+        "kana": "かがくのしんぽ",
+        "th": "ความก้าวหน้าของวิทยาศาสตร์",
+        "en": "progress of science"
+      },
+      "simpleSentence": {
+        "ja": "科学は大切です。",
+        "kana": "かがくはたいせつです。",
+        "th": "วิทยาศาสตร์สำคัญมาก",
+        "en": "Science is important."
+      },
+      "contextSentence": {
+        "ja": "科学の進歩で生活が便利になりました。",
+        "kana": "かがくのしんぽでせいかつがべんりになりました。",
+        "th": "ความก้าวหน้าของวิทยาศาสตร์ทำให้ชีวิตสะดวกสบายขึ้น",
+        "en": "Science has made life convenient through its progress."
+      }
+    },
+    "audioUrl": "かがく",
+    "emoji": "🔬",
+    "source": "generated",
+    "wordEn": "science",
+    "japaneseEquivalent": "科学",
+    "examples": [
+      {
+        "ja": "科学は大切です。",
+        "kana": "かがくはたいせつです。",
+        "th": "วิทยาศาสตร์สำคัญมาก",
+        "en": "Science is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "科学の進歩で生活が便利になりました。",
+        "kana": "かがくのしんぽでせいかつがべんりになりました。",
+        "th": "ความก้าวหน้าของวิทยาศาสตร์ทำให้ชีวิตสะดวกสบายขึ้น",
+        "en": "Science has made life convenient through its progress.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "科",
+      "学"
+    ]
+  },
+  {
+    "id": "n3-science4-igaku",
+    "jlptLevel": "N3",
+    "kanji": "医学",
+    "kana": "いがく",
+    "romaji": "igaku",
+    "meaningTh": "แพทยศาสตร์ / การแพทย์",
+    "meaningEn": "medical science / medicine",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "medical", "health"],
+    "hamburger": {
+      "word": {
+        "ja": "医学",
+        "kana": "いがく",
+        "th": "แพทยศาสตร์",
+        "en": "medical science"
+      },
+      "phrase": {
+        "ja": "医学の進歩",
+        "kana": "いがくのしんぽ",
+        "th": "ความก้าวหน้าของแพทยศาสตร์",
+        "en": "progress of medical science"
+      },
+      "simpleSentence": {
+        "ja": "医学は進歩しています。",
+        "kana": "いがくはしんぽしています。",
+        "th": "แพทยศาสตร์กำลังก้าวหน้า",
+        "en": "Medical science is advancing."
+      },
+      "contextSentence": {
+        "ja": "医学の進歩で多くの病気が治るようになりました。",
+        "kana": "いがくのしんぽでおおくのびょうきがなおるようになりました。",
+        "th": "ความก้าวหน้าของแพทยศาสตร์ทำให้หายขาดจากโรคมากมายได้",
+        "en": "Thanks to advances in medical science, many diseases can now be cured."
+      }
+    },
+    "audioUrl": "いがく",
+    "emoji": "🏥",
+    "source": "generated",
+    "wordEn": "medical science",
+    "japaneseEquivalent": "医学",
+    "examples": [
+      {
+        "ja": "医学は進歩しています。",
+        "kana": "いがくはしんぽしています。",
+        "th": "แพทยศาสตร์กำลังก้าวหน้า",
+        "en": "Medical science is advancing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "医学の進歩で多くの病気が治るようになりました。",
+        "kana": "いがくのしんぽでおおくのびょうきがなおるようになりました。",
+        "th": "ความก้าวหน้าของแพทยศาสตร์ทำให้หายขาดจากโรคมากมายได้",
+        "en": "Thanks to advances in medical science, many diseases can now be cured.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "医",
+      "学"
+    ]
+  },
+  {
+    "id": "n3-science4-kagaku-chemistry",
+    "jlptLevel": "N3",
+    "kanji": "化学",
+    "kana": "かがく",
+    "romaji": "kagaku",
+    "meaningTh": "เคมี",
+    "meaningEn": "chemistry",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "subject", "experiment"],
+    "hamburger": {
+      "word": {
+        "ja": "化学",
+        "kana": "かがく",
+        "th": "เคมี",
+        "en": "chemistry"
+      },
+      "phrase": {
+        "ja": "化学の実験",
+        "kana": "かがくのじっけん",
+        "th": "การทดลองเคมี",
+        "en": "chemistry experiment"
+      },
+      "simpleSentence": {
+        "ja": "化学は難しいです。",
+        "kana": "かがくはむずかしいです。",
+        "th": "วิชาเคมียาก",
+        "en": "Chemistry is difficult."
+      },
+      "contextSentence": {
+        "ja": "化学の授業で実験をしました。",
+        "kana": "かがくのじゅぎょうでじっけんをしました。",
+        "th": "ในคาบเรียนเคมีเราได้ทำการทดลอง",
+        "en": "We did an experiment in chemistry class."
+      }
+    },
+    "audioUrl": "かがく",
+    "emoji": "🧪",
+    "source": "generated",
+    "wordEn": "chemistry",
+    "japaneseEquivalent": "化学",
+    "examples": [
+      {
+        "ja": "化学は難しいです。",
+        "kana": "かがくはむずかしいです。",
+        "th": "วิชาเคมียาก",
+        "en": "Chemistry is difficult.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "化学の授業で実験をしました。",
+        "kana": "かがくのじゅぎょうでじっけんをしました。",
+        "th": "ในคาบเรียนเคมีเราได้ทำการทดลอง",
+        "en": "We did an experiment in chemistry class.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "化",
+      "学"
+    ]
+  },
+  {
+    "id": "n3-science4-butsuri",
+    "jlptLevel": "N3",
+    "kanji": "物理",
+    "kana": "ぶつり",
+    "romaji": "butsuri",
+    "meaningTh": "ฟิสิกส์",
+    "meaningEn": "physics",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "subject", "natural science"],
+    "hamburger": {
+      "word": {
+        "ja": "物理",
+        "kana": "ぶつり",
+        "th": "ฟิสิกส์",
+        "en": "physics"
+      },
+      "phrase": {
+        "ja": "物理の法則",
+        "kana": "ぶつりのほうそく",
+        "th": "กฎฟิสิกส์",
+        "en": "law of physics"
+      },
+      "simpleSentence": {
+        "ja": "物理は面白いです。",
+        "kana": "ぶつりはおもしろいです。",
+        "th": "ฟิสิกส์น่าสนใจ",
+        "en": "Physics is interesting."
+      },
+      "contextSentence": {
+        "ja": "物理の法則で説明できます。",
+        "kana": "ぶつりのほうそくでせつめいできます。",
+        "th": "สามารถอธิบายได้ด้วยกฎฟิสิกส์",
+        "en": "It can be explained by the laws of physics."
+      }
+    },
+    "audioUrl": "ぶつり",
+    "emoji": "⚛️",
+    "source": "generated",
+    "wordEn": "physics",
+    "japaneseEquivalent": "物理",
+    "examples": [
+      {
+        "ja": "物理は面白いです。",
+        "kana": "ぶつりはおもしろいです。",
+        "th": "ฟิสิกส์น่าสนใจ",
+        "en": "Physics is interesting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "物理の法則で説明できます。",
+        "kana": "ぶつりのほうそくでせつめいできます。",
+        "th": "สามารถอธิบายได้ด้วยกฎฟิสิกส์",
+        "en": "It can be explained by the laws of physics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "物",
+      "理"
+    ]
+  },
+  {
+    "id": "n3-science4-seibutsu",
+    "jlptLevel": "N3",
+    "kanji": "生物",
+    "kana": "せいぶつ",
+    "romaji": "seibutsu",
+    "meaningTh": "ชีววิทยา / สิ่งมีชีวิต",
+    "meaningEn": "biology / living thing",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "subject", "life"],
+    "hamburger": {
+      "word": {
+        "ja": "生物",
+        "kana": "せいぶつ",
+        "th": "สิ่งมีชีวิต",
+        "en": "living thing"
+      },
+      "phrase": {
+        "ja": "生物の進化",
+        "kana": "せいぶつのか",
+        "th": "วิวัฒนาการของสิ่งมีชีวิต",
+        "en": "evolution of living things"
+      },
+      "simpleSentence": {
+        "ja": "生物は面白いです。",
+        "kana": "せいぶつはおもしろいです。",
+        "th": "ชีววิทยาน่าสนใจ",
+        "en": "Biology is interesting."
+      },
+      "contextSentence": {
+        "ja": "生物の進化について勉強しました。",
+        "kana": "せいぶつのかしんかについてべんきょうしました。",
+        "th": "เราเรียนเรื่องวิวัฒนาการของสิ่งมีชีวิต",
+        "en": "We studied the evolution of living things."
+      }
+    },
+    "audioUrl": "せいぶつ",
+    "emoji": "🧬",
+    "source": "generated",
+    "wordEn": "biology",
+    "japaneseEquivalent": "生物",
+    "examples": [
+      {
+        "ja": "生物は面白いです。",
+        "kana": "せいぶつはおもしろいです。",
+        "th": "ชีววิทยาน่าสนใจ",
+        "en": "Biology is interesting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "生物の進化について勉強しました。",
+        "kana": "せいぶつのかしんかについてべんきょうしました。",
+        "th": "เราเรียนเรื่องวิวัฒนาการของสิ่งมีชีวิต",
+        "en": "We studied the evolution of living things.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "生",
+      "物"
+    ]
+  },
+  {
+    "id": "n3-science4-sugaku",
+    "jlptLevel": "N3",
+    "kanji": "数学",
+    "kana": "すうがく",
+    "romaji": "sugaku",
+    "meaningTh": "คณิตศาสตร์",
+    "meaningEn": "mathematics",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "subject", "calculation"],
+    "hamburger": {
+      "word": {
+        "ja": "数学",
+        "kana": "すうがく",
+        "th": "คณิตศาสตร์",
+        "en": "mathematics"
+      },
+      "phrase": {
+        "ja": "数学の問題",
+        "kana": "すうがくのもんだい",
+        "th": "โจทย์คณิตศาสตร์",
+        "en": "math problem"
+      },
+      "simpleSentence": {
+        "ja": "数学は得意です。",
+        "kana": "すうがくはとくいです。",
+        "th": "ฉันเก่งคณิตศาสตร์",
+        "en": "I am good at math."
+      },
+      "contextSentence": {
+        "ja": "数学の問題を解くのが好きです。",
+        "kana": "すうがくのもんだいをとくのがすきです。",
+        "th": "ฉันชอบแก้โจทย์คณิตศาสตร์",
+        "en": "I like solving math problems."
+      }
+    },
+    "audioUrl": "すうがく",
+    "emoji": "📐",
+    "source": "generated",
+    "wordEn": "mathematics",
+    "japaneseEquivalent": "数学",
+    "examples": [
+      {
+        "ja": "数学は得意です。",
+        "kana": "すうがくはとくいです。",
+        "th": "ฉันเก่งคณิตศาสตร์",
+        "en": "I am good at math.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "数学の問題を解くのが好きです。",
+        "kana": "すうがくのもんだいをとくのがすきです。",
+        "th": "ฉันชอบแก้โจทย์คณิตศาสตร์",
+        "en": "I like solving math problems.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "数",
+      "学"
+    ]
+  },
+  {
+    "id": "n3-science4-jikken",
+    "jlptLevel": "N3",
+    "kanji": "実験",
+    "kana": "じっけん",
+    "romaji": "jikken",
+    "meaningTh": "การทดลอง",
+    "meaningEn": "experiment",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["research", "test", "laboratory"],
+    "hamburger": {
+      "word": {
+        "ja": "実験",
+        "kana": "じっけん",
+        "th": "การทดลอง",
+        "en": "experiment"
+      },
+      "phrase": {
+        "ja": "実験を行う",
+        "kana": "じっけんをおこなう",
+        "th": "ทำการทดลอง",
+        "en": "to conduct an experiment"
+      },
+      "simpleSentence": {
+        "ja": "実験をしました。",
+        "kana": "じっけんをしました。",
+        "th": "เราทำการทดลองแล้ว",
+        "en": "We did an experiment."
+      },
+      "contextSentence": {
+        "ja": "研究室で実験を行いました。",
+        "kana": "けんきゅうしつでじっけんをおこないました。",
+        "th": "เราทำการทดลองในห้องปฏิบัติการ",
+        "en": "We conducted an experiment in the laboratory."
+      }
+    },
+    "audioUrl": "じっけん",
+    "emoji": "🔬",
+    "source": "generated",
+    "wordEn": "experiment",
+    "japaneseEquivalent": "実験",
+    "examples": [
+      {
+        "ja": "実験をしました。",
+        "kana": "じっけんをしました。",
+        "th": "เราทำการทดลองแล้ว",
+        "en": "We did an experiment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "研究室で実験を行いました。",
+        "kana": "けんきゅうしつでじっけんをおこないました。",
+        "th": "เราทำการทดลองในห้องปฏิบัติการ",
+        "en": "We conducted an experiment in the laboratory.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "実",
+      "験"
+    ]
+  },
+  {
+    "id": "n3-science4-kenkyu",
+    "jlptLevel": "N3",
+    "kanji": "研究",
+    "kana": "けんきゅう",
+    "romaji": "kenkyu",
+    "meaningTh": "การวิจัย",
+    "meaningEn": "research",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "investigation", "study"],
+    "hamburger": {
+      "word": {
+        "ja": "研究",
+        "kana": "けんきゅう",
+        "th": "การวิจัย",
+        "en": "research"
+      },
+      "phrase": {
+        "ja": "研究を続ける",
+        "kana": "けんきゅうをつづける",
+        "th": "ทำวิจัยต่อไป",
+        "en": "to continue research"
+      },
+      "simpleSentence": {
+        "ja": "研究をしています。",
+        "kana": "けんきゅうをしています。",
+        "th": "ฉันกำลังทำวิจัย",
+        "en": "I am doing research."
+      },
+      "contextSentence": {
+        "ja": "大学で新しい薬の研究をしています。",
+        "kana": "だいがくであたらしいくすりのけんきゅうをしています。",
+        "th": "ฉันกำลังวิจัยยาตัวใหม่อยู่ที่มหาวิทยาลัย",
+        "en": "I am researching a new drug at the university."
+      }
+    },
+    "audioUrl": "けんきゅう",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "research",
+    "japaneseEquivalent": "研究",
+    "examples": [
+      {
+        "ja": "研究をしています。",
+        "kana": "けんきゅうをしています。",
+        "th": "ฉันกำลังทำวิจัย",
+        "en": "I am doing research.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学で新しい薬の研究をしています。",
+        "kana": "だいがくであたらしいくすりのけんきゅうをしています。",
+        "th": "ฉันกำลังวิจัยยาตัวใหม่อยู่ที่มหาวิทยาลัย",
+        "en": "I am researching a new drug at the university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "研",
+      "究"
+    ]
+  },
+  {
+    "id": "n3-science4-riron",
+    "jlptLevel": "N3",
+    "kanji": "理論",
+    "kana": "りろん",
+    "romaji": "riron",
+    "meaningTh": "ทฤษฎี",
+    "meaningEn": "theory",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "logic", "explanation"],
+    "hamburger": {
+      "word": {
+        "ja": "理論",
+        "kana": "りろん",
+        "th": "ทฤษฎี",
+        "en": "theory"
+      },
+      "phrase": {
+        "ja": "理論を立てる",
+        "kana": "りろんをたてる",
+        "th": "สร้างทฤษฎี",
+        "en": "to establish a theory"
+      },
+      "simpleSentence": {
+        "ja": "その理論は正しいです。",
+        "kana": "そのりろんはただしいです。",
+        "th": "ทฤษฎีนั้นถูกต้อง",
+        "en": "That theory is correct."
+      },
+      "contextSentence": {
+        "ja": "科学者は新しい理論を立てました。",
+        "kana": "かがくしゃはあたらしいりろんをたてました。",
+        "th": "นักวิทยาศาสตร์ได้สร้างทฤษฎีใหม่",
+        "en": "The scientist established a new theory."
+      }
+    },
+    "audioUrl": "りろん",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "theory",
+    "japaneseEquivalent": "理論",
+    "examples": [
+      {
+        "ja": "その理論は正しいです。",
+        "kana": "そのりろんはただしいです。",
+        "th": "ทฤษฎีนั้นถูกต้อง",
+        "en": "That theory is correct.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "科学者は新しい理論を立てました。",
+        "kana": "かがくしゃはあたらしいりろんをたてました。",
+        "th": "นักวิทยาศาสตร์ได้สร้างทฤษฎีใหม่",
+        "en": "The scientist established a new theory.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "理",
+      "論"
+    ]
+  },
+  {
+    "id": "n3-science4-kasetsu",
+    "jlptLevel": "N3",
+    "kanji": "仮説",
+    "kana": "かせつ",
+    "romaji": "kasetsu",
+    "meaningTh": "สมมติฐาน",
+    "meaningEn": "hypothesis",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["academic", "assumption", "research"],
+    "hamburger": {
+      "word": {
+        "ja": "仮説",
+        "kana": "かせつ",
+        "th": "สมมติฐาน",
+        "en": "hypothesis"
+      },
+      "phrase": {
+        "ja": "仮説を検証する",
+        "kana": "かせつをけんしょうする",
+        "th": "ตรวจสอบสมมติฐาน",
+        "en": "to verify a hypothesis"
+      },
+      "simpleSentence": {
+        "ja": "その仮説は面白いです。",
+        "kana": "そのかせつはおもしろいです。",
+        "th": "สมมติฐานนั้นน่าสนใจ",
+        "en": "That hypothesis is interesting."
+      },
+      "contextSentence": {
+        "ja": "実験で仮説を検証しました。",
+        "kana": "じっけんでかせつをけんしょうしました。",
+        "th": "เราตรวจสอบสมมติฐานด้วยการทดลอง",
+        "en": "We verified the hypothesis through an experiment."
+      }
+    },
+    "audioUrl": "かせつ",
+    "emoji": "🔍",
+    "source": "generated",
+    "wordEn": "hypothesis",
+    "japaneseEquivalent": "仮説",
+    "examples": [
+      {
+        "ja": "その仮説は面白いです。",
+        "kana": "そのかせつはおもしろいです。",
+        "th": "สมมติฐานนั้นน่าสนใจ",
+        "en": "That hypothesis is interesting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "実験で仮説を検証しました。",
+        "kana": "じっけんでかせつをけんしょうしました。",
+        "th": "เราตรวจสอบสมมติฐานด้วยการทดลอง",
+        "en": "We verified the hypothesis through an experiment.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "仮",
+      "説"
+    ]
+  },
+  {
+    "id": "n3-science4-shomei",
+    "jlptLevel": "N3",
+    "kanji": "証明",
+    "kana": "しょうめい",
+    "romaji": "shomei",
+    "meaningTh": "การพิสูจน์ / หลักฐาน",
+    "meaningEn": "proof / evidence",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["logic", "verification", "research"],
+    "hamburger": {
+      "word": {
+        "ja": "証明",
+        "kana": "しょうめい",
+        "th": "การพิสูจน์",
+        "en": "proof"
+      },
+      "phrase": {
+        "ja": "証明する",
+        "kana": "しょうめいする",
+        "th": "พิสูจน์",
+        "en": "to prove"
+      },
+      "simpleSentence": {
+        "ja": "それは証明されています。",
+        "kana": "それはしょうめいされています。",
+        "th": "สิ่งนั้นได้รับการพิสูจน์แล้ว",
+        "en": "That has been proven."
+      },
+      "contextSentence": {
+        "ja": "科学者はその理論を証明しました。",
+        "kana": "かがくしゃはそのりろんをしょうめいしました。",
+        "th": "นักวิทยาศาสตร์ได้พิสูจน์ทฤษฎีนั้นแล้ว",
+        "en": "The scientist proved that theory."
+      }
+    },
+    "audioUrl": "しょうめい",
+    "emoji": "✅",
+    "source": "generated",
+    "wordEn": "proof",
+    "japaneseEquivalent": "証明",
+    "examples": [
+      {
+        "ja": "それは証明されています。",
+        "kana": "それはしょうめいされています。",
+        "th": "สิ่งนั้นได้รับการพิสูจน์แล้ว",
+        "en": "That has been proven.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "科学者はその理論を証明しました。",
+        "kana": "かがくしゃはそのりろんをしょうめいしました。",
+        "th": "นักวิทยาศาสตร์ได้พิสูจน์ทฤษฎีนั้นแล้ว",
+        "en": "The scientist proved that theory.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "証",
+      "明"
+    ]
+  },
+  {
+    "id": "n3-science4-hakken",
+    "jlptLevel": "N3",
+    "kanji": "発見",
+    "kana": "はっけん",
+    "romaji": "hakken",
+    "meaningTh": "การค้นพบ",
+    "meaningEn": "discovery",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["research", "finding", "exploration"],
+    "hamburger": {
+      "word": {
+        "ja": "発見",
+        "kana": "はっけん",
+        "th": "การค้นพบ",
+        "en": "discovery"
+      },
+      "phrase": {
+        "ja": "新しい発見",
+        "kana": "あたらしいはっけん",
+        "th": "การค้นพบใหม่",
+        "en": "new discovery"
+      },
+      "simpleSentence": {
+        "ja": "それは大きな発見です。",
+        "kana": "それはおおきなはっけんです。",
+        "th": "นั่นเป็นการค้นพบครั้งใหญ่",
+        "en": "That is a great discovery."
+      },
+      "contextSentence": {
+        "ja": "科学者たちは新しい星を発見しました。",
+        "kana": "かがくしゃたちはあたらしいほしをはっけんしました。",
+        "th": "นักวิทยาศาสตร์ได้ค้นพบดาวดวงใหม่",
+        "en": "Scientists discovered a new star."
+      }
+    },
+    "audioUrl": "はっけん",
+    "emoji": "🔭",
+    "source": "generated",
+    "wordEn": "discovery",
+    "japaneseEquivalent": "発見",
+    "examples": [
+      {
+        "ja": "それは大きな発見です。",
+        "kana": "それはおおきなはっけんです。",
+        "th": "นั่นเป็นการค้นพบครั้งใหญ่",
+        "en": "That is a great discovery.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "科学者たちは新しい星を発見しました。",
+        "kana": "かがくしゃたちはあたらしいほしをはっけんしました。",
+        "th": "นักวิทยาศาสตร์ได้ค้นพบดาวดวงใหม่",
+        "en": "Scientists discovered a new star.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "発",
+      "見"
+    ]
+  },
+  {
+    "id": "n3-science4-hatsumei",
+    "jlptLevel": "N3",
+    "kanji": "発明",
+    "kana": "はつめい",
+    "romaji": "hatsumei",
+    "meaningTh": "การประดิษฐ์",
+    "meaningEn": "invention",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["technology", "creation", "innovation"],
+    "hamburger": {
+      "word": {
+        "ja": "発明",
+        "kana": "はつめい",
+        "th": "การประดิษฐ์",
+        "en": "invention"
+      },
+      "phrase": {
+        "ja": "新しい発明",
+        "kana": "あたらしいはつめい",
+        "th": "สิ่งประดิษฐ์ใหม่",
+        "en": "new invention"
+      },
+      "simpleSentence": {
+        "ja": "それは素晴らしい発明です。",
+        "kana": "それはすばらしいはつめいです。",
+        "th": "นั่นเป็นสิ่งประดิษฐ์ที่ยอดเยี่ยม",
+        "en": "That is a wonderful invention."
+      },
+      "contextSentence": {
+        "ja": "エジソンは電球を発明しました。",
+        "kana": "えじそんでんきゅうをはつめいしました。",
+        "th": "เอดิสันได้ประดิษฐ์หลอดไฟ",
+        "en": "Edison invented the light bulb."
+      }
+    },
+    "audioUrl": "はつめい",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "invention",
+    "japaneseEquivalent": "発明",
+    "examples": [
+      {
+        "ja": "それは素晴らしい発明です。",
+        "kana": "それはすばらしいはつめいです。",
+        "th": "นั่นเป็นสิ่งประดิษฐ์ที่ยอดเยี่ยม",
+        "en": "That is a wonderful invention.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "エジソンは電球を発明しました。",
+        "kana": "えじそんでんきゅうをはつめいしました。",
+        "th": "เอดิสันได้ประดิษฐ์หลอดไฟ",
+        "en": "Edison invented the light bulb.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "発",
+      "明"
+    ]
+  },
+  {
+    "id": "n3-science4-gijutsu",
+    "jlptLevel": "N3",
+    "kanji": "技術",
+    "kana": "ぎじゅつ",
+    "romaji": "gijutsu",
+    "meaningTh": "เทคโนโลยี / เทคนิค",
+    "meaningEn": "technology / technique",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["technology", "skill", "engineering"],
+    "hamburger": {
+      "word": {
+        "ja": "技術",
+        "kana": "ぎじゅつ",
+        "th": "เทคโนโลยี",
+        "en": "technology"
+      },
+      "phrase": {
+        "ja": "技術が進歩する",
+        "kana": "ぎじゅつがしんぽする",
+        "th": "เทคโนโลยีก้าวหน้า",
+        "en": "technology advances"
+      },
+      "simpleSentence": {
+        "ja": "技術は進歩しています。",
+        "kana": "ぎじゅつはしんぽしています。",
+        "th": "เทคโนโลยีกำลังก้าวหน้า",
+        "en": "Technology is advancing."
+      },
+      "contextSentence": {
+        "ja": "新しい技術で問題が解決しました。",
+        "kana": "あたらしいぎじゅつでもんだいがかいけつしました。",
+        "th": "เทคโนโลยีใหม่ช่วยแก้ปัญหาได้",
+        "en": "The problem was solved with new technology."
+      }
+    },
+    "audioUrl": "ぎじゅつ",
+    "emoji": "⚙️",
+    "source": "generated",
+    "wordEn": "technology",
+    "japaneseEquivalent": "技術",
+    "examples": [
+      {
+        "ja": "技術は進歩しています。",
+        "kana": "ぎじゅつはしんぽしています。",
+        "th": "เทคโนโลยีกำลังก้าวหน้า",
+        "en": "Technology is advancing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい技術で問題が解決しました。",
+        "kana": "あたらしいぎじゅつでもんだいがかいけつしました。",
+        "th": "เทคโนโลยีใหม่ช่วยแก้ปัญหาได้",
+        "en": "The problem was solved with new technology.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "技",
+      "術"
+    ]
+  },
+  {
+    "id": "n3-science4-kankyo",
+    "jlptLevel": "N3",
+    "kanji": "環境",
+    "kana": "かんきょう",
+    "romaji": "kankyo",
+    "meaningTh": "สิ่งแวดล้อม",
+    "meaningEn": "environment",
+    "partOfSpeech": "noun",
+    "category": "science",
+    "tags": ["nature", "ecology", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "環境",
+        "kana": "かんきょう",
+        "th": "สิ่งแวดล้อม",
+        "en": "environment"
+      },
+      "phrase": {
+        "ja": "環境を守る",
+        "kana": "かんきょうをまもる",
+        "th": "ปกป้องสิ่งแวดล้อม",
+        "en": "to protect the environment"
+      },
+      "simpleSentence": {
+        "ja": "環境は大切です。",
+        "kana": "かんきょうはたいせつです。",
+        "th": "สิ่งแวดล้อมสำคัญมาก",
+        "en": "The environment is important."
+      },
+      "contextSentence": {
+        "ja": "環境問題について話し合いました。",
+        "kana": "かんきょうもんだいについてはなしあいました。",
+        "th": "เราได้พูดคุยเกี่ยวกับปัญหาสิ่งแวดล้อม",
+        "en": "We discussed environmental issues."
+      }
+    },
+    "audioUrl": "かんきょう",
+    "emoji": "🌍",
+    "source": "generated",
+    "wordEn": "environment",
+    "japaneseEquivalent": "環境",
+    "examples": [
+      {
+        "ja": "環境は大切です。",
+        "kana": "かんきょうはたいせつです。",
+        "th": "สิ่งแวดล้อมสำคัญมาก",
+        "en": "The environment is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "環境問題について話し合いました。",
+        "kana": "かんきょうもんだいについてはなしあいました。",
+        "th": "เราได้พูดคุยเกี่ยวกับปัญหาสิ่งแวดล้อม",
+        "en": "We discussed environmental issues.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "環",
+      "境"
+    ]
+  }
+]

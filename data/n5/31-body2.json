@@ -1,0 +1,677 @@
+[
+  {
+    "id": "n5-hana-body",
+    "jlptLevel": "N5",
+    "kanji": "鼻",
+    "kana": "はな",
+    "romaji": "hana",
+    "meaningTh": "จมูก",
+    "meaningEn": "nose",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "senses"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "鼻",
+        "kana": "はな",
+        "th": "จมูก",
+        "en": "nose"
+      },
+      "phrase": {
+        "ja": "鼻をかむ",
+        "kana": "はなをかむ",
+        "th": "คัดจมูก",
+        "en": "blow one's nose"
+      },
+      "simpleSentence": {
+        "ja": "風邪をひいて鼻をかみます。",
+        "kana": "かぜをひいてはなをかみます。",
+        "th": "เป็นหวัดเลยคัดจมูกค่ะ",
+        "en": "I caught a cold and blow my nose."
+      },
+      "contextSentence": {
+        "ja": "朝起きたら、鼻をかみました。",
+        "kana": "あさおきたら、はなをかみました。",
+        "th": "ตื่นนอนตอนเช้าเลยคัดจมูกค่ะ",
+        "en": "I woke up in the morning and blew my nose."
+      }
+    },
+    "audioUrl": "はな",
+    "emoji": "👃",
+    "source": "generated",
+    "wordEn": "nose",
+    "japaneseEquivalent": "鼻",
+    "examples": [
+      {
+        "ja": "風邪をひいて鼻をかみます。",
+        "kana": "かぜをひいてはなをかみます。",
+        "th": "เป็นหวัดเลยคัดจมูกค่ะ",
+        "en": "I caught a cold and blow my nose.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝起きたら、鼻をかみました。",
+        "kana": "あさおきたら、はなをかみました。",
+        "th": "ตื่นนอนตอนเช้าเลยคัดจมูกค่ะ",
+        "en": "I woke up in the morning and blew my nose.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "鼻"
+    ]
+  },
+  {
+    "id": "n5-kubi",
+    "jlptLevel": "N5",
+    "kanji": "首",
+    "kana": "くび",
+    "romaji": "kubi",
+    "meaningTh": "คอ",
+    "meaningEn": "neck",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "首",
+        "kana": "くび",
+        "th": "คอ",
+        "en": "neck"
+      },
+      "phrase": {
+        "ja": "首が痛い",
+        "kana": "くびがいたい",
+        "th": "ปวดคอ",
+        "en": "neck hurts"
+      },
+      "simpleSentence": {
+        "ja": "今朝、首が痛いです。",
+        "kana": "けさ、くびがいたいです。",
+        "th": "เมื่อเช้านี้ปวดคอค่ะ",
+        "en": "My neck hurts this morning."
+      },
+      "contextSentence": {
+        "ja": "勉強していて、首が痛くなりました。",
+        "kana": "べんきょうしていて、くびがいたくなりました。",
+        "th": "อ่านหนังสืออยู่เลยปวดคอค่ะ",
+        "en": "I was studying and my neck started to hurt."
+      }
+    },
+    "audioUrl": "くび",
+    "emoji": "🧍",
+    "source": "generated",
+    "wordEn": "neck",
+    "japaneseEquivalent": "首",
+    "examples": [
+      {
+        "ja": "今朝、首が痛いです。",
+        "kana": "けさ、くびがいたいです。",
+        "th": "เมื่อเช้านี้ปวดคอค่ะ",
+        "en": "My neck hurts this morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "勉強していて、首が痛くなりました。",
+        "kana": "べんきょうしていて、くびがいたくなりました。",
+        "th": "อ่านหนังสืออยู่เลยปวดคอค่ะ",
+        "en": "I was studying and my neck started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "首"
+    ]
+  },
+  {
+    "id": "n5-kata",
+    "jlptLevel": "N5",
+    "kanji": "肩",
+    "kana": "かた",
+    "romaji": "kata",
+    "meaningTh": "ไหล่",
+    "meaningEn": "shoulder",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "肩",
+        "kana": "かた",
+        "th": "ไหล่",
+        "en": "shoulder"
+      },
+      "phrase": {
+        "ja": "肩が痛い",
+        "kana": "かたがいたい",
+        "th": "ปวดไหล่",
+        "en": "shoulder hurts"
+      },
+      "simpleSentence": {
+        "ja": "重い荷物を持って、肩が痛くなりました。",
+        "kana": "おもいにもつをもって、かたがいたくなりました。",
+        "th": "ถือของหนักจนปวดไหล่ค่ะ",
+        "en": "I carried heavy luggage and my shoulder started to hurt."
+      },
+      "contextSentence": {
+        "ja": "重いカバンを肩にかけました。",
+        "kana": "おもいばかをかたにかけました。",
+        "th": "สะพายกระเป๋าหนักๆ ไว้ไหล่ค่ะ",
+        "en": "I put a heavy bag on my shoulder."
+      }
+    },
+    "audioUrl": "かた",
+    "emoji": "🤷",
+    "source": "generated",
+    "wordEn": "shoulder",
+    "japaneseEquivalent": "肩",
+    "examples": [
+      {
+        "ja": "重い荷物を持って、肩が痛くなりました。",
+        "kana": "おもいにもつをもって、かたがいたくなりました。",
+        "th": "ถือของหนักจนปวดไหล่ค่ะ",
+        "en": "I carried heavy luggage and my shoulder started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "重いカバンを肩にかけました。",
+        "kana": "おもいばかをかたにかけました。",
+        "th": "สะพายกระเป๋าหนักๆ ไว้ไหล่ค่ะ",
+        "en": "I put a heavy bag on my shoulder.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "肩"
+    ]
+  },
+  {
+    "id": "n5-senaka",
+    "jlptLevel": "N5",
+    "kanji": "背中",
+    "kana": "せなか",
+    "romaji": "senaka",
+    "meaningTh": "หลัง",
+    "meaningEn": "back",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "背中",
+        "kana": "せなか",
+        "th": "หลัง",
+        "en": "back"
+      },
+      "phrase": {
+        "ja": "背中が痛い",
+        "kana": "せなかがいたい",
+        "th": "ปวดหลัง",
+        "en": "back hurts"
+      },
+      "simpleSentence": {
+        "ja": "昨日、背中が痛かったです。",
+        "kana": "きのう、せなかがいたかったです。",
+        "th": "เมื่อวานปวดหลังค่ะ",
+        "en": "Yesterday my back hurt."
+      },
+      "contextSentence": {
+        "ja": "椅子に長く座って、背中が痛くなりました。",
+        "kana": "いすにながくすわって、せなかがいたくなりました。",
+        "th": "นั่งเก้าอี้นานจนปวดหลังค่ะ",
+        "en": "I sat in a chair for a long time and my back started to hurt."
+      }
+    },
+    "audioUrl": "せなか",
+    "emoji": "🔙",
+    "source": "generated",
+    "wordEn": "back",
+    "japaneseEquivalent": "背中",
+    "examples": [
+      {
+        "ja": "昨日、背中が痛かったです。",
+        "kana": "きのう、せなかがいたかったです。",
+        "th": "เมื่อวานปวดหลังค่ะ",
+        "en": "Yesterday my back hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "椅子に長く座って、背中が痛くなりました。",
+        "kana": "いすにながくすわって、せなかがいたくなりました。",
+        "th": "นั่งเก้าอี้นานจนปวดหลังค่ะ",
+        "en": "I sat in a chair for a long time and my back started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "背",
+      "中"
+    ]
+  },
+  {
+    "id": "n5-hara",
+    "jlptLevel": "N5",
+    "kanji": "腹",
+    "kana": "はら",
+    "romaji": "hara",
+    "meaningTh": "ท้อง",
+    "meaningEn": "belly / stomach",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "腹",
+        "kana": "はら",
+        "th": "ท้อง",
+        "en": "belly / stomach"
+      },
+      "phrase": {
+        "ja": "腹が減る",
+        "kana": "はらがへる",
+        "th": "หิว (ท้องว่าง)",
+        "en": "get hungry"
+      },
+      "simpleSentence": {
+        "ja": "お腹が減りました。",
+        "kana": "おなかがへりました。",
+        "th": "หิวค่ะ",
+        "en": "I am hungry."
+      },
+      "contextSentence": {
+        "ja": "昼ご飯を食べすぎて、お腹が痛くなりました。",
+        "kana": "ひるごはんをたべすぎて、おなかがいたくなりました。",
+        "th": "กินข้าวเที่ยงเยอะเกินเลยปวดท้องค่ะ",
+        "en": "I ate too much lunch and my stomach started to hurt."
+      }
+    },
+    "audioUrl": "はら",
+    "emoji": "🫃",
+    "source": "generated",
+    "wordEn": "belly / stomach",
+    "japaneseEquivalent": "腹",
+    "examples": [
+      {
+        "ja": "お腹が減りました。",
+        "kana": "おなかがへりました。",
+        "th": "หิวค่ะ",
+        "en": "I am hungry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昼ご飯を食べすぎて、お腹が痛くなりました。",
+        "kana": "ひるごはんをたべすぎて、おなかがいたくなりました。",
+        "th": "กินข้าวเที่ยงเยอะเกินเลยปวดท้องค่ะ",
+        "en": "I ate too much lunch and my stomach started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "腹"
+    ]
+  },
+  {
+    "id": "n5-koshi",
+    "jlptLevel": "N5",
+    "kanji": "腰",
+    "kana": "こし",
+    "romaji": "koshi",
+    "meaningTh": "เอว / สะโพก",
+    "meaningEn": "waist / lower back",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "腰",
+        "kana": "こし",
+        "th": "เอว / สะโพก",
+        "en": "waist / lower back"
+      },
+      "phrase": {
+        "ja": "腰が痛い",
+        "kana": "こしがいたい",
+        "th": "ปวดเอว",
+        "en": "waist hurts"
+      },
+      "simpleSentence": {
+        "ja": "祖母は腰が痛いです。",
+        "kana": "そぼはこしがいたいです。",
+        "th": "ยายปวดเอวค่ะ",
+        "en": "My grandmother's waist hurts."
+      },
+      "contextSentence": {
+        "ja": "重い荷物を持って、腰が痛くなりました。",
+        "kana": "おもいにもつをもって、こしがいたくなりました。",
+        "th": "ถือของหนักจนปวดเอวค่ะ",
+        "en": "I carried heavy luggage and my waist started to hurt."
+      }
+    },
+    "audioUrl": "こし",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "waist / lower back",
+    "japaneseEquivalent": "腰",
+    "examples": [
+      {
+        "ja": "祖母は腰が痛いです。",
+        "kana": "そぼはこしがいたいです。",
+        "th": "ยายปวดเอวค่ะ",
+        "en": "My grandmother's waist hurts.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "重い荷物を持って、腰が痛くなりました。",
+        "kana": "おもいにもつをもって、こしがいたくなりました。",
+        "th": "ถือของหนักจนปวดเอวค่ะ",
+        "en": "I carried heavy luggage and my waist started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "腰"
+    ]
+  },
+  {
+    "id": "n5-hiza",
+    "jlptLevel": "N5",
+    "kanji": "膝",
+    "kana": "ひざ",
+    "romaji": "hiza",
+    "meaningTh": "เข่า",
+    "meaningEn": "knee",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "health"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "膝",
+        "kana": "ひざ",
+        "th": "เข่า",
+        "en": "knee"
+      },
+      "phrase": {
+        "ja": "膝が痛い",
+        "kana": "ひざがいたい",
+        "th": "ปวดเข่า",
+        "en": "knee hurts"
+      },
+      "simpleSentence": {
+        "ja": "転んで、膝が痛くなりました。",
+        "kana": "ころんで、ひざがいたくなりました。",
+        "th": "ล้มเลยปวดเข่าค่ะ",
+        "en": "I fell and my knee started to hurt."
+      },
+      "contextSentence": {
+        "ja": "走った後、膝が痛くなりました。",
+        "kana": "はしったあと、ひざがいたくなりました。",
+        "th": "วิ่งแล้วเลยปวดเข่าค่ะ",
+        "en": "After running, my knees hurt."
+      }
+    },
+    "audioUrl": "ひざ",
+    "emoji": "🦵",
+    "source": "generated",
+    "wordEn": "knee",
+    "japaneseEquivalent": "膝",
+    "examples": [
+      {
+        "ja": "転んで、膝が痛くなりました。",
+        "kana": "ころんで、ひざがいたくなりました。",
+        "th": "ล้มเลยปวดเข่าค่ะ",
+        "en": "I fell and my knee started to hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "走った後、膝が痛くなりました。",
+        "kana": "はしったあと、ひざがいたくなりました。",
+        "th": "วิ่งแล้วเลยปวดเข่าค่ะ",
+        "en": "After running, my knees hurt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "膝"
+    ]
+  },
+  {
+    "id": "n5-yubi",
+    "jlptLevel": "N5",
+    "kanji": "指",
+    "kana": "ゆび",
+    "romaji": "yubi",
+    "meaningTh": "นิ้ว",
+    "meaningEn": "finger",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "指",
+        "kana": "ゆび",
+        "th": "นิ้ว",
+        "en": "finger"
+      },
+      "phrase": {
+        "ja": "指を切る",
+        "kana": "ゆびをきる",
+        "th": "นิ้วบาด",
+        "en": "cut one's finger"
+      },
+      "simpleSentence": {
+        "ja": "料理していて、指を切りました。",
+        "kana": "りょうりしていて、ゆびをきりました。",
+        "th": "ทำอาหารอยู่เลยนิ้วบาดค่ะ",
+        "en": "I was cooking and cut my finger."
+      },
+      "contextSentence": {
+        "ja": "指を数えて、五人いました。",
+        "kana": "ゆびをかぞえて、ごにんいました。",
+        "th": "นับนิ้วมีห้าคนค่ะ",
+        "en": "I counted on my fingers, there were five people."
+      }
+    },
+    "audioUrl": "ゆび",
+    "emoji": "👆",
+    "source": "generated",
+    "wordEn": "finger",
+    "japaneseEquivalent": "指",
+    "examples": [
+      {
+        "ja": "料理していて、指を切りました。",
+        "kana": "りょうりしていて、ゆびをきりました。",
+        "th": "ทำอาหารอยู่เลยนิ้วบาดค่ะ",
+        "en": "I was cooking and cut my finger.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "指を数えて、五人いました。",
+        "kana": "ゆびをかぞえて、ごにんいました。",
+        "th": "นับนิ้วมีห้าคนค่ะ",
+        "en": "I counted on my fingers, there were five people.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "指"
+    ]
+  },
+  {
+    "id": "n5-iki",
+    "jlptLevel": "N5",
+    "kanji": "息",
+    "kana": "いき",
+    "romaji": "iki",
+    "meaningTh": "ลมหายใจ",
+    "meaningEn": "breath",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "actions"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "息",
+        "kana": "いき",
+        "th": "ลมหายใจ",
+        "en": "breath"
+      },
+      "phrase": {
+        "ja": "息をする",
+        "kana": "いきをする",
+        "th": "หายใจ",
+        "en": "breathe"
+      },
+      "simpleSentence": {
+        "ja": "ゆっくり息をします。",
+        "kana": "ゆっくりいきをします。",
+        "th": "หายใจช้าๆ ค่ะ",
+        "en": "I breathe slowly."
+      },
+      "contextSentence": {
+        "ja": "水の中で息ができません。",
+        "kana": "みずのなかでいきができません。",
+        "th": "ใต้น้ำหายใจไม่ได้ค่ะ",
+        "en": "I can't breathe underwater."
+      }
+    },
+    "audioUrl": "いき",
+    "emoji": "🫁",
+    "source": "generated",
+    "wordEn": "breath",
+    "japaneseEquivalent": "息",
+    "examples": [
+      {
+        "ja": "ゆっくり息をします。",
+        "kana": "ゆっくりいきをします。",
+        "th": "หายใจช้าๆ ค่ะ",
+        "en": "I breathe slowly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "水の中で息ができません。",
+        "kana": "みずのなかでいきができません。",
+        "th": "ใต้น้ำหายใจไม่ได้ค่ะ",
+        "en": "I can't breathe underwater.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "息"
+    ]
+  },
+  {
+    "id": "n5-ke",
+    "jlptLevel": "N5",
+    "kanji": "毛",
+    "kana": "け",
+    "romaji": "ke",
+    "meaningTh": "ขน (ตัว)",
+    "meaningEn": "hair (body) / fur",
+    "partOfSpeech": "noun",
+    "category": "body",
+    "tags": [
+      "body",
+      "parts",
+      "appearance"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "毛",
+        "kana": "け",
+        "th": "ขน (ตัว)",
+        "en": "hair (body) / fur"
+      },
+      "phrase": {
+        "ja": "毛が長い",
+        "kana": "けがながい",
+        "th": "ขนยาว",
+        "en": "long hair / fur"
+      },
+      "simpleSentence": {
+        "ja": "この猫は毛が長いです。",
+        "kana": "このねこはけがながいです。",
+        "th": "แมวตัวนี้ขนยาวค่ะ",
+        "en": "This cat has long fur."
+      },
+      "contextSentence": {
+        "ja": "猫の毛が服につきます。",
+        "kana": "ねこのけがふくにつきます。",
+        "th": "ขนแมวติดเสื้อผ้าค่ะ",
+        "en": "Cat fur sticks to clothes."
+      }
+    },
+    "audioUrl": "け",
+    "emoji": "💇",
+    "source": "generated",
+    "wordEn": "hair (body) / fur",
+    "japaneseEquivalent": "毛",
+    "examples": [
+      {
+        "ja": "この猫は毛が長いです。",
+        "kana": "このねこはけがながいです。",
+        "th": "แมวตัวนี้ขนยาวค่ะ",
+        "en": "This cat has long fur.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "猫の毛が服につきます。",
+        "kana": "ねこのけがふくにつきます。",
+        "th": "ขนแมวติดเสื้อผ้าค่ะ",
+        "en": "Cat fur sticks to clothes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "毛"
+    ]
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "n5-okiru",
+    "jlptLevel": "N5",
+    "kanji": "起きる",
+    "kana": "おきる",
+    "romaji": "okiru",
+    "meaningTh": "ตื่น",
+    "meaningEn": "wake up",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "morning"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "起きる",
+        "kana": "おきる",
+        "th": "ตื่น",
+        "en": "wake up"
+      },
+      "phrase": {
+        "ja": "朝、6時に起きる",
+        "kana": "あさ、ろくじにおきる",
+        "th": "ตื่น 6 โมงเช้า",
+        "en": "wake up at 6 in the morning"
+      },
+      "simpleSentence": {
+        "ja": "私は毎朝6時に起きます。",
+        "kana": "わたしはまいあさろくじにおきます。",
+        "th": "ฉันตื่น 6 โมงเช้าทุกวัน",
+        "en": "I wake up at 6 every morning."
+      },
+      "contextSentence": {
+        "ja": "今朝、早く起きました。",
+        "kana": "けさ、はやくおきました。",
+        "th": "เช้านี้ฉันตื่นเช้า",
+        "en": "This morning, I woke up early."
+      }
+    },
+    "audioUrl": "おきる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "wake up",
+    "japaneseEquivalent": "起きる",
+    "examples": [
+      {
+        "ja": "私は毎朝6時に起きます。",
+        "kana": "わたしはまいあさろくじにおきます。",
+        "th": "ฉันตื่น 6 โมงเช้าทุกวัน",
+        "en": "I wake up at 6 every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今朝、早く起きました。",
+        "kana": "けさ、はやくおきました。",
+        "th": "เช้านี้ฉันตื่นเช้า",
+        "en": "This morning, I woke up early.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "起"
+    ]
+  },
+  {
+    "id": "n5-neru",
+    "jlptLevel": "N5",
+    "kanji": "寝る",
+    "kana": "ねる",
+    "romaji": "neru",
+    "meaningTh": "นอน / นอนหลับ",
+    "meaningEn": "sleep / go to bed",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "night"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "寝る",
+        "kana": "ねる",
+        "th": "นอน / นอนหลับ",
+        "en": "sleep / go to bed"
+      },
+      "phrase": {
+        "ja": "夜、10時に寝る",
+        "kana": "よる、じゅうじにねる",
+        "th": "นอนตอน 10 โมงคืน",
+        "en": "go to sleep at 10 at night"
+      },
+      "simpleSentence": {
+        "ja": "私は毎晩10時に寝ます。",
+        "kana": "わたしはまいばんじゅうじにねます。",
+        "th": "ฉันนอน 10 โมงคืนทุกวัน",
+        "en": "I go to sleep at 10 every night."
+      },
+      "contextSentence": {
+        "ja": "昨日、早く寝ました。",
+        "kana": "きのう、はやくねました。",
+        "th": "เมื่อวานฉันนอนเร็ว",
+        "en": "Yesterday, I went to sleep early."
+      }
+    },
+    "audioUrl": "ねる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "sleep / go to bed",
+    "japaneseEquivalent": "寝る",
+    "examples": [
+      {
+        "ja": "私は毎晩10時に寝ます。",
+        "kana": "わたしはまいばんじゅうじにねます。",
+        "th": "ฉันนอน 10 โมงคืนทุกวัน",
+        "en": "I go to sleep at 10 every night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、早く寝ました。",
+        "kana": "きのう、はやくねました。",
+        "th": "เมื่อวานฉันนอนเร็ว",
+        "en": "Yesterday, I went to sleep early.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "寝"
+    ]
+  },
+  {
+    "id": "n5-abiru",
+    "jlptLevel": "N5",
+    "kanji": "浴びる",
+    "kana": "あびる",
+    "romaji": "abiru",
+    "meaningTh": "อาบน้ำ",
+    "meaningEn": "take a shower",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "hygiene"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "浴びる",
+        "kana": "あびる",
+        "th": "อาบน้ำ",
+        "en": "take a shower"
+      },
+      "phrase": {
+        "ja": "シャワーを浴びる",
+        "kana": "しゃわーをあびる",
+        "th": "อาบน้ำ",
+        "en": "take a shower"
+      },
+      "simpleSentence": {
+        "ja": "私は毎朝シャワーを浴びます。",
+        "kana": "わたしはまいあさしゃわーをあびます。",
+        "th": "ฉันอาบน้ำทุกเช้า",
+        "en": "I take a shower every morning."
+      },
+      "contextSentence": {
+        "ja": "朝、シャワーを浴びてから学校に行きます。",
+        "kana": "あさ、しゃわーをあびてからがっこうにいきます。",
+        "th": "ตอนเช้าฉันอาบน้ำแล้วไปโรงเรียน",
+        "en": "In the morning, I take a shower and then go to school."
+      }
+    },
+    "audioUrl": "あびる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "take a shower",
+    "japaneseEquivalent": "浴びる",
+    "examples": [
+      {
+        "ja": "私は毎朝シャワーを浴びます。",
+        "kana": "わたしはまいあさしゃわーをあびます。",
+        "th": "ฉันอาบน้ำทุกเช้า",
+        "en": "I take a shower every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、シャワーを浴びてから学校に行きます。",
+        "kana": "あさ、しゃわーをあびてからがっこうにいきます。",
+        "th": "ตอนเช้าฉันอาบน้ำแล้วไปโรงเรียน",
+        "en": "In the morning, I take a shower and then go to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "浴"
+    ]
+  },
+  {
+    "id": "n5-hamigaku",
+    "jlptLevel": "N5",
+    "kanji": "歯を磨く",
+    "kana": "はをみがく",
+    "romaji": "ha wo migaku",
+    "meaningTh": "แปรงฟัน",
+    "meaningEn": "brush teeth",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "hygiene"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "歯を磨く",
+        "kana": "はをみがく",
+        "th": "แปรงฟัน",
+        "en": "brush teeth"
+      },
+      "phrase": {
+        "ja": "朝、歯を磨く",
+        "kana": "あさ、はをみがく",
+        "th": "ตอนเช้าแปรงฟัน",
+        "en": "brush teeth in the morning"
+      },
+      "simpleSentence": {
+        "ja": "私は毎晩歯を磨きます。",
+        "kana": "わたしはまいばんはをみがきます。",
+        "th": "ฉันแปรงฟันทุกคืน",
+        "en": "I brush my teeth every night."
+      },
+      "contextSentence": {
+        "ja": "寝る前に、歯を磨きます。",
+        "kana": "ねるまえにはをみがきます。",
+        "th": "ก่อนนอนฉันแปรงฟัน",
+        "en": "Before sleeping, I brush my teeth."
+      }
+    },
+    "audioUrl": "はをみがく",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "brush teeth",
+    "japaneseEquivalent": "歯を磨く",
+    "examples": [
+      {
+        "ja": "私は毎晩歯を磨きます。",
+        "kana": "わたしはまいばんはをみがきます。",
+        "th": "ฉันแปรงฟันทุกคืน",
+        "en": "I brush my teeth every night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寝る前に、歯を磨きます。",
+        "kana": "ねるまえにはをみがきます。",
+        "th": "ก่อนนอนฉันแปรงฟัน",
+        "en": "Before sleeping, I brush my teeth.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "歯",
+      "磨"
+    ]
+  },
+  {
+    "id": "n5-kaoarau",
+    "jlptLevel": "N5",
+    "kanji": "顔を洗う",
+    "kana": "かおをあらう",
+    "romaji": "kao wo arau",
+    "meaningTh": "ล้างหน้า",
+    "meaningEn": "wash face",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "hygiene"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "顔を洗う",
+        "kana": "かおをあらう",
+        "th": "ล้างหน้า",
+        "en": "wash face"
+      },
+      "phrase": {
+        "ja": "朝、顔を洗う",
+        "kana": "あさ、かおをあらう",
+        "th": "ตอนเช้าล้างหน้า",
+        "en": "wash face in the morning"
+      },
+      "simpleSentence": {
+        "ja": "私は毎朝顔を洗います。",
+        "kana": "わたしはまいあさかおをあらいます。",
+        "th": "ฉันล้างหน้าทุกเช้า",
+        "en": "I wash my face every morning."
+      },
+      "contextSentence": {
+        "ja": "起きてから、顔を洗います。",
+        "kana": "おきてから、かおをあらいます。",
+        "th": "ตื่นแล้วฉันล้างหน้า",
+        "en": "After waking up, I wash my face."
+      }
+    },
+    "audioUrl": "かおをあらう",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "wash face",
+    "japaneseEquivalent": "顔を洗う",
+    "examples": [
+      {
+        "ja": "私は毎朝顔を洗います。",
+        "kana": "わたしはまいあさかおをあらいます。",
+        "th": "ฉันล้างหน้าทุกเช้า",
+        "en": "I wash my face every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "起きてから、顔を洗います。",
+        "kana": "おきてから、かおをあらいます。",
+        "th": "ตื่นแล้วฉันล้างหน้า",
+        "en": "After waking up, I wash my face.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "顔",
+      "洗"
+    ]
+  },
+  {
+    "id": "n5-kigaeru",
+    "jlptLevel": "N5",
+    "kanji": "着替える",
+    "kana": "きがえる",
+    "romaji": "kigaeru",
+    "meaningTh": "เปลี่ยนเสื้อผ้า",
+    "meaningEn": "change clothes",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "clothing"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "着替える",
+        "kana": "きがえる",
+        "th": "เปลี่ยนเสื้อผ้า",
+        "en": "change clothes"
+      },
+      "phrase": {
+        "ja": "服を着替える",
+        "kana": "ふくをきがえる",
+        "th": "เปลี่ยนเสื้อผ้า",
+        "en": "change clothes"
+      },
+      "simpleSentence": {
+        "ja": "私は朝、着替えます。",
+        "kana": "わたしはあさ、きがえます。",
+        "th": "ตอนเช้าฉันเปลี่ยนเสื้อผ้า",
+        "en": "In the morning, I change clothes."
+      },
+      "contextSentence": {
+        "ja": "出かける前に、着替えます。",
+        "kana": "でかけるまえに、きがえます。",
+        "th": "ก่อนออกไปฉันเปลี่ยนเสื้อผ้า",
+        "en": "Before going out, I change clothes."
+      }
+    },
+    "audioUrl": "きがえる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "change clothes",
+    "japaneseEquivalent": "着替える",
+    "examples": [
+      {
+        "ja": "私は朝、着替えます。",
+        "kana": "わたしはあさ、きがえます。",
+        "th": "ตอนเช้าฉันเปลี่ยนเสื้อผ้า",
+        "en": "In the morning, I change clothes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "出かける前に、着替えます。",
+        "kana": "でかけるまえに、きがえます。",
+        "th": "ก่อนออกไปฉันเปลี่ยนเสื้อผ้า",
+        "en": "Before going out, I change clothes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "着",
+      "替"
+    ]
+  },
+  {
+    "id": "n5-keshousuru",
+    "jlptLevel": "N5",
+    "kanji": "化粧する",
+    "kana": "けしょうする",
+    "romaji": "keshou suru",
+    "meaningTh": "แต่งหน้า",
+    "meaningEn": "put on makeup",
+    "partOfSpeech": "suru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "appearance"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "化粧する",
+        "kana": "けしょうする",
+        "th": "แต่งหน้า",
+        "en": "put on makeup"
+      },
+      "phrase": {
+        "ja": "化粧をする",
+        "kana": "けしょうをする",
+        "th": "แต่งหน้า",
+        "en": "put on makeup"
+      },
+      "simpleSentence": {
+        "ja": "彼女は毎朝化粧をします。",
+        "kana": "かのじょはまいあさけしょうをします。",
+        "th": "เธอแต่งหน้าทุกเช้า",
+        "en": "She puts on makeup every morning."
+      },
+      "contextSentence": {
+        "ja": "出かける前に、化粧をします。",
+        "kana": "でかけるまえに、けしょうをします。",
+        "th": "ก่อนออกไปเธอแต่งหน้า",
+        "en": "Before going out, she puts on makeup."
+      }
+    },
+    "audioUrl": "けしょうする",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "put on makeup",
+    "japaneseEquivalent": "化粧する",
+    "examples": [
+      {
+        "ja": "彼女は毎朝化粧をします。",
+        "kana": "かのじょはまいあさけしょうをします。",
+        "th": "เธอแต่งหน้าทุกเช้า",
+        "en": "She puts on makeup every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "出かける前に、化粧をします。",
+        "kana": "でかけるまえに、けしょうをします。",
+        "th": "ก่อนออกไปเธอแต่งหน้า",
+        "en": "Before going out, she puts on makeup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "化",
+      "粧"
+    ]
+  },
+  {
+    "id": "n5-dekakeru",
+    "jlptLevel": "N5",
+    "kanji": "出かける",
+    "kana": "でかける",
+    "romaji": "dekakeru",
+    "meaningTh": "ออกไป",
+    "meaningEn": "go out",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "出かける",
+        "kana": "でかける",
+        "th": "ออกไป",
+        "en": "go out"
+      },
+      "phrase": {
+        "ja": "家を出かける",
+        "kana": "いえをでかける",
+        "th": "ออกจากบ้าน",
+        "en": "leave the house"
+      },
+      "simpleSentence": {
+        "ja": "私は毎朝8時に出かけます。",
+        "kana": "わたしはまいあさはちじにでかけます。",
+        "th": "ฉันออกไป 8 โมงเช้าทุกวัน",
+        "en": "I go out at 8 every morning."
+      },
+      "contextSentence": {
+        "ja": "友達と出かけます。",
+        "kana": "ともだちとでかけます。",
+        "th": "ฉันออกไปกับเพื่อน",
+        "en": "I go out with my friend."
+      }
+    },
+    "audioUrl": "でかける",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "go out",
+    "japaneseEquivalent": "出かける",
+    "examples": [
+      {
+        "ja": "私は毎朝8時に出かけます。",
+        "kana": "わたしはまいあさはちじにでかけます。",
+        "th": "ฉันออกไป 8 โมงเช้าทุกวัน",
+        "en": "I go out at 8 every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達と出かけます。",
+        "kana": "ともだちとでかけます。",
+        "th": "ฉันออกไปกับเพื่อน",
+        "en": "I go out with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "出"
+    ]
+  },
+  {
+    "id": "n5-modoru",
+    "jlptLevel": "N5",
+    "kanji": "戻る",
+    "kana": "もどる",
+    "romaji": "modoru",
+    "meaningTh": "กลับ",
+    "meaningEn": "return / come back",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "movement",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "戻る",
+        "kana": "もどる",
+        "th": "กลับ",
+        "en": "return / come back"
+      },
+      "phrase": {
+        "ja": "家に戻る",
+        "kana": "いえにもどる",
+        "th": "กลับบ้าน",
+        "en": "return home"
+      },
+      "simpleSentence": {
+        "ja": "私は夜、家に戻ります。",
+        "kana": "わたしはよる、いえにもどります。",
+        "th": "ตอนคืนฉันกลับบ้าน",
+        "en": "At night, I return home."
+      },
+      "contextSentence": {
+        "ja": "仕事が終わって、家に戻りました。",
+        "kana": "しごとがおわって、いえにもどりました。",
+        "th": "ทำงานเสร็จแล้วฉันกลับบ้าน",
+        "en": "Work finished, and I returned home."
+      }
+    },
+    "audioUrl": "もどる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "return / come back",
+    "japaneseEquivalent": "戻る",
+    "examples": [
+      {
+        "ja": "私は夜、家に戻ります。",
+        "kana": "わたしはよる、いえにもどります。",
+        "th": "ตอนคืนฉันกลับบ้าน",
+        "en": "At night, I return home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事が終わって、家に戻りました。",
+        "kana": "しごとがおわって、いえにもどりました。",
+        "th": "ทำงานเสร็จแล้วฉันกลับบ้าน",
+        "en": "Work finished, and I returned home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "戻"
+    ]
+  },
+  {
+    "id": "n5-shimeru",
+    "jlptLevel": "N5",
+    "kanji": "締める",
+    "kana": "しめる",
+    "romaji": "shimeru",
+    "meaningTh": "รัด / คลัง",
+    "meaningEn": "fasten / tighten",
+    "partOfSpeech": "ru-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "clothing"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "締める",
+        "kana": "しめる",
+        "th": "รัด / คลัง",
+        "en": "fasten / tighten"
+      },
+      "phrase": {
+        "ja": "ベルトを締める",
+        "kana": "べるとをしめる",
+        "th": "รัดเข็มขัด",
+        "en": "fasten a belt"
+      },
+      "simpleSentence": {
+        "ja": "私はベルトを締めます。",
+        "kana": "わたしはべるとをしめます。",
+        "th": "ฉันรัดเข็มขัด",
+        "en": "I fasten my belt."
+      },
+      "contextSentence": {
+        "ja": "出かける前に、ベルトを締めます。",
+        "kana": "でかけるまえに、べるとをしめます。",
+        "th": "ก่อนออกไปฉันรัดเข็มขัด",
+        "en": "Before going out, I fasten my belt."
+      }
+    },
+    "audioUrl": "しめる",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "fasten / tighten",
+    "japaneseEquivalent": "締める",
+    "examples": [
+      {
+        "ja": "私はベルトを締めます。",
+        "kana": "わたしはべるとをしめます。",
+        "th": "ฉันรัดเข็มขัด",
+        "en": "I fasten my belt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "出かける前に、ベルトを締めます。",
+        "kana": "でかけるまえに、べるとをしめます。",
+        "th": "ก่อนออกไปฉันรัดเข็มขัด",
+        "en": "Before going out, I fasten my belt.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "締"
+    ]
+  },
+  {
+    "id": "n5-hodoku",
+    "jlptLevel": "N5",
+    "kanji": "解く",
+    "kana": "ほどく",
+    "romaji": "hodoku",
+    "meaningTh": "แกะ / ปลด",
+    "meaningEn": "untie / loosen",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "clothing"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "解く",
+        "kana": "ほどく",
+        "th": "แกะ / ปลด",
+        "en": "untie / loosen"
+      },
+      "phrase": {
+        "ja": "靴の紐を解く",
+        "kana": "くつのひもをほどく",
+        "th": "แกะเชื้อผูกรองเท้า",
+        "en": "untie shoelaces"
+      },
+      "simpleSentence": {
+        "ja": "私は靴の紐を解きます。",
+        "kana": "わたしはくつのひもをほどきます。",
+        "th": "ฉันแกะเชื้อผูกรองเท้า",
+        "en": "I untie my shoelaces."
+      },
+      "contextSentence": {
+        "ja": "家に帰って、靴の紐を解きます。",
+        "kana": "いえにかえって、くつのひもをほどきます。",
+        "th": "กลับบ้านแล้วฉันแกะเชื้อผูกรองเท้า",
+        "en": "After returning home, I untie my shoelaces."
+      }
+    },
+    "audioUrl": "ほどく",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "untie / loosen",
+    "japaneseEquivalent": "解く",
+    "examples": [
+      {
+        "ja": "私は靴の紐を解きます。",
+        "kana": "わたしはくつのひもをほどきます。",
+        "th": "ฉันแกะเชื้อผูกรองเท้า",
+        "en": "I untie my shoelaces.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家に帰って、靴の紐を解きます。",
+        "kana": "いえにかえって、くつのひもをほどきます。",
+        "th": "กลับบ้านแล้วฉันแกะเชื้อผูกรองเท้า",
+        "en": "After returning home, I untie my shoelaces.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "解"
+    ]
+  },
+  {
+    "id": "n5-hakobu",
+    "jlptLevel": "N5",
+    "kanji": "運ぶ",
+    "kana": "はこぶ",
+    "romaji": "hakobu",
+    "meaningTh": "ถือ / ขน",
+    "meaningEn": "carry / transport",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運ぶ",
+        "kana": "はこぶ",
+        "th": "ถือ / ขน",
+        "en": "carry / transport"
+      },
+      "phrase": {
+        "ja": "荷物を運ぶ",
+        "kana": "にもつをはこぶ",
+        "th": "ถือกระเป๋า / ขนของ",
+        "en": "carry luggage"
+      },
+      "simpleSentence": {
+        "ja": "私は荷物を運びます。",
+        "kana": "わたしはにもつをはこびます。",
+        "th": "ฉันถือกระเป๋า",
+        "en": "I carry luggage."
+      },
+      "contextSentence": {
+        "ja": "駅で、荷物を運びました。",
+        "kana": "えきで、にもつをはこびました。",
+        "th": "ที่สถานีฉันถือกระเป๋า",
+        "en": "At the station, I carried luggage."
+      }
+    },
+    "audioUrl": "はこぶ",
+    "emoji": "📦",
+    "source": "generated",
+    "wordEn": "carry / transport",
+    "japaneseEquivalent": "運ぶ",
+    "examples": [
+      {
+        "ja": "私は荷物を運びます。",
+        "kana": "わたしはにもつをはこびます。",
+        "th": "ฉันถือกระเป๋า",
+        "en": "I carry luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅で、荷物を運びました。",
+        "kana": "えきで、にもつをはこびました。",
+        "th": "ที่สถานีฉันถือกระเป๋า",
+        "en": "At the station, I carried luggage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運"
+    ]
+  },
+  {
+    "id": "n5-narabu",
+    "jlptLevel": "N5",
+    "kanji": "並ぶ",
+    "kana": "ならぶ",
+    "romaji": "narabu",
+    "meaningTh": "ต่อแถว",
+    "meaningEn": "line up / queue",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "public"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "並ぶ",
+        "kana": "ならぶ",
+        "th": "ต่อแถว",
+        "en": "line up / queue"
+      },
+      "phrase": {
+        "ja": "店の前に並ぶ",
+        "kana": "みせのまえにならぶ",
+        "th": "ต่อแถวหน้าร้าน",
+        "en": "line up in front of the store"
+      },
+      "simpleSentence": {
+        "ja": "私は店の前に並びます。",
+        "kana": "わたしはみせのまえにならびます。",
+        "th": "ฉันต่อแถวหน้าร้าน",
+        "en": "I line up in front of the store."
+      },
+      "contextSentence": {
+        "ja": "レストランの前に並びました。",
+        "kana": "れすとらのまえにならびました。",
+        "th": "ฉันต่อแถวหน้าร้านอาหาร",
+        "en": "I lined up in front of the restaurant."
+      }
+    },
+    "audioUrl": "ならぶ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "line up / queue",
+    "japaneseEquivalent": "並ぶ",
+    "examples": [
+      {
+        "ja": "私は店の前に並びます。",
+        "kana": "わたしはみせのまえにならびます。",
+        "th": "ฉันต่อแถวหน้าร้าน",
+        "en": "I line up in front of the store.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レストランの前に並びました。",
+        "kana": "れすとらのまえにならびました。",
+        "th": "ฉันต่อแถวหน้าร้านอาหาร",
+        "en": "I lined up in front of the restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "並"
+    ]
+  },
+  {
+    "id": "n5-sugosu",
+    "jlptLevel": "N5",
+    "kanji": "過ごす",
+    "kana": "すごす",
+    "romaji": "sugosu",
+    "meaningTh": "ใช้เวลา / ผ่านไป",
+    "meaningEn": "spend (time) / pass",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "routine",
+      "time"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "過ごす",
+        "kana": "すごす",
+        "th": "ใช้เวลา / ผ่านไป",
+        "en": "spend (time) / pass"
+      },
+      "phrase": {
+        "ja": "時間を過ごす",
+        "kana": "じかんをすごす",
+        "th": "ใช้เวลา",
+        "en": "spend time"
+      },
+      "simpleSentence": {
+        "ja": "私は家で時間を過ごします。",
+        "kana": "わたしはいえでじかんをすごします。",
+        "th": "ฉันใช้เวลาที่บ้าน",
+        "en": "I spend time at home."
+      },
+      "contextSentence": {
+        "ja": "週末、家で過ごしました。",
+        "kana": "しゅうまつ、いえですごしました。",
+        "th": "สุดสัปดาห์ที่แล้วฉันใช้เวลาที่บ้าน",
+        "en": "Last weekend, I spent time at home."
+      }
+    },
+    "audioUrl": "すごす",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "spend (time) / pass",
+    "japaneseEquivalent": "過ごす",
+    "examples": [
+      {
+        "ja": "私は家で時間を過ごします。",
+        "kana": "わたしはいえでじかんをすごします。",
+        "th": "ฉันใช้เวลาที่บ้าน",
+        "en": "I spend time at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末、家で過ごしました。",
+        "kana": "しゅうまつ、いえですごしました。",
+        "th": "สุดสัปดาห์ที่แล้วฉันใช้เวลาที่บ้าน",
+        "en": "Last weekend, I spent time at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "過"
+    ]
+  },
+  {
+    "id": "n5-isogu",
+    "jlptLevel": "N5",
+    "kanji": "急ぐ",
+    "kana": "いそぐ",
+    "romaji": "isogu",
+    "meaningTh": "รีบ / เร่ง",
+    "meaningEn": "hurry / rush",
+    "partOfSpeech": "u-verb",
+    "category": "daily",
+    "tags": [
+      "daily",
+      "action",
+      "movement"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "急ぐ",
+        "kana": "いそぐ",
+        "th": "รีบ / เร่ง",
+        "en": "hurry / rush"
+      },
+      "phrase": {
+        "ja": "学校に急ぐ",
+        "kana": "がっこうにいそぐ",
+        "th": "รีบไปโรงเรียน",
+        "en": "hurry to school"
+      },
+      "simpleSentence": {
+        "ja": "私は学校に急ぎます。",
+        "kana": "わたしはがっこうにいそぎます。",
+        "th": "ฉันรีบไปโรงเรียน",
+        "en": "I hurry to school."
+      },
+      "contextSentence": {
+        "ja": "朝、時間がなくて急ぎました。",
+        "kana": "あさ、じかんがなくていそぎました。",
+        "th": "ตอนเช้าไม่มีเวลาฉันเลยรีบ",
+        "en": "In the morning, I had no time, so I hurried."
+      }
+    },
+    "audioUrl": "いそぐ",
+    "emoji": "📋",
+    "source": "generated",
+    "wordEn": "hurry / rush",
+    "japaneseEquivalent": "急ぐ",
+    "examples": [
+      {
+        "ja": "私は学校に急ぎます。",
+        "kana": "わたしはがっこうにいそぎます。",
+        "th": "ฉันรีบไปโรงเรียน",
+        "en": "I hurry to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、時間がなくて急ぎました。",
+        "kana": "あさ、じかんがなくていそぎました。",
+        "th": "ตอนเช้าไม่มีเวลาฉันเลยรีบ",
+        "en": "In the morning, I had no time, so I hurried.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "急"
+    ]
+  }
+]

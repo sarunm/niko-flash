@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-techno-smartphone",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "すまーとふぉん",
+    "romaji": "sumātofon",
+    "meaningTh": "สมาร์ทโฟน / โทรศัพท์มือถือ",
+    "meaningEn": "smartphone / mobile phone",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["smartphone", "device", "mobile", "communication", "daily-life"],
+    "hamburger": {
+      "word": {
+        "ja": "スマートフォン",
+        "kana": "すまーとふぉん",
+        "th": "สมาร์ทโฟน",
+        "en": "smartphone"
+      },
+      "phrase": {
+        "ja": "スマートフォンを操作する",
+        "kana": "すまーとふぉんをそうさする",
+        "th": "ใช้งานสมาร์ทโฟน",
+        "en": "operate a smartphone"
+      },
+      "simpleSentence": {
+        "ja": "電車の中でスマートフォンを使っています。",
+        "kana": "でんしゃのなかですまーとふぉんをつかっています。",
+        "th": "ฉันกำลังใช้สมาร์ทโฟนบนรถไฟ",
+        "en": "I'm using a smartphone on the train."
+      },
+      "contextSentence": {
+        "ja": "最近は大人も子供もスマートフォンを見ている時間が多いです。",
+        "kana": "さいきんはおともこもすまーとふぉんをみているじかんがおおいです。",
+        "th": "ช่วงนี้ทั้งผู้ใหญ่และเด็กก็ใช้เวลาดูสมาร์ทโฟนมากขึ้น",
+        "en": "Recently, both adults and children spend a lot of time looking at smartphones."
+      }
+    },
+    "audioUrl": "すまーとふぉん",
+    "emoji": "📱",
+    "source": "generated",
+    "wordEn": "smartphone",
+    "japaneseEquivalent": "スマートフォン",
+    "examples": [
+      {
+        "ja": "電車の中でスマートフォンを使っています。",
+        "kana": "でんしゃのなかですまーとふぉんをつかっています。",
+        "th": "ฉันกำลังใช้สมาร์ทโฟนบนรถไฟ",
+        "en": "I'm using a smartphone on the train.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近は大人も子供もスマートフォンを見ている時間が多いです。",
+        "kana": "さいきんはおともこもすまーとふぉんをみているじかんがおおいです。",
+        "th": "ช่วงนี้ทั้งผู้ใหญ่และเด็กก็ใช้เวลาดูสมาร์ทโฟนมากขึ้น",
+        "en": "Recently, both adults and children spend a lot of time looking at smartphones.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-computer",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "こんぴゅーたー",
+    "romaji": "konpyūtā",
+    "meaningTh": "คอมพิวเตอร์",
+    "meaningEn": "computer",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["computer", "device", "office", "machine"],
+    "hamburger": {
+      "word": {
+        "ja": "コンピューター",
+        "kana": "こんぴゅーたー",
+        "th": "คอมพิวเตอร์",
+        "en": "computer"
+      },
+      "phrase": {
+        "ja": "コンピューターを操作する",
+        "kana": "こんぴゅーたーをそうさする",
+        "th": "ใช้งานคอมพิวเตอร์",
+        "en": "operate a computer"
+      },
+      "simpleSentence": {
+        "ja": "弟はコンピューターが得意です。",
+        "kana": "おとうとはこんぴゅーたーがとくいです。",
+        "th": "น้องชายฉันเก่งคอมพิวเตอร์",
+        "en": "My younger brother is good at computers."
+      },
+      "contextSentence": {
+        "ja": "この仕事は毎日コンピューターを使う必要があります。",
+        "kana": "このしごとはまいにちこんぴゅーたーをつかうひつようがあります。",
+        "th": "งานนี้ต้องใช้คอมพิวเตอร์ทุกวัน",
+        "en": "This job requires using a computer every day."
+      }
+    },
+    "audioUrl": "こんぴゅーたー",
+    "emoji": "💻",
+    "source": "generated",
+    "wordEn": "computer",
+    "japaneseEquivalent": "コンピューター",
+    "examples": [
+      {
+        "ja": "弟はコンピューターが得意です。",
+        "kana": "おとうとはこんぴゅーたーがとくいです。",
+        "th": "น้องชายฉันเก่งคอมพิวเตอร์",
+        "en": "My younger brother is good at computers.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この仕事は毎日コンピューターを使う必要があります。",
+        "kana": "このしごとはまいにちこんぴゅーたーをつかうひつようがあります。",
+        "th": "งานนี้ต้องใช้คอมพิวเตอร์ทุกวัน",
+        "en": "This job requires using a computer every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-internet",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "いんたーねっと",
+    "romaji": "intānetto",
+    "meaningTh": "อินเทอร์เน็ต / อินเทอร์เน็ต",
+    "meaningEn": "internet",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["internet", "network", "web", "communication", "online"],
+    "hamburger": {
+      "word": {
+        "ja": "インターネット",
+        "kana": "いんたーねっと",
+        "th": "อินเทอร์เน็ต",
+        "en": "internet"
+      },
+      "phrase": {
+        "ja": "インターネットに接続する",
+        "kana": "いんたーねっとにせつぞくする",
+        "th": "เชื่อมต่ออินเทอร์เน็ต",
+        "en": "connect to the internet"
+      },
+      "simpleSentence": {
+        "ja": "うちにはインターネットがあります。",
+        "kana": "うちにはいんたーねっとがあります。",
+        "th": "บ้านฉันมีอินเทอร์เน็ต",
+        "en": "We have the internet at home."
+      },
+      "contextSentence": {
+        "ja": "インターネットで世界中のニュースを見ることができます。",
+        "kana": "いんたーねっとでせかいじゅうのニュースをみることができます。",
+        "th": "สามารถดูข่าวจากทั่วโลกผ่านอินเทอร์เน็ตได้",
+        "en": "You can watch news from all over the world via the internet."
+      }
+    },
+    "audioUrl": "いんたーねっと",
+    "emoji": "🌐",
+    "source": "generated",
+    "wordEn": "internet",
+    "japaneseEquivalent": "インターネット",
+    "examples": [
+      {
+        "ja": "うちにはインターネットがあります。",
+        "kana": "うちにはいんたーねっとがあります。",
+        "th": "บ้านฉันมีอินเทอร์เน็ต",
+        "en": "We have the internet at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "インターネットで世界中のニュースを見ることができます。",
+        "kana": "いんたーねっとでせかいじゅうのニュースをみることができます。",
+        "th": "สามารถดูข่าวจากทั่วโลกผ่านอินเทอร์เน็ตได้",
+        "en": "You can watch news from all over the world via the internet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-email",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "めーる",
+    "romaji": "mēru",
+    "meaningTh": "อีเมล / เมล",
+    "meaningEn": "email / mail",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["email", "mail", "communication", "message", "internet"],
+    "hamburger": {
+      "word": {
+        "ja": "メール",
+        "kana": "めーる",
+        "th": "อีเมล / เมล",
+        "en": "email"
+      },
+      "phrase": {
+        "ja": "メールを送る",
+        "kana": "めーるをおくる",
+        "th": "ส่งอีเมล",
+        "en": "send an email"
+      },
+      "simpleSentence": {
+        "ja": "先生にメールを送りました。",
+        "kana": "せんせいにめーるをおくりました。",
+        "th": "ฉันส่งอีเมลถึงครู",
+        "en": "I sent an email to the teacher."
+      },
+      "contextSentence": {
+        "ja": "仕事では一日に何十通のメールを受け取ります。",
+        "kana": "しごとではいちにちになんじっつうのめーるをうけとります。",
+        "th": "ในที่ทำงาน ฉันรับอีเมลวันละหลายสิบฉบับ",
+        "en": "At work, I receive dozens of emails a day."
+      }
+    },
+    "audioUrl": "めーる",
+    "emoji": "📧",
+    "source": "generated",
+    "wordEn": "email",
+    "japaneseEquivalent": "メール",
+    "examples": [
+      {
+        "ja": "先生にメールを送りました。",
+        "kana": "せんせいにめーるをおくりました。",
+        "th": "ฉันส่งอีเมลถึงครู",
+        "en": "I sent an email to the teacher.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事では一日に何十通のメールを受け取ります。",
+        "kana": "しごとではいちにちになんじっつうのめーるをうけとります。",
+        "th": "ในที่ทำงาน ฉันรับอีเมลวันละหลายสิบฉบับ",
+        "en": "At work, I receive dozens of emails a day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-tv",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "てれび",
+    "romaji": "terebi",
+    "meaningTh": "ทีวี / โทรทัศน์",
+    "meaningEn": "television / TV",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["tv", "television", "media", "entertainment", "home-appliance"],
+    "hamburger": {
+      "word": {
+        "ja": "テレビ",
+        "kana": "てれび",
+        "th": "ทีวี",
+        "en": "television"
+      },
+      "phrase": {
+        "ja": "テレビを見る",
+        "kana": "てれびをみる",
+        "th": "ดูทีวี",
+        "en": "watch TV"
+      },
+      "simpleSentence": {
+        "ja": "夕食の前にテレビを見ました。",
+        "kana": "ゆうしょくのまえにてれびをみました。",
+        "th": "ฉันดูทีวีก่อนทานข้าวเย็น",
+        "en": "I watched TV before dinner."
+      },
+      "contextSentence": {
+        "ja": "週末は家でテレビを見たり本を読んだりします。",
+        "kana": "しゅうまつはいてれびをみたりほんをよんだりします。",
+        "th": "สุดสัปดาห์ฉันดูทีวีและอ่านหนังสือที่บ้าน",
+        "en": "On weekends, I watch TV and read books at home."
+      }
+    },
+    "audioUrl": "てれび",
+    "emoji": "📺",
+    "source": "generated",
+    "wordEn": "television",
+    "japaneseEquivalent": "テレビ",
+    "examples": [
+      {
+        "ja": "夕食の前にテレビを見ました。",
+        "kana": "ゆうしょくのまえにてれびをみました。",
+        "th": "ฉันดูทีวีก่อนทานข้าวเย็น",
+        "en": "I watched TV before dinner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末は家でテレビを見たり本を読んだりします。",
+        "kana": "しゅうまつはいてれびをみたりほんをよんだりします。",
+        "th": "สุดสัปดาห์ฉันดูทีวีและอ่านหนังสือที่บ้าน",
+        "en": "On weekends, I watch TV and read books at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-camera",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "かめら",
+    "romaji": "kamera",
+    "meaningTh": "กล้องถ่ายรูป",
+    "meaningEn": "camera",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["camera", "photo", "picture", "device", "hobby"],
+    "hamburger": {
+      "word": {
+        "ja": "カメラ",
+        "kana": "かめら",
+        "th": "กล้องถ่ายรูป",
+        "en": "camera"
+      },
+      "phrase": {
+        "ja": "カメラで撮る",
+        "kana": "かめらでとる",
+        "th": "ถ่ายด้วยกล้อง",
+        "en": "take with a camera"
+      },
+      "simpleSentence": {
+        "ja": "誕生日にカメラをもらいました。",
+        "kana": "たんじょうびにかめらをもらいました。",
+        "th": "ฉันได้กล้องถ่ายรูปเป็นของขวัญวันเกิด",
+        "en": "I received a camera for my birthday."
+      },
+      "contextSentence": {
+        "ja": "このカメラは軽くて持ち運びに便利です。",
+        "kana": "このかめらはかるくてもちはこびにべんりです。",
+        "th": "กล้องนี้เบาและสะดวกต่อการพกพา",
+        "en": "This camera is light and convenient to carry around."
+      }
+    },
+    "audioUrl": "かめら",
+    "emoji": "📷",
+    "source": "generated",
+    "wordEn": "camera",
+    "japaneseEquivalent": "カメラ",
+    "examples": [
+      {
+        "ja": "誕生日にカメラをもらいました。",
+        "kana": "たんじょうびにかめらをもらいました。",
+        "th": "ฉันได้กล้องถ่ายรูปเป็นของขวัญวันเกิด",
+        "en": "I received a camera for my birthday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このカメラは軽くて持ち運びに便利です。",
+        "kana": "このかめらはかるくてもちはこびにべんりです。",
+        "th": "กล้องนี้เบาและสะดวกต่อการพกพา",
+        "en": "This camera is light and convenient to carry around.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-clock",
+    "jlptLevel": "N3",
+    "kanji": "時計",
+    "kana": "とけい",
+    "romaji": "tokei",
+    "meaningTh": "นาฬิกา / นาฬิกาข้อมือ",
+    "meaningEn": "clock / watch",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["clock", "watch", "time", "daily-life", "device"],
+    "hamburger": {
+      "word": {
+        "ja": "時計",
+        "kana": "とけい",
+        "th": "นาฬิกา",
+        "en": "clock / watch"
+      },
+      "phrase": {
+        "ja": "時計を見る",
+        "kana": "とけいをみる",
+        "th": "ดูเวลา",
+        "en": "check the time"
+      },
+      "simpleSentence": {
+        "ja": "壁にかわいい時計がかかっています。",
+        "kana": "かべにかわいいとけいがかかっています。",
+        "th": "มีนาฬิกาน่ารักแขวนอยู่บนผนัง",
+        "en": "A cute clock is hanging on the wall."
+      },
+      "contextSentence": {
+        "ja": "電車の時刻を確認するために時計を見ました。",
+        "kana": "でんしゃのじこくをかくにんするためにとけいをみました。",
+        "th": "ฉันดูนาฬิกาเพื่อยืนยันเวลารถไฟ",
+        "en": "I checked the watch to confirm the train schedule."
+      }
+    },
+    "audioUrl": "とけい",
+    "emoji": "🕐",
+    "source": "generated",
+    "wordEn": "clock / watch",
+    "japaneseEquivalent": "時計",
+    "examples": [
+      {
+        "ja": "壁にかわいい時計がかかっています。",
+        "kana": "かべにかわいいとけいがかかっています。",
+        "th": "มีนาฬิกาน่ารักแขวนอยู่บนผนัง",
+        "en": "A cute clock is hanging on the wall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "電車の時刻を確認するために時計を見ました。",
+        "kana": "でんしゃのじこくをかくにんするためにとけいをみました。",
+        "th": "ฉันดูนาฬิกาเพื่อยืนยันเวลารถไฟ",
+        "en": "I checked the watch to confirm the train schedule.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["時", "計"]
+  },
+  {
+    "id": "n3-techno-aircon",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "えあこん",
+    "romaji": "eakon",
+    "meaningTh": "แอร์ / เครื่องปรับอากาศ",
+    "meaningEn": "air conditioner",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["air-conditioner", "appliance", "summer", "home", "cooling"],
+    "hamburger": {
+      "word": {
+        "ja": "エアコン",
+        "kana": "えあこん",
+        "th": "แอร์ / เครื่องปรับอากาศ",
+        "en": "air conditioner"
+      },
+      "phrase": {
+        "ja": "エアコンをつける",
+        "kana": "えあこんをつける",
+        "th": "เปิดแอร์",
+        "en": "turn on the air conditioner"
+      },
+      "simpleSentence": {
+        "ja": "部屋が暑いのでエアコンをつけました。",
+        "kana": "へやがあついのでえあこんをつけました。",
+        "th": "ห้องร้อนเลยเปิดแอร์",
+        "en": "It was hot in the room so I turned on the air conditioner."
+      },
+      "contextSentence": {
+        "ja": "夏になると毎日エアコンを使うようになります。",
+        "kana": "なつになるとまいにちえあこんをつかうようになります。",
+        "th": "พอถึงฤดูร้อนฉันก็เริ่มใช้แอร์ทุกวัน",
+        "en": "When summer comes, I start using the air conditioner every day."
+      }
+    },
+    "audioUrl": "えあこん",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "air conditioner",
+    "japaneseEquivalent": "エアコン",
+    "examples": [
+      {
+        "ja": "部屋が暑いのでエアコンをつけました。",
+        "kana": "へやがあついのでえあこんをつけました。",
+        "th": "ห้องร้อนเลยเปิดแอร์",
+        "en": "It was hot in the room so I turned on the air conditioner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏になると毎日エアコンを使うようになります。",
+        "kana": "なつになるとまいにちえあこんをつかうようになります。",
+        "th": "พอถึงฤดูร้อนฉันก็เริ่มใช้แอร์ทุกวัน",
+        "en": "When summer comes, I start using the air conditioner every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-washing",
+    "jlptLevel": "N3",
+    "kanji": "洗濯機",
+    "kana": "せんたくき",
+    "romaji": "sentakuki",
+    "meaningTh": "เครื่องซักผ้า",
+    "meaningEn": "washing machine",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["washing-machine", "appliance", "housework", "home", "laundry"],
+    "hamburger": {
+      "word": {
+        "ja": "洗濯機",
+        "kana": "せんたくき",
+        "th": "เครื่องซักผ้า",
+        "en": "washing machine"
+      },
+      "phrase": {
+        "ja": "洗濯機を使う",
+        "kana": "せんたくきをつかう",
+        "th": "ใช้เครื่องซักผ้า",
+        "en": "use the washing machine"
+      },
+      "simpleSentence": {
+        "ja": "新しい洗濯機は使いやすいです。",
+        "kana": "あたらしいせんたくきはつかやすいです。",
+        "th": "เครื่องซักผ้าเครื่องใหม่ใช้ง่าย",
+        "en": "The new washing machine is easy to use."
+      },
+      "contextSentence": {
+        "ja": "朝のうちに洗濯機を回しておきました。",
+        "kana": "あさのうちにせんたくきをまわしておきました。",
+        "th": "ฉันเริ่มซักผ้าด้วยเครื่องซักผ้าไว้ตั้งแต่เช้า",
+        "en": "I started the washing machine in the morning."
+      }
+    },
+    "audioUrl": "せんたくき",
+    "emoji": "🧺",
+    "source": "generated",
+    "wordEn": "washing machine",
+    "japaneseEquivalent": "洗濯機",
+    "examples": [
+      {
+        "ja": "新しい洗濯機は使いやすいです。",
+        "kana": "あたらしいせんたくきはつかやすいです。",
+        "th": "เครื่องซักผ้าเครื่องใหม่ใช้ง่าย",
+        "en": "The new washing machine is easy to use.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝のうちに洗濯機を回しておきました。",
+        "kana": "あさのうちにせんたくきをまわしておきました。",
+        "th": "ฉันเริ่มซักผ้าด้วยเครื่องซักผ้าไว้ตั้งแต่เช้า",
+        "en": "I started the washing machine in the morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["洗", "濯"]
+  },
+  {
+    "id": "n3-techno-vacuum",
+    "jlptLevel": "N3",
+    "kanji": "掃除機",
+    "kana": "そうじき",
+    "romaji": "sōjiki",
+    "meaningTh": "เครื่องดูดฝุ่น",
+    "meaningEn": "vacuum cleaner",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["vacuum-cleaner", "appliance", "housework", "home", "cleaning"],
+    "hamburger": {
+      "word": {
+        "ja": "掃除機",
+        "kana": "そうじき",
+        "th": "เครื่องดูดฝุ่น",
+        "en": "vacuum cleaner"
+      },
+      "phrase": {
+        "ja": "掃除機をかける",
+        "kana": "そうじきをかける",
+        "th": "ดูดฝุ่น",
+        "en": "vacuum"
+      },
+      "simpleSentence": {
+        "ja": "掃除機の音がうるさいです。",
+        "kana": "そうじきのおとがうるさいです。",
+        "th": "เสียงเครื่องดูดฝุ่นดังมาก",
+        "en": "The vacuum cleaner is loud."
+      },
+      "contextSentence": {
+        "ja": "週末に掃除機で部屋のほこりをきれいにしました。",
+        "kana": "しゅうまつにそうじきでへやのほこりをきれいにしました。",
+        "th": "สุดสัปดาห์ฉันดูดฝุ่นออกจากห้องจนสะอาด",
+        "en": "On the weekend, I cleaned the dust in the room with a vacuum cleaner."
+      }
+    },
+    "audioUrl": "そうじき",
+    "emoji": "🧹",
+    "source": "generated",
+    "wordEn": "vacuum cleaner",
+    "japaneseEquivalent": "掃除機",
+    "examples": [
+      {
+        "ja": "掃除機の音がうるさいです。",
+        "kana": "そうじきのおとがうるさいです。",
+        "th": "เสียงเครื่องดูดฝุ่นดังมาก",
+        "en": "The vacuum cleaner is loud.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末に掃除機で部屋のほこりをきれいにしました。",
+        "kana": "しゅうまつにそうじきでへやのほこりをきれいにしました。",
+        "th": "สุดสัปดาห์ฉันดูดฝุ่นออกจากห้องจนสะอาด",
+        "en": "On the weekend, I cleaned the dust in the room with a vacuum cleaner.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["掃", "除"]
+  },
+  {
+    "id": "n3-techno-pc",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "そこん",
+    "romaji": "pasokon",
+    "meaningTh": "พีซี / คอมพิวเตอร์ส่วนบุคคล",
+    "meaningEn": "personal computer / PC",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["pc", "personal-computer", "computer", "device", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "パソコン",
+        "kana": "そこん",
+        "th": "พีซี / คอมพิวเตอร์",
+        "en": "personal computer"
+      },
+      "phrase": {
+        "ja": "パソコンを買う",
+        "kana": "そこんをかう",
+        "th": "ซื้อพีซี",
+        "en": "buy a PC"
+      },
+      "simpleSentence": {
+        "ja": "父はパソコンを新しく買いました。",
+        "kana": "ちちはそこんをあたらしくかいました。",
+        "th": "พ่อซื้อพีซีเครื่องใหม่",
+        "en": "My father bought a new PC."
+      },
+      "contextSentence": {
+        "ja": "最近はパソコンよりもスマートフォンを使う人が多いです。",
+        "kana": "さいきんはそこんよりもすまーとふぉんをつかうひとがおおいです。",
+        "th": "ช่วงนี้คนส่วนใหญ่ใช้สมาร์ทโฟนมากกว่าพีซี",
+        "en": "Recently, more people use smartphones than PCs."
+      }
+    },
+    "audioUrl": "そこん",
+    "emoji": "🖥️",
+    "source": "generated",
+    "wordEn": "personal computer",
+    "japaneseEquivalent": "パソコン",
+    "examples": [
+      {
+        "ja": "父はパソコンを新しく買いました。",
+        "kana": "ちちはそこんをあたらしくかいました。",
+        "th": "พ่อซื้อพีซีเครื่องใหม่",
+        "en": "My father bought a new PC.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近はパソコンよりもスマートフォンを使う人が多いです。",
+        "kana": "さいきんはそこんよりもすまーとふぉんをつかうひとがおおいです。",
+        "th": "ช่วงนี้คนส่วนใหญ่ใช้สมาร์ทโฟนมากกว่าพีซี",
+        "en": "Recently, more people use smartphones than PCs.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-printer",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "ぷりんたー",
+    "romaji": "purintā",
+    "meaningTh": "เครื่องพิมพ์",
+    "meaningEn": "printer",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["printer", "device", "office", "machine", "output"],
+    "hamburger": {
+      "word": {
+        "ja": "プリンター",
+        "kana": "ぷりんたー",
+        "th": "เครื่องพิมพ์",
+        "en": "printer"
+      },
+      "phrase": {
+        "ja": "プリンターで印刷する",
+        "kana": "ぷりんたーでいんさつする",
+        "th": "พิมพ์ด้วยเครื่องพิมพ์",
+        "en": "print with a printer"
+      },
+      "simpleSentence": {
+        "ja": "プリンターのインクがありません。",
+        "kana": "ぷりんたーのいんくがありません。",
+        "th": "หมึกเครื่องพิมพ์หมดแล้ว",
+        "en": "The printer is out of ink."
+      },
+      "contextSentence": {
+        "ja": "レポートを書いてプリンターで印刷しました。",
+        "kana": "れぽーとかいてぷりんたーでいんさつしました。",
+        "th": "ฉันเขียนรายงานแล้วพิมพ์ออกมา",
+        "en": "I wrote the report and printed it."
+      }
+    },
+    "audioUrl": "ぷりんたー",
+    "emoji": "🖨️",
+    "source": "generated",
+    "wordEn": "printer",
+    "japaneseEquivalent": "プリンター",
+    "examples": [
+      {
+        "ja": "プリンターのインクがありません。",
+        "kana": "ぷりんたーのいんくがありません。",
+        "th": "หมึกเครื่องพิมพ์หมดแล้ว",
+        "en": "The printer is out of ink.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "レポートを書いてプリンターで印刷しました。",
+        "kana": "れぽーとかいてぷりんたーでいんさつしました。",
+        "th": "ฉันเขียนรายงานแล้วพิมพ์ออกมา",
+        "en": "I wrote the report and printed it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-tablet",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "たぶれっと",
+    "romaji": "taburetto",
+    "meaningTh": "แท็บเล็ต",
+    "meaningEn": "tablet",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["tablet", "device", "mobile", "screen", "gadget"],
+    "hamburger": {
+      "word": {
+        "ja": "タブレット",
+        "kana": "たぶれっと",
+        "th": "แท็บเล็ต",
+        "en": "tablet"
+      },
+      "phrase": {
+        "ja": "タブレットで見る",
+        "kana": "たぶれっとでみる",
+        "th": "ดูบนแท็บเล็ต",
+        "en": "view on a tablet"
+      },
+      "simpleSentence": {
+        "ja": "この店ではタブレットで注文します。",
+        "kana": "このみせではたぶれっとでちゅうもんします。",
+        "th": "ร้านนี้รับออเดอร์ผ่านแท็บเล็ต",
+        "en": "At this store, you order on a tablet."
+      },
+      "contextSentence": {
+        "ja": "タブレットを持っていると離れた場所でも仕事ができます。",
+        "kana": "たぶれっとをもっているとはなれたばしょでもしごとができます。",
+        "th": "ถ้ามีแท็บเล็ตก็สามารถทำงานจากสถานที่ห่างไกลได้",
+        "en": "If you have a tablet, you can work from a remote location."
+      }
+    },
+    "audioUrl": "たぶれっと",
+    "emoji": "📱",
+    "source": "generated",
+    "wordEn": "tablet",
+    "japaneseEquivalent": "タブレット",
+    "examples": [
+      {
+        "ja": "この店ではタブレットで注文します。",
+        "kana": "このみせではたぶれっとでちゅうもんします。",
+        "th": "ร้านนี้รับออเดอร์ผ่านแท็บเล็ต",
+        "en": "At this store, you order on a tablet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "タブレットを持っていると離れた場所でも仕事ができます。",
+        "kana": "たぶれっとをもっているとはなれたばしょでもしごとができます。",
+        "th": "ถ้ามีแท็บเล็ตก็สามารถทำงานจากสถานที่ห่างไกลได้",
+        "en": "If you have a tablet, you can work from a remote location.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-app",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "あぷりけーしょん",
+    "romaji": "apurikēshon",
+    "meaningTh": "แอป / แอปพลิเคชัน",
+    "meaningEn": "application / app",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["app", "application", "software", "mobile", "program"],
+    "hamburger": {
+      "word": {
+        "ja": "アプリケーション",
+        "kana": "あぷりけーしょん",
+        "th": "แอป / แอปพลิเคชัน",
+        "en": "application"
+      },
+      "phrase": {
+        "ja": "アプリケーションをインストールする",
+        "kana": "あぷりけーしょんをいんすとーるする",
+        "th": "ติดตั้งแอป",
+        "en": "install an application"
+      },
+      "simpleSentence": {
+        "ja": "役に立つアプリケーションを見つけました。",
+        "kana": "やくだつのあぷりけーしょんをみつけました。",
+        "th": "ฉันหาแอปที่เป็นประโยชน์เจอแล้ว",
+        "en": "I found a useful application."
+      },
+      "contextSentence": {
+        "ja": "最近のアプリケーションは操作が簡単で使いやすいです。",
+        "kana": "さいきんのあぷりけーしょんはそうさかんたんですかやすいです。",
+        "th": "แอปสมัยนี้ใช้งานง่ายและสะดวก",
+        "en": "Recent applications are easy to operate and user-friendly."
+      }
+    },
+    "audioUrl": "あぷりけーしょん",
+    "emoji": "📲",
+    "source": "generated",
+    "wordEn": "application",
+    "japaneseEquivalent": "アプリケーション",
+    "examples": [
+      {
+        "ja": "役に立つアプリケーションを見つけました。",
+        "kana": "やくだつのあぷりけーしょんをみつけました。",
+        "th": "ฉันหาแอปที่เป็นประโยชน์เจอแล้ว",
+        "en": "I found a useful application.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "最近のアプリケーションは操作が簡単で使いやすいです。",
+        "kana": "さいきんのあぷりけーしょんはそうさかんたんですかやすいです。",
+        "th": "แอปสมัยนี้ใช้งานง่ายและสะดวก",
+        "en": "Recent applications are easy to operate and user-friendly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-techno-software",
+    "jlptLevel": "N3",
+    "kanji": "",
+    "kana": "そふとうえあ",
+    "romaji": "sofutowea",
+    "meaningTh": "ซอฟต์แวร์",
+    "meaningEn": "software",
+    "partOfSpeech": "noun",
+    "category": "technology",
+    "tags": ["software", "program", "system", "computer", "technology"],
+    "hamburger": {
+      "word": {
+        "ja": "ソフトウェア",
+        "kana": "そふとうえあ",
+        "th": "ซอฟต์แวร์",
+        "en": "software"
+      },
+      "phrase": {
+        "ja": "ソフトウェアを更新する",
+        "kana": "そふとうえあをこうしんする",
+        "th": "อัปเดตซอฟต์แวร์",
+        "en": "update software"
+      },
+      "simpleSentence": {
+        "ja": "このソフトウェアはとても便利です。",
+        "kana": "このそふとうえあはとてもべんりです。",
+        "th": "ซอฟต์แวร์นี้สะดวกมาก",
+        "en": "This software is very convenient."
+      },
+      "contextSentence": {
+        "ja": "仕事で使う新しいソフトウェアの勉強をしています。",
+        "kana": "しごとであたらしいそふとうえあのべんきょうをしています。",
+        "th": "ฉันกำลังเรียนรู้ซอฟต์แวร์ใหม่ที่ใช้ในที่ทำงาน",
+        "en": "I'm studying new software used at work."
+      }
+    },
+    "audioUrl": "そふとうえあ",
+    "emoji": "💿",
+    "source": "generated",
+    "wordEn": "software",
+    "japaneseEquivalent": "ソフトウェア",
+    "examples": [
+      {
+        "ja": "このソフトウェアはとても便利です。",
+        "kana": "このそふとうえあはとてもべんりです。",
+        "th": "ซอฟต์แวร์นี้สะดวกมาก",
+        "en": "This software is very convenient.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "仕事で使う新しいソフトウェアの勉強をしています。",
+        "kana": "しごとであたらしいそふとうえあのべんきょうをしています。",
+        "th": "ฉันกำลังเรียนรู้ซอฟต์แวร์ใหม่ที่ใช้ในที่ทำงาน",
+        "en": "I'm studying new software used at work.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  }
+]

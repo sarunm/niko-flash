@@ -1,0 +1,824 @@
+[
+  {
+    "id": "n4-emot4-ureshii",
+    "jlptLevel": "N4",
+    "kanji": "嬉しい",
+    "kana": "うれしい",
+    "romaji": "ureshii",
+    "meaningTh": "ดีใจ / ยินดี",
+    "meaningEn": "happy / glad",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "positive",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "嬉しい",
+        "kana": "うれしい",
+        "th": "ดีใจ",
+        "en": "happy / glad"
+      },
+      "phrase": {
+        "ja": "嬉しい気持ち",
+        "kana": "うれしいきもち",
+        "th": "ความรู้สึกดีใจ",
+        "en": "happy feeling"
+      },
+      "simpleSentence": {
+        "ja": "プレゼントをもらって嬉しいです。",
+        "kana": "ぷれぜんとをもらってうれしいです。",
+        "th": "ฉันดีใจที่ได้รับของขวัญ",
+        "en": "I'm happy to receive a present."
+      },
+      "contextSentence": {
+        "ja": "テストに合格して、とても嬉しかったです。",
+        "kana": "てすとにごうかくして、とてもうれしかったです。",
+        "th": "ฉันดีใจมากที่สอบผ่าน",
+        "en": "I was very happy to pass the test."
+      }
+    },
+    "audioUrl": "うれしい",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "happy / glad",
+    "japaneseEquivalent": "嬉しい",
+    "examples": [
+      {
+        "ja": "プレゼントをもらって嬉しいです。",
+        "kana": "ぷれぜんとをもらってうれしいです。",
+        "th": "ฉันดีใจที่ได้รับของขวัญ",
+        "en": "I'm happy to receive a present.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "テストに合格して、とても嬉しかったです。",
+        "kana": "てすとにごうかくして、とてもうれしかったです。",
+        "th": "ฉันดีใจมากที่สอบผ่าน",
+        "en": "I was very happy to pass the test.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "嬉"
+    ]
+  },
+  {
+    "id": "n4-emot4-kanashii",
+    "jlptLevel": "N4",
+    "kanji": "悲しい",
+    "kana": "かなしい",
+    "romaji": "kanashii",
+    "meaningTh": "เศร้า",
+    "meaningEn": "sad",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "悲しい",
+        "kana": "かなしい",
+        "th": "เศร้า",
+        "en": "sad"
+      },
+      "phrase": {
+        "ja": "悲しい映画",
+        "kana": "かなしいえいが",
+        "th": "หนังเศร้า",
+        "en": "sad movie"
+      },
+      "simpleSentence": {
+        "ja": "その話を聞いて悲しかったです。",
+        "kana": "そのはなしをきいてかなしかったです。",
+        "th": "ฉันเศร้าที่ได้ยินเรื่องนั้น",
+        "en": "I was sad to hear that story."
+      },
+      "contextSentence": {
+        "ja": "友達が引っ越してしまって、とても悲しいです。",
+        "kana": "ともだちがひっこしてしまって、とてもかなしいです。",
+        "th": "เพื่อนย้ายไป ฉันเศร้ามาก",
+        "en": "My friend moved away, I'm very sad."
+      }
+    },
+    "audioUrl": "かなしい",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "sad",
+    "japaneseEquivalent": "悲しい",
+    "examples": [
+      {
+        "ja": "その話を聞いて悲しかったです。",
+        "kana": "そのはなしをきいてかなしかったです。",
+        "th": "ฉันเศร้าที่ได้ยินเรื่องนั้น",
+        "en": "I was sad to hear that story.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が引っ越してしまって、とても悲しいです。",
+        "kana": "ともだちがひっこしてしまって、とてもかなしいです。",
+        "th": "เพื่อนย้ายไป ฉันเศร้ามาก",
+        "en": "My friend moved away, I'm very sad.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "悲"
+    ]
+  },
+  {
+    "id": "n4-emot4-okoru",
+    "jlptLevel": "N4",
+    "kanji": "怒る",
+    "kana": "おこる",
+    "romaji": "okoru",
+    "meaningTh": "โกรธ",
+    "meaningEn": "get angry",
+    "partOfSpeech": "u-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "怒る",
+        "kana": "おこる",
+        "th": "โกรธ",
+        "en": "get angry"
+      },
+      "phrase": {
+        "ja": "怒る時",
+        "kana": "おこるとき",
+        "th": "ตอนที่โกรธ",
+        "en": "when getting angry"
+      },
+      "simpleSentence": {
+        "ja": "父はよく怒ります。",
+        "kana": "ちちはよくおこります。",
+        "th": "พ่อมักจะโกรธบ่อย",
+        "en": "My father often gets angry."
+      },
+      "contextSentence": {
+        "ja": "弟が嘘をついて、母が怒りました。",
+        "kana": "おとうとがうそをついて、ははがおこりました。",
+        "th": "น้องชายพูดโกหก แม่เลยโกรธ",
+        "en": "My little brother lied, so my mother got angry."
+      }
+    },
+    "audioUrl": "おこる",
+    "emoji": "😠",
+    "source": "generated",
+    "wordEn": "get angry",
+    "japaneseEquivalent": "怒る",
+    "examples": [
+      {
+        "ja": "父はよく怒ります。",
+        "kana": "ちちはよくおこります。",
+        "th": "พ่อมักจะโกรธบ่อย",
+        "en": "My father often gets angry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "弟が嘘をついて、母が怒りました。",
+        "kana": "おとうとがうそをついて、ははがおこりました。",
+        "th": "น้องชายพูดโกหก แม่เลยโกรธ",
+        "en": "My little brother lied, so my mother got angry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "怒"
+    ]
+  },
+  {
+    "id": "n4-emot4-odoroku",
+    "jlptLevel": "N4",
+    "kanji": "驚く",
+    "kana": "おどろく",
+    "romaji": "odoroku",
+    "meaningTh": "ตกใจ / ประหลาดใจ",
+    "meaningEn": "surprised",
+    "partOfSpeech": "u-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "reaction",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "驚く",
+        "kana": "おどろく",
+        "th": "ตกใจ / ประหลาดใจ",
+        "en": "surprised"
+      },
+      "phrase": {
+        "ja": "驚くこと",
+        "kana": "おどろくこと",
+        "th": "สิ่งที่น่าประหลาดใจ",
+        "en": "surprising thing"
+      },
+      "simpleSentence": {
+        "ja": "そのニュースに驚きました。",
+        "kana": "そのニュースにおどろきました。",
+        "th": "ฉันตกใจกับข่าวนั้น",
+        "en": "I was surprised by the news."
+      },
+      "contextSentence": {
+        "ja": "彼の日本語が上手で、驚きました。",
+        "kana": "かれの日本語がじょうずで、おどろきました。",
+        "th": "ฉันประหลาดใจที่ภาษาญี่ปุ่นของเขาเก่งมาก",
+        "en": "I was surprised that his Japanese is so good."
+      }
+    },
+    "audioUrl": "おどろく",
+    "emoji": "😲",
+    "source": "generated",
+    "wordEn": "surprised",
+    "japaneseEquivalent": "驚く",
+    "examples": [
+      {
+        "ja": "そのニュースに驚きました。",
+        "kana": "そのニュースにおどろきました。",
+        "th": "ฉันตกใจกับข่าวนั้น",
+        "en": "I was surprised by the news.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼の日本語が上手で、驚きました。",
+        "kana": "かれの日本語がじょうずで、おどろきました。",
+        "th": "ฉันประหลาดใจที่ภาษาญี่ปุ่นของเขาเก่งมาก",
+        "en": "I was surprised that his Japanese is so good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "驚"
+    ]
+  },
+  {
+    "id": "n4-emot4-shinpai",
+    "jlptLevel": "N4",
+    "kanji": "心配",
+    "kana": "しんぱい",
+    "romaji": "shinpai",
+    "meaningTh": "เป็นห่วง / กังวล",
+    "meaningEn": "worried",
+    "partOfSpeech": "na-adjective / suru-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "心配",
+        "kana": "しんぱい",
+        "th": "เป็นห่วง / กังวล",
+        "en": "worried"
+      },
+      "phrase": {
+        "ja": "心配する",
+        "kana": "しんぱいする",
+        "th": "เป็นห่วง / กังวล",
+        "en": "to worry"
+      },
+      "simpleSentence": {
+        "ja": "母のことが心配です。",
+        "kana": "ははのことがしんぱいです。",
+        "th": "ฉันเป็นห่วงแม่",
+        "en": "I'm worried about my mother."
+      },
+      "contextSentence": {
+        "ja": "雨が降っているので、試合が心配です。",
+        "kana": "あめがふっているので、しあいがしんぱいです。",
+        "th": "ฝนตก ฉันเลยเป็นห่วงเรื่องแข่งขัน",
+        "en": "It's raining, so I'm worried about the match."
+      }
+    },
+    "audioUrl": "しんぱい",
+    "emoji": "😟",
+    "source": "generated",
+    "wordEn": "worried",
+    "japaneseEquivalent": "心配",
+    "examples": [
+      {
+        "ja": "母のことが心配です。",
+        "kana": "ははのことがしんぱいです。",
+        "th": "ฉันเป็นห่วงแม่",
+        "en": "I'm worried about my mother.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨が降っているので、試合が心配です。",
+        "kana": "あめがふっているので、しあいがしんぱいです。",
+        "th": "ฝนตก ฉันเลยเป็นห่วงเรื่องแข่งขัน",
+        "en": "It's raining, so I'm worried about the match.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "心",
+      "配"
+    ]
+  },
+  {
+    "id": "n4-emot4-anshin",
+    "jlptLevel": "N4",
+    "kanji": "安心",
+    "kana": "あんしん",
+    "romaji": "anshin",
+    "meaningTh": "โล่งใจ / สบายใจ",
+    "meaningEn": "relief / peace of mind",
+    "partOfSpeech": "na-adjective / suru-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "positive",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "安心",
+        "kana": "あんしん",
+        "th": "โล่งใจ / สบายใจ",
+        "en": "relief / peace of mind"
+      },
+      "phrase": {
+        "ja": "安心する",
+        "kana": "あんしんする",
+        "th": "โล่งใจ / สบายใจ",
+        "en": "to feel relieved"
+      },
+      "simpleSentence": {
+        "ja": "無事に着いて安心しました。",
+        "kana": "ぶじについてあんしんしました。",
+        "th": "ถึงอย่างปลอดภัย ฉันเลยโล่งใจ",
+        "en": "I arrived safely, so I feel relieved."
+      },
+      "contextSentence": {
+        "ja": "先生の説明を聞いて、安心しました。",
+        "kana": "せんせいのせつめいをきいて、あんしんしました。",
+        "th": "ได้ยินคำอธิบายจากครู ฉันเลยสบายใจ",
+        "en": "I heard the teacher's explanation, so I feel at ease."
+      }
+    },
+    "audioUrl": "あんしん",
+    "emoji": "😌",
+    "source": "generated",
+    "wordEn": "relief / peace of mind",
+    "japaneseEquivalent": "安心",
+    "examples": [
+      {
+        "ja": "無事に着いて安心しました。",
+        "kana": "ぶじについてあんしんしました。",
+        "th": "ถึงอย่างปลอดภัย ฉันเลยโล่งใจ",
+        "en": "I arrived safely, so I feel relieved.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "先生の説明を聞いて、安心しました。",
+        "kana": "せんせいのせつめいをきいて、あんしんしました。",
+        "th": "ได้ยินคำอธิบายจากครู ฉันเลยสบายใจ",
+        "en": "I heard the teacher's explanation, so I feel at ease.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "安",
+      "心"
+    ]
+  },
+  {
+    "id": "n4-emot4-fuan",
+    "jlptLevel": "N4",
+    "kanji": "不安",
+    "kana": "ふあん",
+    "romaji": "fuan",
+    "meaningTh": "กังวล / ไม่สบายใจ",
+    "meaningEn": "anxiety / unease",
+    "partOfSpeech": "na-adjective / noun",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "不安",
+        "kana": "ふあん",
+        "th": "กังวล / ไม่สบายใจ",
+        "en": "anxiety / unease"
+      },
+      "phrase": {
+        "ja": "不安な気持ち",
+        "kana": "ふあんなきもち",
+        "th": "ความรู้สึกกังวล",
+        "en": "anxious feeling"
+      },
+      "simpleSentence": {
+        "ja": "試験の結果が不安です。",
+        "kana": "しけんのけっかがふあんです。",
+        "th": "ฉันกังวลเรื่องผลสอบ",
+        "en": "I'm anxious about the exam results."
+      },
+      "contextSentence": {
+        "ja": "一人で海外に行くのは少し不安です。",
+        "kana": "ひとりでかいがいにいくのはすこしふあんです。",
+        "th": "ไปต่างประเทศคนเดียว ฉันรู้สึกกังวลเล็กน้อย",
+        "en": "Going abroad alone makes me a little anxious."
+      }
+    },
+    "audioUrl": "ふあん",
+    "emoji": "😰",
+    "source": "generated",
+    "wordEn": "anxiety / unease",
+    "japaneseEquivalent": "不安",
+    "examples": [
+      {
+        "ja": "試験の結果が不安です。",
+        "kana": "しけんのけっかがふあんです。",
+        "th": "ฉันกังวลเรื่องผลสอบ",
+        "en": "I'm anxious about the exam results.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "一人で海外に行くのは少し不安です。",
+        "kana": "ひとりでかいがいにいくのはすこしふあんです。",
+        "th": "ไปต่างประเทศคนเดียว ฉันรู้สึกกังวลเล็กน้อย",
+        "en": "Going abroad alone makes me a little anxious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "不",
+      "安"
+    ]
+  },
+  {
+    "id": "n4-emot4-kandou",
+    "jlptLevel": "N4",
+    "kanji": "感動",
+    "kana": "かんどう",
+    "romaji": "kandou",
+    "meaningTh": "ซาบซึ้ง / ประทับใจ",
+    "meaningEn": "moved / touched",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "positive",
+      "reaction"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "感動",
+        "kana": "かんどう",
+        "th": "ซาบซึ้ง / ประทับใจ",
+        "en": "moved / touched"
+      },
+      "phrase": {
+        "ja": "感動する",
+        "kana": "かんどうする",
+        "th": "ซาบซึ้ง / ประทับใจ",
+        "en": "to be moved"
+      },
+      "simpleSentence": {
+        "ja": "その映画に感動しました。",
+        "kana": "そのえいがにかんどうしました。",
+        "th": "ฉันประทับใจหนังเรื่องนั้นมาก",
+        "en": "I was moved by that movie."
+      },
+      "contextSentence": {
+        "ja": "卒業式で、とても感動しました。",
+        "kana": "そつぎょうしきで、とてもかんどうしました。",
+        "th": "ในพิธีจบการศึกษา ฉันรู้สึกซาบซึ้งมาก",
+        "en": "I was very moved at the graduation ceremony."
+      }
+    },
+    "audioUrl": "かんどう",
+    "emoji": "🥹",
+    "source": "generated",
+    "wordEn": "moved / touched",
+    "japaneseEquivalent": "感動",
+    "examples": [
+      {
+        "ja": "その映画に感動しました。",
+        "kana": "そのえいがにかんどうしました。",
+        "th": "ฉันประทับใจหนังเรื่องนั้นมาก",
+        "en": "I was moved by that movie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "卒業式で、とても感動しました。",
+        "kana": "そつぎょうしきで、とてもかんどうしました。",
+        "th": "ในพิธีจบการศึกษา ฉันรู้สึกซาบซึ้งมาก",
+        "en": "I was very moved at the graduation ceremony.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "感",
+      "動"
+    ]
+  },
+  {
+    "id": "n4-emot4-shiawase",
+    "jlptLevel": "N4",
+    "kanji": "幸せ",
+    "kana": "しあわせ",
+    "romaji": "shiawase",
+    "meaningTh": "มีความสุข / โชคดี",
+    "meaningEn": "happy / fortunate",
+    "partOfSpeech": "na-adjective / noun",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "positive",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "幸せ",
+        "kana": "しあわせ",
+        "th": "มีความสุข / โชคดี",
+        "en": "happy / fortunate"
+      },
+      "phrase": {
+        "ja": "幸せな時間",
+        "kana": "しあわせなじかん",
+        "th": "เวลาที่มีความสุข",
+        "en": "happy time"
+      },
+      "simpleSentence": {
+        "ja": "家族と一緒にいて幸せです。",
+        "kana": "かぞくといっしょにいてしあわせです。",
+        "th": "ฉันมีความสุขที่ได้อยู่กับครอบครัว",
+        "en": "I'm happy to be with my family."
+      },
+      "contextSentence": {
+        "ja": "今はとても幸せです。",
+        "kana": "いまはとてもしあわせです。",
+        "th": "ตอนนี้ฉันมีความสุขมาก",
+        "en": "I am very happy right now."
+      }
+    },
+    "audioUrl": "しあわせ",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "happy / fortunate",
+    "japaneseEquivalent": "幸せ",
+    "examples": [
+      {
+        "ja": "家族と一緒にいて幸せです。",
+        "kana": "かぞくといっしょにいてしあわせです。",
+        "th": "ฉันมีความสุขที่ได้อยู่กับครอบครัว",
+        "en": "I'm happy to be with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今はとても幸せです。",
+        "kana": "いまはとてもしあわせです。",
+        "th": "ตอนนี้ฉันมีความสุขมาก",
+        "en": "I am very happy right now.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "幸"
+    ]
+  },
+  {
+    "id": "n4-emot4-kurushii",
+    "jlptLevel": "N4",
+    "kanji": "苦しい",
+    "kana": "くるしい",
+    "romaji": "kurushii",
+    "meaningTh": "เจ็บปวด / ลำบาก",
+    "meaningEn": "painful / difficult",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "physical"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "苦しい",
+        "kana": "くるしい",
+        "th": "เจ็บปวด / ลำบาก",
+        "en": "painful / difficult"
+      },
+      "phrase": {
+        "ja": "苦しい時",
+        "kana": "くるしいとき",
+        "th": "เวลาที่ลำบาก",
+        "en": "difficult time"
+      },
+      "simpleSentence": {
+        "ja": "生活が少し苦しいです。",
+        "kana": "せいかつがすこしくるしいです。",
+        "th": "ชีวิตค่อนข้างลำบาก",
+        "en": "Life is a little difficult."
+      },
+      "contextSentence": {
+        "ja": "病気の時は、とても苦しいです。",
+        "kana": "びょうきのときは、とてもくるしいです。",
+        "th": "ตอนป่วยนั้นเจ็บปวดมาก",
+        "en": "When I'm sick, it's very painful."
+      }
+    },
+    "audioUrl": "くるしい",
+    "emoji": "😣",
+    "source": "generated",
+    "wordEn": "painful / difficult",
+    "japaneseEquivalent": "苦しい",
+    "examples": [
+      {
+        "ja": "生活が少し苦しいです。",
+        "kana": "せいかつがすこしくるしいです。",
+        "th": "ชีวิตค่อนข้างลำบาก",
+        "en": "Life is a little difficult.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "病気の時は、とても苦しいです。",
+        "kana": "びょうきのときは、とてもくるしいです。",
+        "th": "ตอนป่วยนั้นเจ็บปวดมาก",
+        "en": "When I'm sick, it's very painful.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "苦"
+    ]
+  },
+  {
+    "id": "n4-emot4-zannen",
+    "jlptLevel": "N4",
+    "kanji": "残念",
+    "kana": "ざんねん",
+    "romaji": "zannen",
+    "meaningTh": "เสียใจ / น่าเสียดาย",
+    "meaningEn": "regrettable / disappointing",
+    "partOfSpeech": "na-adjective / noun",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "everyday"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "残念",
+        "kana": "ざんねん",
+        "th": "เสียใจ / น่าเสียดาย",
+        "en": "regrettable / disappointing"
+      },
+      "phrase": {
+        "ja": "残念な結果",
+        "kana": "ざんねんなけっか",
+        "th": "ผลลัพธ์ที่น่าเสียดาย",
+        "en": "disappointing result"
+      },
+      "simpleSentence": {
+        "ja": "雨でピクニックができなくて残念です。",
+        "kana": "あめでぴくにっきができなくてざんねんです。",
+        "th": "ฝนตกเลยไม่ได้ไปปิกนิก น่าเสียดายมาก",
+        "en": "It's a pity we couldn't have a picnic because of the rain."
+      },
+      "contextSentence": {
+        "ja": "会えなくて残念でした。",
+        "kana": "あえなくてざんねんでした。",
+        "th": "เสียใจที่ไม่ได้พบกัน",
+        "en": "I'm sorry we couldn't meet."
+      }
+    },
+    "audioUrl": "ざんねん",
+    "emoji": "😞",
+    "source": "generated",
+    "wordEn": "regrettable / disappointing",
+    "japaneseEquivalent": "残念",
+    "examples": [
+      {
+        "ja": "雨でピクニックができなくて残念です。",
+        "kana": "あめでぴくにっきができなくてざんねんです。",
+        "th": "ฝนตกเลยไม่ได้ไปปิกนิก น่าเสียดายมาก",
+        "en": "It's a pity we couldn't have a picnic because of the rain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会えなくて残念でした。",
+        "kana": "あえなくてざんねんでした。",
+        "th": "เสียใจที่ไม่ได้พบกัน",
+        "en": "I'm sorry we couldn't meet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "残",
+      "念"
+    ]
+  },
+  {
+    "id": "n4-emot4-meiwaku",
+    "jlptLevel": "N4",
+    "kanji": "迷惑",
+    "kana": "めいわく",
+    "romaji": "meiwaku",
+    "meaningTh": "ก่อความยุ่งยาก / รบกวน",
+    "meaningEn": "troublesome / inconvenience",
+    "partOfSpeech": "na-adjective / noun / suru-verb",
+    "category": "emotions",
+    "tags": [
+      "feeling",
+      "negative",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "迷惑",
+        "kana": "めいわく",
+        "th": "ก่อความยุ่งยาก / รบกวน",
+        "en": "troublesome / inconvenience"
+      },
+      "phrase": {
+        "ja": "迷惑をかける",
+        "kana": "めいわくをかける",
+        "th": "ก่อความยุ่งยาก / รบกวน",
+        "en": "to cause trouble"
+      },
+      "simpleSentence": {
+        "ja": "人に迷惑をかけないでください。",
+        "kana": "ひとにめいわくをかけないでください。",
+        "th": "อย่าก่อความยุ่งยากให้คนอื่น",
+        "en": "Please don't cause trouble for others."
+      },
+      "contextSentence": {
+        "ja": "夜遅く電話して、ご迷惑しました。",
+        "kana": "よるおそくでんわして、ごめいわくしました。",
+        "th": "โทรศัพท์ไปดึกมาก คงรบกวนคุณแล้ว",
+        "en": "I called late at night, I'm sorry for the inconvenience."
+      }
+    },
+    "audioUrl": "めいわく",
+    "emoji": "😓",
+    "source": "generated",
+    "wordEn": "troublesome / inconvenience",
+    "japaneseEquivalent": "迷惑",
+    "examples": [
+      {
+        "ja": "人に迷惑をかけないでください。",
+        "kana": "ひとにめいわくをかけないでください。",
+        "th": "อย่าก่อความยุ่งยากให้คนอื่น",
+        "en": "Please don't cause trouble for others.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜遅く電話して、ご迷惑しました。",
+        "kana": "よるおそくでんわして、ごめいわくしました。",
+        "th": "โทรศัพท์ไปดึกมาก คงรบกวนคุณแล้ว",
+        "en": "I called late at night, I'm sorry for the inconvenience.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "迷",
+      "惑"
+    ]
+  }
+]

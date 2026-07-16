@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-yakyu",
+    "jlptLevel": "N3",
+    "kanji": "野球",
+    "kana": "やきゅう",
+    "romaji": "yakyuu",
+    "meaningTh": "เบสบอล",
+    "meaningEn": "baseball",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "baseball", "bat-and-ball", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "野球",
+        "kana": "やきゅう",
+        "th": "เบสบอล",
+        "en": "baseball"
+      },
+      "phrase": {
+        "ja": "野球をする",
+        "kana": "やきゅうをする",
+        "th": "เล่นเบสบอล",
+        "en": "play baseball"
+      },
+      "simpleSentence": {
+        "ja": "父は野球が好きです。",
+        "kana": "ちちはやきゅうがすきです。",
+        "th": "พ่อชอบเบสบอล",
+        "en": "My father likes baseball."
+      },
+      "contextSentence": {
+        "ja": "週末、友達と公園で野球をしました。",
+        "kana": "しゅうまつ、ともだちとこうえんでやきゅうをしました。",
+        "th": "สุดสัปดาห์นี้ฉันไปเล่นเบสบอลกับเพื่อนที่สวนสาธารณะ",
+        "en": "On the weekend, I played baseball with my friends at the park."
+      }
+    },
+    "audioUrl": "やきゅう",
+    "emoji": "⚾",
+    "source": "generated",
+    "wordEn": "baseball",
+    "japaneseEquivalent": "野球",
+    "examples": [
+      {
+        "ja": "父は野球が好きです。",
+        "kana": "ちちはやきゅうがすきです。",
+        "th": "พ่อชอบเบสบอล",
+        "en": "My father likes baseball.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末、友達と公園で野球をしました。",
+        "kana": "しゅうまつ、ともだちとこうえんでやきゅうをしました。",
+        "th": "สุดสัปดาห์นี้ฉันไปเล่นเบสบอลกับเพื่อนที่สวนสาธารณะ",
+        "en": "On the weekend, I played baseball with my friends at the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["野", "球"]
+  },
+  {
+    "id": "n3-sakkaa",
+    "jlptLevel": "N3",
+    "kanji": "サッカー",
+    "kana": "サッカー",
+    "romaji": "sakkaa",
+    "meaningTh": "ฟุตบอล",
+    "meaningEn": "soccer / football",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "soccer", "football", "ball", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "サッカー",
+        "kana": "サッカー",
+        "th": "ฟุตบอล",
+        "en": "soccer / football"
+      },
+      "phrase": {
+        "ja": "サッカーを見る",
+        "kana": "サッカーをみる",
+        "th": "ดูฟุตบอล",
+        "en": "watch soccer"
+      },
+      "simpleSentence": {
+        "ja": "弟はサッカーが上手です。",
+        "kana": "おとうとはサッカーがじょうずです。",
+        "th": "น้องชายเก่งฟุตบอล",
+        "en": "My younger brother is good at soccer."
+      },
+      "contextSentence": {
+        "ja": "昨日、テレビで日本代表のサッカーを見ました。",
+        "kana": "きのう、テレビでにっぽんだいひょうのサッカーをみました。",
+        "th": "เมื่อวานฉันดูฟุตบอลทีมชาติญี่ปุ่นทางทีวี",
+        "en": "Yesterday, I watched the Japanese national soccer team on TV."
+      }
+    },
+    "audioUrl": "サッカー",
+    "emoji": "⚽",
+    "source": "generated",
+    "wordEn": "soccer / football",
+    "japaneseEquivalent": "蹴球",
+    "examples": [
+      {
+        "ja": "弟はサッカーが上手です。",
+        "kana": "おとうとはサッカーがじょうずです。",
+        "th": "น้องชายเก่งฟุตบอล",
+        "en": "My younger brother is good at soccer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昨日、テレビで日本代表のサッカーを見ました。",
+        "kana": "きのう、テレビでにっぽんだいひょうのサッカーをみました。",
+        "th": "เมื่อวานฉันดูฟุตบอลทีมชาติญี่ปุ่นทางทีวี",
+        "en": "Yesterday, I watched the Japanese national soccer team on TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-tenisu",
+    "jlptLevel": "N3",
+    "kanji": "テニス",
+    "kana": "テニス",
+    "romaji": "tenisu",
+    "meaningTh": "เทนนิส",
+    "meaningEn": "tennis",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "tennis", "racket", "ball", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "テニス",
+        "kana": "テニス",
+        "th": "เทนนิส",
+        "en": "tennis"
+      },
+      "phrase": {
+        "ja": "テニスをする",
+        "kana": "テニスをする",
+        "th": "เล่นเทนนิส",
+        "en": "play tennis"
+      },
+      "simpleSentence": {
+        "ja": "母はテニスを習っています。",
+        "kana": "はははテニスをならっています。",
+        "th": "แม่กำลังเรียนเทนนิสอยู่",
+        "en": "My mother is learning tennis."
+      },
+      "contextSentence": {
+        "ja": "夏休みに、友達と週に二回テニスをしています。",
+        "kana": "なつやすみに、ともだちとしゅうにかいテニスをしています。",
+        "th": "ตอนปิดเทฤดูร้อน ฉันเล่นเทนนิสกับเพื่อนสัปดาห์ละสองครั้ง",
+        "en": "During summer vacation, I play tennis with my friends twice a week."
+      }
+    },
+    "audioUrl": "テニス",
+    "emoji": "🎾",
+    "source": "generated",
+    "wordEn": "tennis",
+    "japaneseEquivalent": "テニス",
+    "examples": [
+      {
+        "ja": "母はテニスを習っています。",
+        "kana": "はははテニスをならっています。",
+        "th": "แม่กำลังเรียนเทนนิสอยู่",
+        "en": "My mother is learning tennis.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに、友達と週に二回テニスをしています。",
+        "kana": "なつやすみに、ともだちとしゅうにかいテニスをしています。",
+        "th": "ตอนปิดเทฤดูร้อน ฉันเล่นเทนนิสกับเพื่อนสัปดาห์ละสองครั้ง",
+        "en": "During summer vacation, I play tennis with my friends twice a week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-sukii",
+    "jlptLevel": "N3",
+    "kanji": "スキー",
+    "kana": "スキー",
+    "romaji": "sukii",
+    "meaningTh": "สกี",
+    "meaningEn": "skiing",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "skiing", "winter", "snow", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "スキー",
+        "kana": "スキー",
+        "th": "สกี",
+        "en": "skiing"
+      },
+      "phrase": {
+        "ja": "スキーに行く",
+        "kana": "スキーにいく",
+        "th": "ไปเล่นสกี",
+        "en": "go skiing"
+      },
+      "simpleSentence": {
+        "ja": "冬はスキーが楽しいです。",
+        "kana": "ふゆはスキーがたのしいです。",
+        "th": "ฤดูหนาวสนุกกับการเล่นสกี",
+        "en": "Skiing is fun in winter."
+      },
+      "contextSentence": {
+        "ja": "来月、北海道へスキーに行く予定です。",
+        "kana": "らいげつ、ほっかいどうへスキーにいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปเล่นสกีที่ฮอกไกโด",
+        "en": "Next month, I plan to go skiing in Hokkaido."
+      }
+    },
+    "audioUrl": "スキー",
+    "emoji": "⛷️",
+    "source": "generated",
+    "wordEn": "skiing",
+    "japaneseEquivalent": "スキー",
+    "examples": [
+      {
+        "ja": "冬はスキーが楽しいです。",
+        "kana": "ふゆはスキーがたのしいです。",
+        "th": "ฤดูหนาวสนุกกับการเล่นสกี",
+        "en": "Skiing is fun in winter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来月、北海道へスキーに行く予定です。",
+        "kana": "らいげつ、ほっかいどうへスキーにいくよていです。",
+        "th": "เดือนหน้ามีแผนจะไปเล่นสกีที่ฮอกไกโด",
+        "en": "Next month, I plan to go skiing in Hokkaido.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-sukeeto",
+    "jlptLevel": "N3",
+    "kanji": "スケート",
+    "kana": "スケート",
+    "romaji": "sukeeto",
+    "meaningTh": "สเก็ต / การเล่นสเก็ต",
+    "meaningEn": "skating / ice skating",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "skating", "ice", "winter", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "スケート",
+        "kana": "スケート",
+        "th": "สเก็ต / การเล่นสเก็ต",
+        "en": "skating / ice skating"
+      },
+      "phrase": {
+        "ja": "スケートをする",
+        "kana": "スケートをする",
+        "th": "เล่นสเก็ต",
+        "en": "do skating / go ice skating"
+      },
+      "simpleSentence": {
+        "ja": "スケートは初めてです。",
+        "kana": "スケートははじめてです。",
+        "th": "เป็นครั้งแรกที่เล่นสเก็ต",
+        "en": "It's my first time skating."
+      },
+      "contextSentence": {
+        "ja": "冬の間、近くのリンクでスケートを楽しみました。",
+        "kana": "ふゆのあいだ、ちかくのリンクでスケートをたのしみました。",
+        "th": "ตอนฤดูหนาว ฉันสนุกกับการเล่นสเก็ตที่ลิงก์ใกล้ๆ บ้าน",
+        "en": "During winter, I enjoyed skating at a nearby rink."
+      }
+    },
+    "audioUrl": "スケート",
+    "emoji": "⛸️",
+    "source": "generated",
+    "wordEn": "skating / ice skating",
+    "japaneseEquivalent": "スケート",
+    "examples": [
+      {
+        "ja": "スケートは初めてです。",
+        "kana": "スケートははじめてです。",
+        "th": "เป็นครั้งแรกที่เล่นสเก็ต",
+        "en": "It's my first time skating.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冬の間、近くのリンクでスケートを楽しみました。",
+        "kana": "ふゆのあいだ、ちかくのリンクでスケートをたのしみました。",
+        "th": "ตอนฤดูหนาว ฉันสนุกกับการเล่นสเก็ตที่ลิงก์ใกล้ๆ บ้าน",
+        "en": "During winter, I enjoyed skating at a nearby rink.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-basuke",
+    "jlptLevel": "N3",
+    "kanji": "バスケ",
+    "kana": "バスケ",
+    "romaji": "basuke",
+    "meaningTh": "บาสเกตบอล",
+    "meaningEn": "basketball",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "basketball", "ball", "indoor", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "バスケ",
+        "kana": "バスケ",
+        "th": "บาสเกตบอล",
+        "en": "basketball"
+      },
+      "phrase": {
+        "ja": "バスケをする",
+        "kana": "バスケをする",
+        "th": "เล่นบาสเกตบอล",
+        "en": "play basketball"
+      },
+      "simpleSentence": {
+        "ja": "彼はバスケが得意です。",
+        "kana": "かれはバスケがとくいです。",
+        "th": "เขาเก่งบาสเกตบอล",
+        "en": "He is good at basketball."
+      },
+      "contextSentence": {
+        "ja": "放課後、友達と体育館でバスケをしました。",
+        "kana": "ほうかご、ともだちとたいいくかんでバスケをしました。",
+        "th": "หลังเลิกเรียน ฉันไปเล่นบาสเกตบอลกับเพื่อนที่ยิม",
+        "en": "After school, I played basketball with my friends at the gym."
+      }
+    },
+    "audioUrl": "バスケ",
+    "emoji": "🏀",
+    "source": "generated",
+    "wordEn": "basketball",
+    "japaneseEquivalent": "籠球",
+    "examples": [
+      {
+        "ja": "彼はバスケが得意です。",
+        "kana": "かれはバスケがとくいです。",
+        "th": "เขาเก่งบาสเกตบอล",
+        "en": "He is good at basketball.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "放課後、友達と体育館でバスケをしました。",
+        "kana": "ほうかご、ともだちとたいいくかんでバスケをしました。",
+        "th": "หลังเลิกเรียน ฉันไปเล่นบาสเกตบอลกับเพื่อนที่ยิม",
+        "en": "After school, I played basketball with my friends at the gym.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-oyogi",
+    "jlptLevel": "N3",
+    "kanji": "泳ぎ",
+    "kana": "およぎ",
+    "romaji": "oyogi",
+    "meaningTh": "การว่ายน้ำ",
+    "meaningEn": "swimming (the act of swimming)",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "swimming", "water", "summer", "exercise"],
+    "hamburger": {
+      "word": {
+        "ja": "泳ぎ",
+        "kana": "およぎ",
+        "th": "การว่ายน้ำ",
+        "en": "swimming (the act of swimming)"
+      },
+      "phrase": {
+        "ja": "泳ぎが上手い",
+        "kana": "およぎがじょうず",
+        "th": "ว่ายน้ำเก่ง",
+        "en": "good at swimming"
+      },
+      "simpleSentence": {
+        "ja": "妹は泳ぎが速いです。",
+        "kana": "いもうとはおよぎがはやいです。",
+        "th": "น้องสาวว่ายน้ำเร็ว",
+        "en": "My younger sister swims fast."
+      },
+      "contextSentence": {
+        "ja": "毎朝プールで泳ぎの練習をしています。",
+        "kana": "まいあさぷーるでおよぎのれんしゅうをしています。",
+        "th": "ทุกเช้าฉันฝึกว่ายน้ำที่สระ",
+        "en": "Every morning, I practice swimming at the pool."
+      }
+    },
+    "audioUrl": "およぎ",
+    "emoji": "🏊",
+    "source": "generated",
+    "wordEn": "swimming",
+    "japaneseEquivalent": "水泳",
+    "examples": [
+      {
+        "ja": "妹は泳ぎが速いです。",
+        "kana": "いもうとはおよぎがはやいです。",
+        "th": "น้องสาวว่ายน้ำเร็ว",
+        "en": "My younger sister swims fast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝プールで泳ぎの練習をしています。",
+        "kana": "まいあさぷーるでおよぎのれんしゅうをしています。",
+        "th": "ทุกเช้าฉันฝึกว่ายน้ำที่สระ",
+        "en": "Every morning, I practice swimming at the pool.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["泳"]
+  },
+  {
+    "id": "n3-marason",
+    "jlptLevel": "N3",
+    "kanji": "マラソン",
+    "kana": "マラソン",
+    "romaji": "marason",
+    "meaningTh": "มาราธอน",
+    "meaningEn": "marathon",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "marathon", "running", "endurance", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "マラソン",
+        "kana": "マラソン",
+        "th": "มาราธอน",
+        "en": "marathon"
+      },
+      "phrase": {
+        "ja": "マラソンに出場する",
+        "kana": "マラソンにしゅつじょうする",
+        "th": "ลงแข่งมาราธอน",
+        "en": "participate in a marathon"
+      },
+      "simpleSentence": {
+        "ja": "彼はマラソンを完走しました。",
+        "kana": "かれはマラソンをかんそうしました。",
+        "th": "เขาวิ่งมาราธอนจนจบ",
+        "en": "He finished the marathon."
+      },
+      "contextSentence": {
+        "ja": "来年の春、初めてフルマラソンに挑戦するつもりです。",
+        "kana": "らいねんのはる、はじめてふるマラソンにちょうせんするつもりです。",
+        "th": "ฤดูใบไม้ผลิปีหน้า ฉันตั้งใจจะท้าทายมาราธอนเต็มสำหรับครั้งแรก",
+        "en": "Next spring, I plan to challenge a full marathon for the first time."
+      }
+    },
+    "audioUrl": "マラソン",
+    "emoji": "🏃",
+    "source": "generated",
+    "wordEn": "marathon",
+    "japaneseEquivalent": "マラソン",
+    "examples": [
+      {
+        "ja": "彼はマラソンを完走しました。",
+        "kana": "かれはマラソンをかんそうしました。",
+        "th": "เขาวิ่งมาราธอนจนจบ",
+        "en": "He finished the marathon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "来年の春、初めてフルマラソンに挑戦するつもりです。",
+        "kana": "らいねんのはる、はじめてふるマラソンにちょうせんするつもりです。",
+        "th": "ฤดูใบไม้ผลิปีหน้า ฉันตั้งใจจะท้าทายมาราธอนเต็มสำหรับครั้งแรก",
+        "en": "Next spring, I plan to challenge a full marathon for the first time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-judo",
+    "jlptLevel": "N3",
+    "kanji": "柔道",
+    "kana": "じゅうどう",
+    "romaji": "judou",
+    "meaningTh": "ยูโด",
+    "meaningEn": "judo",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "judo", "martial-arts", "japanese", "indoor"],
+    "hamburger": {
+      "word": {
+        "ja": "柔道",
+        "kana": "じゅうどう",
+        "th": "ยูโด",
+        "en": "judo"
+      },
+      "phrase": {
+        "ja": "柔道を習う",
+        "kana": "じゅうどうをならう",
+        "th": "เรียนยูโด",
+        "en": "learn judo"
+      },
+      "simpleSentence": {
+        "ja": "彼は柔道の黒帯です。",
+        "kana": "かれはじゅうどうのおびです。",
+        "th": "เขามีเข็มขัดดำยูโด",
+        "en": "He has a black belt in judo."
+      },
+      "contextSentence": {
+        "ja": "子供の頃、三年間柔道を習っていました。",
+        "kana": "このものころ、さんねんかんじゅうどうをならっていました。",
+        "th": "ตอนเด็กๆ ฉันเรียนยูโดมาสามปี",
+        "en": "When I was a child, I learned judo for three years."
+      }
+    },
+    "audioUrl": "じゅうどう",
+    "emoji": "🥋",
+    "source": "generated",
+    "wordEn": "judo",
+    "japaneseEquivalent": "柔道",
+    "examples": [
+      {
+        "ja": "彼は柔道の黒帯です。",
+        "kana": "かれはじゅうどうのおびです。",
+        "th": "เขามีเข็มขัดดำยูโด",
+        "en": "He has a black belt in judo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "子供の頃、三年間柔道を習っていました。",
+        "kana": "このものころ、さんねんかんじゅうどうをならっていました。",
+        "th": "ตอนเด็กๆ ฉันเรียนยูโดมาสาปี",
+        "en": "When I was a child, I learned judo for three years.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["柔", "道"]
+  },
+  {
+    "id": "n3-karate",
+    "jlptLevel": "N3",
+    "kanji": "空手",
+    "kana": "からて",
+    "romaji": "karate",
+    "meaningTh": "คาราเต้",
+    "meaningEn": "karate",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "karate", "martial-arts", "japanese", "indoor"],
+    "hamburger": {
+      "word": {
+        "ja": "空手",
+        "kana": "からて",
+        "th": "คาราเต้",
+        "en": "karate"
+      },
+      "phrase": {
+        "ja": "空手をする",
+        "kana": "からてをする",
+        "th": "เล่นคาราเต้ / ฝึกคาราเต้",
+        "en": "do karate / practice karate"
+      },
+      "simpleSentence": {
+        "ja": "弟は空手を習っています。",
+        "kana": "おとうとはからてをならっています。",
+        "th": "น้องชายกำลังเรียนคาราเต้",
+        "en": "My younger brother is learning karate."
+      },
+      "contextSentence": {
+        "ja": "毎週土曜日に、近くの道場で空手の練習をしています。",
+        "kana": "まいしゅうどようびに、ちかくのどうじょうでからてのれんしゅうをしています。",
+        "th": "ทุกสุดสัปดาห์วันเสาร์ ฉันฝึกคาราเต้ที่โดโงใกล้ๆ บ้าน",
+        "en": "Every Saturday, I practice karate at a nearby dojo."
+      }
+    },
+    "audioUrl": "からて",
+    "emoji": "🥋",
+    "source": "generated",
+    "wordEn": "karate",
+    "japaneseEquivalent": "空手",
+    "examples": [
+      {
+        "ja": "弟は空手を習っています。",
+        "kana": "おとうとはからてをならっています。",
+        "th": "น้องชายกำลังเรียนคาราเต้",
+        "en": "My younger brother is learning karate.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎週土曜日に、近くの道場で空手の練習をしています。",
+        "kana": "まいしゅうどようびに、ちかくのどうじょうでからてのれんしゅうをしています。",
+        "th": "ทุกสุดสัปดาห์วันเสาร์ ฉันฝึกคาราเต้ที่โดโงใกล้ๆ บ้าน",
+        "en": "Every Saturday, I practice karate at a nearby dojo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["空", "手"]
+  },
+  {
+    "id": "n3-kyudo",
+    "jlptLevel": "N3",
+    "kanji": "弓道",
+    "kana": "きゅうどう",
+    "romaji": "kyuudou",
+    "meaningTh": "ธนู / การยิงธนูแบบญี่ปุ่น",
+    "meaningEn": "kyudo / Japanese archery",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "kyudo", "archery", "martial-arts", "japanese", "traditional"],
+    "hamburger": {
+      "word": {
+        "ja": "弓道",
+        "kana": "きゅうどう",
+        "th": "ธนู / การยิงธนูแบบญี่ปุ่น",
+        "en": "kyudo / Japanese archery"
+      },
+      "phrase": {
+        "ja": "弓道を習う",
+        "kana": "きゅうどうをならう",
+        "th": "เรียนยิงธนูแบบญี่ปุ่น",
+        "en": "learn kyudo"
+      },
+      "simpleSentence": {
+        "ja": "彼は弓道をしています。",
+        "kana": "かれはきゅうどうをしています。",
+        "th": "เขาฝึกยิงธนูแบบญี่ปุ่น",
+        "en": "He practices kyudo."
+      },
+      "contextSentence": {
+        "ja": "大学で弓道のクラブに入りました。",
+        "kana": "だいがくできゅうどうのクラブにはいりました。",
+        "th": "ฉันเข้าชมรมยิงธนูแบบญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I joined the kyudo club at university."
+      }
+    },
+    "audioUrl": "きゅうどう",
+    "emoji": "🏹",
+    "source": "generated",
+    "wordEn": "kyudo / Japanese archery",
+    "japaneseEquivalent": "弓道",
+    "examples": [
+      {
+        "ja": "彼は弓道をしています。",
+        "kana": "かれはきゅうどうをしています。",
+        "th": "เขาฝึกยิงธนูแบบญี่ปุ่น",
+        "en": "He practices kyudo.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "大学で弓道のクラブに入りました。",
+        "kana": "だいがくできゅうどうのクラブにはいりました。",
+        "th": "ฉันเข้าชมรมยิงธนูแบบญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I joined the kyudo club at university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["弓", "道"]
+  },
+  {
+    "id": "n3-sumou",
+    "jlptLevel": "N3",
+    "kanji": "相撲",
+    "kana": "すもう",
+    "romaji": "sumou",
+    "meaningTh": "ซูโม่",
+    "meaningEn": "sumo wrestling",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "sumo", "wrestling", "japanese", "traditional", "indoor"],
+    "hamburger": {
+      "word": {
+        "ja": "相撲",
+        "kana": "すもう",
+        "th": "ซูโม่",
+        "en": "sumo wrestling"
+      },
+      "phrase": {
+        "ja": "相撲を見る",
+        "kana": "すもうをみる",
+        "th": "ดูซูโม่",
+        "en": "watch sumo"
+      },
+      "simpleSentence": {
+        "ja": "相撲は日本の伝統的なスポーツです。",
+        "kana": "すもうはにほんのでんとうてきなスポーツです。",
+        "th": "ซูโม่เป็นกีฬาดั้งเดิมของญี่ปุ่น",
+        "en": "Sumo is a traditional Japanese sport."
+      },
+      "contextSentence": {
+        "ja": "毎年、大相撲をテレビで楽しみにしています。",
+        "kana": "まいとし、おおすもうをテレビでたのしみにしています。",
+        "th": "ทุกปีฉันรอดูซูโม่ระดับใหญ่ทางทีวีอย่างสนุก",
+        "en": "Every year, I look forward to watching the grand sumo tournament on TV."
+      }
+    },
+    "audioUrl": "すもう",
+    "emoji": "🇯🇵",
+    "source": "generated",
+    "wordEn": "sumo wrestling",
+    "japaneseEquivalent": "相撲",
+    "examples": [
+      {
+        "ja": "相撲は日本の伝統的なスポーツです。",
+        "kana": "すもうはにほんのでんとうてきなスポーツです。",
+        "th": "ซูโม่เป็นกีฬาดั้งเดิมของญี่ปุ่น",
+        "en": "Sumo is a traditional Japanese sport.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎年、大相撲をテレビで楽しみにしています。",
+        "kana": "まいとし、おおすもうをテレビでたのしみにしています。",
+        "th": "ทุกปีฉันรอดูซูโม่ระดับใหญ่ทางทีวีอย่างสนุก",
+        "en": "Every year, I look forward to watching the grand sumo tournament on TV.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["相", "撲"]
+  },
+  {
+    "id": "n3-suiiei",
+    "jlptLevel": "N3",
+    "kanji": "水泳",
+    "kana": "すいえい",
+    "romaji": "suiei",
+    "meaningTh": "ว่ายน้ำ / กีฬาว่ายน้ำ",
+    "meaningEn": "swimming (as a sport)",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "swimming", "water", "summer", "exercise", "competition"],
+    "hamburger": {
+      "word": {
+        "ja": "水泳",
+        "kana": "すいえい",
+        "th": "ว่ายน้ำ / กีฬาว่ายน้ำ",
+        "en": "swimming (as a sport)"
+      },
+      "phrase": {
+        "ja": "水泳をする",
+        "kana": "すいえいをする",
+        "th": "ว่ายน้ำ / เล่นกีฬาว่ายน้ำ",
+        "en": "swim / do swimming (as a sport)"
+      },
+      "simpleSentence": {
+        "ja": "水泳は健康にいいです。",
+        "kana": "すいえいはけんこうにいいです。",
+        "th": "การว่ายน้ำดีต่อสุขภาพ",
+        "en": "Swimming is good for your health."
+      },
+      "contextSentence": {
+        "ja": "夏休みに、水泳の授業がありました。",
+        "kana": "なつやすみに、すいえいのじゅぎょうがありました。",
+        "th": "ตอนปิดเทฤดูร้อน มีคาบว่ายน้ำ",
+        "en": "During summer vacation, there was a swimming class."
+      }
+    },
+    "audioUrl": "すいえい",
+    "emoji": "🏊",
+    "source": "generated",
+    "wordEn": "swimming",
+    "japaneseEquivalent": "泳ぎ",
+    "examples": [
+      {
+        "ja": "水泳は健康にいいです。",
+        "kana": "すいえいはけんこうにいいです。",
+        "th": "การว่ายน้ำดีต่อสุขภาพ",
+        "en": "Swimming is good for your health.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏休みに、水泳の授業がありました。",
+        "kana": "なつやすみに、すいえいのじゅぎょうがありました。",
+        "th": "ตอนปิดเทฤดูร้อน มีคาบว่ายน้ำ",
+        "en": "During summer vacation, there was a swimming class.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["水", "泳"]
+  },
+  {
+    "id": "n3-taisou",
+    "jlptLevel": "N3",
+    "kanji": "体操",
+    "kana": "たいそう",
+    "romaji": "taisou",
+    "meaningTh": "ยิมนาสติก / กายบริหาร",
+    "meaningEn": "gymnastics / physical exercises",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "gymnastics", "exercise", "physical", "indoor", "outdoor"],
+    "hamburger": {
+      "word": {
+        "ja": "体操",
+        "kana": "たいそう",
+        "th": "ยิมนาสติก / กายบริหาร",
+        "en": "gymnastics / physical exercises"
+      },
+      "phrase": {
+        "ja": "体操をする",
+        "kana": "たいそうをする",
+        "th": "ออกกำลังกาย / ยิมนาสติก",
+        "en": "do gymnastics / do exercises"
+      },
+      "simpleSentence": {
+        "ja": "毎朝ラジオ体操をしています。",
+        "kana": "まいあさラジオたいそうをしています。",
+        "th": "ทุกเช้าฉันออกกำลังกายตามวิทยุ",
+        "en": "I do radio calisthenics every morning."
+      },
+      "contextSentence": {
+        "ja": "体育の授業で、マット体操をしました。",
+        "kana": "たいいくのじゅぎょうで、マットたいそうをしました。",
+        "th": "ในคาบพละ ฉันได้เล่นยิมนาสติกบนเสื่อ",
+        "en": "In PE class, we did mat gymnastics."
+      }
+    },
+    "audioUrl": "たいそう",
+    "emoji": "🤸",
+    "source": "generated",
+    "wordEn": "gymnastics / physical exercises",
+    "japaneseEquivalent": "体操",
+    "examples": [
+      {
+        "ja": "毎朝ラジオ体操をしています。",
+        "kana": "まいあさラジオたいそうをしています。",
+        "th": "ทุกเช้าฉันออกกำลังกายตามวิทยุ",
+        "en": "I do radio calisthenics every morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "体育の授業で、マット体操をしました。",
+        "kana": "たいいくのじゅぎょうで、マットたいそうをしました。",
+        "th": "ในคาบพละ ฉันได้เล่นยิมนาสติกบนเสื่อ",
+        "en": "In PE class, we did mat gymnastics.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["体", "操"]
+  },
+  {
+    "id": "n3-shiai",
+    "jlptLevel": "N3",
+    "kanji": "試合",
+    "kana": "しあい",
+    "romaji": "shiai",
+    "meaningTh": "การแข่งขัน / เกม",
+    "meaningEn": "match / game",
+    "partOfSpeech": "noun",
+    "category": "sports",
+    "tags": ["sports", "match", "game", "competition", "event"],
+    "hamburger": {
+      "word": {
+        "ja": "試合",
+        "kana": "しあい",
+        "th": "การแข่งขัน / เกม",
+        "en": "match / game"
+      },
+      "phrase": {
+        "ja": "試合に勝つ",
+        "kana": "しあいかつ",
+        "th": "ชนะการแข่งขัน",
+        "en": "win a match"
+      },
+      "simpleSentence": {
+        "ja": "今日の試合は雨で中止になりました。",
+        "kana": "きょうのしあいあめでちゅうしになりました。",
+        "th": "การแข่งขันวันนี้ถูกยกเลิกเพราะฝน",
+        "en": "Today's match was canceled due to rain."
+      },
+      "contextSentence": {
+        "ja": "明日のサッカーの試合、一緒に行きませんか。",
+        "kana": "あしたのサッカーのしあい、いっしょにいきませんか。",
+        "th": "พรุ่งนี้มีแมตช์ฟุตบอล จะไปด้วยกันไหม",
+        "en": "There's a soccer match tomorrow, would you like to go together?"
+      }
+    },
+    "audioUrl": "しあい",
+    "emoji": "🏆",
+    "source": "generated",
+    "wordEn": "match / game",
+    "japaneseEquivalent": "試合",
+    "examples": [
+      {
+        "ja": "今日の試合は雨で中止になりました。",
+        "kana": "きょうのしあいあめでちゅうしになりました。",
+        "th": "การแข่งขันวันนี้ถูกยกเลิกเพราะฝน",
+        "en": "Today's match was canceled due to rain.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日のサッカーの試合、一緒に行きませんか。",
+        "kana": "あしたのサッカーのしあい、いっしょにいきませんか。",
+        "th": "พรุ่งนี้มีแมตช์ฟุตบอล จะไปด้วยกันไหม",
+        "en": "There's a soccer match tomorrow, would you like to go together?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["試", "合"]
+  }
+]

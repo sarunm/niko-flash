@@ -1,0 +1,817 @@
+[
+  {
+    "id": "n4-sanka",
+    "jlptLevel": "N4",
+    "kanji": "参加する",
+    "kana": "さんかする",
+    "romaji": "sanka suru",
+    "meaningTh": "เข้าร่วม",
+    "meaningEn": "participate",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "event"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "参加する",
+        "kana": "さんかする",
+        "th": "เข้าร่วม",
+        "en": "participate"
+      },
+      "phrase": {
+        "ja": "会議に参加する",
+        "kana": "かいぎにさんかする",
+        "th": "เข้าร่วมการประชุม",
+        "en": "participate in a meeting"
+      },
+      "simpleSentence": {
+        "ja": "来週のイベントに参加します。",
+        "kana": "らいしゅうのイベントにさんかします。",
+        "th": "ฉันจะเข้าร่วมงานสัปดาห์หน้า",
+        "en": "I will participate in next week's event."
+      },
+      "contextSentence": {
+        "ja": "日本人の友達と一緒に祭りに参加しました。",
+        "kana": "にほんじんのともだちといっしょにまつりにさんかしました。",
+        "th": "ฉันเข้าร่วมเทศกาลกับเพื่อนญี่ปุ่น",
+        "en": "I participated in a festival with my Japanese friend."
+      }
+    },
+    "audioUrl": "さんかする",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "participate",
+    "japaneseEquivalent": "参加する",
+    "examples": [
+      {
+        "ja": "来週のイベントに参加します。",
+        "kana": "らいしゅうのイベントにさんかします。",
+        "th": "ฉันจะเข้าร่วมงานสัปดาห์หน้า",
+        "en": "I will participate in next week's event.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本人の友達と一緒に祭りに参加しました。",
+        "kana": "にほんじんのともだちといっしょにまつりにさんかしました。",
+        "th": "ฉันเข้าร่วมเทศกาลกับเพื่อนญี่ปุ่น",
+        "en": "I participated in a festival with my Japanese friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "参",
+      "加"
+    ]
+  },
+  {
+    "id": "n4-teian",
+    "jlptLevel": "N4",
+    "kanji": "提案する",
+    "kana": "ていあんする",
+    "romaji": "teian suru",
+    "meaningTh": "เสนอ",
+    "meaningEn": "propose",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "提案する",
+        "kana": "ていあんする",
+        "th": "เสนอ",
+        "en": "propose"
+      },
+      "phrase": {
+        "ja": "新しいアイデアを提案する",
+        "kana": "あたらしいアイデアをていあんする",
+        "th": "เสนอไอเดียใหม่",
+        "en": "propose a new idea"
+      },
+      "simpleSentence": {
+        "ja": "会議でいい案を提案しました。",
+        "kana": "かいぎでいいあんをていあんしました。",
+        "th": "ฉันเสนอความคิดดีๆ ในที่ประชุม",
+        "en": "I proposed a good idea at the meeting."
+      },
+      "contextSentence": {
+        "ja": "チームに新しい計画を提案しました。",
+        "kana": "チームにあたらしいけいかくをていあんしました。",
+        "th": "ฉันเสนอแผนงานใหม่ให้ทีม",
+        "en": "I proposed a new plan to the team."
+      }
+    },
+    "audioUrl": "ていあんする",
+    "emoji": "💡",
+    "source": "generated",
+    "wordEn": "propose",
+    "japaneseEquivalent": "提案する",
+    "examples": [
+      {
+        "ja": "会議でいい案を提案しました。",
+        "kana": "かいぎでいいあんをていあんしました。",
+        "th": "ฉันเสนอความคิดดีๆ ในที่ประชุม",
+        "en": "I proposed a good idea at the meeting.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "チームに新しい計画を提案しました。",
+        "kana": "チームにあたらしいけいかくをていあんしました。",
+        "th": "ฉันเสนอแผนงานใหม่ให้ทีม",
+        "en": "I proposed a new plan to the team.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "提",
+      "案"
+    ]
+  },
+  {
+    "id": "n4-setsumei",
+    "jlptLevel": "N4",
+    "kanji": "説明する",
+    "kana": "せつめいする",
+    "romaji": "setsumei suru",
+    "meaningTh": "อธิบาย",
+    "meaningEn": "explain",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "communication"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "説明する",
+        "kana": "せつめいする",
+        "th": "อธิบาย",
+        "en": "explain"
+      },
+      "phrase": {
+        "ja": "ルールを説明する",
+        "kana": "ルールをせつめいする",
+        "th": "อธิบายกฎ",
+        "en": "explain the rules"
+      },
+      "simpleSentence": {
+        "ja": "先生が道を説明しました。",
+        "kana": "せんせいがみちをせつめいしました。",
+        "th": "ครูอธิบายเส้นทาง",
+        "en": "The teacher explained the way."
+      },
+      "contextSentence": {
+        "ja": "地図を使って駅までの道を説明しました。",
+        "kana": "ちずをつかってえきまでのみちをせつめいしました。",
+        "th": "อธิบายเส้นทางไปสถานีโดยใช้แผนที่",
+        "en": "I explained the way to the station using a map."
+      }
+    },
+    "audioUrl": "せつめいする",
+    "emoji": "📖",
+    "source": "generated",
+    "wordEn": "explain",
+    "japaneseEquivalent": "説明する",
+    "examples": [
+      {
+        "ja": "先生が道を説明しました。",
+        "kana": "せんせいがみちをせつめいしました。",
+        "th": "ครูอธิบายเส้นทาง",
+        "en": "The teacher explained the way.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "地図を使って駅までの道を説明しました。",
+        "kana": "ちずをつかってえきまでのみちをせつめいしました。",
+        "th": "อธิบายเส้นทางไปสถานีโดยใช้แผนที่",
+        "en": "I explained the way to the station using a map.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "説",
+      "明"
+    ]
+  },
+  {
+    "id": "n4-youkyuu",
+    "jlptLevel": "N4",
+    "kanji": "要求する",
+    "kana": "ようきゅうする",
+    "romaji": "youkyuu suru",
+    "meaningTh": "เรียกร้อง",
+    "meaningEn": "demand",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "要求する",
+        "kana": "ようきゅうする",
+        "th": "เรียกร้อง",
+        "en": "demand"
+      },
+      "phrase": {
+        "ja": "変更を要求する",
+        "kana": "へんこうをようきゅうする",
+        "th": "เรียกร้องให้เปลี่ยนแปลง",
+        "en": "demand a change"
+      },
+      "simpleSentence": {
+        "ja": "客は返金を要求しました。",
+        "kana": "きゃくはへんきんをようきゅうしました。",
+        "th": "ลูกค้าเรียกร้องให้คืนเงิน",
+        "en": "The customer demanded a refund."
+      },
+      "contextSentence": {
+        "ja": "会社に待遇の改善を要求しました。",
+        "kana": "かいしゃにたいぐうのかいぜんをようきゅうしました。",
+        "th": "ฉันเรียกร้องให้บริษัทปรับปรุงสวัสดิการ",
+        "en": "I demanded that the company improve benefits."
+      }
+    },
+    "audioUrl": "ようきゅうする",
+    "emoji": "📢",
+    "source": "generated",
+    "wordEn": "demand",
+    "japaneseEquivalent": "要求する",
+    "examples": [
+      {
+        "ja": "客は返金を要求しました。",
+        "kana": "きゃくはへんきんをようきゅうしました。",
+        "th": "ลูกค้าเรียกร้องให้คืนเงิน",
+        "en": "The customer demanded a refund.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会社に待遇の改善を要求しました。",
+        "kana": "かいしゃにたいぐうのかいぜんをようきゅうしました。",
+        "th": "ฉันเรียกร้องให้บริษัทปรับปรุงสวัสดิการ",
+        "en": "I demanded that the company improve benefits.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "要",
+      "求"
+    ]
+  },
+  {
+    "id": "n4-doui",
+    "jlptLevel": "N4",
+    "kanji": "同意する",
+    "kana": "どういする",
+    "romaji": "doui suru",
+    "meaningTh": "เห็นด้วย",
+    "meaningEn": "agree",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "opinion"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "同意する",
+        "kana": "どういする",
+        "th": "เห็นด้วย",
+        "en": "agree"
+      },
+      "phrase": {
+        "ja": "意見に同意する",
+        "kana": "いけんにどういする",
+        "th": "เห็นด้วยกับความคิดเห็น",
+        "en": "agree with an opinion"
+      },
+      "simpleSentence": {
+        "ja": "彼の意見に同意します。",
+        "kana": "かれのいけんにどういします。",
+        "th": "ฉันเห็นด้วยกับความคิดเห็นของเขา",
+        "en": "I agree with his opinion."
+      },
+      "contextSentence": {
+        "ja": "私はこの計画に同意しました。",
+        "kana": "わたしはこのけいかくにどういしました。",
+        "th": "ฉันเห็นด้วยกับแผนนี้",
+        "en": "I agreed to this plan."
+      }
+    },
+    "audioUrl": "どういする",
+    "emoji": "👍",
+    "source": "generated",
+    "wordEn": "agree",
+    "japaneseEquivalent": "同意する",
+    "examples": [
+      {
+        "ja": "彼の意見に同意します。",
+        "kana": "かれのいけんにどういします。",
+        "th": "ฉันเห็นด้วยกับความคิดเห็นของเขา",
+        "en": "I agree with his opinion.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私はこの計画に同意しました。",
+        "kana": "わたしはこのけいかくにどういしました。",
+        "th": "ฉันเห็นด้วยกับแผนนี้",
+        "en": "I agreed to this plan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "同",
+      "意"
+    ]
+  },
+  {
+    "id": "n4-hantai",
+    "jlptLevel": "N4",
+    "kanji": "反対する",
+    "kana": "はんたいする",
+    "romaji": "hantai suru",
+    "meaningTh": "คัดค้าน",
+    "meaningEn": "oppose",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "opinion"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "反対する",
+        "kana": "はんたいする",
+        "th": "คัดค้าน",
+        "en": "oppose"
+      },
+      "phrase": {
+        "ja": "計画に反対する",
+        "kana": "けいかくにはんたいする",
+        "th": "คัดค้านแผน",
+        "en": "oppose a plan"
+      },
+      "simpleSentence": {
+        "ja": "父は私の結婚に反対しました。",
+        "kana": "ちちはわたしのけっこんにはんたいしました。",
+        "th": "พ่อคัดค้านการแต่งงานของฉัน",
+        "en": "My father opposed my marriage."
+      },
+      "contextSentence": {
+        "ja": "多くの人がこの法律に反対しました。",
+        "kana": "おおくのひとがこのほうりつにはんたいしました。",
+        "th": "คนจำนวนมากคัดค้านกฎหมายฉบับนี้",
+        "en": "Many people opposed this law."
+      }
+    },
+    "audioUrl": "はんたいする",
+    "emoji": "🙅",
+    "source": "generated",
+    "wordEn": "oppose",
+    "japaneseEquivalent": "反対する",
+    "examples": [
+      {
+        "ja": "父は私の結婚に反対しました。",
+        "kana": "ちちはわたしのけっこんにはんたいしました。",
+        "th": "พ่อคัดค้านการแต่งงานของฉัน",
+        "en": "My father opposed my marriage.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "多くの人がこの法律に反対しました。",
+        "kana": "おおくのひとがこのほうりつにはんたいしました。",
+        "th": "คนจำนวนมากคัดค้านกฎหมายฉบับนี้",
+        "en": "Many people opposed this law.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "反",
+      "対"
+    ]
+  },
+  {
+    "id": "n4-shoukai",
+    "jlptLevel": "N4",
+    "kanji": "紹介する",
+    "kana": "しょうかいする",
+    "romaji": "shoukai suru",
+    "meaningTh": "แนะนำ",
+    "meaningEn": "introduce",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "social"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "紹介する",
+        "kana": "しょうかいする",
+        "th": "แนะนำ",
+        "en": "introduce"
+      },
+      "phrase": {
+        "ja": "友達を紹介する",
+        "kana": "ともだちをしょうかいする",
+        "th": "แนะนำเพื่อน",
+        "en": "introduce a friend"
+      },
+      "simpleSentence": {
+        "ja": "田中さんを山本さんに紹介しました。",
+        "kana": "たなかさんをやまもとさんにしょうかいしました。",
+        "th": "ฉันแนะนำคุณทานากะให้คุณยามาโมโตะ",
+        "en": "I introduced Tanaka-san to Yamamoto-san."
+      },
+      "contextSentence": {
+        "ja": "新しい友達を家族に紹介しました。",
+        "kana": "あたらしいともだちをかぞくにしょうかいしました。",
+        "th": "ฉันแนะนำเพื่อนใหม่ให้ครอบครัว",
+        "en": "I introduced my new friend to my family."
+      }
+    },
+    "audioUrl": "しょうかいする",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "introduce",
+    "japaneseEquivalent": "紹介する",
+    "examples": [
+      {
+        "ja": "田中さんを山本さんに紹介しました。",
+        "kana": "たなかさんをやまもとさんにしょうかいしました。",
+        "th": "ฉันแนะนำคุณทานากะให้คุณยามาโมโตะ",
+        "en": "I introduced Tanaka-san to Yamamoto-san.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい友達を家族に紹介しました。",
+        "kana": "あたらしいともだちをかぞくにしょうかいしました。",
+        "th": "ฉันแนะนำเพื่อนใหม่ให้ครอบครัว",
+        "en": "I introduced my new friend to my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "紹",
+      "介"
+    ]
+  },
+  {
+    "id": "n4-honyaku",
+    "jlptLevel": "N4",
+    "kanji": "翻訳する",
+    "kana": "ほんやくする",
+    "romaji": "honyaku suru",
+    "meaningTh": "แปล",
+    "meaningEn": "translate",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "language"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "翻訳する",
+        "kana": "ほんやくする",
+        "th": "แปล",
+        "en": "translate"
+      },
+      "phrase": {
+        "ja": "日本語を英語に翻訳する",
+        "kana": "にほんごをえいごにほんやくする",
+        "th": "แปลภาษาญี่ปุ่นเป็นภาษาอังกฤษ",
+        "en": "translate Japanese into English"
+      },
+      "simpleSentence": {
+        "ja": "この文を翻訳しました。",
+        "kana": "このぶんをほんやくしました。",
+        "th": "ฉันแปลประโยคนี้แล้ว",
+        "en": "I translated this sentence."
+      },
+      "contextSentence": {
+        "ja": "友達が日本語の本をタイ語に翻訳しました。",
+        "kana": "ともだちがにほんごのほんをタイごにほんやくしました。",
+        "th": "เพื่อนแปลหนังสือภาษาญี่ปุ่นเป็นภาษาไทย",
+        "en": "My friend translated a Japanese book into Thai."
+      }
+    },
+    "audioUrl": "ほんやくする",
+    "emoji": "🌐",
+    "source": "generated",
+    "wordEn": "translate",
+    "japaneseEquivalent": "翻訳する",
+    "examples": [
+      {
+        "ja": "この文を翻訳しました。",
+        "kana": "このぶんをほんやくしました。",
+        "th": "ฉันแปลประโยคนี้แล้ว",
+        "en": "I translated this sentence.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達が日本語の本をタイ語に翻訳しました。",
+        "kana": "ともだちがにほんごのほんをタイごにほんやくしました。",
+        "th": "เพื่อนแปลหนังสือภาษาญี่ปุ่นเป็นภาษาไทย",
+        "en": "My friend translated a Japanese book into Thai.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "翻",
+      "訳"
+    ]
+  },
+  {
+    "id": "n4-kenkyuu",
+    "jlptLevel": "N4",
+    "kanji": "研究する",
+    "kana": "けんきゅうする",
+    "romaji": "kenkyuu suru",
+    "meaningTh": "วิจัย",
+    "meaningEn": "research",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "study"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "研究する",
+        "kana": "けんきゅうする",
+        "th": "วิจัย",
+        "en": "research"
+      },
+      "phrase": {
+        "ja": "歴史を研究する",
+        "kana": "れきしをけんきゅうする",
+        "th": "วิจัยประวัติศาสตร์",
+        "en": "research history"
+      },
+      "simpleSentence": {
+        "ja": "大学で日本史を研究しています。",
+        "kana": "だいがくでにほんしをけんきゅうしています。",
+        "th": "ฉันกำลังวิจัยประวัติศาสตร์ญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I am researching Japanese history at university."
+      },
+      "contextSentence": {
+        "ja": "研究者は新しい薬を研究しています。",
+        "kana": "けんきゅうしゃはあたらしいくすりをけんきゅうしています。",
+        "th": "นักวิจัยกำลังศึกษาวิจัยยาใหม่",
+        "en": "Researchers are researching a new medicine."
+      }
+    },
+    "audioUrl": "けんきゅうする",
+    "emoji": "🔬",
+    "source": "generated",
+    "wordEn": "research",
+    "japaneseEquivalent": "研究する",
+    "examples": [
+      {
+        "ja": "大学で日本史を研究しています。",
+        "kana": "だいがくでにほんしをけんきゅうしています。",
+        "th": "ฉันกำลังวิจัยประวัติศาสตร์ญี่ปุ่นที่มหาวิทยาลัย",
+        "en": "I am researching Japanese history at university.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "研究者は新しい薬を研究しています。",
+        "kana": "けんきゅうしゃはあたらしいくすりをけんきゅうしています。",
+        "th": "นักวิจัยกำลังศึกษาวิจัยยาใหม่",
+        "en": "Researchers are researching a new medicine.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "研",
+      "究"
+    ]
+  },
+  {
+    "id": "n4-kaihatsu",
+    "jlptLevel": "N4",
+    "kanji": "開発する",
+    "kana": "かいはつする",
+    "romaji": "kaihatsu suru",
+    "meaningTh": "พัฒนา",
+    "meaningEn": "develop",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "technology"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "開発する",
+        "kana": "かいはつする",
+        "th": "พัฒนา",
+        "en": "develop"
+      },
+      "phrase": {
+        "ja": "新しいアプリを開発する",
+        "kana": "あたらしいアプリをかいはつする",
+        "th": "พัฒนาแอปพลิเคชันใหม่",
+        "en": "develop a new app"
+      },
+      "simpleSentence": {
+        "ja": "会社が新しいゲームを開発しました。",
+        "kana": "かいしゃがあたらしいゲームをかいはつしました。",
+        "th": "บริษัทได้พัฒนาเกมใหม่",
+        "en": "The company developed a new game."
+      },
+      "contextSentence": {
+        "ja": "日本で新しい技術を開発しました。",
+        "kana": "にほんであたらしいぎじゅつをかいはつしました。",
+        "th": "มีการพัฒนาเทคโนโลยีใหม่ในญี่ปุ่น",
+        "en": "They developed new technology in Japan."
+      }
+    },
+    "audioUrl": "かいはつする",
+    "emoji": "💻",
+    "source": "generated",
+    "wordEn": "develop",
+    "japaneseEquivalent": "開発する",
+    "examples": [
+      {
+        "ja": "会社が新しいゲームを開発しました。",
+        "kana": "かいしゃがあたらしいゲームをかいはつしました。",
+        "th": "บริษัทได้พัฒนาเกมใหม่",
+        "en": "The company developed a new game.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本で新しい技術を開発しました。",
+        "kana": "にほんであたらしいぎじゅつをかいはつしました。",
+        "th": "มีการพัฒนาเทคโนโลยีใหม่ในญี่ปุ่น",
+        "en": "They developed new technology in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "開",
+      "発"
+    ]
+  },
+  {
+    "id": "n4-seisan",
+    "jlptLevel": "N4",
+    "kanji": "生産する",
+    "kana": "せいさんする",
+    "romaji": "seisan suru",
+    "meaningTh": "ผลิต",
+    "meaningEn": "produce",
+    "partOfSpeech": "suru-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "industry"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "生産する",
+        "kana": "せいさんする",
+        "th": "ผลิต",
+        "en": "produce"
+      },
+      "phrase": {
+        "ja": "車を生産する",
+        "kana": "くるまをせいさんする",
+        "th": "ผลิตรถยนต์",
+        "en": "produce cars"
+      },
+      "simpleSentence": {
+        "ja": "日本はたくさんの車を生産します。",
+        "kana": "にほんはたくさんのくるまをせいさんします。",
+        "th": "ญี่ปุ่นผลิตรถยนต์จำนวนมาก",
+        "en": "Japan produces many cars."
+      },
+      "contextSentence": {
+        "ja": "この村では米を生産しています。",
+        "kana": "このむらではこめをせいさんしています。",
+        "th": "หมู่บ้านนี้ผลิตข้าว",
+        "en": "This village produces rice."
+      }
+    },
+    "audioUrl": "せいさんする",
+    "emoji": "🏭",
+    "source": "generated",
+    "wordEn": "produce",
+    "japaneseEquivalent": "生産する",
+    "examples": [
+      {
+        "ja": "日本はたくさんの車を生産します。",
+        "kana": "にほんはたくさんのくるまをせいさんします。",
+        "th": "ญี่ปุ่นผลิตรถยนต์จำนวนมาก",
+        "en": "Japan produces many cars.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この村では米を生産しています。",
+        "kana": "このむらではこめをせいさんしています。",
+        "th": "หมู่บ้านนี้ผลิตข้าว",
+        "en": "This village produces rice.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "生",
+      "産"
+    ]
+  },
+  {
+    "id": "n4-uru",
+    "jlptLevel": "N4",
+    "kanji": "売る",
+    "kana": "うる",
+    "romaji": "uru",
+    "meaningTh": "ขาย",
+    "meaningEn": "sell",
+    "partOfSpeech": "u-verb",
+    "category": "verbs",
+    "tags": [
+      "action",
+      "business"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "売る",
+        "kana": "うる",
+        "th": "ขาย",
+        "en": "sell"
+      },
+      "phrase": {
+        "ja": "古い本を売る",
+        "kana": "ふるいほんをうる",
+        "th": "ขายหนังสือเก่า",
+        "en": "sell old books"
+      },
+      "simpleSentence": {
+        "ja": "兄は車を売りました。",
+        "kana": "あにはくるまをうりました。",
+        "th": "พี่ชายขายรถแล้ว",
+        "en": "My brother sold his car."
+      },
+      "contextSentence": {
+        "ja": "駅前の店でかばんを売っています。",
+        "kana": "えきまえのみせでかばんをうっています。",
+        "th": "ร้านหน้าสถานีขายกระเป๋า",
+        "en": "A shop in front of the station sells bags."
+      }
+    },
+    "audioUrl": "うる",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "sell",
+    "japaneseEquivalent": "売る",
+    "examples": [
+      {
+        "ja": "兄は車を売りました。",
+        "kana": "あにはくるまをうりました。",
+        "th": "พี่ชายขายรถแล้ว",
+        "en": "My brother sold his car.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "駅前の店でかばんを売っています。",
+        "kana": "えきまえのみせでかばんをうっています。",
+        "th": "ร้านหน้าสถานีขายกระเป๋า",
+        "en": "A shop in front of the station sells bags.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "売"
+    ]
+  }
+]

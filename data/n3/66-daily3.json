@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-kurashi-daily3",
+    "jlptLevel": "N3",
+    "kanji": "暮らし",
+    "kana": "くらし",
+    "romaji": "kurashi",
+    "meaningTh": "ชีวิตประจำวัน / การใช้ชีวิต",
+    "meaningEn": "daily life / living",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["life", "daily", "living"],
+    "hamburger": {
+      "word": {
+        "ja": "暮らし",
+        "kana": "くらし",
+        "th": "ชีวิตประจำวัน / การใช้ชีวิต",
+        "en": "daily life / living"
+      },
+      "phrase": {
+        "ja": "暮らしの様子",
+        "kana": "くらしのようす",
+        "th": "สภาพชีวิต / การดำเนินชีวิต",
+        "en": "way of living / state of daily life"
+      },
+      "simpleSentence": {
+        "ja": "田舎の暮らしは静かです。",
+        "kana": "いなかのくらしはしずかです。",
+        "th": "ชีวิตในชนบทเงียบสงบ",
+        "en": "Country life is quiet."
+      },
+      "contextSentence": {
+        "ja": "彼らの暮らしは少しずつ変わってきました。",
+        "kana": "かれらのくらしはすこしずつかわってきました。",
+        "th": "ชีวิตของพวกเขาเปลี่ยนไปทีละนิด",
+        "en": "Their way of living has gradually changed."
+      }
+    },
+    "audioUrl": "くらし",
+    "emoji": "🏠",
+    "source": "generated",
+    "wordEn": "daily life / living",
+    "japaneseEquivalent": "暮らし",
+    "examples": [
+      {
+        "ja": "田舎の暮らしは静かです。",
+        "kana": "いなかのくらしはしずかです。",
+        "th": "ชีวิตในชนบทเงียบสงบ",
+        "en": "Country life is quiet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼らの暮らしは少しずつ変わってきました。",
+        "kana": "かれらのくらしはすこしずつかわってきました。",
+        "th": "ชีวิตของพวกเขาเปลี่ยนไปทีละนิด",
+        "en": "Their way of living has gradually changed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["暮"]
+  },
+  {
+    "id": "n3-seikatsu-daily3",
+    "jlptLevel": "N3",
+    "kanji": "生活",
+    "kana": "せいかつ",
+    "romaji": "seikatsu",
+    "meaningTh": "ชีวิต / การดำรงชีวิต",
+    "meaningEn": "life / living",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["life", "daily", "living"],
+    "hamburger": {
+      "word": {
+        "ja": "生活",
+        "kana": "せいかつ",
+        "th": "ชีวิต / การดำรงชีวิต",
+        "en": "life / living"
+      },
+      "phrase": {
+        "ja": "生活のリズム",
+        "kana": "せいかつリズム",
+        "th": "จังหวะชีวิต / รูปแบบการใช้ชีวิต",
+        "en": "rhythm of life / lifestyle pattern"
+      },
+      "simpleSentence": {
+        "ja": "東京での生活は忙しいです。",
+        "kana": "とうきょうでのせいかつはいそがしいです。",
+        "th": "ชีวิตในโตเกียววุ่นวาย",
+        "en": "Life in Tokyo is busy."
+      },
+      "contextSentence": {
+        "ja": "日本に来て、生活のリズムが変わりました。",
+        "kana": "にほんにきて、せいかつのリズムがかわりました。",
+        "th": "มาญี่ปุ่นแล้วจังหวะชีวิตเปลี่ยนไป",
+        "en": "After coming to Japan, my rhythm of life changed."
+      }
+    },
+    "audioUrl": "せいかつ",
+    "emoji": "🏙️",
+    "source": "generated",
+    "wordEn": "life / living",
+    "japaneseEquivalent": "生活",
+    "examples": [
+      {
+        "ja": "東京での生活は忙しいです。",
+        "kana": "とうきょうでのせいかつはいそがしいです。",
+        "th": "ชีวิตในโตเกียววุ่นวาย",
+        "en": "Life in Tokyo is busy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本に来て、生活のリズムが変わりました。",
+        "kana": "にほんにきて、せいかつのリズムがかわりました。",
+        "th": "มาญี่ปุ่นแล้วจังหวะชีวิตเปลี่ยนไป",
+        "en": "After coming to Japan, my rhythm of life changed.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["生", "活"]
+  },
+  {
+    "id": "n3-nichijo-daily3",
+    "jlptLevel": "N3",
+    "kanji": "日常",
+    "kana": "にちじょう",
+    "romaji": "nichijo",
+    "meaningTh": "ชีวิตประจำวัน / ทั่วไป",
+    "meaningEn": "daily life / ordinary",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["life", "daily", "ordinary"],
+    "hamburger": {
+      "word": {
+        "ja": "日常",
+        "kana": "にちじょう",
+        "th": "ชีวิตประจำวัน / ทั่วไป",
+        "en": "daily life / ordinary"
+      },
+      "phrase": {
+        "ja": "日常生活",
+        "kana": "にちじょうせいかつ",
+        "th": "ชีวิตประจำวัน",
+        "en": "daily life / everyday life"
+      },
+      "simpleSentence": {
+        "ja": "日常の小さな幸せが大切です。",
+        "kana": "にちじょうのちいさなしあわせがたいせつです。",
+        "th": "ความสุขเล็กๆ ในชีวิตประจำวันสำคัญมาก",
+        "en": "Small everyday happiness is important."
+      },
+      "contextSentence": {
+        "ja": "忙しい中でも、日常の楽しみを見つけたいです。",
+        "kana": "いそがしいなかでも、にちじょうのたのしみをみつけたいです。",
+        "th": "แม้จะวุ่นวาย ก็อยากหาความสุขในชีวิตประจำวัน",
+        "en": "Even when busy, I want to find joy in daily life."
+      }
+    },
+    "audioUrl": "にちじょう",
+    "emoji": "☀️",
+    "source": "generated",
+    "wordEn": "daily life / ordinary",
+    "japaneseEquivalent": "日常",
+    "examples": [
+      {
+        "ja": "日常の小さな幸せが大切です。",
+        "kana": "にちじょうのちいさなしあわせがたいせつです。",
+        "th": "ความสุขเล็กๆ ในชีวิตประจำวันสำคัญมาก",
+        "en": "Small everyday happiness is important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "忙しい中でも、日常の楽しみを見つけたいです。",
+        "kana": "いそがしいなかでも、にちじょうのたのしみをみつけたいです。",
+        "th": "แม้จะวุ่นวาย ก็อยากหาความสุขในชีวิตประจำวัน",
+        "en": "Even when busy, I want to find joy in daily life.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["日", "常"]
+  },
+  {
+    "id": "n3-kyujitsu-daily3",
+    "jlptLevel": "N3",
+    "kanji": "休日",
+    "kana": "きゅうじつ",
+    "romaji": "kyujitsu",
+    "meaningTh": "วันหยุด / วันพักผ่อน",
+    "meaningEn": "holiday / day off",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["holiday", "rest", "day off"],
+    "hamburger": {
+      "word": {
+        "ja": "休日",
+        "kana": "きゅうじつ",
+        "th": "วันหยุด / วันพักผ่อน",
+        "en": "holiday / day off"
+      },
+      "phrase": {
+        "ja": "休日の過ごし方",
+        "kana": "きゅうじつのすごしかた",
+        "th": "วิธีใช้วันหยุด",
+        "en": "how to spend a day off"
+      },
+      "simpleSentence": {
+        "ja": "休日は家でゆっくりします。",
+        "kana": "きゅうじつはいえでゆっくりします。",
+        "th": "วันหยุดอยู่บ้านผ่อนคลาย",
+        "en": "On days off, I relax at home."
+      },
+      "contextSentence": {
+        "ja": "今度の休日は友達と出かける予定です。",
+        "kana": "こんどのきゅうじつはともだちででかけるよていです。",
+        "th": "วันหยุดหน้ามีแผนจะออกไปกับเพื่อน",
+        "en": "I plan to go out with friends on my next day off."
+      }
+    },
+    "audioUrl": "きゅうじつ",
+    "emoji": "🏖️",
+    "source": "generated",
+    "wordEn": "holiday / day off",
+    "japaneseEquivalent": "休日",
+    "examples": [
+      {
+        "ja": "休日は家でゆっくりします。",
+        "kana": "きゅうじつはいえでゆっくりします。",
+        "th": "วันหยุดอยู่บ้านผ่อนคลาย",
+        "en": "On days off, I relax at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今度の休日は友達と出かける予定です。",
+        "kana": "こんどのきゅうじつはともだちででかけるよていです。",
+        "th": "วันหยุดหน้ามีแผนจะออกไปกับเพื่อน",
+        "en": "I plan to go out with friends on my next day off.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["休", "日"]
+  },
+  {
+    "id": "n3-sugosu-daily3",
+    "jlptLevel": "N3",
+    "kanji": "過ごす",
+    "kana": "すごす",
+    "romaji": "sugosu",
+    "meaningTh": "ใช้เวลา / ผ่านไป",
+    "meaningEn": "to spend (time) / to pass",
+    "partOfSpeech": "verb",
+    "category": "daily",
+    "tags": ["time", "daily", "verb"],
+    "hamburger": {
+      "word": {
+        "ja": "過ごす",
+        "kana": "すごす",
+        "th": "ใช้เวลา / ผ่านไป",
+        "en": "to spend (time) / to pass"
+      },
+      "phrase": {
+        "ja": "時間を過ごす",
+        "kana": "じかんをすごす",
+        "th": "ใช้เวลา / ผ่านเวลาไป",
+        "en": "to spend time"
+      },
+      "simpleSentence": {
+        "ja": "週末は家族と過ごします。",
+        "kana": "しゅうまつはかぞくとすごします。",
+        "th": "วันหยุดอยู่กับครอบครัว",
+        "en": "I spend weekends with my family."
+      },
+      "contextSentence": {
+        "ja": "日本で一年を過ごして、たくさんのことを学びました。",
+        "kana": "にほんでいちねんをすごして、たくさんのことをまなびました。",
+        "th": "ใช้เวลาในญี่ปุ่นมาหนึ่งปี ได้เรียนรู้อะไรมากมาย",
+        "en": "I spent a year in Japan and learned many things."
+      }
+    },
+    "audioUrl": "すごす",
+    "emoji": "⏳",
+    "source": "generated",
+    "wordEn": "to spend (time) / to pass",
+    "japaneseEquivalent": "過ごす",
+    "examples": [
+      {
+        "ja": "週末は家族と過ごします。",
+        "kana": "しゅうまつはかぞくとすごします。",
+        "th": "วันหยุดอยู่กับครอบครัว",
+        "en": "I spend weekends with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本で一年を過ごして、たくさんのことを学びました。",
+        "kana": "にほんでいちねんをすごして、たくさんのことをまなびました。",
+        "th": "ใช้เวลาในญี่ปุ่นมาหนึ่งปี ได้เรียนรู้อะไรมากมาย",
+        "en": "I spent a year in Japan and learned many things.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["過"]
+  },
+  {
+    "id": "n3-chikoku-daily3",
+    "jlptLevel": "N3",
+    "kanji": "遅刻",
+    "kana": "ちこく",
+    "romaji": "chikoku",
+    "meaningTh": "มาสาย / การมาสาย",
+    "meaningEn": "lateness / tardiness",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["time", "late", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "遅刻",
+        "kana": "ちこく",
+        "th": "มาสาย / การมาสาย",
+        "en": "lateness / tardiness"
+      },
+      "phrase": {
+        "ja": "遅刻しないように",
+        "kana": "ちこくしないように",
+        "th": "เพื่อไม่ให้มาสาย",
+        "en": "so as not to be late"
+      },
+      "simpleSentence": {
+        "ja": "今日は電車が遅れて、学校に遅刻しました。",
+        "kana": "きょうはでんしゃがおくれて、がっこうにちこくしました。",
+        "th": "วันนี้รถไฟมาช้า โรงเรียนเลยมาสาย",
+        "en": "The train was late today, so I was late to school."
+      },
+      "contextSentence": {
+        "ja": "遅刻しないように、いつもより早く家を出ました。",
+        "kana": "ちこくしないように、いつもよりはやくいえをでました。",
+        "th": "เพื่อไม่ให้มาสาย ออกจากบ้านเร็วกว่าปกติ",
+        "en": "So as not to be late, I left home earlier than usual."
+      }
+    },
+    "audioUrl": "ちこく",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "lateness / tardiness",
+    "japaneseEquivalent": "遅刻",
+    "examples": [
+      {
+        "ja": "今日は電車が遅れて、学校に遅刻しました。",
+        "kana": "きょうはでんしゃがおくれて、がっこうにちこくしました。",
+        "th": "วันนี้รถไฟมาช้า โรงเรียนเลยมาสาย",
+        "en": "The train was late today, so I was late to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "遅刻しないように、いつもより早く家を出ました。",
+        "kana": "ちこくしないように、いつもよりはやくいえをでました。",
+        "th": "เพื่อไม่ให้มาสาย ออกจากบ้านเร็วกว่าปกติ",
+        "en": "So as not to be late, I left home earlier than usual.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["遅"]
+  },
+  {
+    "id": "n3-hayaoki-daily3",
+    "jlptLevel": "N3",
+    "kanji": "早起き",
+    "kana": "はやおき",
+    "romaji": "hayaoki",
+    "meaningTh": "ตื่นเช้า / การตื่นเช้า",
+    "meaningEn": "early rising / waking up early",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["morning", "habit", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "早起き",
+        "kana": "はやおき",
+        "th": "ตื่นเช้า / การตื่นเช้า",
+        "en": "early rising / waking up early"
+      },
+      "phrase": {
+        "ja": "早起きする",
+        "kana": "はやおきする",
+        "th": "ตื่นเช้า",
+        "en": "to wake up early"
+      },
+      "simpleSentence": {
+        "ja": "毎朝早起きしてジョギングをします。",
+        "kana": "まいあさはやおきしてジョギングをします。",
+        "th": "ทุกเช้าตื่นเช้าแล้ววิ่ง",
+        "en": "I wake up early every morning and jog."
+      },
+      "contextSentence": {
+        "ja": "早起きは三文の徳と言いますが、本当にその通りだと思います。",
+        "kana": "はやおきはさんもんのとくといいますが、ほんとうにそのとおりだとおもいます。",
+        "th": "มีคำกล่าวว่าตื่นเช้าเป็นความดี ฉันคิดว่าจริงๆ",
+        "en": "They say early to bed and early to rise is good, and I really think so."
+      }
+    },
+    "audioUrl": "はやおき",
+    "emoji": "🌅",
+    "source": "generated",
+    "wordEn": "early rising / waking up early",
+    "japaneseEquivalent": "早起き",
+    "examples": [
+      {
+        "ja": "毎朝早起きしてジョギングをします。",
+        "kana": "まいあさはやおきしてジョギングをします。",
+        "th": "ทุกเช้าตื่นเช้าแล้ววิ่ง",
+        "en": "I wake up early every morning and jog.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "早起きは三文の徳と言いますが、本当にその通りだと思います。",
+        "kana": "はやおきはさんもんのとくといいますが、ほんとうにそのとおりだとおもいます。",
+        "th": "มีคำกล่าวว่าตื่นเช้าเป็นความดี ฉันคิดว่าจริงๆ",
+        "en": "They say early to bed and early to rise is good, and I really think so.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["早", "起"]
+  },
+  {
+    "id": "n3-yofukashi-daily3",
+    "jlptLevel": "N3",
+    "kanji": "夜更かし",
+    "kana": "よふかし",
+    "romaji": "yofukashi",
+    "meaningTh": "นอนดึก / การนอนดึก",
+    "meaningEn": "staying up late / sitting up late at night",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["night", "habit", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "夜更かし",
+        "kana": "よふかし",
+        "th": "นอนดึก / การนอนดึก",
+        "en": "staying up late / sitting up late at night"
+      },
+      "phrase": {
+        "ja": "夜更かしする",
+        "kana": "よふかしする",
+        "th": "นอนดึก",
+        "en": "to stay up late"
+      },
+      "simpleSentence": {
+        "ja": "昨日は夜更かしをして、今日は眠いです。",
+        "kana": "きのうはよふかしをして、きょうはねむいです。",
+        "th": "เมื่อวานนอนดึก วันนี้เลยง่วง",
+        "en": "I stayed up late yesterday, so I'm sleepy today."
+      },
+      "contextSentence": {
+        "ja": "夜更かしは体に悪いと知っていてついしてしまいます。",
+        "kana": "よふかしはからだにわるいとしっていてついしてしまいます。",
+        "th": "รู้ว่านอนดึกไม่ดีต่อสุขภาพ แต่ก็ยังทำอยู่",
+        "en": "I know staying up late is bad for my health, but I still end up doing it."
+      }
+    },
+    "audioUrl": "よふかし",
+    "emoji": "🌙",
+    "source": "generated",
+    "wordEn": "staying up late / sitting up late at night",
+    "japaneseEquivalent": "夜更かし",
+    "examples": [
+      {
+        "ja": "昨日は夜更かしをして、今日は眠いです。",
+        "kana": "きのうはよふかしをして、きょうはねむいです。",
+        "th": "เมื่อวานนอนดึก วันนี้เลยง่วง",
+        "en": "I stayed up late yesterday, so I'm sleepy today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜更かしは体に悪いと知っていてついしてしまいます。",
+        "kana": "よふかしはからだにわるいとしっていてついしてしまいます。",
+        "th": "รู้ว่านอนดึกไม่ดีต่อสุขภาพ แต่ก็ยังทำอยู่",
+        "en": "I know staying up late is bad for my health, but I still end up doing it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["夜", "更"]
+  },
+  {
+    "id": "n3-shukan-daily3",
+    "jlptLevel": "N3",
+    "kanji": "習慣",
+    "kana": "しゅうかん",
+    "romaji": "shukan",
+    "meaningTh": "นิสัย / อนุธรรม",
+    "meaningEn": "habit / custom",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["habit", "custom", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "習慣",
+        "kana": "しゅうかん",
+        "th": "นิสัย / อนุธรรม",
+        "en": "habit / custom"
+      },
+      "phrase": {
+        "ja": "生活習慣",
+        "kana": "せいかつしゅうかん",
+        "th": "นิสัยในชีวิตประจำวัน",
+        "en": "lifestyle habits"
+      },
+      "simpleSentence": {
+        "ja": "毎日運動する習慣をつけたいです。",
+        "kana": "まいにちうんどうするしゅうかんをつけたいです。",
+        "th": "อยากสร้างนิสัยออกกำลังกายทุกวัน",
+        "en": "I want to build a habit of exercising every day."
+      },
+      "contextSentence": {
+        "ja": "日本には食事前に「いただきます」と言う習慣があります。",
+        "kana": "にほんにはしょくじまえに「いただきます」というしゅうかんがあります。",
+        "th": "ในญี่ปุ่นมีนิสัยพูดว่า 'อิตาดากิมาส' ก่อนกินข้าว",
+        "en": "In Japan, there is a custom of saying 'itadakimasu' before meals."
+      }
+    },
+    "audioUrl": "しゅうかん",
+    "emoji": "🔄",
+    "source": "generated",
+    "wordEn": "habit / custom",
+    "japaneseEquivalent": "習慣",
+    "examples": [
+      {
+        "ja": "毎日運動する習慣をつけたいです。",
+        "kana": "まいにちうんどうするしゅうかんをつけたいです。",
+        "th": "อยากสร้างนิสัยออกกำลังกายทุกวัน",
+        "en": "I want to build a habit of exercising every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本には食事前に「いただきます」と言う習慣があります。",
+        "kana": "にほんにはしょくじまえに「いただきます」というしゅうかんがあります。",
+        "th": "ในญี่ปุ่นมีนิสัยพูดว่า 'อิตาดากิมาส' ก่อนกินข้าว",
+        "en": "In Japan, there is a custom of saying 'itadakimasu' before meals.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["習", "慣"]
+  },
+  {
+    "id": "n3-kisoku-daily3",
+    "jlptLevel": "N3",
+    "kanji": "規則",
+    "kana": "きそく",
+    "romaji": "kisoku",
+    "meaningTh": "กฎ / ระเบียบ",
+    "meaningEn": "rule / regulation",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["rule", "regulation", "society"],
+    "hamburger": {
+      "word": {
+        "ja": "規則",
+        "kana": "きそく",
+        "th": "กฎ / ระเบียบ",
+        "en": "rule / regulation"
+      },
+      "phrase": {
+        "ja": "学校の規則",
+        "kana": "がっこうのきそく",
+        "th": "กฎของโรงเรียน",
+        "en": "school rules"
+      },
+      "simpleSentence": {
+        "ja": "この学校は規則が厳しいです。",
+        "kana": "このがっこうはきそくがきびしいです。",
+        "th": "โรงเรียนนี้มีกฎเข้มงวด",
+        "en": "This school has strict rules."
+      },
+      "contextSentence": {
+        "ja": "新しい規則ができて、図書館で食事できなくなりました。",
+        "kana": "あたらしいきそくができて、としょかんでしょくじできなくなりました。",
+        "th": "มีกฎใหม่ขึ้นมา เลยกินข้าวในห้องสมุดไม่ได้แล้ว",
+        "en": "A new rule was made, and now we can't eat in the library."
+      }
+    },
+    "audioUrl": "きそく",
+    "emoji": "📏",
+    "source": "generated",
+    "wordEn": "rule / regulation",
+    "japaneseEquivalent": "規則",
+    "examples": [
+      {
+        "ja": "この学校は規則が厳しいです。",
+        "kana": "このがっこうはきそくがきびしいです。",
+        "th": "โรงเรียนนี้มีกฎเข้มงวด",
+        "en": "This school has strict rules.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい規則ができて、図書館で食事できなくなりました。",
+        "kana": "あたらしいきそくができて、としょかんでしょくじできなくなりました。",
+        "th": "มีกฎใหม่ขึ้นมา เลยกินข้าวในห้องสมุดไม่ได้แล้ว",
+        "en": "A new rule was made, and now we can't eat in the library.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["規", "則"]
+  },
+  {
+    "id": "n3-chumon-daily3",
+    "jlptLevel": "N3",
+    "kanji": "注文",
+    "kana": "ちゅうもん",
+    "romaji": "chumon",
+    "meaningTh": "สั่ง / การสั่งซื้อ",
+    "meaningEn": "order / request",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["order", "shopping", "food"],
+    "hamburger": {
+      "word": {
+        "ja": "注文",
+        "kana": "ちゅうもん",
+        "th": "สั่ง / การสั่งซื้อ",
+        "en": "order / request"
+      },
+      "phrase": {
+        "ja": "料理を注文する",
+        "kana": "りょうりをちゅうもんする",
+        "th": "สั่งอาหาร",
+        "en": "to order food"
+      },
+      "simpleSentence": {
+        "ja": "レストランでパスタを注文しました。",
+        "kana": "レストランでパスタをちゅうもんしました。",
+        "th": "สั่งพาสต้าที่ร้านอาหาร",
+        "en": "I ordered pasta at the restaurant."
+      },
+      "contextSentence": {
+        "ja": "ネットで本を注文して、三日後に届きました。",
+        "kana": "ネットでほんをちゅうもんして、みっかとどきました。",
+        "th": "สั่งหนังสือผ่านเน็ต แล้วมาถึงในสามวัน",
+        "en": "I ordered a book online, and it arrived three days later."
+      }
+    },
+    "audioUrl": "ちゅうもん",
+    "emoji": "📝",
+    "source": "generated",
+    "wordEn": "order / request",
+    "japaneseEquivalent": "注文",
+    "examples": [
+      {
+        "ja": "レストランでパスタを注文しました。",
+        "kana": "レストランでパスタをちゅうもんしました。",
+        "th": "สั่งพาสต้าที่ร้านอาหาร",
+        "en": "I ordered pasta at the restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "ネットで本を注文して、三日後に届きました。",
+        "kana": "ネットでほんをちゅうもんして、みっかとどきました。",
+        "th": "สั่งหนังสือผ่านเน็ต แล้วมาถึงในสามวัน",
+        "en": "I ordered a book online, and it arrived three days later.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["注", "文"]
+  },
+  {
+    "id": "n3-todoku-daily3",
+    "jlptLevel": "N3",
+    "kanji": "届く",
+    "kana": "とどく",
+    "romaji": "todoku",
+    "meaningTh": "ถึง / มาถึง",
+    "meaningEn": "to reach / to arrive",
+    "partOfSpeech": "verb",
+    "category": "daily",
+    "tags": ["arrive", "delivery", "verb"],
+    "hamburger": {
+      "word": {
+        "ja": "届く",
+        "kana": "とどく",
+        "th": "ถึง / มาถึง",
+        "en": "to reach / to arrive"
+      },
+      "phrase": {
+        "ja": "手元に届く",
+        "kana": "てもとにとどく",
+        "th": "มาถึงมือ / ได้รับ",
+        "en": "to arrive at hand / to be received"
+      },
+      "simpleSentence": {
+        "ja": "网购った商品がやっと届きました。",
+        "kana": "ネットでかったしょうひんがやっととどきました。",
+        "th": "สินค้าที่สั่งผ่านเน็ตมาถึงสักที",
+        "en": "The product I ordered online finally arrived."
+      },
+      "contextSentence": {
+        "ja": "注文してから一週間で手元に届きました。",
+        "kana": "ちゅうもんしてからいっしゅうかんでてもとにとどきました。",
+        "th": "หลังจากสั่งไปหนึ่งสัปดาห์ก็มาถึงมือ",
+        "en": "It arrived at my hand a week after ordering."
+      }
+    },
+    "audioUrl": "とどく",
+    "emoji": "📬",
+    "source": "generated",
+    "wordEn": "to reach / to arrive",
+    "japaneseEquivalent": "届く",
+    "examples": [
+      {
+        "ja": "网购った商品がやっと届きました。",
+        "kana": "ネットでかったしょうひんがやっととどきました。",
+        "th": "สินค้าที่สั่งผ่านเน็ตมาถึงสักที",
+        "en": "The product I ordered online finally arrived.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "注文してから一週間で手元に届きました。",
+        "kana": "ちゅうもんしてからいっしゅうかんでてもとにとどきました。",
+        "th": "หลังจากสั่งไปหนึ่งสัปดาห์ก็มาถึงมือ",
+        "en": "It arrived at my hand a week after ordering.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["届"]
+  },
+  {
+    "id": "n3-haitatsu-daily3",
+    "jlptLevel": "N3",
+    "kanji": "配達",
+    "kana": "はいたつ",
+    "romaji": "haitatsu",
+    "meaningTh": "การจัดส่ง / ส่ง",
+    "meaningEn": "delivery",
+    "partOfSpeech": "noun",
+    "category": "daily",
+    "tags": ["delivery", "service", "daily"],
+    "hamburger": {
+      "word": {
+        "ja": "配達",
+        "kana": "はいたつ",
+        "th": "การจัดส่ง / ส่ง",
+        "en": "delivery"
+      },
+      "phrase": {
+        "ja": "宅配便で配達する",
+        "kana": "たくはいびんではいたつする",
+        "th": "จัดส่งโดยบริการส่งของถึงบ้าน",
+        "en": "to deliver by home delivery service"
+      },
+      "simpleSentence": {
+        "ja": "ピザを注文したら、三十分で配達されました。",
+        "kana": "ピザをちゅうもんしたら、さんじゅっぷんではいたつされました。",
+        "th": "สั่งพิซซ่าแล้ว ส่งมาถึงในสามสิบนาที",
+        "en": "I ordered pizza, and it was delivered in thirty minutes."
+      },
+      "contextSentence": {
+        "ja": "この地域は配達に時間がかかることがあります。",
+        "kana": "このちいきははいたつにかじかんがかかることがあります。",
+        "th": "พื้นที่นี้อาจใช้เวลานานในการจัดส่ง",
+        "en": "In this area, delivery can take some time."
+      }
+    },
+    "audioUrl": "はいたつ",
+    "emoji": "🚚",
+    "source": "generated",
+    "wordEn": "delivery",
+    "japaneseEquivalent": "配達",
+    "examples": [
+      {
+        "ja": "ピザを注文したら、三十分で配達されました。",
+        "kana": "ピザをちゅうもんしたら、さんじゅっぷんではいたつされました。",
+        "th": "สั่งพิซซ่าแล้ว ส่งมาถึงในสามสิบนาที",
+        "en": "I ordered pizza, and it was delivered in thirty minutes.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この地域は配達に時間がかかることがあります。",
+        "kana": "このちいきははいたつにかじかんがかかることがあります。",
+        "th": "พื้นที่นี้อาจใช้เวลานานในการจัดส่ง",
+        "en": "In this area, delivery can take some time.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["配", "達"]
+  },
+  {
+    "id": "n3-okuru-daily3",
+    "jlptLevel": "N3",
+    "kanji": "送る",
+    "kana": "おくる",
+    "romaji": "okuru",
+    "meaningTh": "ส่ง / ส่งมอบ",
+    "meaningEn": "to send / to dispatch",
+    "partOfSpeech": "verb",
+    "category": "daily",
+    "tags": ["send", "mail", "verb"],
+    "hamburger": {
+      "word": {
+        "ja": "送る",
+        "kana": "おくる",
+        "th": "ส่ง / ส่งมอบ",
+        "en": "to send / to dispatch"
+      },
+      "phrase": {
+        "ja": "メールを送る",
+        "kana": "メールをおくる",
+        "th": "ส่งอีเมล",
+        "en": "to send an email"
+      },
+      "simpleSentence": {
+        "ja": "友達に写真を送りました。",
+        "kana": "ともだちにしゃしんをおくりました。",
+        "th": "ส่งรูปถึงเพื่อน",
+        "en": "I sent a photo to my friend."
+      },
+      "contextSentence": {
+        "ja": "母の日に母に花を送りました。",
+        "kana": "ははのひにははにはなをおくりました。",
+        "th": "วันแม่ส่งดอกไม้ให้แม่",
+        "en": "I sent flowers to my mother on Mother's Day."
+      }
+    },
+    "audioUrl": "おくる",
+    "emoji": "📤",
+    "source": "generated",
+    "wordEn": "to send / to dispatch",
+    "japaneseEquivalent": "送る",
+    "examples": [
+      {
+        "ja": "友達に写真を送りました。",
+        "kana": "ともだちにしゃしんをおくりました。",
+        "th": "ส่งรูปถึงเพื่อน",
+        "en": "I sent a photo to my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母の日に母に花を送りました。",
+        "kana": "ははのひにははにはなをおくりました。",
+        "th": "วันแม่ส่งดอกไม้ให้แม่",
+        "en": "I sent flowers to my mother on Mother's Day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["送"]
+  },
+  {
+    "id": "n3-uketoru-daily3",
+    "jlptLevel": "N3",
+    "kanji": "受け取る",
+    "kana": "うけとる",
+    "romaji": "uketoru",
+    "meaningTh": "รับ / รับได้",
+    "meaningEn": "to receive / to accept",
+    "partOfSpeech": "verb",
+    "category": "daily",
+    "tags": ["receive", "accept", "verb"],
+    "hamburger": {
+      "word": {
+        "ja": "受け取る",
+        "kana": "うけとる",
+        "th": "รับ / รับได้",
+        "en": "to receive / to accept"
+      },
+      "phrase": {
+        "ja": "荷物を受け取る",
+        "kana": "にもつをうけとる",
+        "th": "รับพัสดุ",
+        "en": "to receive a package"
+      },
+      "simpleSentence": {
+        "ja": "宅配便から荷物を受け取りました。",
+        "kana": "たくはいびんからにもつをうけとりました。",
+        "th": "รับพัสดุจากบริการส่งของ",
+        "en": "I received a package from the delivery service."
+      },
+      "contextSentence": {
+        "ja": "プレゼントを受け取って、とても嬉しかったです。",
+        "kana": "プレゼントをうけとって、とてもうれしかったです。",
+        "th": "ได้รับของขวัญแล้วมีความสุขมาก",
+        "en": "I received a present and was very happy."
+      }
+    },
+    "audioUrl": "うけとる",
+    "emoji": "📥",
+    "source": "generated",
+    "wordEn": "to receive / to accept",
+    "japaneseEquivalent": "受け取る",
+    "examples": [
+      {
+        "ja": "宅配便から荷物を受け取りました。",
+        "kana": "たくはいびんからにもつをうけとりました。",
+        "th": "รับพัสดุจากบริการส่งของ",
+        "en": "I received a package from the delivery service.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "プレゼントを受け取って、とても嬉しかったです。",
+        "kana": "プレゼントをうけとって、とてもうれしかったです。",
+        "th": "ได้รับของขวัญแล้วมีความสุขมาก",
+        "en": "I received a present and was very happy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["受", "取"]
+  }
+]

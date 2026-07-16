@@ -1,0 +1,683 @@
+[
+  {
+    "id": "n5-kyoushitsu",
+    "jlptLevel": "N5",
+    "kanji": "教室",
+    "kana": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "meaningTh": "ห้องเรียน",
+    "meaningEn": "classroom",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "place"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "教室",
+        "kana": "きょうしつ",
+        "th": "ห้องเรียน",
+        "en": "classroom"
+      },
+      "phrase": {
+        "ja": "教室に入る",
+        "kana": "きょうしつにはいる",
+        "th": "เข้าห้องเรียน",
+        "en": "enter the classroom"
+      },
+      "simpleSentence": {
+        "ja": "教室は二階にあります。",
+        "kana": "きょうしつはにかいにあります。",
+        "th": "ห้องเรียนอยู่ชั้นสอง",
+        "en": "The classroom is on the second floor."
+      },
+      "contextSentence": {
+        "ja": "朝、教室で友達と話します。",
+        "kana": "あさ、きょうしつでともだちとはなします。",
+        "th": "ตอนเช้าฉันคุยกับเพื่อนที่ห้องเรียน",
+        "en": "In the morning, I talk with friends in the classroom."
+      }
+    },
+    "audioUrl": "きょうしつ",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "classroom",
+    "japaneseEquivalent": "教室",
+    "examples": [
+      {
+        "ja": "教室は二階にあります。",
+        "kana": "きょうしつはにかいにあります。",
+        "th": "ห้องเรียนอยู่ชั้นสอง",
+        "en": "The classroom is on the second floor.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "朝、教室で友達と話します。",
+        "kana": "あさ、きょうしつでともだちとはなします。",
+        "th": "ตอนเช้าฉันคุยกับเพื่อนที่ห้องเรียน",
+        "en": "In the morning, I talk with friends in the classroom.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教",
+      "室"
+    ]
+  },
+  {
+    "id": "n5-toshokan",
+    "jlptLevel": "N5",
+    "kanji": "図書館",
+    "kana": "としょかん",
+    "romaji": "toshokan",
+    "meaningTh": "ห้องสมุด",
+    "meaningEn": "library",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "place"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "図書館",
+        "kana": "としょかん",
+        "th": "ห้องสมุด",
+        "en": "library"
+      },
+      "phrase": {
+        "ja": "図書館で本を借りる",
+        "kana": "としょかんでほんをかりる",
+        "th": "ยืมหนังสือที่ห้องสมุด",
+        "en": "borrow a book from the library"
+      },
+      "simpleSentence": {
+        "ja": "図書館は静かです。",
+        "kana": "としょかんはしずかです。",
+        "th": "ห้องสมุดเงียบ",
+        "en": "The library is quiet."
+      },
+      "contextSentence": {
+        "ja": "週末、図書館で本を読みました。",
+        "kana": "しゅうまつ、としょかんでほんをよみました。",
+        "th": "สุดสัปดาห์ฉันอ่านหนังสือที่ห้องสมุด",
+        "en": "On the weekend, I read a book at the library."
+      }
+    },
+    "audioUrl": "としょかん",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "library",
+    "japaneseEquivalent": "図書館",
+    "examples": [
+      {
+        "ja": "図書館は静かです。",
+        "kana": "としょかんはしずかです。",
+        "th": "ห้องสมุดเงียบ",
+        "en": "The library is quiet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "週末、図書館で本を読みました。",
+        "kana": "しゅうまつ、としょかんでほんをよみました。",
+        "th": "สุดสัปดาห์ฉันอ่านหนังสือที่ห้องสมุด",
+        "en": "On the weekend, I read a book at the library.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "図",
+      "書",
+      "館"
+    ]
+  },
+  {
+    "id": "n5-kokuban",
+    "jlptLevel": "N5",
+    "kanji": "黒板",
+    "kana": "こくばん",
+    "romaji": "kokuban",
+    "meaningTh": "กรดดำ",
+    "meaningEn": "blackboard",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "object"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "黒板",
+        "kana": "こくばん",
+        "th": "กรดดำ",
+        "en": "blackboard"
+      },
+      "phrase": {
+        "ja": "黒板に字を書く",
+        "kana": "こくばんにかきをかく",
+        "th": "เขียนตัวหนังสือบนกรดดำ",
+        "en": "write letters on the blackboard"
+      },
+      "simpleSentence": {
+        "ja": "先生は黒板を使います。",
+        "kana": "せんせいはこくばんをつかいます。",
+        "th": "ครูใช้กรดดำ",
+        "en": "The teacher uses the blackboard."
+      },
+      "contextSentence": {
+        "ja": "授業で、先生が黒板に字を書きました。",
+        "kana": "じゅぎょうで、せんせいがこくばんにかきをかきました。",
+        "th": "ในห้องเรียน ครูเขียนตัวหนังสือบนกรดดำ",
+        "en": "In class, the teacher wrote letters on the blackboard."
+      }
+    },
+    "audioUrl": "こくばん",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "blackboard",
+    "japaneseEquivalent": "黒板",
+    "examples": [
+      {
+        "ja": "先生は黒板を使います。",
+        "kana": "せんせいはこくばんをつかいます。",
+        "th": "ครูใช้กรดดำ",
+        "en": "The teacher uses the blackboard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "授業で、先生が黒板に字を書きました。",
+        "kana": "じゅぎょうで、せんせいがこくばんにかきをかきました。",
+        "th": "ในห้องเรียน ครูเขียนตัวหนังสือบนกรดดำ",
+        "en": "In class, the teacher wrote letters on the blackboard.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "黒",
+      "板"
+    ]
+  },
+  {
+    "id": "n5-kyoukasho",
+    "jlptLevel": "N5",
+    "kanji": "教科書",
+    "kana": "きょうかしょ",
+    "romaji": "kyoukasho",
+    "meaningTh": "ตำราเรียน / หนังสือเรียน",
+    "meaningEn": "textbook",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "object"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "教科書",
+        "kana": "きょうかしょ",
+        "th": "ตำราเรียน / หนังสือเรียน",
+        "en": "textbook"
+      },
+      "phrase": {
+        "ja": "教科書を持つ",
+        "kana": "きょうかしょをもつ",
+        "th": "ถือตำราเรียน",
+        "en": "bring a textbook"
+      },
+      "simpleSentence": {
+        "ja": "日本語の教科書を買いました。",
+        "kana": "にほんごのきょうかしょをかいました。",
+        "th": "ฉันซื้อหนังสือเรียนภาษาญี่ปุ่น",
+        "en": "I bought a Japanese textbook."
+      },
+      "contextSentence": {
+        "ja": "毎日、教科書を持って学校へ行きます。",
+        "kana": "まいにち、きょうかしょをもってがっこうへいきます。",
+        "th": "ทุกวันฉันนำตำราเรียนไปโรงเรียน",
+        "en": "Every day, I bring my textbook to school."
+      }
+    },
+    "audioUrl": "きょうかしょ",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "textbook",
+    "japaneseEquivalent": "教科書",
+    "examples": [
+      {
+        "ja": "日本語の教科書を買いました。",
+        "kana": "にほんごのきょうかしょをかいました。",
+        "th": "ฉันซื้อหนังสือเรียนภาษาญี่ปุ่น",
+        "en": "I bought a Japanese textbook.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎日、教科書を持って学校へ行きます。",
+        "kana": "まいにち、きょうかしょをもってがっこうへいきます。",
+        "th": "ทุกวันฉันนำตำราเรียนไปโรงเรียน",
+        "en": "Every day, I bring my textbook to school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "教",
+      "科",
+      "書"
+    ]
+  },
+  {
+    "id": "n5-shukudai",
+    "jlptLevel": "N5",
+    "kanji": "宿題",
+    "kana": "しゅくだい",
+    "romaji": "shukudai",
+    "meaningTh": "การบ้าน",
+    "meaningEn": "homework",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "宿題",
+        "kana": "しゅくだい",
+        "th": "การบ้าน",
+        "en": "homework"
+      },
+      "phrase": {
+        "ja": "宿題をする",
+        "kana": "しゅくだいをする",
+        "th": "ทำการบ้าน",
+        "en": "do homework"
+      },
+      "simpleSentence": {
+        "ja": "今日は宿題がたくさんあります。",
+        "kana": "きょうはしゅくだいがたくさんあります。",
+        "th": "วันนี้มีการบ้านเยอะ",
+        "en": "I have a lot of homework today."
+      },
+      "contextSentence": {
+        "ja": "夜、家で宿題をしました。",
+        "kana": "よる、いえでしゅくだいをしました。",
+        "th": "ตอนกลางคืนฉันทำการบ้านที่บ้าน",
+        "en": "At night, I did my homework at home."
+      }
+    },
+    "audioUrl": "しゅくだい",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "homework",
+    "japaneseEquivalent": "宿題",
+    "examples": [
+      {
+        "ja": "今日は宿題がたくさんあります。",
+        "kana": "きょうはしゅくだいがたくさんあります。",
+        "th": "วันนี้มีการบ้านเยอะ",
+        "en": "I have a lot of homework today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夜、家で宿題をしました。",
+        "kana": "よる、いえでしゅくだいをしました。",
+        "th": "ตอนกลางคืนฉันทำการบ้านที่บ้าน",
+        "en": "At night, I did my homework at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "宿",
+      "題"
+    ]
+  },
+  {
+    "id": "n5-yasumi",
+    "jlptLevel": "N5",
+    "kanji": "休み",
+    "kana": "やすみ",
+    "romaji": "yasumi",
+    "meaningTh": "เวลาพัก / วันหยุด",
+    "meaningEn": "rest / break / day off",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "time"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "休み",
+        "kana": "やすみ",
+        "th": "เวลาพัก / วันหยุด",
+        "en": "rest / break / day off"
+      },
+      "phrase": {
+        "ja": "休みの時間",
+        "kana": "やすみのじかん",
+        "th": "เวลาพัก",
+        "en": "break time"
+      },
+      "simpleSentence": {
+        "ja": "昼休みは楽しいです。",
+        "kana": "ひるやすみはたのしいです。",
+        "th": "พักเที่ยงสนุกดี",
+        "en": "Lunch break is fun."
+      },
+      "contextSentence": {
+        "ja": "休みの時間に、友達と遊びました。",
+        "kana": "やすみのじかんに、ともだちとあそびました。",
+        "th": "ตอนพัก ฉันได้เล่นกับเพื่อน",
+        "en": "During the break, I played with my friend."
+      }
+    },
+    "audioUrl": "やすみ",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "rest / break / day off",
+    "japaneseEquivalent": "休み",
+    "examples": [
+      {
+        "ja": "昼休みは楽しいです。",
+        "kana": "ひるやすみはたのしいです。",
+        "th": "พักเที่ยงสนุกดี",
+        "en": "Lunch break is fun.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "休みの時間に、友達と遊びました。",
+        "kana": "やすみのじかんに、ともだちとあそびました。",
+        "th": "ตอนพัก ฉันได้เล่นกับเพื่อน",
+        "en": "During the break, I played with my friend.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "休"
+    ]
+  },
+  {
+    "id": "n5-undou",
+    "jlptLevel": "N5",
+    "kanji": "運動",
+    "kana": "うんどう",
+    "romaji": "undou",
+    "meaningTh": "การออกกำลังกาย",
+    "meaningEn": "exercise / physical activity",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "運動",
+        "kana": "うんどう",
+        "th": "การออกกำลังกาย",
+        "en": "exercise / physical activity"
+      },
+      "phrase": {
+        "ja": "運動をする",
+        "kana": "うんどうをする",
+        "th": "ออกกำลังกาย",
+        "en": "do exercise"
+      },
+      "simpleSentence": {
+        "ja": "朝、運動をします。",
+        "kana": "あさ、うんどうをします。",
+        "th": "ตอนเช้าฉันออกกำลังกาย",
+        "en": "I exercise in the morning."
+      },
+      "contextSentence": {
+        "ja": "健康のために、毎日運動をしています。",
+        "kana": "けんこうのために、まいにちうんどうをしています。",
+        "th": "เพื่อสุขภาพ ฉันออกกำลังกายทุกวัน",
+        "en": "For my health, I exercise every day."
+      }
+    },
+    "audioUrl": "うんどう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "exercise / physical activity",
+    "japaneseEquivalent": "運動",
+    "examples": [
+      {
+        "ja": "朝、運動をします。",
+        "kana": "あさ、うんどうをします。",
+        "th": "ตอนเช้าฉันออกกำลังกาย",
+        "en": "I exercise in the morning.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "健康のために、毎日運動をしています。",
+        "kana": "けんこうのために、まいにちうんどうをしています。",
+        "th": "เพื่อสุขภาพ ฉันออกกำลังกายทุกวัน",
+        "en": "For my health, I exercise every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "運",
+      "動"
+    ]
+  },
+  {
+    "id": "n5-ensoku",
+    "jlptLevel": "N5",
+    "kanji": "遠足",
+    "kana": "えんそく",
+    "romaji": "ensoku",
+    "meaningTh": "ทริปจับกลุ่ม / ไปเที่ยวกับโรงเรียน",
+    "meaningEn": "school trip / excursion",
+    "partOfSpeech": "noun",
+    "category": "school",
+    "tags": [
+      "school",
+      "event"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "遠足",
+        "kana": "えんそく",
+        "th": "ทริปจับกลุ่ม / ไปเที่ยวกับโรงเรียน",
+        "en": "school trip / excursion"
+      },
+      "phrase": {
+        "ja": "遠足に行く",
+        "kana": "えんそくにいく",
+        "th": "ไปทริปจับกลุ่ม",
+        "en": "go on a school trip"
+      },
+      "simpleSentence": {
+        "ja": "来月、遠足があります。",
+        "kana": "らいげつ、えんそくがあります。",
+        "th": "เดือนหน้ามีทริปจับกลุ่ม",
+        "en": "We have a school trip next month."
+      },
+      "contextSentence": {
+        "ja": "遠足で、公園に行きました。",
+        "kana": "えんそくで、こうえんにいきました。",
+        "th": "ทริปจับกลุ่ม ฉันได้ไปสวนสาธารณะ",
+        "en": "On the school trip, we went to the park."
+      }
+    },
+    "audioUrl": "えんそく",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "school trip / excursion",
+    "japaneseEquivalent": "遠足",
+    "examples": [
+      {
+        "ja": "来月、遠足があります。",
+        "kana": "らいげつ、えんそくがあります。",
+        "th": "เดือนหน้ามีทริปจับกลุ่ม",
+        "en": "We have a school trip next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "遠足で、公園に行きました。",
+        "kana": "えんそくで、こうえんにいきました。",
+        "th": "ทริปจับกลุ่ม ฉันได้ไปสวนสาธารณะ",
+        "en": "On the school trip, we went to the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "遠",
+      "足"
+    ]
+  },
+  {
+    "id": "n5-sotsugyou",
+    "jlptLevel": "N5",
+    "kanji": "卒業",
+    "kana": "そつぎょう",
+    "romaji": "sotsugyou",
+    "meaningTh": "จบการศึกษา",
+    "meaningEn": "graduation",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "event"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "卒業",
+        "kana": "そつぎょう",
+        "th": "จบการศึกษา",
+        "en": "graduation"
+      },
+      "phrase": {
+        "ja": "学校を卒業する",
+        "kana": "がっこうをそつぎょうする",
+        "th": "จบการศึกษาจากโรงเรียน",
+        "en": "graduate from school"
+      },
+      "simpleSentence": {
+        "ja": "3月に学校を卒業しました。",
+        "kana": "さんがつにがっこうをそつぎょうしました。",
+        "th": "ฉันจบการศึกษาจากโรงเรียนในเดือนมีนาคม",
+        "en": "I graduated from school in March."
+      },
+      "contextSentence": {
+        "ja": "卒業の後で、高校に入りました。",
+        "kana": "そつぎょうのあとで、こうこうにはいりました。",
+        "th": "หลังจบ ฉันเข้าเรียนต่อที่โรงเรียนมัธยมปลาย",
+        "en": "After graduation, I entered high school."
+      }
+    },
+    "audioUrl": "そつぎょう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "graduation",
+    "japaneseEquivalent": "卒業",
+    "examples": [
+      {
+        "ja": "3月に学校を卒業しました。",
+        "kana": "さんがつにがっこうをそつぎょうしました。",
+        "th": "ฉันจบการศึกษาจากโรงเรียนในเดือนมีนาคม",
+        "en": "I graduated from school in March.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "卒業の後で、高校に入りました。",
+        "kana": "そつぎょうのあとで、こうこうにはいりました。",
+        "th": "หลังจบ ฉันเข้าเรียนต่อที่โรงเรียนมัธยมปลาย",
+        "en": "After graduation, I entered high school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "卒",
+      "業"
+    ]
+  },
+  {
+    "id": "n5-susume",
+    "jlptLevel": "N5",
+    "kanji": "進級",
+    "kana": "しんきゅう",
+    "romaji": "shinkyuu",
+    "meaningTh": "เลื่อนชั้น / เลื่อนระดับ",
+    "meaningEn": "promotion to next grade",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "school",
+    "tags": [
+      "school",
+      "action"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "進級",
+        "kana": "しんきゅう",
+        "th": "เลื่อนชั้น",
+        "en": "promotion to next grade"
+      },
+      "phrase": {
+        "ja": "進級する",
+        "kana": "しんきゅうする",
+        "th": "เลื่อนชั้น",
+        "en": "be promoted to next grade"
+      },
+      "simpleSentence": {
+        "ja": "来年、進級するつもりです。",
+        "kana": "らいねん、しんきゅうするつもりです。",
+        "th": "ปีหน้าฉันจะเลื่อนชั้น",
+        "en": "I plan to be promoted to the next grade next year."
+      },
+      "contextSentence": {
+        "ja": "日本語が上手になったので、次のクラスに進級しました。",
+        "kana": "にほんごがじょうずになったので、つぎのクラスにしんきゅうしました。",
+        "th": "ภาษาญี่ปุ่นดีขึ้น ฉันเลื่อนชั้นไปเรียนคลาสถัดไป",
+        "en": "My Japanese got better, so I advanced to the next class."
+      }
+    },
+    "audioUrl": "しんきゅう",
+    "emoji": "📚",
+    "source": "generated",
+    "wordEn": "promotion to next grade",
+    "japaneseEquivalent": "進級",
+    "examples": [
+      {
+        "ja": "来年、進級するつもりです。",
+        "kana": "らいねん、しんきゅうするつもりです。",
+        "th": "ปีหน้าฉันจะเลื่อนชั้น",
+        "en": "I plan to be promoted to the next grade next year.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本語が上手になったので、次のクラスに進級しました。",
+        "kana": "にほんごがじょうずになったので、つぎのクラスにしんきゅうしました。",
+        "th": "ภาษาญี่ปุ่นดีขึ้น ฉันเลื่อนชั้นไปเรียนคลาสถัดไป",
+        "en": "My Japanese got better, so I advanced to the next class.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "進",
+      "級"
+    ]
+  }
+]

@@ -1,0 +1,932 @@
+[
+  {
+    "id": "n3-bijinesu",
+    "jlptLevel": "N3",
+    "kanji": "ビジネス",
+    "kana": "ビジネス",
+    "romaji": "bijinesu",
+    "meaningTh": "ธุรกิจ / การค้า",
+    "meaningEn": "business",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "economy"],
+    "hamburger": {
+      "word": {
+        "ja": "ビジネス",
+        "kana": "ビジネス",
+        "th": "ธุรกิจ / การค้า",
+        "en": "business"
+      },
+      "phrase": {
+        "ja": "ビジネスチャンス",
+        "kana": "ビジネスチャンス",
+        "th": "โอกาสทางธุรกิจ",
+        "en": "business opportunity"
+      },
+      "simpleSentence": {
+        "ja": "これは良いビジネスチャンスです。",
+        "kana": "これはよいビジネスチャンスです。",
+        "th": "นี่เป็นโอกาสทางธุรกิจที่ดี",
+        "en": "This is a good business opportunity."
+      },
+      "contextSentence": {
+        "ja": "日本ではビジネスマナーがとても大切です。",
+        "kana": "にほんではビジネスマナーがとてもたいせつです。",
+        "th": "ในญี่ปุ่นมารยาททางธุรกิจเป็นสิ่งสำคัญมาก",
+        "en": "In Japan, business manners are very important."
+      }
+    },
+    "audioUrl": "ビジネス",
+    "emoji": "💼",
+    "source": "generated",
+    "wordEn": "business",
+    "japaneseEquivalent": "ビジネス",
+    "examples": [
+      {
+        "ja": "これは良いビジネスチャンスです。",
+        "kana": "これはよいビジネスチャンスです。",
+        "th": "นี่เป็นโอกาสทางธุรกิจที่ดี",
+        "en": "This is a good business opportunity.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本ではビジネスマナーがとても大切です。",
+        "kana": "にほんではビジネスマナーがとてもたいせつです。",
+        "th": "ในญี่ปุ่นมารยาททางธุรกิจเป็นสิ่งสำคัญมาก",
+        "en": "In Japan, business manners are very important.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-kaisya",
+    "jlptLevel": "N3",
+    "kanji": "会社",
+    "kana": "かいしゃ",
+    "romaji": "kaisya",
+    "meaningTh": "บริษัท / หน่วยงาน",
+    "meaningEn": "company",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "organization"],
+    "hamburger": {
+      "word": {
+        "ja": "会社",
+        "kana": "かいしゃ",
+        "th": "บริษัท / หน่วยงาน",
+        "en": "company"
+      },
+      "phrase": {
+        "ja": "会社を休む",
+        "kana": "かいしゃをやすむ",
+        "th": "ลาหยุดจากบริษัท",
+        "en": "take a day off from work"
+      },
+      "simpleSentence": {
+        "ja": "私は会社に行きます。",
+        "kana": "わたしはかいしゃにいきます。",
+        "th": "ฉันไปที่บริษัท",
+        "en": "I go to the company."
+      },
+      "contextSentence": {
+        "ja": "明日は早く会社に来てください。",
+        "kana": "あすははやくかいしゃにきてください。",
+        "th": "พรุ่งนี้กรุณามาที่บริษัทเร็ว ๆ",
+        "en": "Please come to the company early tomorrow."
+      }
+    },
+    "audioUrl": "かいしゃ",
+    "emoji": "🏢",
+    "source": "generated",
+    "wordEn": "company",
+    "japaneseEquivalent": "会社",
+    "examples": [
+      {
+        "ja": "私は会社に行きます。",
+        "kana": "わたしはかいしゃにいきます。",
+        "th": "ฉันไปที่บริษัท",
+        "en": "I go to the company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "明日は早く会社に来てください。",
+        "kana": "あすははやくかいしゃにきてください。",
+        "th": "พรุ่งนี้กรุณามาที่บริษัทเร็ว ๆ",
+        "en": "Please come to the company early tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["会", "社"]
+  },
+  {
+    "id": "n3-jugyoin",
+    "jlptLevel": "N3",
+    "kanji": "従業員",
+    "kana": "じゅうぎょういん",
+    "romaji": "jugyoin",
+    "meaningTh": "พนักงาน / ลูกจ้าง",
+    "meaningEn": "employee",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "occupation"],
+    "hamburger": {
+      "word": {
+        "ja": "従業員",
+        "kana": "じゅうぎょういん",
+        "th": "พนักงาน / ลูกจ้าง",
+        "en": "employee"
+      },
+      "phrase": {
+        "ja": "従業員を雇う",
+        "kana": "じゅうぎょういんをやとう",
+        "th": "จ้างพนักงาน",
+        "en": "hire employees"
+      },
+      "simpleSentence": {
+        "ja": "この会社は従業員が多いです。",
+        "kana": "このかいしゃはじゅうぎょういんがおおいです。",
+        "th": "บริษัทนี้มีพนักงานจำนวนมาก",
+        "en": "This company has many employees."
+      },
+      "contextSentence": {
+        "ja": "従業員の健康を大切にしています。",
+        "kana": "じゅうぎょういんのけんこうをたいせつにしています。",
+        "th": "เราให้ความสำคัญกับสุขภาพของพนักงาน",
+        "en": "We value the health of our employees."
+      }
+    },
+    "audioUrl": "じゅうぎょういん",
+    "emoji": "👨‍💼",
+    "source": "generated",
+    "wordEn": "employee",
+    "japaneseEquivalent": "従業員",
+    "examples": [
+      {
+        "ja": "この会社は従業員が多いです。",
+        "kana": "このかいしゃはじゅうぎょういんがおおいです。",
+        "th": "บริษัทนี้มีพนักงานจำนวนมาก",
+        "en": "This company has many employees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "従業員の健康を大切にしています。",
+        "kana": "じゅうぎょういんのけんこうをたいせつにしています。",
+        "th": "เราให้ความสำคัญกับสุขภาพของพนักงาน",
+        "en": "We value the health of our employees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["従", "業", "員"]
+  },
+  {
+    "id": "n3-kyuryo",
+    "jlptLevel": "N3",
+    "kanji": "給料",
+    "kana": "きゅうりょう",
+    "romaji": "kyuryo",
+    "meaningTh": "เงินเดือน",
+    "meaningEn": "salary",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "money"],
+    "hamburger": {
+      "word": {
+        "ja": "給料",
+        "kana": "きゅうりょう",
+        "th": "เงินเดือน",
+        "en": "salary"
+      },
+      "phrase": {
+        "ja": "給料をもらう",
+        "kana": "きゅうりょうをもらう",
+        "th": "รับเงินเดือน",
+        "en": "get paid salary"
+      },
+      "simpleSentence": {
+        "ja": "給料は月末にもらいます。",
+        "kana": "きゅうりょうはげつすえにもらいます。",
+        "th": "รับเงินเดือนเมื่อสิ้นเดือน",
+        "en": "I get paid at the end of the month."
+      },
+      "contextSentence": {
+        "ja": "この仕事は給料が高いですが、大変です。",
+        "kana": "このしごとできゅうりょうがたかいですが、たいへんです。",
+        "th": "งานนี้เงินเดือนสูงแต่เหนื่อยมาก",
+        "en": "This job pays well but is tough."
+      }
+    },
+    "audioUrl": "きゅうりょう",
+    "emoji": "💰",
+    "source": "generated",
+    "wordEn": "salary",
+    "japaneseEquivalent": "給料",
+    "examples": [
+      {
+        "ja": "給料は月末にもらいます。",
+        "kana": "きゅうりょうはげつすえにもらいます。",
+        "th": "รับเงินเดือนเมื่อสิ้นเดือน",
+        "en": "I get paid at the end of the month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この仕事は給料が高いですが、大変です。",
+        "kana": "このしごとできゅうりょうがたかいですが、たいへんです。",
+        "th": "งานนี้เงินเดือนสูงแต่เหนื่อยมาก",
+        "en": "This job pays well but is tough.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["給", "料"]
+  },
+  {
+    "id": "n3-zangyo",
+    "jlptLevel": "N3",
+    "kanji": "残業",
+    "kana": "ざんぎょう",
+    "romaji": "zangyo",
+    "meaningTh": "การทำงานล่วงเวลา",
+    "meaningEn": "overtime (work)",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "time"],
+    "hamburger": {
+      "word": {
+        "ja": "残業",
+        "kana": "ざんぎょう",
+        "th": "การทำงานล่วงเวลา",
+        "en": "overtime work"
+      },
+      "phrase": {
+        "ja": "残業が多い",
+        "kana": "ざんぎょうがおおい",
+        "th": "ทำงานล่วงเวลามาก",
+        "en": "a lot of overtime"
+      },
+      "simpleSentence": {
+        "ja": "昨日は残業しました。",
+        "kana": "きのうはざんぎょうしました。",
+        "th": "เมื่อวานฉันทำงานล่วงเวลา",
+        "en": "I worked overtime yesterday."
+      },
+      "contextSentence": {
+        "ja": "今月は残業が多いので疲れています。",
+        "kana": "こんげつはざんぎょうがおおいのでつかれています。",
+        "th": "เดือนนี้ทำงานล่วงเวลาเยอะมากเลยเหนื่อย",
+        "en": "I'm tired because I have a lot of overtime this month."
+      }
+    },
+    "audioUrl": "ざんぎょう",
+    "emoji": "⏰",
+    "source": "generated",
+    "wordEn": "overtime",
+    "japaneseEquivalent": "残業",
+    "examples": [
+      {
+        "ja": "昨日は残業しました。",
+        "kana": "きのうはざんぎょうしました。",
+        "th": "เมื่อวานฉันทำงานล่วงเวลา",
+        "en": "I worked overtime yesterday.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今月は残業が多いので疲れています。",
+        "kana": "こんげつはざんぎょうがおおいのでつかれています。",
+        "th": "เดือนนี้ทำงานล่วงเวลาเยอะมากเลยเหนื่อย",
+        "en": "I'm tired because I have a lot of overtime this month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["残", "業"]
+  },
+  {
+    "id": "n3-syuccho",
+    "jlptLevel": "N3",
+    "kanji": "出張",
+    "kana": "しゅっちょう",
+    "romaji": "syuccho",
+    "meaningTh": "การเดินทางธุรกิจ / ไปราชการนอกสถานที่",
+    "meaningEn": "business trip",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "travel", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "出張",
+        "kana": "しゅっちょう",
+        "th": "การเดินทางธุรกิจ",
+        "en": "business trip"
+      },
+      "phrase": {
+        "ja": "出張に行く",
+        "kana": "しゅっちょうにいく",
+        "th": "ไปเดินทางธุรกิจ",
+        "en": "go on a business trip"
+      },
+      "simpleSentence": {
+        "ja": "来週大阪へ出張します。",
+        "kana": "らいしゅうおおさかへしゅっちょうします。",
+        "th": "สัปดาห์หน้าจะไปโอซาก้าเพื่อธุรกิจ",
+        "en": "I'll go on a business trip to Osaka next week."
+      },
+      "contextSentence": {
+        "ja": "出張が多いので、家に帰る時間が少ないです。",
+        "kana": "しゅっちょうがおおいので、いえにかえるじかんがすくないです。",
+        "th": "ไปเดินทางธุรกิจบ่อยเลยมีเวลาอยู่บ้านน้อย",
+        "en": "I go on many business trips so I have little time at home."
+      }
+    },
+    "audioUrl": "しゅっちょう",
+    "emoji": "✈️",
+    "source": "generated",
+    "wordEn": "business trip",
+    "japaneseEquivalent": "出張",
+    "examples": [
+      {
+        "ja": "来週大阪へ出張します。",
+        "kana": "らいしゅうおおさかへしゅっちょうします。",
+        "th": "สัปดาห์หน้าจะไปโอซาก้าเพื่อธุรกิจ",
+        "en": "I'll go on a business trip to Osaka next week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "出張が多いので、家に帰る時間が少ないです。",
+        "kana": "しゅっちょうがおおいので、いえにかえるじかんがすくないです。",
+        "th": "ไปเดินทางธุรกิจบ่อยเลยมีเวลาอยู่บ้านน้อย",
+        "en": "I go on many business trips so I have little time at home.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["出", "張"]
+  },
+  {
+    "id": "n3-kaigi",
+    "jlptLevel": "N3",
+    "kanji": "会議",
+    "kana": "かいぎ",
+    "romaji": "kaigi",
+    "meaningTh": "การประชุม",
+    "meaningEn": "meeting / conference",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "organization"],
+    "hamburger": {
+      "word": {
+        "ja": "会議",
+        "kana": "かいぎ",
+        "th": "การประชุม",
+        "en": "meeting / conference"
+      },
+      "phrase": {
+        "ja": "会議を開く",
+        "kana": "かいぎをひらく",
+        "th": "เปิดการประชุม",
+        "en": "hold a meeting"
+      },
+      "simpleSentence": {
+        "ja": "午後から会議があります。",
+        "kana": "ごごからかいぎがあります。",
+        "th": "ตั้งแต่บ่ายเป็นต้นไปมีการประชุม",
+        "en": "I have a meeting this afternoon."
+      },
+      "contextSentence": {
+        "ja": "会議は長くて疲れました。",
+        "kana": "かいぎはながくてつかれました。",
+        "th": "การประชุมนานมากเหนื่อยมาก",
+        "en": "The meeting was long and I got tired."
+      }
+    },
+    "audioUrl": "かいぎ",
+    "emoji": "🗣️",
+    "source": "generated",
+    "wordEn": "meeting",
+    "japaneseEquivalent": "会議",
+    "examples": [
+      {
+        "ja": "午後から会議があります。",
+        "kana": "ごごからかいぎがあります。",
+        "th": "ตั้งแต่บ่ายเป็นต้นไปมีการประชุม",
+        "en": "I have a meeting this afternoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "会議は長くて疲れました。",
+        "kana": "かいぎはながくてつかれました。",
+        "th": "การประชุมนานมากเหนื่อยมาก",
+        "en": "The meeting was long and I got tired.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["会", "議"]
+  },
+  {
+    "id": "n3-keiyaku",
+    "jlptLevel": "N3",
+    "kanji": "契約",
+    "kana": "けいやく",
+    "romaji": "keiyaku",
+    "meaningTh": "สัญญา",
+    "meaningEn": "contract",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "law", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "契約",
+        "kana": "けいやく",
+        "th": "สัญญา",
+        "en": "contract"
+      },
+      "phrase": {
+        "ja": "契約を結ぶ",
+        "kana": "けいやくをむすぶ",
+        "th": "ทำสัญญา / ลงนามสัญญา",
+        "en": "enter into a contract"
+      },
+      "simpleSentence": {
+        "ja": "契約は来月です。",
+        "kana": "けいやくはらいげつです。",
+        "th": "สัญญาจะเริ่มเดือนหน้า",
+        "en": "The contract is for next month."
+      },
+      "contextSentence": {
+        "ja": "契約の内容を確認してからサインしてください。",
+        "kana": "けいやくのないようをかくにんしてからサインしてください。",
+        "th": "กรุณาตรวจสอบเนื้อหาของสัญญาก่อนลงนาม",
+        "en": "Please check the contract content before signing."
+      }
+    },
+    "audioUrl": "けいやく",
+    "emoji": "📜",
+    "source": "generated",
+    "wordEn": "contract",
+    "japaneseEquivalent": "契約",
+    "examples": [
+      {
+        "ja": "契約は来月です。",
+        "kana": "けいやくはらいげつです。",
+        "th": "สัญญาจะเริ่มเดือนหน้า",
+        "en": "The contract is for next month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "契約の内容を確認してからサインしてください。",
+        "kana": "けいやくのないようをかくにんしてからサインしてください。",
+        "th": "กรุณาตรวจสอบเนื้อหาของสัญญาก่อนลงนาม",
+        "en": "Please check the contract content before signing.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["契", "約"]
+  },
+  {
+    "id": "n3-kosho",
+    "jlptLevel": "N3",
+    "kanji": "交渉",
+    "kana": "こうしょう",
+    "romaji": "kosho",
+    "meaningTh": "การเจรจา / การต่อรอง",
+    "meaningEn": "negotiation",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "communication", "work"],
+    "hamburger": {
+      "word": {
+        "ja": "交渉",
+        "kana": "こうしょう",
+        "th": "การเจรจา / การต่อรอง",
+        "en": "negotiation"
+      },
+      "phrase": {
+        "ja": "交渉する",
+        "kana": "こうしょうする",
+        "th": "เจรจา / ต่อรอง",
+        "en": "negotiate"
+      },
+      "simpleSentence": {
+        "ja": "値段を交渉しました。",
+        "kana": "ねだんをこうしょうしました。",
+        "th": "เจรจาต่อรองราคาแล้ว",
+        "en": "I negotiated about the price."
+      },
+      "contextSentence": {
+        "ja": "交渉は難しいですが、大事なスキルです。",
+        "kana": "こうしょうはむずかしいですが、だいじなスキルです。",
+        "th": "การเจรจายากแต่เป็นทักษะที่สำคัญมาก",
+        "en": "Negotiation is difficult but an important skill."
+      }
+    },
+    "audioUrl": "こうしょう",
+    "emoji": "🤝",
+    "source": "generated",
+    "wordEn": "negotiation",
+    "japaneseEquivalent": "交渉",
+    "examples": [
+      {
+        "ja": "値段を交渉しました。",
+        "kana": "ねだんをこうしょうしました。",
+        "th": "เจรจาต่อรองราคาแล้ว",
+        "en": "I negotiated about the price.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "交渉は難しいですが、大事なスキルです。",
+        "kana": "こうしょうはむずかしいですが、だいじなスキルです。",
+        "th": "การเจรจายากแต่เป็นทักษะที่สำคัญมาก",
+        "en": "Negotiation is difficult but an important skill.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["交", "渉"]
+  },
+  {
+    "id": "n3-kyoso",
+    "jlptLevel": "N3",
+    "kanji": "競争",
+    "kana": "きょうそう",
+    "romaji": "kyoso",
+    "meaningTh": "การแข่งขัน",
+    "meaningEn": "competition",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "economy", "comparison"],
+    "hamburger": {
+      "word": {
+        "ja": "競争",
+        "kana": "きょうそう",
+        "th": "การแข่งขัน",
+        "en": "competition"
+      },
+      "phrase": {
+        "ja": "競争率が高い",
+        "kana": "きょうそうりつがたかい",
+        "th": "อัตราการแข่งขันสูง",
+        "en": "high competition rate"
+      },
+      "simpleSentence": {
+        "ja": "この業界は競争が激しいです。",
+        "kana": "ぎょうかいときょうそうははげしいです。",
+        "th": "อุตสาหกรรมนี้มีการแข่งขันสูงมาก",
+        "en": "This industry has fierce competition."
+      },
+      "contextSentence": {
+        "ja": "競争率が高い狭き門です。",
+        "kana": "きょうそうりつがたかいせまきもんです。",
+        "th": "เป็นทางเข้าที่แคบที่มีการแข่งขันสูง",
+        "en": "It's a narrow gate with high competition."
+      }
+    },
+    "audioUrl": "きょうそう",
+    "emoji": "🏆",
+    "source": "generated",
+    "wordEn": "competition",
+    "japaneseEquivalent": "競争",
+    "examples": [
+      {
+        "ja": "この業界は競争が激しいです。",
+        "kana": "ぎょうかいときょうそうははげしいです。",
+        "th": "อุตสาหกรรมนี้มีการแข่งขันสูงมาก",
+        "en": "This industry has fierce competition.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "競争率が高い狭き門です。",
+        "kana": "きょうそうりつがたかいせまきもんです。",
+        "th": "เป็นทางเข้าที่แคบที่มีการแข่งขันสูง",
+        "en": "It's a narrow gate with high competition.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["競", "争"]
+  },
+  {
+    "id": "n3-rieki",
+    "jlptLevel": "N3",
+    "kanji": "利益",
+    "kana": "りえき",
+    "romaji": "rieki",
+    "meaningTh": "กำไร / ผลประโยชน์",
+    "meaningEn": "profit / benefit",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "money", "economy"],
+    "hamburger": {
+      "word": {
+        "ja": "利益",
+        "kana": "りえき",
+        "th": "กำไร / ผลประโยชน์",
+        "en": "profit / benefit"
+      },
+      "phrase": {
+        "ja": "利益を上げる",
+        "kana": "りえきをあげる",
+        "th": "ทำกำไร / รับผลประโยชน์",
+        "en": "make a profit / gain benefit"
+      },
+      "simpleSentence": {
+        "ja": "この事業は利益が出ました。",
+        "kana": "このじぎょうはりえきがでました。",
+        "th": "ธุรกิจนี้ทำกำไรแล้ว",
+        "en": "This business made a profit."
+      },
+      "contextSentence": {
+        "ja": "社会に利益をもたらす活動をしています。",
+        "kana": "しゃかいにもりえきをもたらすかつどうをしています。",
+        "th": "เราทำกิจกรรมที่ผลประโยชน์ต่อสังคม",
+        "en": "We engage in activities that bring benefits to society."
+      }
+    },
+    "audioUrl": "りえき",
+    "emoji": "📈",
+    "source": "generated",
+    "wordEn": "profit",
+    "japaneseEquivalent": "利益",
+    "examples": [
+      {
+        "ja": "この事業は利益が出ました。",
+        "kana": "このじぎょうはりえきがでました。",
+        "th": "ธุรกิจนี้ทำกำไรแล้ว",
+        "en": "This business made a profit.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "社会に利益をもたらす活動をしています。",
+        "kana": "しゃかいにもりえきをもたらすかつどうをしています。",
+        "th": "เราทำกิจกรรมที่ผลประโยชน์ต่อสังคม",
+        "en": "We engage in activities that bring benefits to society.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["利", "益"]
+  },
+  {
+    "id": "n3-sonshitsu",
+    "jlptLevel": "N3",
+    "kanji": "損失",
+    "kana": "そんしつ",
+    "romaji": "sonshitsu",
+    "meaningTh": "การสูญเสีย / ความเสียหาย",
+    "meaningEn": "loss / damage",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "money", "economy"],
+    "hamburger": {
+      "word": {
+        "ja": "損失",
+        "kana": "そんしつ",
+        "th": "การสูญเสีย / ความเสียหาย",
+        "en": "loss / damage"
+      },
+      "phrase": {
+        "ja": "損失が出る",
+        "kana": "そんしつがでる",
+        "th": "เกิดการสูญเสีย / ขาดทุน",
+        "en": "suffer a loss"
+      },
+      "simpleSentence": {
+        "ja": "台風で大きな損失が出ました。",
+        "kana": "たいふうでおおきなそんしつがでました。",
+        "th": "เกิดการสูญเสียครั้งใหญ่จากพายุไต้ฝุ่น",
+        "en": "There was a huge loss from the typhoon."
+      },
+      "contextSentence": {
+        "ja": "事故の損失は保険でカバーできます。",
+        "kana": "じこのそんしつはほけんでカバーできます。",
+        "th": "ความเสียหายจากอุบัติเหตุสามารถขอค่าชดเชยได้จากประกัน",
+        "en": "You can cover the loss from the accident with insurance."
+      }
+    },
+    "audioUrl": "そんしつ",
+    "emoji": "📉",
+    "source": "generated",
+    "wordEn": "loss",
+    "japaneseEquivalent": "損失",
+    "examples": [
+      {
+        "ja": "台風で大きな損失が出ました。",
+        "kana": "たいふうでおおきなそんしつがでました。",
+        "th": "เกิดการสูญเสียครั้งใหญ่จากพายุไต้ฝุ่น",
+        "en": "There was a huge loss from the typhoon.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "事故の損失は保険でカバーできます。",
+        "kana": "じこのそんしつはほけんでカバーできます。",
+        "th": "ความเสียหายจากอุบัติเหตุสามารถขอค่าชดเชยได้จากประกัน",
+        "en": "You can cover the loss from the accident with insurance.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["損", "失"]
+  },
+  {
+    "id": "n3-toshi",
+    "jlptLevel": "N3",
+    "kanji": "投資",
+    "kana": "とうし",
+    "romaji": "toshi",
+    "meaningTh": "การลงทุน",
+    "meaningEn": "investment",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "money", "economy"],
+    "hamburger": {
+      "word": {
+        "ja": "投資",
+        "kana": "とうし",
+        "th": "การลงทุน",
+        "en": "investment"
+      },
+      "phrase": {
+        "ja": "投資する",
+        "kana": "とうしする",
+        "th": "ลงทุน",
+        "en": "invest"
+      },
+      "simpleSentence": {
+        "ja": "この会社に投資しました。",
+        "kana": "このかいしゃにとうししました。",
+        "th": "ลงทุนในบริษัทนี้แล้ว",
+        "en": "I invested in this company."
+      },
+      "contextSentence": {
+        "ja": "投資にはリスクがつきものです。",
+        "kana": "とうしにはリスクがつきものです。",
+        "th": "การลงทุนมีความเสี่ยงตามมาเสมอ",
+        "en": "Investment always comes with risk."
+      }
+    },
+    "audioUrl": "とうし",
+    "emoji": "📊",
+    "source": "generated",
+    "wordEn": "investment",
+    "japaneseEquivalent": "投資",
+    "examples": [
+      {
+        "ja": "この会社に投資しました。",
+        "kana": "このかいしゃにとうししました。",
+        "th": "ลงทุนในบริษัทนี้แล้ว",
+        "en": "I invested in this company.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "投資にはリスクがつきものです。",
+        "kana": "とうしにはリスクがつきものです。",
+        "th": "การลงทุนมีความเสี่ยงตามมาเสมอ",
+        "en": "Investment always comes with risk.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["投", "資"]
+  },
+  {
+    "id": "n3-sijo",
+    "jlptLevel": "N3",
+    "kanji": "市場",
+    "kana": "しじょう",
+    "romaji": "sijo",
+    "meaningTh": "ตลาด",
+    "meaningEn": "market",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "economy", "trade"],
+    "hamburger": {
+      "word": {
+        "ja": "市場",
+        "kana": "しじょう",
+        "th": "ตลาด",
+        "en": "market"
+      },
+      "phrase": {
+        "ja": "市場を開拓する",
+        "kana": "しじょうをかくせきする",
+        "th": "ขยายตลาด",
+        "en": "develop a market"
+      },
+      "simpleSentence": {
+        "ja": "この商品は市場に出ました。",
+        "kana": "このしょうひんはしじょうにでました。",
+        "th": "สินค้านี้เข้าสู่ตลาดแล้ว",
+        "en": "This product entered the market."
+      },
+      "contextSentence": {
+        "ja": "日本の市場は競争が激しいです。",
+        "kana": "にほんのしじょうはきょうそうがはげしいです。",
+        "th": "ตลาดญี่ปุ่นมีการแข่งขันสูงมาก",
+        "en": "The Japanese market is highly competitive."
+      }
+    },
+    "audioUrl": "しじょう",
+    "emoji": "🛒",
+    "source": "generated",
+    "wordEn": "market",
+    "japaneseEquivalent": "市場",
+    "examples": [
+      {
+        "ja": "この商品は市場に出ました。",
+        "kana": "このしょうひんはしじょうにでました。",
+        "th": "สินค้านี้เข้าสู่ตลาดแล้ว",
+        "en": "This product entered the market.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本の市場は競争が激しいです。",
+        "kana": "にほんのしじょうはきょうそうがはげしいです。",
+        "th": "ตลาดญี่ปุ่นมีการแข่งขันสูงมาก",
+        "en": "The Japanese market is highly competitive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["市", "場"]
+  },
+  {
+    "id": "n3-keiei",
+    "jlptLevel": "N3",
+    "kanji": "経営",
+    "kana": "けいえい",
+    "romaji": "keiei",
+    "meaningTh": "การบริหาร / การจัดการ",
+    "meaningEn": "management",
+    "partOfSpeech": "noun",
+    "category": "business",
+    "tags": ["business", "work", "organization"],
+    "hamburger": {
+      "word": {
+        "ja": "経営",
+        "kana": "けいえい",
+        "th": "การบริหาร / การจัดการ",
+        "en": "management"
+      },
+      "phrase": {
+        "ja": "会社を経営する",
+        "kana": "かいしゃをけいえいする",
+        "th": "บริหารบริษัท / จัดการบริษัท",
+        "en": "manage a company"
+      },
+      "simpleSentence": {
+        "ja": "父はレストランを経営しています。",
+        "kana": "ちちはレストランをけいえいしています。",
+        "th": "พ่อบริหารร้านอาหาร",
+        "en": "My father manages a restaurant."
+      },
+      "contextSentence": {
+        "ja": "経営は難しいですが、やりがいがあります。",
+        "kana": "けいえいはむずかしいですが、やりがいがあります。",
+        "th": "การบริหารยากแต่มีความหมาย",
+        "en": "Management is difficult but rewarding."
+      }
+    },
+    "audioUrl": "けいえい",
+    "emoji": "🧭",
+    "source": "generated",
+    "wordEn": "management",
+    "japaneseEquivalent": "経営",
+    "examples": [
+      {
+        "ja": "父はレストランを経営しています。",
+        "kana": "ちちはレストランをけいえいしています。",
+        "th": "พ่อบริหารร้านอาหาร",
+        "en": "My father manages a restaurant.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "経営は難しいですが、やりがいがあります。",
+        "kana": "けいえいはむずかしいですが、やりがいがあります。",
+        "th": "การบริหารยากแต่มีความหมาย",
+        "en": "Management is difficult but rewarding.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": ["経", "営"]
+  }
+]

@@ -1,0 +1,828 @@
+[
+  {
+    "id": "n4-food-01-ryouri",
+    "jlptLevel": "N4",
+    "kanji": "料理",
+    "kana": "りょうり",
+    "romaji": "ryouri",
+    "meaningTh": "อาหาร / การทำอาหาร / เมนู",
+    "meaningEn": "cooking / dish / cuisine",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "cooking",
+      "everyday",
+      "skill"
+    ],
+    "audioUrl": "りょうり",
+    "emoji": "🍳",
+    "hamburger": {
+      "word": {
+        "ja": "料理",
+        "kana": "りょうり",
+        "th": "อาหาร / การทำอาหาร / เมนู",
+        "en": "cooking / dish / cuisine"
+      },
+      "phrase": {
+        "ja": "料理を作る",
+        "kana": "りょうりをつくる",
+        "th": "ทำอาหาร",
+        "en": "cook / make a dish"
+      },
+      "simpleSentence": {
+        "ja": "私は料理が好きです。",
+        "kana": "わたしはりょうりがすきです。",
+        "th": "ฉันชอบทำอาหาร",
+        "en": "I like cooking."
+      },
+      "contextSentence": {
+        "ja": "母は料理が上手です。",
+        "kana": "はははりょうりがじょうずです。",
+        "th": "แม่ทำอาหารเก่ง",
+        "en": "My mother is good at cooking."
+      }
+    },
+    "source": "generated",
+    "wordEn": "cooking / dish / cuisine",
+    "japaneseEquivalent": "料理",
+    "examples": [
+      {
+        "ja": "私は料理が好きです。",
+        "kana": "わたしはりょうりがすきです。",
+        "th": "ฉันชอบทำอาหาร",
+        "en": "I like cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "母は料理が上手です。",
+        "kana": "はははりょうりがじょうずです。",
+        "th": "แม่ทำอาหารเก่ง",
+        "en": "My mother is good at cooking.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "料",
+      "理"
+    ]
+  },
+  {
+    "id": "n4-food-02-aji",
+    "jlptLevel": "N4",
+    "kanji": "味",
+    "kana": "あじ",
+    "romaji": "aji",
+    "meaningTh": "รสชาติ",
+    "meaningEn": "taste / flavor",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "taste",
+      "cooking",
+      "everyday"
+    ],
+    "audioUrl": "あじ",
+    "emoji": "👅",
+    "hamburger": {
+      "word": {
+        "ja": "味",
+        "kana": "あじ",
+        "th": "รสชาติ",
+        "en": "taste / flavor"
+      },
+      "phrase": {
+        "ja": "味を見る",
+        "kana": "あじをみる",
+        "th": "ชิมรส / ชิมอาหาร",
+        "en": "taste / try the flavor"
+      },
+      "simpleSentence": {
+        "ja": "この味は美味しいです。",
+        "kana": "このあじはおいしいです。",
+        "th": "รสชาตินี้อร่อย",
+        "en": "This taste is delicious."
+      },
+      "contextSentence": {
+        "ja": "このスープは味がいいです。",
+        "kana": "このすーぷはあじがいいです。",
+        "th": "รสชาติของซุปนี้ดี",
+        "en": "The taste of this soup is good."
+      }
+    },
+    "source": "generated",
+    "wordEn": "taste / flavor",
+    "japaneseEquivalent": "味",
+    "examples": [
+      {
+        "ja": "この味は美味しいです。",
+        "kana": "このあじはおいしいです。",
+        "th": "รสชาตินี้อร่อย",
+        "en": "This taste is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このスープは味がいいです。",
+        "kana": "このすーぷはあじがいいです。",
+        "th": "รสชาติของซุปนี้ดี",
+        "en": "The taste of this soup is good.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "味"
+    ]
+  },
+  {
+    "id": "n4-food-03-choushoku",
+    "jlptLevel": "N4",
+    "kanji": "朝食",
+    "kana": "ちょうしょく",
+    "romaji": "choushoku",
+    "meaningTh": "อาหารเช้า",
+    "meaningEn": "breakfast",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "meal",
+      "morning",
+      "everyday"
+    ],
+    "audioUrl": "ちょうしょく",
+    "emoji": "🌅",
+    "hamburger": {
+      "word": {
+        "ja": "朝食",
+        "kana": "ちょうしょく",
+        "th": "อาหารเช้า",
+        "en": "breakfast"
+      },
+      "phrase": {
+        "ja": "朝食をとる",
+        "kana": "ちょうしょくをとる",
+        "th": "รับประทานอาหารเช้า",
+        "en": "have breakfast"
+      },
+      "simpleSentence": {
+        "ja": "朝食はパンです。",
+        "kana": "ちょうしょくはぱんです。",
+        "th": "อาหารเช้าคือขนมปัง",
+        "en": "Breakfast is bread."
+      },
+      "contextSentence": {
+        "ja": "毎朝、朝食に卵を食べます。",
+        "kana": "まいあさ、ちょうしょくにたまごをたべます。",
+        "th": "ทุกเช้าฉันกินไข่เป็นอาหารเช้า",
+        "en": "Every morning, I eat eggs for breakfast."
+      }
+    },
+    "source": "generated",
+    "wordEn": "breakfast",
+    "japaneseEquivalent": "朝食",
+    "examples": [
+      {
+        "ja": "朝食はパンです。",
+        "kana": "ちょうしょくはぱんです。",
+        "th": "อาหารเช้าคือขนมปัง",
+        "en": "Breakfast is bread.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "毎朝、朝食に卵を食べます。",
+        "kana": "まいあさ、ちょうしょくにたまごをたべます。",
+        "th": "ทุกเช้าฉันกินไข่เป็นอาหารเช้า",
+        "en": "Every morning, I eat eggs for breakfast.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "朝",
+      "食"
+    ]
+  },
+  {
+    "id": "n4-food-04-chuushoku",
+    "jlptLevel": "N4",
+    "kanji": "昼食",
+    "kana": "ちゅうしょく",
+    "romaji": "chuushoku",
+    "meaningTh": "อาหารกลางวัน",
+    "meaningEn": "lunch",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "meal",
+      "noon",
+      "everyday"
+    ],
+    "audioUrl": "ちゅうしょく",
+    "emoji": "☀️",
+    "hamburger": {
+      "word": {
+        "ja": "昼食",
+        "kana": "ちゅうしょく",
+        "th": "อาหารกลางวัน",
+        "en": "lunch"
+      },
+      "phrase": {
+        "ja": "昼食を食べる",
+        "kana": "ちゅうしょくをたべる",
+        "th": "กินอาหารกลางวัน",
+        "en": "eat lunch"
+      },
+      "simpleSentence": {
+        "ja": "昼食は何ですか。",
+        "kana": "ちゅうしょくはなんですか。",
+        "th": "อาหารกลางวันคืออะไร",
+        "en": "What is for lunch?"
+      },
+      "contextSentence": {
+        "ja": "学校で昼食を食べます。",
+        "kana": "がっこうでちゅうしょくをたべます。",
+        "th": "ฉันกินอาหารกลางวันที่โรงเรียน",
+        "en": "I eat lunch at school."
+      }
+    },
+    "source": "generated",
+    "wordEn": "lunch",
+    "japaneseEquivalent": "昼食",
+    "examples": [
+      {
+        "ja": "昼食は何ですか。",
+        "kana": "ちゅうしょくはなんですか。",
+        "th": "อาหารกลางวันคืออะไร",
+        "en": "What is for lunch?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "学校で昼食を食べます。",
+        "kana": "がっこうでちゅうしょくをたべます。",
+        "th": "ฉันกินอาหารกลางวันที่โรงเรียน",
+        "en": "I eat lunch at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "昼",
+      "食"
+    ]
+  },
+  {
+    "id": "n4-food-05-yuushoku",
+    "jlptLevel": "N4",
+    "kanji": "夕食",
+    "kana": "ゆうしょく",
+    "romaji": "yuushoku",
+    "meaningTh": "อาหารเย็น",
+    "meaningEn": "dinner / supper",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "meal",
+      "evening",
+      "family"
+    ],
+    "audioUrl": "ゆうしょく",
+    "emoji": "🌙",
+    "hamburger": {
+      "word": {
+        "ja": "夕食",
+        "kana": "ゆうしょく",
+        "th": "อาหารเย็น",
+        "en": "dinner / supper"
+      },
+      "phrase": {
+        "ja": "夕食を作る",
+        "kana": "ゆうしょくをつくる",
+        "th": "ทำอาหารเย็น",
+        "en": "make dinner"
+      },
+      "simpleSentence": {
+        "ja": "夕食は魚です。",
+        "kana": "ゆうしょくはさかなです。",
+        "th": "อาหารเย็นคือปลา",
+        "en": "Dinner is fish."
+      },
+      "contextSentence": {
+        "ja": "家族と夕食を食べます。",
+        "kana": "かぞくとゆうしょくをたべます。",
+        "th": "ฉันกินอาหารเย็นกับครอบครัว",
+        "en": "I eat dinner with my family."
+      }
+    },
+    "source": "generated",
+    "wordEn": "dinner / supper",
+    "japaneseEquivalent": "夕食",
+    "examples": [
+      {
+        "ja": "夕食は魚です。",
+        "kana": "ゆうしょくはさかなです。",
+        "th": "อาหารเย็นคือปลา",
+        "en": "Dinner is fish.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家族と夕食を食べます。",
+        "kana": "かぞくとゆうしょくをたべます。",
+        "th": "ฉันกินอาหารเย็นกับครอบครัว",
+        "en": "I eat dinner with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "夕",
+      "食"
+    ]
+  },
+  {
+    "id": "n4-food-06-shouyu",
+    "jlptLevel": "N4",
+    "kanji": "醤油",
+    "kana": "しょうゆ",
+    "romaji": "shouyu",
+    "meaningTh": "ซีอิ๊ว",
+    "meaningEn": "soy sauce",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "condiment",
+      "japanese",
+      "cooking"
+    ],
+    "audioUrl": "しょうゆ",
+    "emoji": "🫗",
+    "hamburger": {
+      "word": {
+        "ja": "醤油",
+        "kana": "しょうゆ",
+        "th": "ซีอิ๊ว",
+        "en": "soy sauce"
+      },
+      "phrase": {
+        "ja": "醤油をかける",
+        "kana": "しょうゆをかける",
+        "th": "ราดซีอิ๊ว",
+        "en": "pour soy sauce / add soy sauce"
+      },
+      "simpleSentence": {
+        "ja": "醤油を少し入れます。",
+        "kana": "しょうゆをすこしいれます。",
+        "th": "ใส่ซีอิ๊วนิดหน่อย",
+        "en": "I put a little soy sauce."
+      },
+      "contextSentence": {
+        "ja": "寿司に醤油をつけて食べます。",
+        "kana": "すしにしょうゆをつけてたべます。",
+        "th": "จุ่มซูชิกับซีอิ๊วแล้วกิน",
+        "en": "I dip sushi in soy sauce and eat it."
+      }
+    },
+    "source": "generated",
+    "wordEn": "soy sauce",
+    "japaneseEquivalent": "醤油",
+    "examples": [
+      {
+        "ja": "醤油を少し入れます。",
+        "kana": "しょうゆをすこしいれます。",
+        "th": "ใส่ซีอิ๊วนิดหน่อย",
+        "en": "I put a little soy sauce.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "寿司に醤油をつけて食べます。",
+        "kana": "すしにしょうゆをつけてたべます。",
+        "th": "จุ่มซูชิกับซีอิ๊วแล้วกิน",
+        "en": "I dip sushi in soy sauce and eat it.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "醤",
+      "油"
+    ]
+  },
+  {
+    "id": "n4-food-07-satou",
+    "jlptLevel": "N4",
+    "kanji": "砂糖",
+    "kana": "さとう",
+    "romaji": "satou",
+    "meaningTh": "น้ำตาล",
+    "meaningEn": "sugar",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "condiment",
+      "sweet",
+      "cooking"
+    ],
+    "audioUrl": "さとう",
+    "emoji": "🍬",
+    "hamburger": {
+      "word": {
+        "ja": "砂糖",
+        "kana": "さとう",
+        "th": "น้ำตาล",
+        "en": "sugar"
+      },
+      "phrase": {
+        "ja": "砂糖を入れる",
+        "kana": "さとうをいれる",
+        "th": "ใส่น้ำตาล",
+        "en": "add sugar"
+      },
+      "simpleSentence": {
+        "ja": "お茶に砂糖を入れます。",
+        "kana": "おちゃにさとうをいれます。",
+        "th": "ใส่น้ำตาลในชา",
+        "en": "I add sugar to my tea."
+      },
+      "contextSentence": {
+        "ja": "コーヒーに砂糖を二杯入れます。",
+        "kana": "こーひーにさとうをにはいいれます。",
+        "th": "ใส่น้ำตาลสองช้อนชาในกาแฟ",
+        "en": "I put two spoons of sugar in my coffee."
+      }
+    },
+    "source": "generated",
+    "wordEn": "sugar",
+    "japaneseEquivalent": "砂糖",
+    "examples": [
+      {
+        "ja": "お茶に砂糖を入れます。",
+        "kana": "おちゃにさとうをいれます。",
+        "th": "ใส่น้ำตาลในชา",
+        "en": "I add sugar to my tea.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "コーヒーに砂糖を二杯入れます。",
+        "kana": "こーひーにさとうをにはいいれます。",
+        "th": "ใส่น้ำตาลสองช้อนชาในกาแฟ",
+        "en": "I put two spoons of sugar in my coffee.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "砂",
+      "糖"
+    ]
+  },
+  {
+    "id": "n4-food-08-shio",
+    "jlptLevel": "N4",
+    "kanji": "塩",
+    "kana": "しお",
+    "romaji": "shio",
+    "meaningTh": "เกลือ",
+    "meaningEn": "salt",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "condiment",
+      "cooking",
+      "everyday"
+    ],
+    "audioUrl": "しお",
+    "emoji": "🧂",
+    "hamburger": {
+      "word": {
+        "ja": "塩",
+        "kana": "しお",
+        "th": "เกลือ",
+        "en": "salt"
+      },
+      "phrase": {
+        "ja": "塩を入れる",
+        "kana": "しおをいれる",
+        "th": "ใส่เกลือ",
+        "en": "add salt"
+      },
+      "simpleSentence": {
+        "ja": "汁物に塩を入れます。",
+        "kana": "しるものにしおをいれます。",
+        "th": "ใส่เกลือในซุป",
+        "en": "I add salt to the soup."
+      },
+      "contextSentence": {
+        "ja": "この料理は塩が多いです。",
+        "kana": "このりょうりはしおがおおいです。",
+        "th": "อาหารจานนี้เค็มเกินไป",
+        "en": "This dish is too salty."
+      }
+    },
+    "source": "generated",
+    "wordEn": "salt",
+    "japaneseEquivalent": "塩",
+    "examples": [
+      {
+        "ja": "汁物に塩を入れます。",
+        "kana": "しるものにしおをいれます。",
+        "th": "ใส่เกลือในซุป",
+        "en": "I add salt to the soup.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この料理は塩が多いです。",
+        "kana": "このりょうりはしおがおおいです。",
+        "th": "อาหารจานนี้เค็มเกินไป",
+        "en": "This dish is too salty.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "塩"
+    ]
+  },
+  {
+    "id": "n4-food-09-abura",
+    "jlptLevel": "N4",
+    "kanji": "油",
+    "kana": "あぶら",
+    "romaji": "abura",
+    "meaningTh": "น้ำมัน",
+    "meaningEn": "oil",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "cooking",
+      "ingredient",
+      "fried"
+    ],
+    "audioUrl": "あぶら",
+    "emoji": "🫒",
+    "hamburger": {
+      "word": {
+        "ja": "油",
+        "kana": "あぶら",
+        "th": "น้ำมัน",
+        "en": "oil"
+      },
+      "phrase": {
+        "ja": "油を引く",
+        "kana": "あぶらをひく",
+        "th": "ทาน้ำมัน (กับกระทะ)",
+        "en": " grease with oil / add oil to the pan"
+      },
+      "simpleSentence": {
+        "ja": "油で揚げます。",
+        "kana": "あぶらであげます。",
+        "th": "ทอดด้วยน้ำมัน",
+        "en": "I fry it in oil."
+      },
+      "contextSentence": {
+        "ja": "サラダに油を入れます。",
+        "kana": "さらだにあぶらをいれます。",
+        "th": "ใส่น้ำมันในสลัด",
+        "en": "I put oil in the salad."
+      }
+    },
+    "source": "generated",
+    "wordEn": "oil",
+    "japaneseEquivalent": "油",
+    "examples": [
+      {
+        "ja": "油で揚げます。",
+        "kana": "あぶらであげます。",
+        "th": "ทอดด้วยน้ำมัน",
+        "en": "I fry it in oil.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "サラダに油を入れます。",
+        "kana": "さらだにあぶらをいれます。",
+        "th": "ใส่น้ำมันในสลัด",
+        "en": "I put oil in the salad.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "油"
+    ]
+  },
+  {
+    "id": "n4-food-10-shokuryouhin",
+    "jlptLevel": "N4",
+    "kanji": "食料品",
+    "kana": "しょくりょうひん",
+    "romaji": "shokuryouhin",
+    "meaningTh": "ของกินของใช้ / ของสด",
+    "meaningEn": "groceries / foodstuff",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "shopping",
+      "ingredients",
+      "everyday"
+    ],
+    "audioUrl": "しょくりょうひん",
+    "emoji": "🛒",
+    "hamburger": {
+      "word": {
+        "ja": "食料品",
+        "kana": "しょくりょうひん",
+        "th": "ของกินของใช้ / ของสด",
+        "en": "groceries / foodstuff"
+      },
+      "phrase": {
+        "ja": "食料品を買う",
+        "kana": "しょくりょうひんをかう",
+        "th": "ซื้อของกินของใช้",
+        "en": "buy groceries"
+      },
+      "simpleSentence": {
+        "ja": "食料品は高いです。",
+        "kana": "しょくりょうひんはたかいです。",
+        "th": "ของสดราคาแพง",
+        "en": "Groceries are expensive."
+      },
+      "contextSentence": {
+        "ja": "近くの店で食料品を買います。",
+        "kana": "ちかくのみせでしょくりょうひんをかいます。",
+        "th": "ฉันซื้อของสดที่ร้านใกล้บ้าน",
+        "en": "I buy groceries at a nearby store."
+      }
+    },
+    "source": "generated",
+    "wordEn": "groceries / foodstuff",
+    "japaneseEquivalent": "食料品",
+    "examples": [
+      {
+        "ja": "食料品は高いです。",
+        "kana": "しょくりょうひんはたかいです。",
+        "th": "ของสดราคาแพง",
+        "en": "Groceries are expensive.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "近くの店で食料品を買います。",
+        "kana": "ちかくのみせでしょくりょうひんをかいます。",
+        "th": "ฉันซื้อของสดที่ร้านใกล้บ้าน",
+        "en": "I buy groceries at a nearby store.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "食",
+      "料",
+      "品"
+    ]
+  },
+  {
+    "id": "n4-food-11-shokudou",
+    "jlptLevel": "N4",
+    "kanji": "食堂",
+    "kana": "しょくどう",
+    "romaji": "shokudou",
+    "meaningTh": "โรงอาหาร / ร้านอาหาร",
+    "meaningEn": "cafeteria / dining hall / restaurant",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "place",
+      "meal",
+      "school"
+    ],
+    "audioUrl": "しょくどう",
+    "emoji": "🍽️",
+    "hamburger": {
+      "word": {
+        "ja": "食堂",
+        "kana": "しょくどう",
+        "th": "โรงอาหาร / ร้านอาหาร",
+        "en": "cafeteria / dining hall / restaurant"
+      },
+      "phrase": {
+        "ja": "食堂に行く",
+        "kana": "しょくどうにいく",
+        "th": "ไปโรงอาหาร",
+        "en": "go to the cafeteria"
+      },
+      "simpleSentence": {
+        "ja": "学校に食堂があります。",
+        "kana": "がっこうにしょくどうがあります。",
+        "th": "โรงเรียนมีโรงอาหาร",
+        "en": "There is a cafeteria at school."
+      },
+      "contextSentence": {
+        "ja": "食堂で昼食を食べます。",
+        "kana": "しょくどうでちゅうしょくをたべます。",
+        "th": "ฉันกินอาหารกลางวันที่โรงอาหาร",
+        "en": "I eat lunch at the cafeteria."
+      }
+    },
+    "source": "generated",
+    "wordEn": "cafeteria / dining hall / restaurant",
+    "japaneseEquivalent": "食堂",
+    "examples": [
+      {
+        "ja": "学校に食堂があります。",
+        "kana": "がっこうにしょくどうがあります。",
+        "th": "โรงเรียนมีโรงอาหาร",
+        "en": "There is a cafeteria at school.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "食堂で昼食を食べます。",
+        "kana": "しょくどうでちゅうしょくをたべます。",
+        "th": "ฉันกินอาหารกลางวันที่โรงอาหาร",
+        "en": "I eat lunch at the cafeteria.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "食",
+      "堂"
+    ]
+  },
+  {
+    "id": "n4-food-12-nomimono",
+    "jlptLevel": "N4",
+    "kanji": "飲み物",
+    "kana": "のみもの",
+    "romaji": "nomimono",
+    "meaningTh": "เครื่องดื่ม",
+    "meaningEn": "drink / beverage",
+    "partOfSpeech": "noun",
+    "category": "food",
+    "tags": [
+      "drink",
+      "everyday",
+      "ordering"
+    ],
+    "audioUrl": "のみもの",
+    "emoji": "🥤",
+    "hamburger": {
+      "word": {
+        "ja": "飲み物",
+        "kana": "のみもの",
+        "th": "เครื่องดื่ม",
+        "en": "drink / beverage"
+      },
+      "phrase": {
+        "ja": "冷たい飲み物",
+        "kana": "つめたいのみもの",
+        "th": "เครื่องดื่มเย็น",
+        "en": "cold drink"
+      },
+      "simpleSentence": {
+        "ja": "飲み物は何がいいですか。",
+        "kana": "のみものはなんがいいですか。",
+        "th": "อยากดื่มอะไร",
+        "en": "What would you like to drink?"
+      },
+      "contextSentence": {
+        "ja": "夏は冷たい飲み物が飲みたいです。",
+        "kana": "なつはつめたいのみものがのみたいです。",
+        "th": "ฤดูร้อนอยากดื่มเครื่องดื่มเย็น",
+        "en": "In summer, I want to drink cold beverages."
+      }
+    },
+    "source": "generated",
+    "wordEn": "drink / beverage",
+    "japaneseEquivalent": "飲み物",
+    "examples": [
+      {
+        "ja": "飲み物は何がいいですか。",
+        "kana": "のみものはなんがいいですか。",
+        "th": "อยากดื่มอะไร",
+        "en": "What would you like to drink?",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は冷たい飲み物が飲みたいです。",
+        "kana": "なつはつめたいのみものがのみたいです。",
+        "th": "ฤดูร้อนอยากดื่มเครื่องดื่มเย็น",
+        "en": "In summer, I want to drink cold beverages.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "飲",
+      "物"
+    ]
+  }
+]

@@ -1,0 +1,966 @@
+[
+  {
+    "id": "n3-kanjou",
+    "jlptLevel": "N3",
+    "kanji": "感情",
+    "kana": "かんじょう",
+    "romaji": "kanjō",
+    "meaningTh": "อารมณ์ / ความรู้สึก",
+    "meaningEn": "emotion / feeling",
+    "partOfSpeech": "noun",
+    "category": "emotions",
+    "tags": ["emotion", "feeling", "noun"],
+    "hamburger": {
+      "word": {
+        "ja": "感情",
+        "kana": "かんじょう",
+        "th": "อารมณ์ / ความรู้สึก",
+        "en": "emotion / feeling"
+      },
+      "phrase": {
+        "ja": "感情が動く",
+        "kana": "かんじょうがうごく",
+        "th": "อารมณ์ถูกกระตุ้น",
+        "en": "emotions are stirred"
+      },
+      "simpleSentence": {
+        "ja": "感情を表す",
+        "kana": "かんじょうをあらわす",
+        "th": "แสดงอารมณ์ออกมา",
+        "en": "to express emotions"
+      },
+      "contextSentence": {
+        "ja": "彼の言葉に感情が揺れた",
+        "kana": "かれのことばにかんじょうがゆれた",
+        "th": "อารมณ์สั่นไหวจากคำพูดของเขา",
+        "en": "My emotions were shaken by his words."
+      }
+    },
+    "audioUrl": "かんじょう",
+    "emoji": "🎭",
+    "source": "generated",
+    "wordEn": "emotion / feeling",
+    "japaneseEquivalent": "感情",
+    "examples": [
+      {
+        "ja": "感情を表す",
+        "kana": "かんじょうをあらわす",
+        "th": "แสดงอารมณ์ออกมา",
+        "en": "to express emotions",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼の言葉に感情が揺れた",
+        "kana": "かれのことばにかんじょうがゆれた",
+        "th": "อารมณ์สั่นไหวจากคำพูดของเขา",
+        "en": "My emotions were shaken by his words.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "感",
+      "情"
+    ]
+  },
+  {
+    "id": "n3-kandou",
+    "jlptLevel": "N3",
+    "kanji": "感動",
+    "kana": "かんどう",
+    "romaji": "kandō",
+    "meaningTh": "ประทับใจ / ถูกสัมผัส",
+    "meaningEn": "moved / deeply impressed",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "emotions",
+    "tags": ["emotion", "impression", "suru-verb"],
+    "hamburger": {
+      "word": {
+        "ja": "感動",
+        "kana": "かんどう",
+        "th": "ประทับใจ / ถูกสัมผัส",
+        "en": "moved / deeply impressed"
+      },
+      "phrase": {
+        "ja": "感動する",
+        "kana": "かんどうする",
+        "th": "รู้สึกประทับใจ",
+        "en": "to be moved"
+      },
+      "simpleSentence": {
+        "ja": "映画に感動した",
+        "kana": "えいがにかんどうした",
+        "th": "รู้สึกประทับใจกับภาพยนตร์",
+        "en": "I was moved by the movie."
+      },
+      "contextSentence": {
+        "ja": "その話を聞いて深く感動した",
+        "kana": "そのはなしをきいてふかくかんどうした",
+        "th": "รู้สึกประทับใจอย่างลึกซึ้งเมื่อได้ยินเรื่องนั้น",
+        "en": "I was deeply moved when I heard that story."
+      }
+    },
+    "audioUrl": "かんどう",
+    "emoji": "🥹",
+    "source": "generated",
+    "wordEn": "moved / deeply impressed",
+    "japaneseEquivalent": "感動",
+    "examples": [
+      {
+        "ja": "映画に感動した",
+        "kana": "えいがにかんどうした",
+        "th": "รู้สึกประทับใจกับภาพยนตร์",
+        "en": "I was moved by the movie.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "その話を聞いて深く感動した",
+        "kana": "そのはなしをきいてふかくかんどうした",
+        "th": "รู้สึกประทับใจอย่างลึกซึ้งเมื่อได้ยินเรื่องนั้น",
+        "en": "I was deeply moved when I heard that story.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "感",
+      "動"
+    ]
+  },
+  {
+    "id": "n3-yorokobi",
+    "jlptLevel": "N3",
+    "kanji": "喜び",
+    "kana": "よろこび",
+    "romaji": "yorokobi",
+    "meaningTh": "ความยินดี / ความสุข",
+    "meaningEn": "joy / delight",
+    "partOfSpeech": "noun",
+    "category": "emotions",
+    "tags": ["emotion", "joy", "noun"],
+    "hamburger": {
+      "word": {
+        "ja": "喜び",
+        "kana": "よろこび",
+        "th": "ความยินดี / ความสุข",
+        "en": "joy / delight"
+      },
+      "phrase": {
+        "ja": "喜びを分かち合う",
+        "kana": "よろこびをわかちあう",
+        "th": "แบ่งปันความยินดี",
+        "en": "to share joy"
+      },
+      "simpleSentence": {
+        "ja": "友達の喜びを祝う",
+        "kana": "ともだちのよろこびをいわう",
+        "th": "อวยพรให้เพื่อนที่มีความสุข",
+        "en": "to celebrate a friend's joy"
+      },
+      "contextSentence": {
+        "ja": "合格の喜びを家族と分かち合った",
+        "kana": "ごうかくのよろこびをかぞくとわかちあった",
+        "th": "แบ่งปันความยินดีที่สอบผ่านกับครอบครัว",
+        "en": "I shared the joy of passing with my family."
+      }
+    },
+    "audioUrl": "よろこび",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "joy / delight",
+    "japaneseEquivalent": "喜び",
+    "examples": [
+      {
+        "ja": "友達の喜びを祝う",
+        "kana": "ともだちのよろこびをいわう",
+        "th": "อวยพรให้เพื่อนที่มีความสุข",
+        "en": "to celebrate a friend's joy",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "合格の喜びを家族と分かち合った",
+        "kana": "ごうかくのよろこびをかぞくとわかちあった",
+        "th": "แบ่งปันความยินดีที่สอบผ่านกับครอบครัว",
+        "en": "I shared the joy of passing with my family.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "喜"
+    ]
+  },
+  {
+    "id": "n3-kanashimi",
+    "jlptLevel": "N3",
+    "kanji": "悲しみ",
+    "kana": "かなしみ",
+    "romaji": "kanashimi",
+    "meaningTh": "ความเศร้า / ความเสียใจ",
+    "meaningEn": "sadness / sorrow",
+    "partOfSpeech": "noun",
+    "category": "emotions",
+    "tags": ["emotion", "sadness", "noun"],
+    "hamburger": {
+      "word": {
+        "ja": "悲しみ",
+        "kana": "かなしみ",
+        "th": "ความเศร้า / ความเสียใจ",
+        "en": "sadness / sorrow"
+      },
+      "phrase": {
+        "ja": "悲しみに暮れる",
+        "kana": "かなしみにくれる",
+        "th": "ดำดิ่งอยู่กับความเศร้า",
+        "en": "to spend time in sadness"
+      },
+      "simpleSentence": {
+        "ja": "悲しみを乗り越える",
+        "kana": "かなしみをのりこえる",
+        "th": "ฝ่าฟันความเศร้าให้ได้",
+        "en": "to overcome sadness"
+      },
+      "contextSentence": {
+        "ja": "彼女は悲しみを乗り越えて強くなった",
+        "kana": "かのじょはかなしみをのりこえてつよくなった",
+        "th": "เธอฝ่าฟันความเศร้าจนกลายเป็นคนแข็งแกร่งขึ้น",
+        "en": "She overcame her sadness and became stronger."
+      }
+    },
+    "audioUrl": "かなしみ",
+    "emoji": "😢",
+    "source": "generated",
+    "wordEn": "sadness / sorrow",
+    "japaneseEquivalent": "悲しみ",
+    "examples": [
+      {
+        "ja": "悲しみを乗り越える",
+        "kana": "かなしみをのりこえる",
+        "th": "ฝ่าฟันความเศร้าให้ได้",
+        "en": "to overcome sadness",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼女は悲しみを乗り越えて強くなった",
+        "kana": "かのじょはかなしみをのりこえてつよくなった",
+        "th": "เธอฝ่าฟันความเศร้าจนกลายเป็นคนแข็งแกร่งขึ้น",
+        "en": "She overcame her sadness and became stronger.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "悲"
+    ]
+  },
+  {
+    "id": "n3-ikari",
+    "jlptLevel": "N3",
+    "kanji": "怒り",
+    "kana": "いかり",
+    "romaji": "ikari",
+    "meaningTh": "ความโกรธ / ความหงุดหงิด",
+    "meaningEn": "anger / rage",
+    "partOfSpeech": "noun",
+    "category": "emotions",
+    "tags": ["emotion", "anger", "noun"],
+    "hamburger": {
+      "word": {
+        "ja": "怒り",
+        "kana": "いかり",
+        "th": "ความโกรธ / ความหงุดหงิด",
+        "en": "anger / rage"
+      },
+      "phrase": {
+        "ja": "怒りを抑える",
+        "kana": "いかりをおさえる",
+        "th": "กลั้นความโกรธ",
+        "en": "to suppress anger"
+      },
+      "simpleSentence": {
+        "ja": "怒りを感じる",
+        "kana": "いかりをかんじる",
+        "th": "รู้สึกโกรธ",
+        "en": "to feel anger"
+      },
+      "contextSentence": {
+        "ja": "彼の怒りはすぐに収まった",
+        "kana": "かれのいかりはすぐにおさまった",
+        "th": "ความโกรธของเขาสงบลงอย่างรวดเร็ว",
+        "en": "His anger subsided quickly."
+      }
+    },
+    "audioUrl": "いかり",
+    "emoji": "😠",
+    "source": "generated",
+    "wordEn": "anger / rage",
+    "japaneseEquivalent": "怒り",
+    "examples": [
+      {
+        "ja": "怒りを感じる",
+        "kana": "いかりをかんじる",
+        "th": "รู้สึกโกรธ",
+        "en": "to feel anger",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼の怒りはすぐに収まった",
+        "kana": "かれのいかりはすぐにおさまった",
+        "th": "ความโกรธของเขาสงบลงอย่างรวดเร็ว",
+        "en": "His anger subsided quickly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "怒"
+    ]
+  },
+  {
+    "id": "n3-odoroki",
+    "jlptLevel": "N3",
+    "kanji": "驚き",
+    "kana": "おどろき",
+    "romaji": "odoroki",
+    "meaningTh": "ความประหลาดใจ / ความตกใจ",
+    "meaningEn": "surprise / astonishment",
+    "partOfSpeech": "noun",
+    "category": "emotions",
+    "tags": ["emotion", "surprise", "noun"],
+    "hamburger": {
+      "word": {
+        "ja": "驚き",
+        "kana": "おどろき",
+        "th": "ความประหลาดใจ / ความตกใจ",
+        "en": "surprise / astonishment"
+      },
+      "phrase": {
+        "ja": "驚きを隠せない",
+        "kana": "おどろきをかくせない",
+        "th": "ไม่อาจซ่อนความประหลาดใจไว้ได้",
+        "en": "cannot hide one's surprise"
+      },
+      "simpleSentence": {
+        "ja": "驚きの結果だった",
+        "kana": "おどろきのけっかだった",
+        "th": "เป็นผลลัพธ์ที่น่าประหลาดใจ",
+        "en": "It was a surprising result."
+      },
+      "contextSentence": {
+        "ja": "そのニュースには驚いた",
+        "kana": "そのニュースにはおどろいた",
+        "th": "ฉันประหลาดใจกับข่าวนั้น",
+        "en": "I was surprised by the news."
+      }
+    },
+    "audioUrl": "おどろき",
+    "emoji": "😲",
+    "source": "generated",
+    "wordEn": "surprise / astonishment",
+    "japaneseEquivalent": "驚き",
+    "examples": [
+      {
+        "ja": "驚きの結果だった",
+        "kana": "おどろきのけっかだった",
+        "th": "เป็นผลลัพธ์ที่น่าประหลาดใจ",
+        "en": "It was a surprising result.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "そのニュースには驚いた",
+        "kana": "そのニュースにはおどろいた",
+        "th": "ฉันประหลาดใจกับข่าวนั้น",
+        "en": "I was surprised by the news.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "驚"
+    ]
+  },
+  {
+    "id": "n3-fuan",
+    "jlptLevel": "N3",
+    "kanji": "不安",
+    "kana": "ふあん",
+    "romaji": "fuan",
+    "meaningTh": "ความกังวล / ความไม่สบายใจ",
+    "meaningEn": "anxiety / unease",
+    "partOfSpeech": "noun / na-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "anxiety", "na-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "不安",
+        "kana": "ふあん",
+        "th": "ความกังวล / ความไม่สบายใจ",
+        "en": "anxiety / unease"
+      },
+      "phrase": {
+        "ja": "不安を感じる",
+        "kana": "ふあんをかんじる",
+        "th": "รู้สึกกังวล",
+        "en": "to feel anxious"
+      },
+      "simpleSentence": {
+        "ja": "将来が不安だ",
+        "kana": "しょうらいがあふあんだ",
+        "th": "รู้สึกกังวลเกี่ยวกับอนาคต",
+        "en": "I am anxious about the future."
+      },
+      "contextSentence": {
+        "ja": "試験の結果が不安で眠れない",
+        "kana": "しけんのけっかがあふあんでねむれない",
+        "th": "กังวลเรื่องผลสอบจนนอนไม่หลับ",
+        "en": "I am so anxious about the exam results that I cannot sleep."
+      }
+    },
+    "audioUrl": "ふあん",
+    "emoji": "😰",
+    "source": "generated",
+    "wordEn": "anxiety / unease",
+    "japaneseEquivalent": "不安",
+    "examples": [
+      {
+        "ja": "将来が不安だ",
+        "kana": "しょうらいがあふあんだ",
+        "th": "รู้สึกกังวลเกี่ยวกับอนาคต",
+        "en": "I am anxious about the future.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "試験の結果が不安で眠れない",
+        "kana": "しけんのけっかがあふあんでねむれない",
+        "th": "กังวลเรื่องผลสอบจนนอนไม่หลับ",
+        "en": "I am so anxious about the exam results that I cannot sleep.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "不",
+      "安"
+    ]
+  },
+  {
+    "id": "n3-sabishii",
+    "jlptLevel": "N3",
+    "kanji": "寂しい",
+    "kana": "さびしい",
+    "romaji": "sabishii",
+    "meaningTh": "เหงา / เศร้า",
+    "meaningEn": "lonely / sad",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "lonely", "i-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "寂しい",
+        "kana": "さびしい",
+        "th": "เหงา / เศร้า",
+        "en": "lonely / sad"
+      },
+      "phrase": {
+        "ja": "寂しい夜",
+        "kana": "さびしいよる",
+        "th": "ค่ำคืนที่เหงา",
+        "en": "a lonely night"
+      },
+      "simpleSentence": {
+        "ja": "一人で寂しい",
+        "kana": "ひとりでさびしい",
+        "th": "เหงาที่อยู่คนเดียว",
+        "en": "I feel lonely being alone."
+      },
+      "contextSentence": {
+        "ja": "友達がいなくて寂しい",
+        "kana": "ともだちがなくてさびしい",
+        "th": "เหงาที่ไม่มีเพื่อน",
+        "en": "I feel lonely without friends."
+      }
+    },
+    "audioUrl": "さびしい",
+    "emoji": "😔",
+    "source": "generated",
+    "wordEn": "lonely / sad",
+    "japaneseEquivalent": "寂しい",
+    "examples": [
+      {
+        "ja": "一人で寂しい",
+        "kana": "ひとりでさびしい",
+        "th": "เหงาที่อยู่คนเดียว",
+        "en": "I feel lonely being alone.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "友達がいなくて寂しい",
+        "kana": "ともだちがなくてさびしい",
+        "th": "เหงาที่ไม่มีเพื่อน",
+        "en": "I feel lonely without friends.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "寂"
+    ]
+  },
+  {
+    "id": "n3-hazukashii",
+    "jlptLevel": "N3",
+    "kanji": "恥ずかしい",
+    "kana": "はずかしい",
+    "romaji": "hazukashii",
+    "meaningTh": "อับอาย / ละอาย",
+    "meaningEn": "embarrassed / ashamed",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "embarrassed", "i-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "恥ずかしい",
+        "kana": "はずかしい",
+        "th": "อับอาย / ละอาย",
+        "en": "embarrassed / ashamed"
+      },
+      "phrase": {
+        "ja": "恥ずかしい思い",
+        "kana": "はずかしいおもい",
+        "th": "ความรู้สึกอับอาย",
+        "en": "an embarrassing feeling"
+      },
+      "simpleSentence": {
+        "ja": "人前で恥ずかしい",
+        "kana": "ひとまえではずかしい",
+        "th": "อับอายที่อยู่ต่อหน้าคน",
+        "en": "I feel embarrassed in front of people."
+      },
+      "contextSentence": {
+        "ja": "間違えて恥ずかしかった",
+        "kana": "まちがえてはずかしかった",
+        "th": "อับอายที่ทำผิดพลาด",
+        "en": "I was embarrassed when I made a mistake."
+      }
+    },
+    "audioUrl": "はずかしい",
+    "emoji": "😳",
+    "source": "generated",
+    "wordEn": "embarrassed / ashamed",
+    "japaneseEquivalent": "恥ずかしい",
+    "examples": [
+      {
+        "ja": "人前で恥ずかしい",
+        "kana": "ひとまえではずかしい",
+        "th": "อับอายที่อยู่ต่อหน้าคน",
+        "en": "I feel embarrassed in front of people.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "間違えて恥ずかしかった",
+        "kana": "まちがえてはずかしかった",
+        "th": "อับอายที่ทำผิดพลาด",
+        "en": "I was embarrassed when I made a mistake.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "恥"
+    ]
+  },
+  {
+    "id": "n3-urayamashii",
+    "jlptLevel": "N3",
+    "kanji": "うらやましい",
+    "kana": "うらやましい",
+    "romaji": "urayamashii",
+    "meaningTh": "อิจฉา / ริษยา",
+    "meaningEn": "envious / jealous",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "envious", "i-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "うらやましい",
+        "kana": "うらやましい",
+        "th": "อิจฉา / ริษยา",
+        "en": "envious / jealous"
+      },
+      "phrase": {
+        "ja": "うらやましいほど",
+        "kana": "うらやましいほど",
+        "th": "จนน่าอิจฉา",
+        "en": "to the point of envy"
+      },
+      "simpleSentence": {
+        "ja": "彼女がうらやましい",
+        "kana": "かのじょがうらやましい",
+        "th": "อิจฉาเธอ",
+        "en": "I envy her."
+      },
+      "contextSentence": {
+        "ja": "君の成功がうらやましい",
+        "kana": "きみのせいこうがうらやましい",
+        "th": "อิจฉาความสำเร็จของคุณ",
+        "en": "I envy your success."
+      }
+    },
+    "audioUrl": "うらやましい",
+    "emoji": "🤭",
+    "source": "generated",
+    "wordEn": "envious / jealous",
+    "japaneseEquivalent": "うらやましい",
+    "examples": [
+      {
+        "ja": "彼女がうらやましい",
+        "kana": "かのじょがうらやましい",
+        "th": "อิจฉาเธอ",
+        "en": "I envy her.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "君の成功がうらやましい",
+        "kana": "きみのせいこうがうらやましい",
+        "th": "อิจฉาความสำเร็จของคุณ",
+        "en": "I envy your success.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n3-koishii",
+    "jlptLevel": "N3",
+    "kanji": "恋しい",
+    "kana": "こいしい",
+    "romaji": "koishii",
+    "meaningTh": "คิดถึง / อาลัย",
+    "meaningEn": "longing / yearning",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "longing", "i-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "恋しい",
+        "kana": "こいしい",
+        "th": "คิดถึง / อาลัย",
+        "en": "longing / yearning"
+      },
+      "phrase": {
+        "ja": "恋しい人",
+        "kana": "こいしいひと",
+        "th": "คนที่คิดถึง",
+        "en": "a person one longs for"
+      },
+      "simpleSentence": {
+        "ja": "故郷が恋しい",
+        "kana": "こきょうがこいしい",
+        "th": "คิดถึงบ้านเกิด",
+        "en": "I miss my hometown."
+      },
+      "contextSentence": {
+        "ja": "遠く離れて家族が恋しい",
+        "kana": "とおくはなれてかぞくがこいしい",
+        "th": "คิดถึงครอบครัวที่อยู่ห่างไกล",
+        "en": "I long for my family far away."
+      }
+    },
+    "audioUrl": "こいしい",
+    "emoji": "💕",
+    "source": "generated",
+    "wordEn": "longing / yearning",
+    "japaneseEquivalent": "恋しい",
+    "examples": [
+      {
+        "ja": "故郷が恋しい",
+        "kana": "こきょうがこいしい",
+        "th": "คิดถึงบ้านเกิด",
+        "en": "I miss my hometown.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "遠く離れて家族が恋しい",
+        "kana": "とおくはなれてかぞくがこいしい",
+        "th": "คิดถึงครอบครัวที่อยู่ห่างไกล",
+        "en": "I long for my family far away.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "恋"
+    ]
+  },
+  {
+    "id": "n3-natsukashii",
+    "jlptLevel": "N3",
+    "kanji": "懐かしい",
+    "kana": "なつかしい",
+    "romaji": "natsukashii",
+    "meaningTh": "คิดถึง / คิดถึงวันวาน",
+    "meaningEn": "nostalgic / missed",
+    "partOfSpeech": "i-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "nostalgic", "i-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "懐かしい",
+        "kana": "なつかしい",
+        "th": "คิดถึง / คิดถึงวันวาน",
+        "en": "nostalgic / missed"
+      },
+      "phrase": {
+        "ja": "懐かしい思い出",
+        "kana": "なつかしいおもいで",
+        "th": "ความทรงจำที่คิดถึง",
+        "en": "nostalgic memories"
+      },
+      "simpleSentence": {
+        "ja": "子供の頃が懐かしい",
+        "kana": "こどものころがなつかしい",
+        "th": "คิดถึงวัยเด็ก",
+        "en": "I miss my childhood."
+      },
+      "contextSentence": {
+        "ja": "昔の写真を見て懐かしかった",
+        "kana": "むかしのしゃしんをみてなつかしかった",
+        "th": "คิดถึงเมื่อดูรูปถ่ายเก่า",
+        "en": "I felt nostalgic looking at old photos."
+      }
+    },
+    "audioUrl": "なつかしい",
+    "emoji": "🥺",
+    "source": "generated",
+    "wordEn": "nostalgic / missed",
+    "japaneseEquivalent": "懐かしい",
+    "examples": [
+      {
+        "ja": "子供の頃が懐かしい",
+        "kana": "こどものころがなつかしい",
+        "th": "คิดถึงวัยเด็ก",
+        "en": "I miss my childhood.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "昔の写真を見て懐かしかった",
+        "kana": "むかしのしゃしんをみてなつかしかった",
+        "th": "คิดถึงเมื่อดูรูปถ่ายเก่า",
+        "en": "I felt nostalgic looking at old photos.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "懐"
+    ]
+  },
+  {
+    "id": "n3-utsuutsu",
+    "jlptLevel": "N3",
+    "kanji": "憂鬱",
+    "kana": "うつうつ",
+    "romaji": "utsūtsu",
+    "meaningTh": "ซึมเศร้า / หดหู่",
+    "meaningEn": "depression / gloom",
+    "partOfSpeech": "noun / na-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "depression", "na-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "憂鬱",
+        "kana": "うつうつ",
+        "th": "ซึมเศร้า / หดหู่",
+        "en": "depression / gloom"
+      },
+      "phrase": {
+        "ja": "憂鬱な気分",
+        "kana": "うつうつなきぶん",
+        "th": "อารมณ์ซึมเศร้า",
+        "en": "a gloomy mood"
+      },
+      "simpleSentence": {
+        "ja": "今日は憂鬱だ",
+        "kana": "きょうはうつうつだ",
+        "th": "วันนี้รู้สึกซึมเศร้า",
+        "en": "I feel depressed today."
+      },
+      "contextSentence": {
+        "ja": "雨の日は憂鬱になる",
+        "kana": "あめのひはうつうつになる",
+        "th": "วันที่ฝนตกทำให้รู้สึกซึมเศร้า",
+        "en": "Rainy days make me feel gloomy."
+      }
+    },
+    "audioUrl": "うつうつ",
+    "emoji": "😞",
+    "source": "generated",
+    "wordEn": "depression / gloom",
+    "japaneseEquivalent": "憂鬱",
+    "examples": [
+      {
+        "ja": "今日は憂鬱だ",
+        "kana": "きょうはうつうつだ",
+        "th": "วันนี้รู้สึกซึมเศร้า",
+        "en": "I feel depressed today.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雨の日は憂鬱になる",
+        "kana": "あめのひはうつうつになる",
+        "th": "วันที่ฝนตกทำให้รู้สึกซึมเศร้า",
+        "en": "Rainy days make me feel gloomy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "憂",
+      "鬱"
+    ]
+  },
+  {
+    "id": "n3-kunou",
+    "jlptLevel": "N3",
+    "kanji": "苦悩",
+    "kana": "くのう",
+    "romaji": "kunō",
+    "meaningTh": "ความทุกข์ทรมาน / ความกังวล",
+    "meaningEn": "anguish / distress",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "emotions",
+    "tags": ["emotion", "anguish", "suru-verb"],
+    "hamburger": {
+      "word": {
+        "ja": "苦悩",
+        "kana": "くのう",
+        "th": "ความทุกข์ทรมาน / ความกังวล",
+        "en": "anguish / distress"
+      },
+      "phrase": {
+        "ja": "苦悩する",
+        "kana": "くのうする",
+        "th": "ทุกข์ทรมาน",
+        "en": "to suffer anguish"
+      },
+      "simpleSentence": {
+        "ja": "苦悩を抱える",
+        "kana": "くのうをかかえる",
+        "th": "แบกรับความทุกข์ทรมาน",
+        "en": "to harbor anguish"
+      },
+      "contextSentence": {
+        "ja": "深い苦悩を抱える",
+        "kana": "ふかいくのうをかかえる",
+        "th": "แบกรับความทุกข์ทรมานอย่างลึกซึ้ง",
+        "en": "to harbor deep anguish"
+      }
+    },
+    "audioUrl": "くのう",
+    "emoji": "😣",
+    "source": "generated",
+    "wordEn": "anguish / distress",
+    "japaneseEquivalent": "苦悩",
+    "examples": [
+      {
+        "ja": "苦悩を抱える",
+        "kana": "くのうをかかえる",
+        "th": "แบกรับความทุกข์ทรมาน",
+        "en": "to harbor anguish",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "深い苦悩を抱える",
+        "kana": "ふかいくのうをかかえる",
+        "th": "แบกรับความทุกข์ทรมานอย่างลึกซึ้ง",
+        "en": "to harbor deep anguish",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "苦",
+      "悩"
+    ]
+  },
+  {
+    "id": "n3-koufuku",
+    "jlptLevel": "N3",
+    "kanji": "幸福",
+    "kana": "こうふく",
+    "romaji": "kōfuku",
+    "meaningTh": "ความสุข / ความเป็นสุข",
+    "meaningEn": "happiness / bliss",
+    "partOfSpeech": "noun / na-adjective",
+    "category": "emotions",
+    "tags": ["emotion", "happiness", "na-adjective"],
+    "hamburger": {
+      "word": {
+        "ja": "幸福",
+        "kana": "こうふく",
+        "th": "ความสุข / ความเป็นสุข",
+        "en": "happiness / bliss"
+      },
+      "phrase": {
+        "ja": "幸福を感じる",
+        "kana": "こうふくをかんじる",
+        "th": "รู้สึกมีความสุข",
+        "en": "to feel happiness"
+      },
+      "simpleSentence": {
+        "ja": "幸福な生活",
+        "kana": "こうふくなせいかつ",
+        "th": "ชีวิตที่มีความสุข",
+        "en": "a happy life"
+      },
+      "contextSentence": {
+        "ja": "家族と過ごす時間が幸福だ",
+        "kana": "かぞくとすごすじかんがこうふくだ",
+        "th": "เวลาที่ใช้กับครอบครัวคือความสุข",
+        "en": "Time spent with family is happiness."
+      }
+    },
+    "audioUrl": "こうふく",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "happiness / bliss",
+    "japaneseEquivalent": "幸福",
+    "examples": [
+      {
+        "ja": "幸福な生活",
+        "kana": "こうふくなせいかつ",
+        "th": "ชีวิตที่มีความสุข",
+        "en": "a happy life",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "家族と過ごす時間が幸福だ",
+        "kana": "かぞくとすごすじかんがこうふくだ",
+        "th": "เวลาที่ใช้กับครอบครัวคือความสุข",
+        "en": "Time spent with family is happiness.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "幸",
+      "福"
+    ]
+  }
+]

@@ -1,0 +1,805 @@
+[
+  {
+    "id": "n4-adj-01-semai",
+    "jlptLevel": "N4",
+    "kanji": "狭い",
+    "kana": "せまい",
+    "romaji": "semai",
+    "meaningTh": "แคบ",
+    "meaningEn": "narrow",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "size",
+      "space"
+    ],
+    "audioUrl": "せまい",
+    "emoji": "📐",
+    "hamburger": {
+      "word": {
+        "ja": "狭い",
+        "kana": "せまい",
+        "th": "แคบ",
+        "en": "narrow"
+      },
+      "phrase": {
+        "ja": "狭い部屋",
+        "kana": "せまいへや",
+        "th": "ห้องแคบ",
+        "en": "narrow room"
+      },
+      "simpleSentence": {
+        "ja": "この道は狭いです。",
+        "kana": "このみちはせまいです。",
+        "th": "ถนนนี้แคบ",
+        "en": "This road is narrow."
+      },
+      "contextSentence": {
+        "ja": "私の家の前の道は狭くて、車が通りにくいです。",
+        "kana": "わたしのいえのまえのみちはせまくて、くるまがとおりにくいです。",
+        "th": "ถนนหน้าบ้านฉันแคบมาก รถสัญจรลำบาก",
+        "en": "The road in front of my house is narrow, so it's hard for cars to pass."
+      }
+    },
+    "source": "generated",
+    "wordEn": "narrow",
+    "japaneseEquivalent": "狭い",
+    "examples": [
+      {
+        "ja": "この道は狭いです。",
+        "kana": "このみちはせまいです。",
+        "th": "ถนนนี้แคบ",
+        "en": "This road is narrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "私の家の前の道は狭くて、車が通りにくいです。",
+        "kana": "わたしのいえのまえのみちはせまくて、くるまがとおりにくいです。",
+        "th": "ถนนหน้าบ้านฉันแคบมาก รถสัญจรลำบาก",
+        "en": "The road in front of my house is narrow, so it's hard for cars to pass.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "狭"
+    ]
+  },
+  {
+    "id": "n4-adj-02-hiroi",
+    "jlptLevel": "N4",
+    "kanji": "広い",
+    "kana": "ひろい",
+    "romaji": "hiroi",
+    "meaningTh": "กว้าง",
+    "meaningEn": "wide / spacious",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "size",
+      "space"
+    ],
+    "audioUrl": "ひろい",
+    "emoji": "🌿",
+    "hamburger": {
+      "word": {
+        "ja": "広い",
+        "kana": "ひろい",
+        "th": "กว้าง",
+        "en": "wide / spacious"
+      },
+      "phrase": {
+        "ja": "広い公園",
+        "kana": "ひろいこうえん",
+        "th": "สวนสาธารณะกว้างใหญ่",
+        "en": "wide park"
+      },
+      "simpleSentence": {
+        "ja": "この部屋は広いです。",
+        "kana": "このへやはひろいです。",
+        "th": "ห้องนี้กว้าง",
+        "en": "This room is wide."
+      },
+      "contextSentence": {
+        "ja": "新しい学校は広くて、グラウンドも大きいです。",
+        "kana": "あたらしいがっこうはひろくて、ぐらうんどもおおきいです。",
+        "th": "โรงเรียนใหม่กว้างและมีสนามใหญ่",
+        "en": "The new school is spacious and the playground is big too."
+      }
+    },
+    "source": "generated",
+    "wordEn": "wide / spacious",
+    "japaneseEquivalent": "広い",
+    "examples": [
+      {
+        "ja": "この部屋は広いです。",
+        "kana": "このへやはひろいです。",
+        "th": "ห้องนี้กว้าง",
+        "en": "This room is wide.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "新しい学校は広くて、グラウンドも大きいです。",
+        "kana": "あたらしいがっこうはひろくて、ぐらうんどもおおきいです。",
+        "th": "โรงเรียนใหม่กว้างและมีสนามใหญ่",
+        "en": "The new school is spacious and the playground is big too.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "広"
+    ]
+  },
+  {
+    "id": "n4-adj-03-nagai",
+    "jlptLevel": "N4",
+    "kanji": "長い",
+    "kana": "ながい",
+    "romaji": "nagai",
+    "meaningTh": "ยาว",
+    "meaningEn": "long",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "size",
+      "time"
+    ],
+    "audioUrl": "ながい",
+    "emoji": "📏",
+    "hamburger": {
+      "word": {
+        "ja": "長い",
+        "kana": "ながい",
+        "th": "ยาว",
+        "en": "long"
+      },
+      "phrase": {
+        "ja": "長い時間",
+        "kana": "ながいじかん",
+        "th": "เวลานาน",
+        "en": "long time"
+      },
+      "simpleSentence": {
+        "ja": "この橋は長いです。",
+        "kana": "このはしはながいです。",
+        "th": "สะพานนี้ยาว",
+        "en": "This bridge is long."
+      },
+      "contextSentence": {
+        "ja": "北海道へは長い時間がかかります。",
+        "kana": "ほっかいどうへはながいじかんがかかります。",
+        "th": "ใช้เวลานานในการเดินทางไปฮอกไกโด",
+        "en": "It takes a long time to get to Hokkaido."
+      }
+    },
+    "source": "generated",
+    "wordEn": "long",
+    "japaneseEquivalent": "長い",
+    "examples": [
+      {
+        "ja": "この橋は長いです。",
+        "kana": "このはしはながいです。",
+        "th": "สะพานนี้ยาว",
+        "en": "This bridge is long.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "北海道へは長い時間がかかります。",
+        "kana": "ほっかいどうへはながいじかんがかかります。",
+        "th": "ใช้เวลานานในการเดินทางไปฮอกไกโด",
+        "en": "It takes a long time to get to Hokkaido.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "長"
+    ]
+  },
+  {
+    "id": "n4-adj-04-mijikai",
+    "jlptLevel": "N4",
+    "kanji": "短い",
+    "kana": "みじかい",
+    "romaji": "mijikai",
+    "meaningTh": "สั้น",
+    "meaningEn": "short",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "size",
+      "time"
+    ],
+    "audioUrl": "みじかい",
+    "emoji": "✂️",
+    "hamburger": {
+      "word": {
+        "ja": "短い",
+        "kana": "みじかい",
+        "th": "สั้น",
+        "en": "short"
+      },
+      "phrase": {
+        "ja": "短いズボン",
+        "kana": "みじかいずぼん",
+        "th": "กางเกงขาสั้น",
+        "en": "short pants"
+      },
+      "simpleSentence": {
+        "ja": "この動画は短いです。",
+        "kana": "このどうがはみじかいです。",
+        "th": "วิดีโอนี้สั้น",
+        "en": "This video is short."
+      },
+      "contextSentence": {
+        "ja": "夏は日が長くて、夜が短いです。",
+        "kana": "なつはひがながくて、よるがみじかいです。",
+        "th": "ฤดูร้อนกลางวันยาวและกลางคืนสั้น",
+        "en": "In summer, the days are long and the nights are short."
+      }
+    },
+    "source": "generated",
+    "wordEn": "short",
+    "japaneseEquivalent": "短い",
+    "examples": [
+      {
+        "ja": "この動画は短いです。",
+        "kana": "このどうがはみじかいです。",
+        "th": "วิดีโอนี้สั้น",
+        "en": "This video is short.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は日が長くて、夜が短いです。",
+        "kana": "なつはひがながくて、よるがみじかいです。",
+        "th": "ฤดูร้อนกลางวันยาวและกลางคืนสั้น",
+        "en": "In summer, the days are long and the nights are short.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "短"
+    ]
+  },
+  {
+    "id": "n4-adj-05-karui",
+    "jlptLevel": "N4",
+    "kanji": "軽い",
+    "kana": "かるい",
+    "romaji": "karui",
+    "meaningTh": "เบา",
+    "meaningEn": "light",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "weight",
+      "easy"
+    ],
+    "audioUrl": "かるい",
+    "emoji": "🪶",
+    "hamburger": {
+      "word": {
+        "ja": "軽い",
+        "kana": "かるい",
+        "th": "เบา",
+        "en": "light"
+      },
+      "phrase": {
+        "ja": "軽い荷物",
+        "kana": "かるいにもつ",
+        "th": "กระเป๋าเบา",
+        "en": "light luggage"
+      },
+      "simpleSentence": {
+        "ja": "この箱は軽いです。",
+        "kana": "このはこはかるいです。",
+        "th": "กล่องนี้เบา",
+        "en": "This box is light."
+      },
+      "contextSentence": {
+        "ja": "荷物が軽いので、一人で持って行けます。",
+        "kana": "にもつがかるいので、ひとりでもっていけます。",
+        "th": "กระเป๋าเบา ฉันถือไปได้คนเดียว",
+        "en": "Since the luggage is light, I can carry it alone."
+      }
+    },
+    "source": "generated",
+    "wordEn": "light",
+    "japaneseEquivalent": "軽い",
+    "examples": [
+      {
+        "ja": "この箱は軽いです。",
+        "kana": "このはこはかるいです。",
+        "th": "กล่องนี้เบา",
+        "en": "This box is light.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "荷物が軽いので、一人で持って行けます。",
+        "kana": "にもつがかるいので、ひとりでもっていけます。",
+        "th": "กระเป๋าเบา ฉันถือไปได้คนเดียว",
+        "en": "Since the luggage is light, I can carry it alone.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "軽"
+    ]
+  },
+  {
+    "id": "n4-adj-06-omoi",
+    "jlptLevel": "N4",
+    "kanji": "重い",
+    "kana": "おもい",
+    "romaji": "omoi",
+    "meaningTh": "หนัก",
+    "meaningEn": "heavy",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "weight",
+      "serious"
+    ],
+    "audioUrl": "おもい",
+    "emoji": "🪨",
+    "hamburger": {
+      "word": {
+        "ja": "重い",
+        "kana": "おもい",
+        "th": "หนัก",
+        "en": "heavy"
+      },
+      "phrase": {
+        "ja": "重い荷物",
+        "kana": "おもいにもつ",
+        "th": "กระเป๋าหนัก",
+        "en": "heavy luggage"
+      },
+      "simpleSentence": {
+        "ja": "この箱は重いです。",
+        "kana": "このはこはおもいです。",
+        "th": "กล่องนี้หนัก",
+        "en": "This box is heavy."
+      },
+      "contextSentence": {
+        "ja": "この荷物は重すぎて、一人では持てません。",
+        "kana": "このにもつはおもすぎて、ひとりではもてません。",
+        "th": "กระเป๋านี้หนักเกินไป ฉันถือไม่ได้คนเดียว",
+        "en": "This luggage is too heavy, I can't carry it alone."
+      }
+    },
+    "source": "generated",
+    "wordEn": "heavy",
+    "japaneseEquivalent": "重い",
+    "examples": [
+      {
+        "ja": "この箱は重いです。",
+        "kana": "このはこはおもいです。",
+        "th": "กล่องนี้หนัก",
+        "en": "This box is heavy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この荷物は重すぎて、一人では持てません。",
+        "kana": "このにもつはおもすぎて、ひとりではもてません。",
+        "th": "กระเป๋านี้หนักเกินไป ฉันถือไม่ได้คนเดียว",
+        "en": "This luggage is too heavy, I can't carry it alone.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "重"
+    ]
+  },
+  {
+    "id": "n4-adj-07-amai",
+    "jlptLevel": "N4",
+    "kanji": "甘い",
+    "kana": "あまい",
+    "romaji": "amai",
+    "meaningTh": "หวาน",
+    "meaningEn": "sweet",
+    "partOfSpeech": "i-adjective",
+    "category": "taste",
+    "tags": [
+      "food",
+      "flavor"
+    ],
+    "audioUrl": "あまい",
+    "emoji": "🍰",
+    "hamburger": {
+      "word": {
+        "ja": "甘い",
+        "kana": "あまい",
+        "th": "หวาน",
+        "en": "sweet"
+      },
+      "phrase": {
+        "ja": "甘いケーキ",
+        "kana": "あまいけーき",
+        "th": "เค้กหวาน",
+        "en": "sweet cake"
+      },
+      "simpleSentence": {
+        "ja": "このイチゴは甘いです。",
+        "kana": "このいちごはあまいです。",
+        "th": "สตรอว์เบอร์รี่นี้หวาน",
+        "en": "This strawberry is sweet."
+      },
+      "contextSentence": {
+        "ja": "このケーキは甘すぎて、少しだけ食べました。",
+        "kana": "このけーきはあますぎて、すこしだけたべました。",
+        "th": "เค้กนี้หวานเกินไป ฉันกินแค่นิดเดียว",
+        "en": "This cake was too sweet, so I ate only a little."
+      }
+    },
+    "source": "generated",
+    "wordEn": "sweet",
+    "japaneseEquivalent": "甘い",
+    "examples": [
+      {
+        "ja": "このイチゴは甘いです。",
+        "kana": "このいちごはあまいです。",
+        "th": "สตรอว์เบอร์รี่นี้หวาน",
+        "en": "This strawberry is sweet.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このケーキは甘すぎて、少しだけ食べました。",
+        "kana": "このけーきはあますぎて、すこしだけたべました。",
+        "th": "เค้กนี้หวานเกินไป ฉันกินแค่นิดเดียว",
+        "en": "This cake was too sweet, so I ate only a little.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "甘"
+    ]
+  },
+  {
+    "id": "n4-adj-08-karai",
+    "jlptLevel": "N4",
+    "kanji": "辛い",
+    "kana": "からい",
+    "romaji": "karai",
+    "meaningTh": "เผ็ด",
+    "meaningEn": "spicy / salty",
+    "partOfSpeech": "i-adjective",
+    "category": "taste",
+    "tags": [
+      "food",
+      "flavor"
+    ],
+    "audioUrl": "からい",
+    "emoji": "🌶️",
+    "hamburger": {
+      "word": {
+        "ja": "辛い",
+        "kana": "からい",
+        "th": "เผ็ด",
+        "en": "spicy / salty"
+      },
+      "phrase": {
+        "ja": "辛いカレー",
+        "kana": "からいかれー",
+        "th": "แกงเผ็ด",
+        "en": "spicy curry"
+      },
+      "simpleSentence": {
+        "ja": "この料理は辛いです。",
+        "kana": "このりょうりはからいです。",
+        "th": "อาหารจานนี้เผ็ด",
+        "en": "This dish is spicy."
+      },
+      "contextSentence": {
+        "ja": "タイ料理はとても辛くて、水をたくさん飲みます。",
+        "kana": "たいりょうりはとてもからくて、みずをたくさんのみます。",
+        "th": "อาหารไทยเผ็ดมาก ฉันดื่มน้ำเยอะมาก",
+        "en": "Thai food is very spicy, so I drink a lot of water."
+      }
+    },
+    "source": "generated",
+    "wordEn": "spicy / salty",
+    "japaneseEquivalent": "辛い",
+    "examples": [
+      {
+        "ja": "この料理は辛いです。",
+        "kana": "このりょうりはからいです。",
+        "th": "อาหารจานนี้เผ็ด",
+        "en": "This dish is spicy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "タイ料理はとても辛くて、水をたくさん飲みます。",
+        "kana": "たいりょうりはとてもからくて、みずをたくさんのみます。",
+        "th": "อาหารไทยเผ็ดมาก ฉันดื่มน้ำเยอะมาก",
+        "en": "Thai food is very spicy, so I drink a lot of water.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "辛"
+    ]
+  },
+  {
+    "id": "n4-adj-09-oishii",
+    "jlptLevel": "N4",
+    "kanji": "美味しい",
+    "kana": "おいしい",
+    "romaji": "oishii",
+    "meaningTh": "อร่อย",
+    "meaningEn": "delicious / tasty",
+    "partOfSpeech": "i-adjective",
+    "category": "taste",
+    "tags": [
+      "food",
+      "positive"
+    ],
+    "audioUrl": "おいしい",
+    "emoji": "😋",
+    "hamburger": {
+      "word": {
+        "ja": "美味しい",
+        "kana": "おいしい",
+        "th": "อร่อย",
+        "en": "delicious / tasty"
+      },
+      "phrase": {
+        "ja": "美味しいコーヒー",
+        "kana": "おいしいこーひー",
+        "th": "กาแฟอร่อย",
+        "en": "delicious coffee"
+      },
+      "simpleSentence": {
+        "ja": "このラーメンは美味しいです。",
+        "kana": "このーめんはおいしいです。",
+        "th": "ราเมนนี้อร่อย",
+        "en": "This ramen is delicious."
+      },
+      "contextSentence": {
+        "ja": "このレストランのパスタはとても美味しいですよ。",
+        "kana": "このれすとらのぱすたはとてもおいしいですよ。",
+        "th": "พาสต้าที่ร้านนี้อร่อยมาก",
+        "en": "The pasta at this restaurant is really delicious."
+      }
+    },
+    "source": "generated",
+    "wordEn": "delicious / tasty",
+    "japaneseEquivalent": "美味しい",
+    "examples": [
+      {
+        "ja": "このラーメンは美味しいです。",
+        "kana": "このーめんはおいしいです。",
+        "th": "ราเมนนี้อร่อย",
+        "en": "This ramen is delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランのパスタはとても美味しいですよ。",
+        "kana": "このれすとらのぱすたはとてもおいしいですよ。",
+        "th": "พาสต้าที่ร้านนี้อร่อยมาก",
+        "en": "The pasta at this restaurant is really delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "美",
+      "味"
+    ]
+  },
+  {
+    "id": "n4-adj-10-mazui",
+    "jlptLevel": "N4",
+    "kanji": "まずい",
+    "kana": "まずい",
+    "romaji": "mazui",
+    "meaningTh": "ไม่อร่อย",
+    "meaningEn": "bad-tasting",
+    "partOfSpeech": "i-adjective",
+    "category": "taste",
+    "tags": [
+      "food",
+      "negative"
+    ],
+    "audioUrl": "まずい",
+    "emoji": "🤢",
+    "hamburger": {
+      "word": {
+        "ja": "まずい",
+        "kana": "まずい",
+        "th": "ไม่อร่อย",
+        "en": "bad-tasting"
+      },
+      "phrase": {
+        "ja": "まずい料理",
+        "kana": "まずいりょうり",
+        "th": "อาหารรสชาติแย่",
+        "en": "bad-tasting dish"
+      },
+      "simpleSentence": {
+        "ja": "この料理はまずいです。",
+        "kana": "このりょうりはまずいです。",
+        "th": "อาหารจานนี้ไม่อร่อย",
+        "en": "This dish is not delicious."
+      },
+      "contextSentence": {
+        "ja": "このレストランの料理はまずかったので、もう来ません。",
+        "kana": "このれすとらのりょうりはまずかったので、もうきません。",
+        "th": "อาหารที่ร้านนี้ไม่อร่อย ฉันไม่มาอีกแล้ว",
+        "en": "The food at this restaurant was bad, so I won't come again."
+      }
+    },
+    "source": "generated",
+    "wordEn": "bad-tasting",
+    "japaneseEquivalent": "まずい",
+    "examples": [
+      {
+        "ja": "この料理はまずいです。",
+        "kana": "このりょうりはまずいです。",
+        "th": "อาหารจานนี้ไม่อร่อย",
+        "en": "This dish is not delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "このレストランの料理はまずかったので、もう来ません。",
+        "kana": "このれすとらのりょうりはまずかったので、もうきません。",
+        "th": "อาหารที่ร้านนี้ไม่อร่อย ฉันไม่มาอีกแล้ว",
+        "en": "The food at this restaurant was bad, so I won't come again.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": []
+  },
+  {
+    "id": "n4-adj-11-takai",
+    "jlptLevel": "N4",
+    "kanji": "高い",
+    "kana": "たかい",
+    "romaji": "takai",
+    "meaningTh": "สูง / แพง",
+    "meaningEn": "tall / high / expensive",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "height",
+      "price"
+    ],
+    "audioUrl": "たかい",
+    "emoji": "💰",
+    "hamburger": {
+      "word": {
+        "ja": "高い",
+        "kana": "たかい",
+        "th": "สูง / แพง",
+        "en": "tall / high / expensive"
+      },
+      "phrase": {
+        "ja": "高いビル",
+        "kana": "たかいびる",
+        "th": "ตึกสูง",
+        "en": "tall building"
+      },
+      "simpleSentence": {
+        "ja": "このビルは高いです。",
+        "kana": "このびるはたかいです。",
+        "th": "ตึกนี้สูง",
+        "en": "This building is tall."
+      },
+      "contextSentence": {
+        "ja": "この店のコーヒーは高いですが、とても美味しいです。",
+        "kana": "こののみせのこーひーはたかいですが、とてもおいしいです。",
+        "th": "กาแฟที่ร้านนี้แพงแต่อร่อยมาก",
+        "en": "Coffee at this shop is expensive, but very delicious."
+      }
+    },
+    "source": "generated",
+    "wordEn": "tall / high / expensive",
+    "japaneseEquivalent": "高い",
+    "examples": [
+      {
+        "ja": "このビルは高いです。",
+        "kana": "このびるはたかいです。",
+        "th": "ตึกนี้สูง",
+        "en": "This building is tall.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "この店のコーヒーは高いですが、とても美味しいです。",
+        "kana": "こののみせのこーひーはたかいですが、とてもおいしいです。",
+        "th": "กาแฟที่ร้านนี้แพงแต่อร่อยมาก",
+        "en": "Coffee at this shop is expensive, but very delicious.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "高"
+    ]
+  },
+  {
+    "id": "n4-adj-12-hikui",
+    "jlptLevel": "N4",
+    "kanji": "低い",
+    "kana": "ひくい",
+    "romaji": "hikui",
+    "meaningTh": "ต่ำ / เตี้ย",
+    "meaningEn": "low / short",
+    "partOfSpeech": "i-adjective",
+    "category": "description",
+    "tags": [
+      "height",
+      "voice"
+    ],
+    "audioUrl": "ひくい",
+    "emoji": "⬇️",
+    "hamburger": {
+      "word": {
+        "ja": "低い",
+        "kana": "ひくい",
+        "th": "ต่ำ / เตี้ย",
+        "en": "low / short"
+      },
+      "phrase": {
+        "ja": "低い木",
+        "kana": "ひくいき",
+        "th": "ต้นไม้เตี้ย",
+        "en": "short tree"
+      },
+      "simpleSentence": {
+        "ja": "この木は低いです。",
+        "kana": "このきはひくいです。",
+        "th": "ต้นไม้นี้เตี้ย",
+        "en": "This tree is short."
+      },
+      "contextSentence": {
+        "ja": "彼の声は低くて、聞き取りにくいです。",
+        "kana": "かれのこえはひくいで、ききとりにくいです。",
+        "th": "เสียงของเขาต่ำ ได้ยินไม่ชัด",
+        "en": "His voice is low, so it's hard to hear clearly."
+      }
+    },
+    "source": "generated",
+    "wordEn": "low / short",
+    "japaneseEquivalent": "低い",
+    "examples": [
+      {
+        "ja": "この木は低いです。",
+        "kana": "このきはひくいです。",
+        "th": "ต้นไม้นี้เตี้ย",
+        "en": "This tree is short.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "彼の声は低くて、聞き取りにくいです。",
+        "kana": "かれのこえはひくいで、ききとりにくいです。",
+        "th": "เสียงของเขาต่ำ ได้ยินไม่ชัด",
+        "en": "His voice is low, so it's hard to hear clearly.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "低"
+    ]
+  }
+]

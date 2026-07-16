@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "n5-kion",
+    "jlptLevel": "N5",
+    "kanji": "気温",
+    "kana": "きおん",
+    "romaji": "kion",
+    "meaningTh": "อุณหภูมิ / อุณหภูมิอากาศ",
+    "meaningEn": "temperature / air temperature",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "temperature"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "気温",
+        "kana": "きおん",
+        "th": "อุณหภูมิ / อุณหภูมิอากาศ",
+        "en": "temperature / air temperature"
+      },
+      "phrase": {
+        "ja": "気温が高い",
+        "kana": "きおんがたかい",
+        "th": "อุณหภูมิสูง",
+        "en": "temperature is high"
+      },
+      "simpleSentence": {
+        "ja": "今日の気温は二十五度です。",
+        "kana": "きょうのきおんはにじゅうごどです。",
+        "th": "วันนี้อุณหภูมิ 25 องศา",
+        "en": "Today's temperature is 25 degrees."
+      },
+      "contextSentence": {
+        "ja": "春になると気温が少しずつ高くなります。",
+        "kana": "はるになるときおんがすこしずつたかくなります。",
+        "th": "เมื่อฤดูใบไม้ผมาถึง อุณหภูมิจะค่อยๆ สูงขึ้น",
+        "en": "When spring comes, the temperature gradually rises."
+      }
+    },
+    "audioUrl": "きおん",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "temperature / air temperature",
+    "japaneseEquivalent": "気温",
+    "examples": [
+      {
+        "ja": "今日の気温は二十五度です。",
+        "kana": "きょうのきおんはにじゅうごどです。",
+        "th": "วันนี้อุณหภูมิ 25 องศา",
+        "en": "Today's temperature is 25 degrees.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "春になると気温が少しずつ高くなります。",
+        "kana": "はるになるときおんがすこしずつたかくなります。",
+        "th": "เมื่อฤดูใบไม้ผมาถึง อุณหภูมิจะค่อยๆ สูงขึ้น",
+        "en": "When spring comes, the temperature gradually rises.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "気",
+      "温"
+    ]
+  },
+  {
+    "id": "n5-shitsudo",
+    "jlptLevel": "N5",
+    "kanji": "湿度",
+    "kana": "しつど",
+    "romaji": "shitsudo",
+    "meaningTh": "ความชื้น",
+    "meaningEn": "humidity",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "湿度",
+        "kana": "しつど",
+        "th": "ความชื้น",
+        "en": "humidity"
+      },
+      "phrase": {
+        "ja": "湿度が高い",
+        "kana": "しつどがたかい",
+        "th": "ความชื้นสูง",
+        "en": "humidity is high"
+      },
+      "simpleSentence": {
+        "ja": "日本は夏、湿度が高いです。",
+        "kana": "にほんはなつ、しつどがたかいです。",
+        "th": "ญี่ปุ่นฤดูร้อนความชื้นสูง",
+        "en": "Japan has high humidity in summer."
+      },
+      "contextSentence": {
+        "ja": "今日は湿度が高いのでも暑いです。",
+        "kana": "きょうはしつどがたかいのでもあついです。",
+        "th": "วันนี้ความชื้นสูงเลยร้อนมาก",
+        "en": "Today the humidity is high so it's very hot."
+      }
+    },
+    "audioUrl": "しつど",
+    "emoji": "💧",
+    "source": "generated",
+    "wordEn": "humidity",
+    "japaneseEquivalent": "湿度",
+    "examples": [
+      {
+        "ja": "日本は夏、湿度が高いです。",
+        "kana": "にほんはなつ、しつどがたかいです。",
+        "th": "ญี่ปุ่นฤดูร้อนความชื้นสูง",
+        "en": "Japan has high humidity in summer.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日は湿度が高いのでも暑いです。",
+        "kana": "きょうはしつどがたかいのでもあついです。",
+        "th": "วันนี้ความชื้นสูงเลยร้อนมาก",
+        "en": "Today the humidity is high so it's very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "湿",
+      "度"
+    ]
+  },
+  {
+    "id": "n5-tenki-yoho",
+    "jlptLevel": "N5",
+    "kanji": "天気予報",
+    "kana": "てんきよほう",
+    "romaji": "tenki yoho",
+    "meaningTh": "พยากรณ์อากาศ",
+    "meaningEn": "weather forecast",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "media",
+      "information"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "天気予報",
+        "kana": "てんきよほう",
+        "th": "พยากรณ์อากาศ",
+        "en": "weather forecast"
+      },
+      "phrase": {
+        "ja": "天気予報を見る",
+        "kana": "てんきよほうをみる",
+        "th": "ดูพยากรณ์อากาศ",
+        "en": "watch the weather forecast"
+      },
+      "simpleSentence": {
+        "ja": "毎晩、天気予報を見ています。",
+        "kana": "まいばん、てんきよほうをみています。",
+        "th": "ทุกค่ำคืนฉันดูพยากรณ์อากาศ",
+        "en": "I watch the weather forecast every night."
+      },
+      "contextSentence": {
+        "ja": "天気予報によると、あしたは雨がふるそうです。",
+        "kana": "てんきよほうによると、あしたはあめがふるそうです。",
+        "th": "ตามพยากรณ์อากาศ พรุ่งนี้น่าจะมีฝนตก",
+        "en": "According to the forecast, it seems it will rain tomorrow."
+      }
+    },
+    "audioUrl": "てんきよほう",
+    "emoji": "📡",
+    "source": "generated",
+    "wordEn": "weather forecast",
+    "japaneseEquivalent": "天気予報",
+    "examples": [
+      {
+        "ja": "毎晩、天気予報を見ています。",
+        "kana": "まいばん、てんきよほうをみています。",
+        "th": "ทุกค่ำคืนฉันดูพยากรณ์อากาศ",
+        "en": "I watch the weather forecast every night.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "天気予報によると、あしたは雨がふるそうです。",
+        "kana": "てんきよほうによると、あしたはあめがふるそうです。",
+        "th": "ตามพยากรณ์อากาศ พรุ่งนี้น่าจะมีฝนตก",
+        "en": "According to the forecast, it seems it will rain tomorrow.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "天",
+      "気",
+      "予",
+      "報"
+    ]
+  },
+  {
+    "id": "n5-tsuyu",
+    "jlptLevel": "N5",
+    "kanji": "梅雨",
+    "kana": "つゆ",
+    "romaji": "tsuyu",
+    "meaningTh": "ฤดูฝน",
+    "meaningEn": "rainy season",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "season",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "梅雨",
+        "kana": "つゆ",
+        "th": "ฤดูฝน",
+        "en": "rainy season"
+      },
+      "phrase": {
+        "ja": "梅雨にはいる",
+        "kana": "つゆにはいる",
+        "th": "เข้าสู่ฤดูฝน",
+        "en": "enter the rainy season"
+      },
+      "simpleSentence": {
+        "ja": "六月は梅雨の月です。",
+        "kana": "ろくがつはつゆのつきです。",
+        "th": "เดือนหกเป็นเดือนฤดูฝน",
+        "en": "June is the month of the rainy season."
+      },
+      "contextSentence": {
+        "ja": "梅雨の間は毎日雨がふることが多いです。",
+        "kana": "つゆのあいだはまいにちあめがふることがおおいです。",
+        "th": "ในช่วงฤดูฝนมักจะมีฝนตกแทบทุกวัน",
+        "en": "During the rainy season, it often rains every day."
+      }
+    },
+    "audioUrl": "つゆ",
+    "emoji": "🌧️",
+    "source": "generated",
+    "wordEn": "rainy season",
+    "japaneseEquivalent": "梅雨",
+    "examples": [
+      {
+        "ja": "六月は梅雨の月です。",
+        "kana": "ろくがつはつゆのつきです。",
+        "th": "เดือนหกเป็นเดือนฤดูฝน",
+        "en": "June is the month of the rainy season.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "梅雨の間は毎日雨がふることが多いです。",
+        "kana": "つゆのあいだはまいにちあめがふることがおおいです。",
+        "th": "ในช่วงฤดูฝนมักจะมีฝนตกแทบทุกวัน",
+        "en": "During the rainy season, it often rains every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "梅",
+      "雨"
+    ]
+  },
+  {
+    "id": "n5-jishin",
+    "jlptLevel": "N5",
+    "kanji": "地震",
+    "kana": "じしん",
+    "romaji": "jishin",
+    "meaningTh": "แผ่นดินไหว",
+    "meaningEn": "earthquake",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "disaster",
+      "japan"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "地震",
+        "kana": "じしん",
+        "th": "แผ่นดินไหว",
+        "en": "earthquake"
+      },
+      "phrase": {
+        "ja": "地震がおきる",
+        "kana": "じしんがおきる",
+        "th": "เกิดแผ่นดินไหว",
+        "en": "an earthquake occurs"
+      },
+      "simpleSentence": {
+        "ja": "先月、大きい地震がありました。",
+        "kana": "せんげつ、おおきいじしんがありました。",
+        "th": "เมื่อเดือนที่แล้วมีแผ่นดินไหวครั้งใหญ่",
+        "en": "There was a big earthquake last month."
+      },
+      "contextSentence": {
+        "ja": "日本では地震がおきることがあります。",
+        "kana": "にほんではじしんがおきることがあります。",
+        "th": "ในญี่ปุ่นมักจะเกิดแผ่นดินไหวบ่อย",
+        "en": "Earthquakes sometimes occur in Japan."
+      }
+    },
+    "audioUrl": "じしん",
+    "emoji": "🌋",
+    "source": "generated",
+    "wordEn": "earthquake",
+    "japaneseEquivalent": "地震",
+    "examples": [
+      {
+        "ja": "先月、大きい地震がありました。",
+        "kana": "せんげつ、おおきいじしんがありました。",
+        "th": "เมื่อเดือนที่แล้วมีแผ่นดินไหวครั้งใหญ่",
+        "en": "There was a big earthquake last month.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "日本では地震がおきることがあります。",
+        "kana": "にほんではじしんがおきることがあります。",
+        "th": "ในญี่ปุ่นมักจะเกิดแผ่นดินไหวบ่อย",
+        "en": "Earthquakes sometimes occur in Japan.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "地",
+      "震"
+    ]
+  },
+  {
+    "id": "n5-inabikari",
+    "jlptLevel": "N5",
+    "kanji": "稲光",
+    "kana": "いなびかり",
+    "romaji": "inabikari",
+    "meaningTh": "สายฟ้า / แสงสายฟ้า",
+    "meaningEn": "lightning / flash of lightning",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "sky"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "稲光",
+        "kana": "いなびかり",
+        "th": "สายฟ้า",
+        "en": "lightning"
+      },
+      "phrase": {
+        "ja": "稲光が走る",
+        "kana": "いなびかりがはしる",
+        "th": "สายฟ้าแลบ",
+        "en": "lightning streaks across"
+      },
+      "simpleSentence": {
+        "ja": "夜、空に稲光が走りました。",
+        "kana": "よる、そらいなびかりがはしりました。",
+        "th": "กลางคืนมีสายฟ้าแลบผ่านท้องฟ้า",
+        "en": "At night, lightning streaked across the sky."
+      },
+      "contextSentence": {
+        "ja": "雷と稲光がすごかったです。",
+        "kana": "かみなりといなびかりがすごかったです。",
+        "th": "ฟ้าร้องและสายฟ้าน่ากลัวมาก",
+        "en": "The thunder and lightning were intense."
+      }
+    },
+    "audioUrl": "いなびかり",
+    "emoji": "⚡",
+    "source": "generated",
+    "wordEn": "lightning / flash of lightning",
+    "japaneseEquivalent": "稲光",
+    "examples": [
+      {
+        "ja": "夜、空に稲光が走りました。",
+        "kana": "よる、そらいなびかりがはしりました。",
+        "th": "กลางคืนมีสายฟ้าแลบผ่านท้องฟ้า",
+        "en": "At night, lightning streaked across the sky.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "雷と稲光がすごかったです。",
+        "kana": "かみなりといなびかりがすごかったです。",
+        "th": "ฟ้าร้องและสายฟ้าน่ากลัวมาก",
+        "en": "The thunder and lightning were intense.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "稲",
+      "光"
+    ]
+  },
+  {
+    "id": "n5-kozui",
+    "jlptLevel": "N5",
+    "kanji": "洪水",
+    "kana": "こうずい",
+    "romaji": "kozui",
+    "meaningTh": "น้ำท่วม / อุทกภัย",
+    "meaningEn": "flood",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "disaster",
+      "water"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "洪水",
+        "kana": "こうずい",
+        "th": "น้ำท่วม / อุทกภัย",
+        "en": "flood"
+      },
+      "phrase": {
+        "ja": "洪水が起きる",
+        "kana": "こうずいがおきる",
+        "th": "เกิดน้ำท่วม",
+        "en": "a flood occurs"
+      },
+      "simpleSentence": {
+        "ja": "先週、洪水がありました。",
+        "kana": "せんしゅう、こうずいがありました。",
+        "th": "สัปดาห์ที่แล้วเกิดน้ำท่วม",
+        "en": "There was a flood last week."
+      },
+      "contextSentence": {
+        "ja": "たくさん雨が降ったので、洪水になりました。",
+        "kana": "くさんあめがふったので、こうずいになりました。",
+        "th": "เพราะฝนตกเยอะจึงเกิดน้ำท่วม",
+        "en": "Because it rained a lot, there was a flood."
+      }
+    },
+    "audioUrl": "こうずい",
+    "emoji": "🌊",
+    "source": "generated",
+    "wordEn": "flood",
+    "japaneseEquivalent": "洪水",
+    "examples": [
+      {
+        "ja": "先週、洪水がありました。",
+        "kana": "せんしゅう、こうずいがありました。",
+        "th": "สัปดาห์ที่แล้วเกิดน้ำท่วม",
+        "en": "There was a flood last week.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "たくさん雨が降ったので、洪水になりました。",
+        "kana": "くさんあめがふったので、こうずいになりました。",
+        "th": "เพราะฝนตกเยอะจึงเกิดน้ำท่วม",
+        "en": "Because it rained a lot, there was a flood.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "洪",
+      "水"
+    ]
+  },
+  {
+    "id": "n5-mosho",
+    "jlptLevel": "N5",
+    "kanji": "猛暑",
+    "kana": "もうしょ",
+    "romaji": "mousho",
+    "meaningTh": "ความร้อนรุนแรง / วันร้อนจัด",
+    "meaningEn": "heat wave / severe heat",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "summer",
+      "climate"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "猛暑",
+        "kana": "もうしょ",
+        "th": "ความร้อนรุนแรง",
+        "en": "heat wave / severe heat"
+      },
+      "phrase": {
+        "ja": "猛暑の日",
+        "kana": "もうしょのひ",
+        "th": "วันที่ร้อนจัด",
+        "en": "a day of severe heat"
+      },
+      "simpleSentence": {
+        "ja": "猛暑の日はとても暑いです。",
+        "kana": "もうしょのひはとてもあついです。",
+        "th": "วันที่ร้อนจัดนั้นร้อนมาก",
+        "en": "A day of severe heat is very hot."
+      },
+      "contextSentence": {
+        "ja": "今日は猛暑なので、外に出たくありません。",
+        "kana": "きょうはもうしょなので、そとにでたくありません。",
+        "th": "วันนี้ร้อนรุนแรงเลยไม่อยากออกไปข้างนอก",
+        "en": "Today is a heat wave so I don't want to go outside."
+      }
+    },
+    "audioUrl": "もうしょ",
+    "emoji": "🥵",
+    "source": "generated",
+    "wordEn": "heat wave / severe heat",
+    "japaneseEquivalent": "猛暑",
+    "examples": [
+      {
+        "ja": "猛暑の日はとても暑いです。",
+        "kana": "もうしょのひはとてもあついです。",
+        "th": "วันที่ร้อนจัดนั้นร้อนมาก",
+        "en": "A day of severe heat is very hot.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "今日は猛暑なので、外に出たくありません。",
+        "kana": "きょうはもうしょなので、そとにでたくありません。",
+        "th": "วันนี้ร้อนรุนแรงเลยไม่อยากออกไปข้างนอก",
+        "en": "Today is a heat wave so I don't want to go outside.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "猛",
+      "暑"
+    ]
+  },
+  {
+    "id": "n5-gokkan",
+    "jlptLevel": "N5",
+    "kanji": "極寒",
+    "kana": "ごっかん",
+    "romaji": "gokkan",
+    "meaningTh": "ความหนาวเย็นรุนแรง / หนาวจัด",
+    "meaningEn": "extreme cold / severe cold",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "winter",
+      "climate"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "極寒",
+        "kana": "ごっかん",
+        "th": "ความหนาวเย็นรุนแรง",
+        "en": "extreme cold"
+      },
+      "phrase": {
+        "ja": "極寒の夜",
+        "kana": "ごっかんのよる",
+        "th": "คืนที่หนาวจัด",
+        "en": "a night of extreme cold"
+      },
+      "simpleSentence": {
+        "ja": "極寒の日はとても寒いです。",
+        "kana": "ごっかんのひはとてもさむいです。",
+        "th": "วันที่หนาวจัดนั้นหนาวมาก",
+        "en": "A day of extreme cold is very cold."
+      },
+      "contextSentence": {
+        "ja": "地方によっては冬に極寒になる所もあります。",
+        "kana": "ちほうによってはふゆにごっかんになるところもあります。",
+        "th": "ขึ้นอยู่กับพื้นที่ บางที่ในฤดูหนาวก็หนาวจัด",
+        "en": "Depending on the area, some places become extremely cold in winter."
+      }
+    },
+    "audioUrl": "ごっかん",
+    "emoji": "🥶",
+    "source": "generated",
+    "wordEn": "extreme cold / severe cold",
+    "japaneseEquivalent": "極寒",
+    "examples": [
+      {
+        "ja": "極寒の日はとても寒いです。",
+        "kana": "ごっかんのひはとてもさむいです。",
+        "th": "วันที่หนาวจัดนั้นหนาวมาก",
+        "en": "A day of extreme cold is very cold.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "地方によっては冬に極寒になる所もあります。",
+        "kana": "ちほうによってはふゆにごっかんになるところもあります。",
+        "th": "ขึ้นอยู่กับพื้นที่ บางที่ในฤดูหนาวก็หนาวจัด",
+        "en": "Depending on the area, some places become extremely cold in winter.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "極",
+      "寒"
+    ]
+  },
+  {
+    "id": "n5-kanso",
+    "jlptLevel": "N5",
+    "kanji": "乾燥",
+    "kana": "かんそう",
+    "romaji": "kanso",
+    "meaningTh": "แห้งแล้ง",
+    "meaningEn": "drying / dryness",
+    "partOfSpeech": "noun / suru-verb",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "season"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "乾燥",
+        "kana": "かんそう",
+        "th": "แห้งแล้ง",
+        "en": "drying / dryness"
+      },
+      "phrase": {
+        "ja": "空気が乾燥する",
+        "kana": "くうきがかんそうする",
+        "th": "อากาศแห้ง",
+        "en": "the air gets dry"
+      },
+      "simpleSentence": {
+        "ja": "冬は空気が乾燥します。",
+        "kana": "ふゆはくうきがかんそうします。",
+        "th": "ฤดูหนาวอากาศแห้ง",
+        "en": "In winter, the air gets dry."
+      },
+      "contextSentence": {
+        "ja": "冬は乾燥するので、肌がかゆくなります。",
+        "kana": "ふゆはかんそうするので、はだがかゆくなります。",
+        "th": "ฤดูหนาวอากาศแห้งเลยทำให้ผิวคัน",
+        "en": "In winter it gets dry, so the skin gets itchy."
+      }
+    },
+    "audioUrl": "かんそう",
+    "emoji": "🏜️",
+    "source": "generated",
+    "wordEn": "drying / dryness",
+    "japaneseEquivalent": "乾燥",
+    "examples": [
+      {
+        "ja": "冬は空気が乾燥します。",
+        "kana": "ふゆはくうきがかんそうします。",
+        "th": "ฤดูหนาวอากาศแห้ง",
+        "en": "In winter, the air gets dry.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "冬は乾燥するので、肌がかゆくなります。",
+        "kana": "ふゆはかんそうするので、はだがかゆくなります。",
+        "th": "ฤดูหนาวอากาศแห้งเลยทำให้ผิวคัน",
+        "en": "In winter it gets dry, so the skin gets itchy.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "乾",
+      "燥"
+    ]
+  },
+  {
+    "id": "n5-shitchi",
+    "jlptLevel": "N5",
+    "kanji": "湿地",
+    "kana": "しっち",
+    "romaji": "shitchi",
+    "meaningTh": "ที่ชุ่มน้ำ / พื้นที่ชุ่มน้ำ",
+    "meaningEn": "wetland / damp ground",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "nature",
+      "climate"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "湿地",
+        "kana": "しっち",
+        "th": "ที่ชุ่มน้ำ",
+        "en": "wetland"
+      },
+      "phrase": {
+        "ja": "湿地が多い",
+        "kana": "しっちがおおい",
+        "th": "มีพื้นที่ชุ่มน้ำมาก",
+        "en": "there are many wetlands"
+      },
+      "simpleSentence": {
+        "ja": "公園の近くに湿地があります。",
+        "kana": "こうえんのちかくにしっちがあります。",
+        "th": "มีที่ชุ่มน้ำอยู่ใกล้สวนสาธารณะ",
+        "en": "There is a wetland near the park."
+      },
+      "contextSentence": {
+        "ja": "湿地にはいろいろな虫がいます。",
+        "kana": "しっちにはいろいろなむしがいます。",
+        "th": "ในพื้นที่ชุ่มน้ำมีแมลงหลายชนิดอาศัยอยู่",
+        "en": "There are various insects in the wetland."
+      }
+    },
+    "audioUrl": "しっち",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "wetland / damp ground",
+    "japaneseEquivalent": "湿地",
+    "examples": [
+      {
+        "ja": "公園の近くに湿地があります。",
+        "kana": "こうえんのちかくにしっちがあります。",
+        "th": "มีที่ชุ่มน้ำอยู่ใกล้สวนสาธารณะ",
+        "en": "There is a wetland near the park.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "湿地にはいろいろな虫がいます。",
+        "kana": "しっちにはいろいろなむしがいます。",
+        "th": "ในพื้นที่ชุ่มน้ำมีแมลงหลายชนิดอาศัยอยู่",
+        "en": "There are various insects in the wetland.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "湿",
+      "地"
+    ]
+  },
+  {
+    "id": "n5-ondan",
+    "jlptLevel": "N5",
+    "kanji": "温暖",
+    "kana": "おんだん",
+    "romaji": "ondan",
+    "meaningTh": "อบอุ่น (ภูมิอากาศ)",
+    "meaningEn": "warm (climate) / mild",
+    "partOfSpeech": "na-adjective / noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "region"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "温暖",
+        "kana": "おんだん",
+        "th": "อบอุ่น (ภูมิอากาศ)",
+        "en": "warm / mild (climate)"
+      },
+      "phrase": {
+        "ja": "温暖な気候",
+        "kana": "おんだんないきお",
+        "th": "ภูมิอากาศอบอุ่น",
+        "en": "warm climate"
+      },
+      "simpleSentence": {
+        "ja": "この町は気候が温暖です。",
+        "kana": "このまちはきせきがおんだんです。",
+        "th": "เมืองนี้มีภูมิอากาศอบอุ่น",
+        "en": "This town has a warm climate."
+      },
+      "contextSentence": {
+        "ja": "南の地方は温暖で、冬もあまり寒くありません。",
+        "kana": "みなみのちほうはおんだんで、ふゆもあまりさむくありません。",
+        "th": "ทางภาคใต้อบอุ่น ฤดูหนาวก็ไม่ค่อยหนาว",
+        "en": "The southern region is warm, and winter isn't very cold."
+      }
+    },
+    "audioUrl": "おんだん",
+    "emoji": "🌡️",
+    "source": "generated",
+    "wordEn": "warm (climate) / mild",
+    "japaneseEquivalent": "温暖",
+    "examples": [
+      {
+        "ja": "この町は気候が温暖です。",
+        "kana": "このまちはきせきがおんだんです。",
+        "th": "เมืองนี้มีภูมิอากาศอบอุ่น",
+        "en": "This town has a warm climate.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "南の地方は温暖で、冬もあまり寒くありません。",
+        "kana": "みなみのちほうはおんだんで、ふゆもあまりさむくありません。",
+        "th": "ทางภาคใต้อบอุ่น ฤดูหนาวก็ไม่ค่อยหนาว",
+        "en": "The southern region is warm, and winter isn't very cold.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "温",
+      "暖"
+    ]
+  },
+  {
+    "id": "n5-reibo",
+    "jlptLevel": "N5",
+    "kanji": "冷房",
+    "kana": "れいぼう",
+    "romaji": "reibo",
+    "meaningTh": "เครื่องปรับอากาศ (ความเย็น)",
+    "meaningEn": "air conditioning (cooling)",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "home",
+      "summer"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "冷房",
+        "kana": "れいぼう",
+        "th": "เครื่องปรับอากาศ (ความเย็น)",
+        "en": "air conditioning (cooling)"
+      },
+      "phrase": {
+        "ja": "冷房をつける",
+        "kana": "れいぼうをつける",
+        "th": "เปิดเครื่องปรับอากาศ",
+        "en": "turn on the AC"
+      },
+      "simpleSentence": {
+        "ja": "暑い日は冷房がはいります。",
+        "kana": "あついひはれいぼうがはいります。",
+        "th": "วันที่ร้อนจะเปิดเครื่องปรับอากาศ",
+        "en": "On hot days, the AC is turned on."
+      },
+      "contextSentence": {
+        "ja": "夏は毎日冷房をつけています。",
+        "kana": "なつはまいにちれいぼうをつけています。",
+        "th": "ฤดูร้อนเปิดเครื่องปรับอากาศทุกวัน",
+        "en": "In summer, I use the AC every day."
+      }
+    },
+    "audioUrl": "れいぼう",
+    "emoji": "❄️",
+    "source": "generated",
+    "wordEn": "air conditioning (cooling)",
+    "japaneseEquivalent": "冷房",
+    "examples": [
+      {
+        "ja": "暑い日は冷房がはいります。",
+        "kana": "あついひはれいぼうがはいります。",
+        "th": "วันที่ร้อนจะเปิดเครื่องปรับอากาศ",
+        "en": "On hot days, the AC is turned on.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "夏は毎日冷房をつけています。",
+        "kana": "なつはまいにちれいぼうをつけています。",
+        "th": "ฤดูร้อนเปิดเครื่องปรับอากาศทุกวัน",
+        "en": "In summer, I use the AC every day.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "冷",
+      "房"
+    ]
+  },
+  {
+    "id": "n5-shikke",
+    "jlptLevel": "N5",
+    "kanji": "湿気",
+    "kana": "しっけ",
+    "romaji": "shikke",
+    "meaningTh": "ความชื้น (ในอากาศ/ในห้อง)",
+    "meaningEn": "moisture / dampness",
+    "partOfSpeech": "noun",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "home"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "湿気",
+        "kana": "しっけ",
+        "th": "ความชื้น",
+        "en": "moisture / dampness"
+      },
+      "phrase": {
+        "ja": "湿気が多い",
+        "kana": "しっけがおおい",
+        "th": "มีความชื้นมาก",
+        "en": "there is a lot of moisture"
+      },
+      "simpleSentence": {
+        "ja": "日本の夏は湿気が多いです。",
+        "kana": "にほんのなつはしっけがおおいです。",
+        "th": "ฤดูร้อนของญี่ปุ่นมีความชื้นสูง",
+        "en": "Japan's summers have a lot of moisture."
+      },
+      "contextSentence": {
+        "ja": "梅雨の部屋は湿気が多いので、窓を開けています。",
+        "kana": "つゆのへやはしっけがおおいので、まどをあけています。",
+        "th": "ห้องในฤดูฝนมีความชื้นสูงเลยเปิดหน้าต่างไว้",
+        "en": "Rooms in the rainy season have a lot of moisture, so I open the window."
+      }
+    },
+    "audioUrl": "しっけ",
+    "emoji": "🌤️",
+    "source": "generated",
+    "wordEn": "moisture / dampness",
+    "japaneseEquivalent": "湿気",
+    "examples": [
+      {
+        "ja": "日本の夏は湿気が多いです。",
+        "kana": "にほんのなつはしっけがおおいです。",
+        "th": "ฤดูร้อนของญี่ปุ่นมีความชื้นสูง",
+        "en": "Japan's summers have a lot of moisture.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "梅雨の部屋は湿気が多いので、窓を開けています。",
+        "kana": "つゆのへやはしっけがおおいので、まどをあけています。",
+        "th": "ห้องในฤดูฝนมีความชื้นสูงเลยเปิดหน้าต่างไว้",
+        "en": "Rooms in the rainy season have a lot of moisture, so I open the window.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "湿",
+      "気"
+    ]
+  },
+  {
+    "id": "n5-kiteki",
+    "jlptLevel": "N5",
+    "kanji": "快適",
+    "kana": "かいてき",
+    "romaji": "kiteki",
+    "meaningTh": "สบายอากาศ / เหมาะสม",
+    "meaningEn": "comfortable (climate / environment)",
+    "partOfSpeech": "na-adjective",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "climate",
+      "feeling"
+    ],
+    "hamburger": {
+      "word": {
+        "ja": "快適",
+        "kana": "かいてき",
+        "th": "สบายอากาศ",
+        "en": "comfortable"
+      },
+      "phrase": {
+        "ja": "快適な気候",
+        "kana": "かいてきないきお",
+        "th": "สภาพอากาศที่สบาย",
+        "en": "comfortable climate"
+      },
+      "simpleSentence": {
+        "ja": "春の気候は快適です。",
+        "kana": "はるのきせきはかいてきです。",
+        "th": "ภูมิอากาศฤดูใบไม้ผลิสบายดี",
+        "en": "Spring's climate is comfortable."
+      },
+      "contextSentence": {
+        "ja": "秋は涼しくて、とても快適に過ごせます。",
+        "kana": "あきはすずしくて、とてもかいてきにすごせます。",
+        "th": "ฤดูใบไม้ร่วงเย็นสบาย ใช้ชีวิตได้อย่างสบายดี",
+        "en": "Autumn is cool and you can spend time very comfortably."
+      }
+    },
+    "audioUrl": "かいてき",
+    "emoji": "😊",
+    "source": "generated",
+    "wordEn": "comfortable (climate / environment)",
+    "japaneseEquivalent": "快適",
+    "examples": [
+      {
+        "ja": "春の気候は快適です。",
+        "kana": "はるのきせきはかいてきです。",
+        "th": "ภูมิอากาศฤดูใบไม้ผลิสบายดี",
+        "en": "Spring's climate is comfortable.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      },
+      {
+        "ja": "秋は涼しくて、とても快適に過ごせます。",
+        "kana": "あきはすずしくて、とてもかいてきにすごせます。",
+        "th": "ฤดูใบไม้ร่วงเย็นสบาย ใช้ชีวิตได้อย่างสบายดี",
+        "en": "Autumn is cool and you can spend time very comfortably.",
+        "vocabularyBreakdown": [],
+        "grammarNotes": null
+      }
+    ],
+    "kanjiRefs": [
+      "快",
+      "適"
+    ]
+  }
+]
